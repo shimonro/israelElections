@@ -10,7 +10,8 @@
    "en",
    "da"
   ],
-  "emblem": "/countries/dk/emblem.png"
+  "emblem": "/countries/dk/emblem.png",
+  "flag": "/countries/dk/flag.png"
  },
  "chamber": {
   "en": "Folketing",

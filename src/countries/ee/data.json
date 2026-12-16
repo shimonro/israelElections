@@ -10,7 +10,8 @@
    "en",
    "et"
   ],
-  "emblem": "/countries/ee/emblem.png"
+  "emblem": "/countries/ee/emblem.png",
+  "flag": "/countries/ee/flag.png"
  },
  "chamber": {
   "en": "Riigikogu",

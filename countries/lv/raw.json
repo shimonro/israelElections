@@ -1,0 +1,582 @@
+{
+ "results": {
+  "1993": {
+   "wiki": "1993 Latvian parliamentary election",
+   "date": "1993-06-05",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Latvian Way",
+     "link": "Latvian Way",
+     "seats": 36
+    },
+    {
+     "name": "Latvian National Independence Movement",
+     "link": "Latvian National Independence Movement",
+     "seats": 15
+    },
+    {
+     "name": "Harmony for Latvia",
+     "link": "National Harmony Party",
+     "seats": 13
+    },
+    {
+     "name": "Latvian Farmers' Union",
+     "link": "Latvian Farmers' Union",
+     "seats": 12
+    },
+    {
+     "name": "Equal Rights",
+     "link": "Equal Rights (Latvia)",
+     "seats": 7
+    },
+    {
+     "name": "For Fatherland and Freedom",
+     "link": "For Fatherland and Freedom/LNNK",
+     "seats": 6
+    },
+    {
+     "name": "Christian Democratic Union",
+     "link": "Christian Democratic Union (Latvia)",
+     "seats": 6
+    },
+    {
+     "name": "Democratic Center Party",
+     "link": "Democratic Center Party of Latvia",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "1995": {
+   "wiki": "1995 Latvian parliamentary election",
+   "date": "1995-10-01",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party \"Saimnieks\"",
+     "link": "Democratic Party \"Saimnieks\"",
+     "seats": 18
+    },
+    {
+     "name": "People's Movement for Latvia",
+     "link": "People's Movement for Latvia",
+     "seats": 16
+    },
+    {
+     "name": "Latvian Way",
+     "link": "Latvian Way",
+     "seats": 17
+    },
+    {
+     "name": "For Fatherland and Freedom",
+     "link": "For Fatherland and Freedom/LNNK",
+     "seats": 14
+    },
+    {
+     "name": "Latvian Unity Party",
+     "link": "Latvian Unity Party",
+     "seats": 8
+    },
+    {
+     "name": "ZS–LKDS–LDP",
+     "link": "ZS–LKDS–LDP",
+     "seats": 8,
+     "parts": [
+      "Latvian Farmers' Union",
+      "Christian Democratic Union (Latvia)",
+      "Latgalian Labour Party"
+     ]
+    },
+    {
+     "name": "NKP–ZP",
+     "link": "NKP–ZP",
+     "seats": 8,
+     "parts": [
+      "Latvian National Independence Movement",
+      "Latvian Green Party"
+     ]
+    },
+    {
+     "name": "Socialist Party of Latvia",
+     "link": "Socialist Party of Latvia",
+     "seats": 5
+    },
+    {
+     "name": "National Harmony Party",
+     "link": "National Harmony Party",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "1998": {
+   "wiki": "1998 Latvian parliamentary election",
+   "date": "1998-10-03",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Party",
+     "link": "People's Party (Latvia)",
+     "seats": 24
+    },
+    {
+     "name": "Latvian Way",
+     "link": "Latvian Way",
+     "seats": 21
+    },
+    {
+     "name": "For Fatherland and Freedom/LNNK",
+     "link": "For Fatherland and Freedom/LNNK",
+     "seats": 17
+    },
+    {
+     "name": "National Harmony Party",
+     "link": "National Harmony Party",
+     "seats": 16
+    },
+    {
+     "name": "Latvian Social Democratic Alliance",
+     "link": "Latvian Social Democratic Workers' Party",
+     "seats": 14
+    },
+    {
+     "name": "New Party",
+     "link": "New Party (Latvia)",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "2002": {
+   "wiki": "2002 Latvian parliamentary election",
+   "date": "2002-10-05",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Era Party",
+     "link": "New Era Party",
+     "seats": 26
+    },
+    {
+     "name": "For Human Rights in United Latvia",
+     "link": "For Human Rights in United Latvia",
+     "seats": 25
+    },
+    {
+     "name": "People's Party",
+     "link": "People's Party (Latvia)",
+     "seats": 20
+    },
+    {
+     "name": "Latvia's First Party",
+     "link": "Latvia's First Party",
+     "seats": 10
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 12
+    },
+    {
+     "name": "For Fatherland and Freedom/LNNK",
+     "link": "For Fatherland and Freedom/LNNK",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "2006": {
+   "wiki": "2006 Latvian parliamentary election",
+   "date": "2006-10-07",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Party",
+     "link": "People's Party (Latvia)",
+     "seats": 23
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 18
+    },
+    {
+     "name": "New Era Party",
+     "link": "New Era Party",
+     "seats": 18
+    },
+    {
+     "name": "Harmony Centre",
+     "link": "Harmony Centre",
+     "seats": 17
+    },
+    {
+     "name": "Latvia's First Party/Latvian Way",
+     "link": "Latvia's First Party/Latvian Way",
+     "seats": 10
+    },
+    {
+     "name": "For Fatherland and Freedom/LNNK",
+     "link": "For Fatherland and Freedom/LNNK",
+     "seats": 8
+    },
+    {
+     "name": "For Human Rights in United Latvia",
+     "link": "Latvian Russian Union",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "2010": {
+   "wiki": "2010 Latvian parliamentary election",
+   "date": "2010-10-02",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Unity",
+     "link": "Unity (Latvia)",
+     "seats": 33
+    },
+    {
+     "name": "Harmony Centre",
+     "link": "Harmony Centre",
+     "seats": 29
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 22
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Latvia)",
+     "seats": 8
+    },
+    {
+     "name": "For a Good Latvia",
+     "link": "For a Good Latvia",
+     "seats": 8
+    }
+   ],
+   "chamber": null
+  },
+  "2011": {
+   "wiki": "2011 Latvian parliamentary election",
+   "date": "2011-09-17",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Harmony Centre",
+     "link": "Harmony Centre",
+     "seats": 31
+    },
+    {
+     "name": "Zatlers' Reform Party",
+     "link": "Reform Party (Latvia)",
+     "seats": 22
+    },
+    {
+     "name": "Unity",
+     "link": "Unity (Latvia)",
+     "seats": 20
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Latvia)",
+     "seats": 14
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 13
+    }
+   ],
+   "chamber": null
+  },
+  "2014": {
+   "wiki": "2014 Latvian parliamentary election",
+   "date": "2014-10-04",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democratic Party \"Harmony\"",
+     "link": "Social Democratic Party \"Harmony\"",
+     "seats": 24
+    },
+    {
+     "name": "Unity",
+     "link": "Unity (Latvia)",
+     "seats": 23
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 21
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Latvia)",
+     "seats": 17
+    },
+    {
+     "name": "For Latvia from the Heart",
+     "link": "Awakening (political party)",
+     "seats": 7
+    },
+    {
+     "name": "Latvian Association of Regions",
+     "link": "Latvian Association of Regions",
+     "seats": 8
+    }
+   ],
+   "chamber": null
+  },
+  "2018": {
+   "wiki": "2018 Latvian parliamentary election",
+   "date": "2018-10-06",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democratic Party \"Harmony\"",
+     "link": "Social Democratic Party \"Harmony\"",
+     "seats": 23
+    },
+    {
+     "name": "Who Owns the State?",
+     "link": "For a Humane Latvia",
+     "seats": 16
+    },
+    {
+     "name": "New Conservative Party",
+     "link": "New Conservative Party (Latvia)",
+     "seats": 16
+    },
+    {
+     "name": "Development/For!",
+     "link": "Development/For!",
+     "seats": 13
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Latvia)",
+     "seats": 13
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 11
+    },
+    {
+     "name": "New Unity",
+     "link": "New Unity",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "2022": {
+   "wiki": "2022 Latvian parliamentary election",
+   "date": "2022-10-01",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Unity",
+     "link": "New Unity",
+     "seats": 26
+    },
+    {
+     "name": "Union of Greens and Farmers",
+     "link": "Union of Greens and Farmers",
+     "seats": 16
+    },
+    {
+     "name": "United List",
+     "link": "United List (Latvia)",
+     "seats": 15
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Latvia)",
+     "seats": 13
+    },
+    {
+     "name": "For Stability!",
+     "link": "For Stability!",
+     "seats": 11
+    },
+    {
+     "name": "Latvia First",
+     "link": "Latvia First",
+     "seats": 9
+    },
+    {
+     "name": "The Progressives",
+     "link": "The Progressives (Latvia)",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Latvian parliamentary election",
+   "date": "2026-10-03",
+   "seats": 100,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "United List",
+     "link": "United List",
+     "seats": 41
+    },
+    {
+     "name": "Latvia First",
+     "link": "Latvia First",
+     "seats": 17
+    },
+    {
+     "name": "Sovereign Power–Alliance of Young Latvians",
+     "link": "Sovereign Power–Alliance of Young Latvians",
+     "seats": 15,
+     "parts": [
+      "Sovereign Power (Latvia)",
+      "Alliance of Young Latvians"
+     ]
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Latvia)",
+     "seats": 10
+    },
+    {
+     "name": "The Progressives",
+     "link": "The Progressives (Latvia)",
+     "seats": 10
+    },
+    {
+     "name": "New Unity",
+     "link": "New Unity",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Saeima",
+    "text": "Saeima"
+   }
+  }
+ },
+ "credits": {
+  "ivars-godmanis": {
+   "file": "Ivars Godmanis saeima.jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "maris-gailis": {
+   "file": "Māris Gailis 2011-08-20.jpg",
+   "author": "State Chancellery of Latvia",
+   "license": "CC BY-SA 2.0"
+  },
+  "andris-skele": {
+   "file": "Andris Šķēle, 10. Saeimas portrets.jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "valdis-birkavs": {
+   "file": "Valdis Birkavs - Vintage Photograph.jpg",
+   "author": "International Magazine Services",
+   "license": "CC BY-SA 4.0"
+  },
+  "guntars-krasts": {
+   "file": "Guntars Krasts 2011-08-20.jpg",
+   "author": "Valsts kanceleja/ State Chancellery from Rīga, Latvija",
+   "license": "CC BY-SA 2.0"
+  },
+  "andris-berzins": {
+   "file": "Flickr - Saeima - 9.Saeimas deputāts Andris Bērziņš (LPP-LC).jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "einars-repse": {
+   "file": "Einars Repse.jpeg",
+   "author": "Dardedze",
+   "license": "CC BY-SA 3.0"
+  },
+  "vilis-kristopans": {
+   "file": "Member of the European Parliament for Latvia Vilis Krištopans.jpg",
+   "author": "© European Union, 1998 – 2026",
+   "license": "European Parliament"
+  },
+  "indulis-emsis": {
+   "file": "Flickr - Saeima - 9.Saeimas deputāts Indulis Emsis.jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "valdis-dombrovskis": {
+   "file": "Dombrovskis EC Portrait 2024 (cropped).jpg",
+   "author": "European Commission Audiovisual Service",
+   "license": "CC BY 4.0"
+  },
+  "laimdota-straujuma": {
+   "file": "26.janvāra Saeimas ārkārtas sēde (24621032625) (cropped).jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "aigars-kalvitis": {
+   "file": "Aigars Kalvītis, Lettlands statsminister, deltar i Nordiskt-Baltiskt statsministermote i Reykjavik 2005-10-24.jpg",
+   "author": "Magnus Fröderberg",
+   "license": "CC BY 2.5 dk"
+  },
+  "maris-kucinskis": {
+   "file": "Flickr - Saeima - 10.Saeimas deputāts Māris Kučinskis.jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "krisjanis-karins": {
+   "file": "Karins, Krisjanis-9702.jpg",
+   "author": "Foto-AG Gymnasium Melle",
+   "license": "CC BY-SA 3.0"
+  },
+  "andris-kulbergs": {
+   "file": "Andris Kulbergs 2023 (cropped).jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "evika-silina": {
+   "file": "Evika Siliņa (2024) (cropped).jpg",
+   "author": "European Union",
+   "license": "Attribution"
+  }
+ }
+}

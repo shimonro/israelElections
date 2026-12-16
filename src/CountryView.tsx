@@ -116,7 +116,10 @@ export default function CountryView({ country }: { country: Country }) {
         <div className="brand">
           {meta.emblem && <img src={meta.emblem} alt="" height="44" />}
           <div>
-            <h1>{tr(meta.name, lang)}</h1>
+            <h1>
+              {tr(meta.name, lang)}
+              {meta.flag && <img className="flag" src={meta.flag} alt="" height="22" />}
+            </h1>
             <p>
               {s.title(chamber)} · {s.subtitle(terms[0].year, terms[last].year)}
             </p>

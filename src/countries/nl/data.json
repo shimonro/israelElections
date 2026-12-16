@@ -10,7 +10,8 @@
    "en",
    "nl"
   ],
-  "emblem": "/countries/nl/emblem.png"
+  "emblem": "/countries/nl/emblem.png",
+  "flag": "/countries/nl/flag.png"
  },
  "chamber": {
   "en": "House of Representatives",

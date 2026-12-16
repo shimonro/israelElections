@@ -20,6 +20,7 @@ A country works with these scripts when its election articles use `{{Election re
    This walks back through the elections and writes `countries/nl/source.json` (yours to edit) and `countries/nl/raw.json` (the parsed results; don't edit). Then it fills in everything it can:
    - the country's name, official languages (up to three, `--lang` to override) and chamber. A kingdom with no language of its own (Denmark) is replaced by the country its legislature belongs to;
    - one government per election plus one per change of head of government, from Wikidata's office holders;
+   - the flag and coat of arms (`public/countries/<code>/flag.png`, `emblem.png`; `npm run country:flags` or `node scripts/fetch-flags.mjs <code> [--qid Q..]` fills in a flag for an older or hand-curated country);
    - the heads of government, with photos from Wikidata, or failing that a free Commons lead image from their article in one of the country's languages;
    - every party with its native name, colour and bloc. The bloc comes from the party's Wikidata alignment (`centre-left`, `far-right`…), or else from its ideology, or for a joint list from its members' average.
 
@@ -45,7 +46,9 @@ A country works with these scripts when its election articles use `{{Election re
 
    It lists every problem to fix in `source.json` and writes nothing until there are none: unknown parties or blocs, seat totals that don't add up, two different parties sharing a key, missing leaders. Notes (such as a leader shown with initials because no photo exists) don't block the build.
 
-4. **Check:** `npm test` validates every country (seat totals, blocs, photos, meta up to date), then `npm run dev` and open `/<slug>`.
+4. **Refresh the Compare page:** `npm run compare:build` regenerates `src/compare.json` (the statistics and insights on `/compare`); `npm test` fails when it is stale.
+
+5. **Check:** `npm test` validates every country (seat totals, blocs, photos, meta up to date), then `npm run dev` and open `/<slug>`.
 
 If the interface should also be translated into the new language, add its strings to `src/i18n.ts`; otherwise the interface stays in English while the data shows native names.
 
@@ -67,6 +70,6 @@ If the interface should also be translated into the new language, add its string
 
 ## Updating the data
 
-`npm run data:update` does the following for every country built from Wikipedia: it finds elections held since the last run, re-reads all results, appends the governments that began since (names you wrote by hand stay), rebuilds, and stamps `src/updated.json`, the date the landing page shows. `npm run data:update -- de nl` updates only those. It ends with the list of parties and problems that need a human look. The repo skill `.agents/skills/updating-election-data` walks through the review. Israel's hand-curated data and Hungary (`autoUpdate: false` in its `source.json`) are updated by hand.
+`npm run data:update` does the following for every country built from Wikipedia: it finds elections held since the last run, re-reads all results, appends the governments that began since (names you wrote by hand stay), rebuilds, refreshes `src/compare.json`, and stamps `src/updated.json`, the date the landing page shows. `npm run data:update -- de nl` updates only those. It ends with the list of parties and problems that need a human look. The repo skill `.agents/skills/updating-election-data` walks through the review. Israel's hand-curated data and Hungary (`autoUpdate: false` in its `source.json`) are updated by hand.
 
 To add one election to a single country, run `npm run country:fetch -- <code> "<its article>"` and build.

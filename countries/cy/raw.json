@@ -1,0 +1,440 @@
+{
+ "results": {
+  "1981": {
+   "wiki": "1981 Cypriot legislative election",
+   "date": null,
+   "seats": 35,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 12
+    },
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 12
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 8
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 3
+    }
+   ],
+   "chamber": null
+  },
+  "1985": {
+   "wiki": "1985 Cypriot legislative election",
+   "date": null,
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 19
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 16
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 15
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 6
+    }
+   ],
+   "chamber": null
+  },
+  "1991": {
+   "wiki": "1991 Cypriot legislative election",
+   "date": null,
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 20
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 11
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 7
+    }
+   ],
+   "chamber": null
+  },
+  "1996": {
+   "wiki": "1996 Cypriot legislative election",
+   "date": null,
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 20
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 19
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 10
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 5
+    },
+    {
+     "name": "United Democrats",
+     "link": "United Democrats",
+     "seats": 2
+    }
+   ],
+   "chamber": null
+  },
+  "2001": {
+   "wiki": "2001 Cypriot legislative election",
+   "date": null,
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 20
+    },
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 19
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 9
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 4
+    },
+    {
+     "name": "New Horizons",
+     "link": "New Horizons (Cyprus)",
+     "seats": 1
+    },
+    {
+     "name": "United Democrats",
+     "link": "United Democrats",
+     "seats": 1
+    },
+    {
+     "name": "Fighting Democratic Movement",
+     "link": "Fighting Democratic Movement",
+     "seats": 1
+    },
+    {
+     "name": "Ecological and Environmental Movement",
+     "link": "Movement of Ecologists – Citizens' Cooperation",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2006": {
+   "wiki": "2006 Cypriot legislative election",
+   "date": "2006-05-21",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 11
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 5
+    },
+    {
+     "name": "European Party",
+     "link": "European Party (Cyprus)",
+     "seats": 3
+    },
+    {
+     "name": "Ecological and Environmental Movement",
+     "link": "Movement of Ecologists – Citizens' Cooperation",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Cyprus",
+    "text": "House of Representatives"
+   }
+  },
+  "2011": {
+   "wiki": "2011 Cypriot legislative election",
+   "date": "2011-05-22",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 20
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 19
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 9
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 5
+    },
+    {
+     "name": "European Party",
+     "link": "European Party (Cyprus)",
+     "seats": 2
+    },
+    {
+     "name": "Ecological and Environmental Movement",
+     "link": "Movement of Ecologists – Citizens' Cooperation",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Cyprus",
+    "text": "House of Representatives"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Cypriot legislative election",
+   "date": "2016-05-22",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 18
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 16
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 9
+    },
+    {
+     "name": "Movement for Social Democracy",
+     "link": "Movement for Social Democracy",
+     "seats": 3
+    },
+    {
+     "name": "Citizens' Alliance",
+     "link": "Citizens' Alliance (Cyprus)",
+     "seats": 3
+    },
+    {
+     "name": "Solidarity Movement",
+     "link": "Solidarity Movement (Cyprus)",
+     "seats": 3
+    },
+    {
+     "name": "Movement of Ecologists – Citizens' Cooperation",
+     "link": "Movement of Ecologists – Citizens' Cooperation",
+     "seats": 2
+    },
+    {
+     "name": "National Popular Front",
+     "link": "ELAM (Cyprus)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Cyprus",
+    "text": "House of Representatives"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Cypriot legislative election",
+   "date": "2021-05-30",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 17
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 15
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 9
+    },
+    {
+     "name": "National Popular Front",
+     "link": "ELAM (Cyprus)",
+     "seats": 4
+    },
+    {
+     "name": "Movement for Social Democracy–Citizens' Alliance",
+     "link": "Movement for Social Democracy–Citizens' Alliance",
+     "seats": 4,
+     "parts": [
+      "Movement for Social Democracy",
+      "Citizens' Alliance (Cyprus)"
+     ]
+    },
+    {
+     "name": "Democratic Front",
+     "link": "Democratic Front (Cyprus)",
+     "seats": 4
+    },
+    {
+     "name": "Movement of Ecologists – Citizens' Cooperation",
+     "link": "Movement of Ecologists – Citizens' Cooperation",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Cyprus",
+    "text": "House of Representatives"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Cypriot legislative election",
+   "date": "2026-05-24",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Rally",
+     "link": "Democratic Rally",
+     "seats": 17
+    },
+    {
+     "name": "Progressive Party of Working People",
+     "link": "Progressive Party of Working People",
+     "seats": 15
+    },
+    {
+     "name": "National People's Front",
+     "link": "ELAM (Cyprus)",
+     "seats": 8
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Cyprus)",
+     "seats": 8
+    },
+    {
+     "name": "ALMA – Citizens for Cyprus",
+     "link": "ALMA – Citizens for Cyprus",
+     "seats": 4
+    },
+    {
+     "name": "Direct Democracy Cyprus",
+     "link": "Direct Democracy Cyprus",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Cyprus)",
+    "text": "House of Representatives"
+   }
+  }
+ },
+ "credits": {
+  "giorgos-vasiliou": {
+   "file": "George Vassiliou.jpg",
+   "author": "Ревтум",
+   "license": "CC BY-SA 4.0"
+  },
+  "tassos-papadopoulos": {
+   "file": "Visit of Tassos Papadopoulos, President of Cyprus, to the EC (P-011163 00-02).jpg",
+   "author": "Danny Gys",
+   "license": "CC BY 4.0"
+  },
+  "glafcos-clerides": {
+   "file": "Glafcos Clerides, 1993.jpg",
+   "author": "European Commission",
+   "license": "CC BY 4.0"
+  },
+  "spiros-cyprianou": {
+   "file": "Spyros Kyprianou 1981 crop.jpg",
+   "author": "Mary Anne Fackelman",
+   "license": "Public domain"
+  },
+  "nicos-christodoulides": {
+   "file": "Nikos CHRISTODOULIDES (cropped).jpg",
+   "author": "European Union",
+   "license": "Attribution"
+  },
+  "dimitris-christofias": {
+   "file": "Demetris Christofias in February 2011.jpg",
+   "author": "Υπουργείο Εξωτερικών",
+   "license": "CC BY-SA 2.0"
+  },
+  "nikos-anastasiades": {
+   "file": "Nicos Anastasiades, November 2022 (ABG GPO1).jpeg",
+   "author": "Amos Ben Gershom",
+   "license": "CC BY-SA 3.0"
+  }
+ }
+}

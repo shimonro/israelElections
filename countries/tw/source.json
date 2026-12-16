@@ -1,0 +1,600 @@
+{
+  "code": "tw",
+  "slug": "taiwan",
+  "name": {
+    "en": "Taiwan",
+    "zh-tw": "中華民國",
+    "ami": "Taywan"
+  },
+  "languages": [
+    "en",
+    "zh-tw"
+  ],
+  "from": 1992,
+  "wikidata": "Q865",
+  "office": "Q702650",
+  "chamber": {
+    "en": "Legislative Yuan"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Premier",
+    "zh-tw": "行政院院長",
+    "ami": "行政院院長"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "zh-tw": "左派"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "zh-tw": "中間偏左"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "zh-tw": "中間派"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Taiwanese_legislative_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1992,
+      "wiki": "1992 Taiwanese legislative election",
+      "date": "1992-12-19",
+      "key": "1992"
+    },
+    {
+      "year": 1995,
+      "wiki": "1995 Taiwanese legislative election",
+      "date": "1995-12-02",
+      "key": "1995"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Taiwanese legislative election",
+      "date": "1998-12-05",
+      "key": "1998"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Taiwanese legislative election",
+      "date": "2001-12-01",
+      "key": "2001"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Taiwanese legislative election",
+      "date": "2004-12-11",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Taiwanese legislative election",
+      "date": "2008-01-12",
+      "key": "2008"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Taiwanese legislative election",
+      "date": "2012-01-14",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Taiwanese legislative election",
+      "date": "2016-01-16",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Taiwanese legislative election",
+      "date": "2020-01-11",
+      "key": "2020"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Taiwanese legislative election",
+      "date": "2024-01-13",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1993,
+      "date": "1993-02-10",
+      "election": "1992",
+      "pm": "lien-chan"
+    },
+    {
+      "year": 1995,
+      "date": "1995-12-02",
+      "election": "1995",
+      "pm": "lien-chan"
+    },
+    {
+      "year": 1997,
+      "date": "1997-09-01",
+      "election": "1995",
+      "pm": "vincent-siew"
+    },
+    {
+      "year": 1998,
+      "date": "1998-12-05",
+      "election": "1998",
+      "pm": "vincent-siew"
+    },
+    {
+      "year": 2000,
+      "date": "2000-05-20",
+      "election": "1998",
+      "pm": "tang-fei"
+    },
+    {
+      "year": 2000,
+      "date": "2000-10-06",
+      "election": "1998",
+      "pm": "chang-chun-hsiung"
+    },
+    {
+      "year": 2002,
+      "date": "2002-02-01",
+      "election": "2001",
+      "pm": "yu-shyi-kun"
+    },
+    {
+      "year": 2005,
+      "date": "2005-02-01",
+      "election": "2004",
+      "pm": "frank-hsieh"
+    },
+    {
+      "year": 2006,
+      "date": "2006-01-25",
+      "election": "2004",
+      "pm": "su-tseng-chang"
+    },
+    {
+      "year": 2007,
+      "date": "2007-05-21",
+      "election": "2004",
+      "pm": "chang-chun-hsiung"
+    },
+    {
+      "year": 2008,
+      "date": "2008-05-20",
+      "election": "2008",
+      "pm": "liu-chao-shiuan"
+    },
+    {
+      "year": 2009,
+      "date": "2009-09-10",
+      "election": "2008",
+      "pm": "wu-den-yih"
+    },
+    {
+      "year": 2012,
+      "date": "2012-02-06",
+      "election": "2012",
+      "pm": "sean-chen"
+    },
+    {
+      "year": 2013,
+      "date": "2013-02-18",
+      "election": "2012",
+      "pm": "jiang-yi-huah"
+    },
+    {
+      "year": 2014,
+      "date": "2014-12-08",
+      "election": "2012",
+      "pm": "mao-chi-kuo"
+    },
+    {
+      "year": 2016,
+      "date": "2016-02-01",
+      "election": "2016",
+      "pm": "simon-chang"
+    },
+    {
+      "year": 2016,
+      "date": "2016-05-20",
+      "election": "2016",
+      "pm": "lin-chuan"
+    },
+    {
+      "year": 2017,
+      "date": "2017-09-08",
+      "election": "2016",
+      "pm": "lai-ching-te"
+    },
+    {
+      "year": 2019,
+      "date": "2019-01-14",
+      "election": "2016",
+      "pm": "su-tseng-chang"
+    },
+    {
+      "year": 2020,
+      "date": "2020-01-11",
+      "election": "2020",
+      "pm": "su-tseng-chang"
+    },
+    {
+      "year": 2023,
+      "date": "2023-01-31",
+      "election": "2020",
+      "pm": "chen-chien-jen"
+    },
+    {
+      "year": 2024,
+      "date": "2024-05-20",
+      "election": "2024",
+      "pm": "cho-jung-tai"
+    }
+  ],
+  "pms": {
+    "hau-pei-tsun": {
+      "wiki": "Hau Pei-tsun",
+      "wikidata": "Q709142",
+      "image": "Hau Pei-tsun from VOA (1).jpg",
+      "name": {
+        "en": "Hau Pei-tsun",
+        "zh-tw": "郝柏村"
+      }
+    },
+    "lien-chan": {
+      "wiki": "Lien Chan",
+      "wikidata": "Q558718",
+      "image": "2005KMT NanjingTour LienChan.jpg",
+      "name": {
+        "en": "Lien Chan",
+        "zh-tw": "連戰"
+      }
+    },
+    "vincent-siew": {
+      "wiki": "Vincent Siew",
+      "wikidata": "Q700659",
+      "image": "Vincent Siew (chopped).jpg",
+      "name": {
+        "en": "Vincent Siew",
+        "zh-tw": "蕭萬長"
+      }
+    },
+    "tang-fei": {
+      "wiki": "Tang Fei",
+      "wikidata": "Q716768",
+      "image": "Senior General (ROCAF) Tang Fei 空軍一級上將唐飛.jpg",
+      "name": {
+        "en": "Tang Fei",
+        "zh-tw": "唐飛"
+      }
+    },
+    "chang-chun-hsiung": {
+      "wiki": "Chang Chun-hsiung",
+      "wikidata": "Q716710",
+      "image": "張俊雄院長.jpg",
+      "name": {
+        "en": "Chang Chun-hsiung"
+      }
+    },
+    "yu-shyi-kun": {
+      "wiki": "You Si-kun",
+      "wikidata": "Q707887",
+      "image": "立法委員游錫堃.jpg",
+      "name": {
+        "en": "Yu Shyi-kun",
+        "zh-tw": "游錫堃"
+      }
+    },
+    "frank-hsieh": {
+      "wiki": "Frank Hsieh",
+      "wikidata": "Q472310",
+      "image": "Frank Hsieh.jpg",
+      "name": {
+        "en": "Frank Hsieh",
+        "zh-tw": "謝長廷"
+      }
+    },
+    "su-tseng-chang": {
+      "wiki": "Su Tseng-chang",
+      "wikidata": "Q551904",
+      "image": "Su-DPP-Cropped.png",
+      "name": {
+        "en": "Su Tseng-chang",
+        "zh-tw": "蘇貞昌"
+      }
+    },
+    "liu-chao-shiuan": {
+      "wiki": "Liu Chao-shiuan",
+      "wikidata": "Q556828",
+      "image": "2007SCUltraMarathon Day1 Chao-hsuian Liu.jpg",
+      "name": {
+        "en": "Liu Chao-shiuan",
+        "zh-tw": "劉兆玄"
+      }
+    },
+    "wu-den-yih": {
+      "wiki": "Wu Den-yih",
+      "wikidata": "Q57838",
+      "image": "Wu Den-yih.jpg",
+      "name": {
+        "en": "Wu Den-yih",
+        "zh-tw": "吳敦義"
+      }
+    },
+    "sean-chen": {
+      "wiki": "Sean Chen (politician)",
+      "wikidata": "Q281540",
+      "image": "Sean Chen Chun.jpg",
+      "name": {
+        "en": "Sean Chen",
+        "zh-tw": "陳沖"
+      }
+    },
+    "jiang-yi-huah": {
+      "wiki": "Jiang Yi-huah",
+      "wikidata": "Q4118817",
+      "image": "Yi-Huah Jiang from VOA.jpg",
+      "name": {
+        "en": "Jiang Yi-huah",
+        "zh-tw": "江宜樺",
+        "ami": "Jiang Yi-huah"
+      }
+    },
+    "mao-chi-kuo": {
+      "wiki": "Mao Chi-kuo",
+      "wikidata": "Q6753581",
+      "image": "2007Computex e21Forum-CKMao.jpg",
+      "name": {
+        "en": "Mao Chi-kuo",
+        "zh-tw": "毛治國"
+      }
+    },
+    "simon-chang": {
+      "wiki": "Chang San-cheng",
+      "wikidata": "Q10294207",
+      "image": "張副院長善政.jpg",
+      "name": {
+        "en": "Simon Chang",
+        "zh-tw": "張善政"
+      }
+    },
+    "lin-chuan": {
+      "wiki": "Lin Chuan",
+      "wikidata": "Q8997373",
+      "image": "行政院院長林全 (cropped).jpg",
+      "name": {
+        "en": "Lin Chuan",
+        "zh-tw": "林全"
+      }
+    },
+    "lai-ching-te": {
+      "wiki": "Lai Ching-te",
+      "wikidata": "Q3847080",
+      "image": "賴清德總統 1.jpg",
+      "name": {
+        "en": "Lai Ching-te",
+        "zh-tw": "賴清德",
+        "ami": "Lay Cingte"
+      }
+    },
+    "chen-chien-jen": {
+      "wiki": "Chen Chien-jen",
+      "wikidata": "Q9182314",
+      "image": "Vice President Chen Chien-jen.png",
+      "name": {
+        "en": "Chen Chien-jen",
+        "zh-tw": "陳建仁"
+      }
+    },
+    "cho-jung-tai": {
+      "wiki": "Cho Jung-tai",
+      "wikidata": "Q5116472",
+      "image": "行政院長 卓榮泰.jpg",
+      "name": {
+        "en": "Cho Jung-tai",
+        "zh-tw": "卓榮泰"
+      }
+    }
+  },
+  "parties": {
+    "Kuomintang": {
+      "key": "kuomintang",
+      "wikidata": "Q31113",
+      "name": {
+        "en": "Kuomintang",
+        "zh-tw": "中國國民黨",
+        "ami": "Kuomintang"
+      },
+      "bloc": "centre-right",
+      "color": "#000099"
+    },
+    "Democratic Progressive Party": {
+      "key": "democratic-progressive-party",
+      "wikidata": "Q903822",
+      "name": {
+        "en": "Democratic Progressive Party",
+        "zh-tw": "民主進步黨"
+      },
+      "bloc": "centre-left",
+      "color": "#1B9431"
+    },
+    "Chinese Social Democratic Party": {
+      "key": "chinese-social-democratic-party",
+      "name": {
+        "en": "Chinese Social Democratic Party"
+      },
+      "bloc": "other",
+      "color": "#FFD900"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "New Party (Taiwan)": {
+      "key": "new-party",
+      "wikidata": "Q2284361",
+      "name": {
+        "en": "New Party",
+        "zh-tw": "新黨"
+      },
+      "bloc": "right",
+      "color": "#FFD700"
+    },
+    "Democratic Union of Taiwan": {
+      "key": "democratic-union-of-taiwan",
+      "name": {
+        "en": "Democratic Union of Taiwan"
+      },
+      "bloc": "other",
+      "color": "#FF9826"
+    },
+    "New Nation Alliance (Taiwan)": {
+      "key": "new-nation-alliance",
+      "name": {
+        "en": "New Nation Alliance"
+      },
+      "bloc": "other",
+      "color": "#5D2971"
+    },
+    "Taiwan Independence Party": {
+      "key": "taiwan-independence-party",
+      "wikidata": "Q711428",
+      "name": {
+        "en": "Taiwan Independence Party"
+      },
+      "bloc": "other",
+      "color": "#6EC5DC"
+    },
+    "Democratic Non-Partisan Alliance": {
+      "key": "democratic-non-partisan-alliance",
+      "name": {
+        "en": "Democratic Non-Partisan Alliance"
+      },
+      "bloc": "other",
+      "color": "#FF0D6C"
+    },
+    "People First Party (Taiwan)": {
+      "key": "people-first-party",
+      "wikidata": "Q1442482",
+      "name": {
+        "en": "People First Party",
+        "zh-tw": "親民黨"
+      },
+      "bloc": "centre-right",
+      "color": "#FF6310"
+    },
+    "Taiwan Solidarity Union": {
+      "key": "taiwan-solidarity-union",
+      "wikidata": "Q706834",
+      "name": {
+        "en": "Taiwan Solidarity Union",
+        "zh-tw": "台聯黨"
+      },
+      "bloc": "centre",
+      "color": "#C69E6A"
+    },
+    "Taiwan Number One Party": {
+      "key": "taiwan-number-one-party",
+      "wikidata": "Q7676563",
+      "name": {
+        "en": "Taiwan Number One Party"
+      },
+      "bloc": "other",
+      "color": "#C20F51"
+    },
+    "Non-Partisan Solidarity Union": {
+      "key": "non-partisan-solidarity-union",
+      "wikidata": "Q718487",
+      "name": {
+        "en": "Non-Partisan Solidarity Union",
+        "zh-tw": "無黨團結聯盟"
+      },
+      "bloc": "centre-right",
+      "color": "#C20F51"
+    },
+    "Independent politician": {
+      "key": "independent-politician",
+      "wikidata": "Q327591",
+      "name": {
+        "en": "Independent politician",
+        "zh-tw": "無黨籍"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "New Power Party": {
+      "key": "new-power-party",
+      "wikidata": "Q19825637",
+      "name": {
+        "en": "New Power Party",
+        "zh-tw": "時代力量"
+      },
+      "bloc": "centre-left",
+      "color": "#FFE31A"
+    },
+    "Taiwan People's Party": {
+      "key": "taiwan-people-s-party",
+      "wikidata": "Q66029902",
+      "name": {
+        "en": "Taiwan People's Party",
+        "zh-tw": "台灣民眾黨"
+      },
+      "bloc": "centre",
+      "color": "#28C7C7"
+    },
+    "Taiwan Statebuilding Party": {
+      "key": "taiwan-statebuilding-party",
+      "wikidata": "Q17500520",
+      "name": {
+        "en": "Taiwan Statebuilding Party",
+        "zh-tw": "台灣基進"
+      },
+      "bloc": "left",
+      "color": "#A73F24"
+    }
+  }
+}

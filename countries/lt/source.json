@@ -1,0 +1,861 @@
+{
+  "code": "lt",
+  "slug": "lithuania",
+  "name": {
+    "en": "Lithuania",
+    "lt": "Lietuva"
+  },
+  "languages": [
+    "en",
+    "lt"
+  ],
+  "from": 1992,
+  "wikidata": "Q37",
+  "office": "Q845439",
+  "chamber": {
+    "en": "Seimas",
+    "lt": "Lietuvos Respublikos Seimas"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "lt": "Lietuvos Respublikos Ministras Pirmininkas"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "lt": "Centrizmas"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "lt": "dešinė"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "lt": "kraštutiniai dešinieji"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Lithuanian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1992,
+      "wiki": "1992 Lithuanian parliamentary election",
+      "date": "1992-10-25",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Lithuanian parliamentary election",
+      "date": "1996-10-20",
+      "key": "1996"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Lithuanian parliamentary election",
+      "date": "2000-10-08",
+      "key": "2000"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Lithuanian parliamentary election",
+      "date": "2004-10-24",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Lithuanian parliamentary election",
+      "date": "2008-10-26",
+      "key": "2008"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Lithuanian parliamentary election",
+      "date": "2012-10-28",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Lithuanian parliamentary election",
+      "date": "2016-10-23",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Lithuanian parliamentary election",
+      "date": "2020-10-25",
+      "key": "2020"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Lithuanian parliamentary election",
+      "date": "2024-10-13",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1992,
+      "date": "1992-12-02",
+      "election": "1992",
+      "pm": "bronislovas-lubys"
+    },
+    {
+      "year": 1993,
+      "date": "1993-03-10",
+      "election": "1992",
+      "pm": "adolfas-slezevicius"
+    },
+    {
+      "year": 1996,
+      "date": "1996-02-15",
+      "election": "1992",
+      "pm": "laurynas-stankevicius"
+    },
+    {
+      "year": 1996,
+      "date": "1996-11-27",
+      "election": "1996",
+      "pm": "gediminas-vagnorius"
+    },
+    {
+      "year": 1999,
+      "date": "1999-05-18",
+      "election": "1996",
+      "pm": "rolandas-paksas"
+    },
+    {
+      "year": 1999,
+      "date": "1999-11-03",
+      "election": "1996",
+      "pm": "andrius-kubilius"
+    },
+    {
+      "year": 2000,
+      "date": "2000-10-26",
+      "election": "2000",
+      "pm": "rolandas-paksas"
+    },
+    {
+      "year": 2001,
+      "date": "2001-07-03",
+      "election": "2000",
+      "pm": "algirdas-brazauskas"
+    },
+    {
+      "year": 2004,
+      "date": "2004-10-24",
+      "election": "2004",
+      "pm": "algirdas-brazauskas"
+    },
+    {
+      "year": 2006,
+      "date": "2006-06-01",
+      "election": "2004",
+      "pm": "zigmantas-balcytis"
+    },
+    {
+      "year": 2006,
+      "date": "2006-07-04",
+      "election": "2004",
+      "pm": "gediminas-kirkilas"
+    },
+    {
+      "year": 2008,
+      "date": "2008-11-26",
+      "election": "2008",
+      "pm": "andrius-kubilius"
+    },
+    {
+      "year": 2012,
+      "date": "2012-11-22",
+      "election": "2012",
+      "pm": "algirdas-butkevicius"
+    },
+    {
+      "year": 2016,
+      "date": "2016-11-22",
+      "election": "2016",
+      "pm": "saulius-skvernelis"
+    },
+    {
+      "year": 2020,
+      "date": "2020-11-25",
+      "election": "2020",
+      "pm": "ingrida-simonyte"
+    },
+    {
+      "year": 2024,
+      "date": "2024-12-12",
+      "election": "2024",
+      "pm": "gintautas-paluckas"
+    },
+    {
+      "year": 2025,
+      "date": "2025-08-04",
+      "election": "2024",
+      "pm": "rimantas-sadzius"
+    },
+    {
+      "year": 2025,
+      "date": "2025-08-26",
+      "election": "2024",
+      "pm": "inga-ruginiene"
+    },
+    {
+      "year": 2026,
+      "date": "2026-07-07",
+      "election": "2024",
+      "pm": "mindaugas-sinkevicius"
+    }
+  ],
+  "pms": {
+    "aleksandras-abisala": {
+      "wiki": "Aleksandras Abišala",
+      "wikidata": "Q2001278",
+      "image": "Aleksandras Abišala 2008.03.31.jpg",
+      "name": {
+        "en": "Aleksandras Abišala",
+        "lt": "Aleksandras Algirdas Abišala"
+      }
+    },
+    "bronislovas-lubys": {
+      "wiki": "Bronislovas Lubys",
+      "wikidata": "Q734808",
+      "image": "BronislLubys (cropped).jpg",
+      "name": {
+        "en": "Bronislovas Lubys",
+        "lt": "Bronislovas Lubys"
+      }
+    },
+    "adolfas-slezevicius": {
+      "wiki": "Adolfas Šleževičius",
+      "wikidata": "Q364965",
+      "name": {
+        "en": "Adolfas Šleževičius",
+        "lt": "Adolfas Šleževičius"
+      }
+    },
+    "laurynas-stankevicius": {
+      "wiki": "Laurynas Stankevičius",
+      "wikidata": "Q1376624",
+      "name": {
+        "en": "Laurynas Stankevičius",
+        "lt": "Laurynas Mindaugas Stankevičius"
+      }
+    },
+    "gediminas-vagnorius": {
+      "wiki": "Gediminas Vagnorius",
+      "wikidata": "Q982980",
+      "image": "Visit of Gediminas Vagnorius, Lithuanian Prime Minister, to the EC (P-002486 01-4A) (cropped).jpg",
+      "name": {
+        "en": "Gediminas Vagnorius",
+        "lt": "Gediminas Vagnorius"
+      }
+    },
+    "rolandas-paksas": {
+      "wiki": "Rolandas Paksas",
+      "wikidata": "Q296956",
+      "image": "Rolandas Paksas EU.jpg",
+      "name": {
+        "en": "Rolandas Paksas",
+        "lt": "Rolandas Paksas"
+      }
+    },
+    "andrius-kubilius": {
+      "wiki": "Andrius Kubilius",
+      "wikidata": "Q57663",
+      "image": "Kubilius EC Portrait 2024.jpg",
+      "name": {
+        "en": "Andrius Kubilius",
+        "lt": "Andrius Kubilius"
+      }
+    },
+    "algirdas-brazauskas": {
+      "wiki": "Algirdas Brazauskas",
+      "wikidata": "Q212751",
+      "image": "Litauens statsminister, Algirdis Mykolas Brazauskas, vid presskonferens under Nordiska radets session i Stockholm.jpg",
+      "name": {
+        "en": "Algirdas Brazauskas",
+        "lt": "Algirdas Brazauskas"
+      }
+    },
+    "zigmantas-balcytis": {
+      "wiki": "Zigmantas Balčytis",
+      "wikidata": "Q117150",
+      "image": "Zigmantas Balcytis by Augustas Didzgalvis.jpg",
+      "name": {
+        "en": "Zigmantas Balčytis",
+        "lt": "Zigmantas Balčytis"
+      }
+    },
+    "gediminas-kirkilas": {
+      "wiki": "Gediminas Kirkilas",
+      "wikidata": "Q118937",
+      "image": "Litauens statsminister Gediminas Kirkilas under Nordiska Radets session i Oslo. 2007-10-29. Foto- Magnus Froderberg-norden.org.jpg",
+      "name": {
+        "en": "Gediminas Kirkilas",
+        "lt": "Gediminas Kirkilas"
+      }
+    },
+    "algirdas-butkevicius": {
+      "wiki": "Algirdas Butkevičius",
+      "wikidata": "Q394006",
+      "image": "Algirdas Butkevičius 2015.jpg",
+      "name": {
+        "en": "Algirdas Butkevičius",
+        "lt": "Algirdas Butkevičius"
+      }
+    },
+    "saulius-skvernelis": {
+      "wiki": "Saulius Skvernelis",
+      "wikidata": "Q1797508",
+      "image": "Saulius Skvernelis.jpg",
+      "name": {
+        "en": "Saulius Skvernelis",
+        "lt": "Saulius Skvernelis"
+      }
+    },
+    "ingrida-simonyte": {
+      "wiki": "Ingrida Šimonytė",
+      "wikidata": "Q437096",
+      "image": "Ingrida Simonyte 2019.jpg",
+      "name": {
+        "en": "Ingrida Šimonytė",
+        "lt": "Ingrida Šimonytė"
+      }
+    },
+    "gintautas-paluckas": {
+      "wiki": "Gintautas Paluckas",
+      "wikidata": "Q12655545",
+      "image": "Gintautas Paluckas by Augustas Didzgalvis (cropped)(correct angle version).jpg",
+      "name": {
+        "en": "Gintautas Paluckas",
+        "lt": "Gintautas Paluckas"
+      }
+    },
+    "rimantas-sadzius": {
+      "wiki": "Rimantas Šadžius",
+      "wikidata": "Q1563291",
+      "image": "Rimantas Šadžius EC 2025 (3x4 cropped).jpg",
+      "name": {
+        "en": "Rimantas Šadžius",
+        "lt": "Rimantas Šadžius"
+      }
+    },
+    "inga-ruginiene": {
+      "wiki": "Inga Ruginienė",
+      "wikidata": "Q124516173",
+      "image": "Ruginienė meeting Metsola 2026 (cropped).jpg",
+      "name": {
+        "en": "Inga Ruginienė",
+        "lt": "Inga Ruginienė"
+      }
+    },
+    "mindaugas-sinkevicius": {
+      "wiki": "Mindaugas Sinkevičius",
+      "wikidata": "Q1936326",
+      "image": "Mindaugas Sinkevičius in August 2026.jpg",
+      "name": {
+        "en": "Mindaugas Sinkevičius",
+        "lt": "Mindaugas Sinkevičius"
+      }
+    }
+  },
+  "parties": {
+    "Democratic Labour Party of Lithuania": {
+      "key": "democratic-labour-party-of-lithuania",
+      "wikidata": "Q63755",
+      "name": {
+        "en": "Democratic Labour Party of Lithuania",
+        "lt": "LDDP"
+      },
+      "bloc": "centre-left",
+      "color": "#E75480"
+    },
+    "Sąjūdis": {
+      "key": "sajudis",
+      "wikidata": "Q163734",
+      "name": {
+        "en": "Sąjūdis",
+        "lt": "Lietuvos Persitvarkymo Sąjūdis"
+      },
+      "bloc": "right",
+      "color": "#3A923A"
+    },
+    "Citizens' Charter of Lithuania": {
+      "key": "citizens-charter-of-lithuania",
+      "name": {
+        "en": "Citizens' Charter of Lithuania"
+      },
+      "bloc": "centre-right"
+    },
+    "Lithuanian Political Prisoners' Union": {
+      "key": "lithuanian-political-prisoners-union",
+      "name": {
+        "en": "Lithuanian Political Prisoners' Union"
+      },
+      "bloc": "right"
+    },
+    "Lithuanian Christian Democratic Party": {
+      "key": "lithuanian-christian-democratic-party",
+      "wikidata": "Q3896751",
+      "name": {
+        "en": "Lithuanian Christian Democratic Party",
+        "lt": "Lietuvos krikščionių demokratų partija"
+      },
+      "bloc": "centre-right",
+      "color": "#3D6DBF"
+    },
+    "Lithuanian Union of Political Prisoners and Deportees": {
+      "key": "lithuanian-union-of-political-prisoners-and-deportees",
+      "wikidata": "Q2641943",
+      "name": {
+        "en": "Lithuanian Union of Political Prisoners and Deportees",
+        "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+      },
+      "bloc": "right",
+      "color": "#216319"
+    },
+    "Social Democratic Party of Lithuania": {
+      "key": "social-democratic-party-of-lithuania",
+      "wikidata": "Q4362",
+      "name": {
+        "en": "Social Democratic Party of Lithuania",
+        "lt": "Lietuvos socialdemokratų partija"
+      },
+      "bloc": "centre-left",
+      "color": "#E10514"
+    },
+    "Young Lithuania": {
+      "key": "young-lithuania",
+      "wikidata": "Q1226938",
+      "name": {
+        "en": "Young Lithuania",
+        "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+      },
+      "bloc": "right",
+      "color": "#B12F2B"
+    },
+    "Lithuanian Centre Union": {
+      "key": "lithuanian-centre-union",
+      "wikidata": "Q1824385",
+      "name": {
+        "en": "Lithuanian Centre Union",
+        "lt": "Lietuvos centro sąjunga"
+      },
+      "bloc": "centre",
+      "color": "#D6D40F"
+    },
+    "Association of Poles in Lithuania": {
+      "key": "association-of-poles-in-lithuania",
+      "wikidata": "Q4809981",
+      "name": {
+        "en": "Association of Poles in Lithuania",
+        "lt": "Lietuvos lenkų sąjunga"
+      },
+      "bloc": "other",
+      "color": "#F23F43"
+    },
+    "Lithuanian Nationalist and Republican Union": {
+      "key": "lithuanian-nationalist-and-republican-union",
+      "wikidata": "Q1819977",
+      "name": {
+        "en": "Lithuanian Nationalist and Republican Union",
+        "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+      },
+      "bloc": "right",
+      "color": "#FDC52A"
+    },
+    "Independence Party (Lithuania)": {
+      "key": "independence-party",
+      "wikidata": "Q16354605",
+      "name": {
+        "en": "Independence Party",
+        "lt": "Nepriklausomybės partija"
+      },
+      "bloc": "other"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Homeland Union": {
+      "key": "homeland-union",
+      "wikidata": "Q81556",
+      "name": {
+        "en": "Homeland Union",
+        "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+      },
+      "bloc": "centre-right",
+      "color": "#3359A3"
+    },
+    "New Democracy Party (Lithuania)": {
+      "key": "new-democracy-party",
+      "wikidata": "Q736398",
+      "name": {
+        "en": "New Democracy Party",
+        "lt": "Naujoji demokratija - Moterų partija"
+      },
+      "bloc": "centre",
+      "color": "#210083"
+    },
+    "Christian Democratic Union (Lithuania)": {
+      "key": "christian-democratic-union",
+      "wikidata": "Q1777648",
+      "name": {
+        "en": "Christian Democratic Union",
+        "lt": "Krikščionių demokratų sąjunga"
+      },
+      "bloc": "other",
+      "color": "#5DA782"
+    },
+    "Electoral Action of Poles in Lithuania – Christian Families Alliance": {
+      "key": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+      "wikidata": "Q1357218",
+      "name": {
+        "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+        "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+      },
+      "bloc": "centre-right",
+      "color": "#781323"
+    },
+    "Lithuanian Democratic Party": {
+      "key": "lithuanian-democratic-party",
+      "wikidata": "Q29472",
+      "name": {
+        "en": "Lithuanian Democratic Party",
+        "lt": "Lietuvių demokratų partija"
+      },
+      "bloc": "centre-left",
+      "color": "#007272"
+    },
+    "Liberal Union of Lithuania": {
+      "key": "liberal-union-of-lithuania",
+      "wikidata": "Q1824395",
+      "name": {
+        "en": "Liberal Union of Lithuania",
+        "lt": "Lietuvos liberalų sąjunga"
+      },
+      "bloc": "centre",
+      "color": "#E8CA58"
+    },
+    "Lithuanian Peasants Party": {
+      "key": "lithuanian-peasants-party",
+      "wikidata": "Q2741559",
+      "name": {
+        "en": "Lithuanian Peasants Party",
+        "lt": "Lietuvos valstiečių partija"
+      },
+      "bloc": "centre",
+      "color": "#BAD759"
+    },
+    "Lithuanian Russian Union": {
+      "key": "lithuanian-russian-union",
+      "wikidata": "Q2705461",
+      "name": {
+        "en": "Lithuanian Russian Union",
+        "lt": "Lietuvos rusų sąjunga"
+      },
+      "bloc": "other"
+    },
+    "New Union (Social Liberals)": {
+      "key": "new-union",
+      "wikidata": "Q794255",
+      "name": {
+        "en": "New Union",
+        "lt": "Naujoji sąjunga"
+      },
+      "bloc": "centre-left",
+      "color": "#2A3177"
+    },
+    "Christian Conservative Social Union": {
+      "key": "christian-conservative-social-union",
+      "wikidata": "Q2641923",
+      "name": {
+        "en": "Christian Conservative Social Union",
+        "lt": "Krikščionių konservatorių socialinė sąjunga"
+      },
+      "bloc": "other",
+      "color": "#332F83"
+    },
+    "Electoral Action of Poles in Lithuania": {
+      "key": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+      "wikidata": "Q1357218",
+      "name": {
+        "en": "Electoral Action of Poles in Lithuania",
+        "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+      },
+      "bloc": "centre-right",
+      "color": "#781323"
+    },
+    "Lithuanian Liberty Union": {
+      "key": "lithuanian-liberty-union",
+      "wikidata": "Q3825677",
+      "name": {
+        "en": "Lithuanian Liberty Union",
+        "lt": "Lietuvos laisvės sąjunga"
+      },
+      "bloc": "other",
+      "color": "#FBB800"
+    },
+    "Modern Christian-Democratic Union": {
+      "key": "modern-christian-democratic-union",
+      "wikidata": "Q5240377",
+      "name": {
+        "en": "Modern Christian-Democratic Union",
+        "lt": "Modernieji krikščionys demokratai"
+      },
+      "bloc": "centre-right",
+      "color": "#FF9E23"
+    },
+    "Labour Party (Lithuania)": {
+      "key": "labour-party",
+      "wikidata": "Q1142007",
+      "name": {
+        "en": "Labour Party",
+        "lt": "Darbo partija"
+      },
+      "bloc": "centre",
+      "color": "#1D578C"
+    },
+    "Order and Justice": {
+      "key": "order-and-justice",
+      "wikidata": "Q81517",
+      "name": {
+        "en": "Order and Justice",
+        "lt": "Tvarka ir teisingumas"
+      },
+      "bloc": "right",
+      "color": "#FFEC00"
+    },
+    "Liberal and Centre Union": {
+      "key": "liberal-and-centre-union",
+      "wikidata": "Q1357261",
+      "name": {
+        "en": "Liberal and Centre Union",
+        "lt": "Liberalų ir centro sąjunga"
+      },
+      "bloc": "centre",
+      "color": "#FFD126"
+    },
+    "Lithuanian Farmers and Greens Union": {
+      "key": "lithuanian-farmers-and-greens-union",
+      "wikidata": "Q285817",
+      "name": {
+        "en": "Lithuanian Farmers and Greens Union",
+        "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+      },
+      "bloc": "centre",
+      "color": "#00A54F"
+    },
+    "Independent politician": {
+      "key": "independent-politician",
+      "wikidata": "Q327591",
+      "name": {
+        "en": "Independent politician",
+        "lt": "nepriklausomas politikas"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "National Resurrection Party": {
+      "key": "national-resurrection-party",
+      "wikidata": "Q1465363",
+      "name": {
+        "en": "National Resurrection Party",
+        "lt": "Tautos prisikėlimo partija"
+      },
+      "bloc": "centre-right",
+      "color": "#EB7C11"
+    },
+    "Liberal Movement (Lithuania)": {
+      "key": "liberal-movement",
+      "wikidata": "Q1466907",
+      "name": {
+        "en": "Liberal Movement",
+        "lt": "Liberalų sąjūdis"
+      },
+      "bloc": "centre-right",
+      "color": "#FF9300"
+    },
+    "The Way of Courage": {
+      "key": "the-way-of-courage",
+      "wikidata": "Q1261824",
+      "name": {
+        "en": "The Way of Courage",
+        "lt": "Drąsos kelias"
+      },
+      "bloc": "centre-right",
+      "color": "#4F276B"
+    },
+    "Vacant": {
+      "key": "vacant",
+      "wikidata": "Q404802",
+      "name": {
+        "en": "Vacant"
+      },
+      "bloc": "other",
+      "color": "#FFFFFF"
+    },
+    "People and Justice Union": {
+      "key": "people-and-justice-union",
+      "wikidata": "Q634790",
+      "name": {
+        "en": "People and Justice Union",
+        "lt": "Tautos ir teisingumo sąjunga (centristai, tautininkai)"
+      },
+      "bloc": "far-right",
+      "color": "#013861"
+    },
+    "Lithuanian Green Party": {
+      "key": "lithuanian-green-party",
+      "wikidata": "Q15977776",
+      "name": {
+        "en": "Lithuanian Green Party",
+        "lt": "Lietuvos žaliųjų partija"
+      },
+      "bloc": "centre",
+      "color": "#00B183"
+    },
+    "Lithuanian List": {
+      "key": "lithuanian-list",
+      "wikidata": "Q28225050",
+      "name": {
+        "en": "Lithuanian List",
+        "lt": "Lietuvos Sąrašas"
+      },
+      "bloc": "centre",
+      "color": "#810305"
+    },
+    "Freedom Party (Lithuania)": {
+      "key": "freedom-party",
+      "wikidata": "Q64252730",
+      "name": {
+        "en": "Freedom Party",
+        "lt": "Laisvės partija"
+      },
+      "bloc": "centre",
+      "color": "#E852CC"
+    },
+    "Social Democratic Labour Party of Lithuania": {
+      "key": "social-democratic-labour-party-of-lithuania",
+      "wikidata": "Q51077566",
+      "name": {
+        "en": "Social Democratic Labour Party of Lithuania",
+        "lt": "Lietuvos regionų partija"
+      },
+      "bloc": "centre-left",
+      "color": "#C1272D"
+    },
+    "Freedom and Justice": {
+      "key": "freedom-and-justice",
+      "wikidata": "Q17457805",
+      "name": {
+        "en": "Freedom and Justice",
+        "lt": "Laisvė ir teisingumas"
+      },
+      "bloc": "centre-right",
+      "color": "#FBBA00"
+    },
+    "Homeland Union – Lithuanian Christian Democrats": {
+      "key": "homeland-union",
+      "wikidata": "Q81556",
+      "name": {
+        "en": "Homeland Union – Lithuanian Christian Democrats",
+        "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+      },
+      "bloc": "centre-right",
+      "color": "#3359A3"
+    },
+    "Dawn of Nemunas": {
+      "key": "dawn-of-nemunas",
+      "wikidata": "Q124472979",
+      "name": {
+        "en": "Dawn of Nemunas",
+        "lt": "Nemuno aušra"
+      },
+      "bloc": "right",
+      "color": "#F25D23"
+    },
+    "Union of Democrats \"For Lithuania\"": {
+      "key": "union-of-democrats-for-lithuania",
+      "wikidata": "Q110966457",
+      "name": {
+        "en": "Union of Democrats \"For Lithuania\"",
+        "lt": "Demokratų sąjunga Vardan Lietuvos"
+      },
+      "bloc": "centre-left",
+      "color": "#002060"
+    },
+    "Liberals' Movement (Lithuania)": {
+      "key": "liberal-movement",
+      "wikidata": "Q1466907",
+      "name": {
+        "en": "Liberals' Movement",
+        "lt": "Liberalų sąjūdis"
+      },
+      "bloc": "centre-right",
+      "color": "#FF9300"
+    },
+    "National Alliance (Lithuania)": {
+      "key": "national-alliance",
+      "wikidata": "Q97216079",
+      "name": {
+        "en": "National Alliance",
+        "lt": "Nacionalinis susivienijimas"
+      },
+      "bloc": "right",
+      "color": "#bb2212"
+    }
+  }
+}

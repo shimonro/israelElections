@@ -1,0 +1,541 @@
+{
+ "results": {
+  "1947": {
+   "wiki": "1947 Maltese general election",
+   "date": "1947-10-25",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 24
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 7
+    },
+    {
+     "name": "Democratic Action Party",
+     "link": "Democratic Action Party (Malta)",
+     "seats": 4
+    },
+    {
+     "name": "Gozo Party",
+     "link": "Gozo Party",
+     "seats": 3
+    },
+    {
+     "name": "Jones Party",
+     "link": "Jones Party",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Malta",
+    "text": "Parliament of Malta"
+   }
+  },
+  "1950": {
+   "wiki": "1950 Maltese general election",
+   "date": "1950-09-02",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 12
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 11
+    },
+    {
+     "name": "Malta Workers Party",
+     "link": "Malta Workers Party",
+     "seats": 11
+    },
+    {
+     "name": "Constitutional Party",
+     "link": "Constitutional Party (Malta)",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Action Party",
+     "link": "Democratic Action Party (Malta)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Malta",
+    "text": "Parliament of Malta"
+   }
+  },
+  "1951": {
+   "wiki": "1951 Maltese general election",
+   "date": "1951-05-05",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 14
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 15
+    },
+    {
+     "name": "Malta Workers Party",
+     "link": "Malta Workers Party",
+     "seats": 7
+    },
+    {
+     "name": "Constitutional Party",
+     "link": "Constitutional Party (Malta)",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Malta",
+    "text": "Parliament of Malta"
+   }
+  },
+  "1953": {
+   "wiki": "1953 Maltese general election",
+   "date": "1953-12-12",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 19
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 18
+    },
+    {
+     "name": "Malta Workers Party",
+     "link": "Malta Workers Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Malta",
+    "text": "Parliament of Malta"
+   }
+  },
+  "1955": {
+   "wiki": "1955 Maltese general election",
+   "date": "1955-02-26",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 23
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 17
+    }
+   ],
+   "chamber": null
+  },
+  "1962": {
+   "wiki": "1962 Maltese general election",
+   "date": "1962-02-17",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Workers' Party",
+     "link": "Christian Workers' Party",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Nationalist Party",
+     "link": "Democratic Nationalist Party (Malta, 1959–1966)",
+     "seats": 4
+    },
+    {
+     "name": "Progressive Constitutional Party",
+     "link": "Progressive Constitutionalist Party (Malta)",
+     "seats": 1
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 16
+    }
+   ],
+   "chamber": null
+  },
+  "1966": {
+   "wiki": "1966 Maltese general election",
+   "date": "1966-03-26",
+   "seats": 50,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 28
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 22
+    }
+   ],
+   "chamber": null
+  },
+  "1971": {
+   "wiki": "1971 Maltese general election",
+   "date": "1971-06-12",
+   "seats": 55,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 28
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 27
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1976": {
+   "wiki": "1976 Maltese general election",
+   "date": "1976-09-17",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 34
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 31
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1981": {
+   "wiki": "1981 Maltese general election",
+   "date": "1981-12-12",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 31
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 34
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1987": {
+   "wiki": "1987 Maltese general election",
+   "date": "1987-05-09",
+   "seats": 69,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 35
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 34
+    }
+   ],
+   "chamber": null
+  },
+  "1992": {
+   "wiki": "1992 Maltese general election",
+   "date": "1992-02-22",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 34
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 31
+    }
+   ],
+   "chamber": null
+  },
+  "1996": {
+   "wiki": "1996 Maltese general election",
+   "date": "1996-10-26",
+   "seats": 69,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 35
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 34
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1998": {
+   "wiki": "1998 Maltese general election",
+   "date": "1998-09-05",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 35
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Maltese general election",
+   "date": "2003-04-12",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 35
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2008": {
+   "wiki": "2008 Maltese general election",
+   "date": "2008-03-08",
+   "seats": 69,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 35
+    },
+    {
+     "name": "Malta Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 34
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Maltese general election",
+   "date": "2013-03-09",
+   "seats": 69,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 39
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Maltese general election",
+   "date": "2017-06-03",
+   "seats": 67,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 37
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 28
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Malta)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2022": {
+   "wiki": "2022 Maltese general election",
+   "date": "2022-03-26",
+   "seats": 79,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 44
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 35
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Maltese general election",
+   "date": "2026-05-30",
+   "seats": 79,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Malta)",
+     "seats": 42
+    },
+    {
+     "name": "Nationalist Party",
+     "link": "Nationalist Party (Malta)",
+     "seats": 37
+    }
+   ],
+   "chamber": {
+    "link": "Maltese House of Representatives",
+    "text": "House of Representatives"
+   }
+  }
+ },
+ "credits": {
+  "dom-mintoff": {
+   "file": "Dom Mintoff (1974).jpg",
+   "author": "W. Punt for Anefo",
+   "license": "CC BY-SA 3.0"
+  },
+  "paul-boffa": {
+   "file": "Pawlu Boffa.JPG",
+   "author": "Stefan Bellini",
+   "license": "CC0"
+  },
+  "enrico-mizzi": {
+   "file": "Dr Enrico Mizzi.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "george-borg-olivier": {
+   "file": "Statue Giorgio Borg Olivier Castille Square Valletta n2.jpg",
+   "author": "Marie-Lan Nguyen",
+   "license": "CC BY 2.5"
+  },
+  "joseph-muscat": {
+   "file": "Joseph Muscat, cropped.jpg",
+   "author": "PI malta?",
+   "license": "CC BY-SA 3.0"
+  },
+  "eddie-fenech-adami": {
+   "file": "Edward Fenech Adami.jpg",
+   "author": "Department of Information (Malta) and Lino Arrigo Azzopardi",
+   "license": "CC BY-SA 3.0"
+  },
+  "lawrence-gonzi": {
+   "file": "EPP Congress Marseille 7444.jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  },
+  "alfred-sant": {
+   "file": "Member of the European Parliament for Malta Alfred Sant.jpg",
+   "author": "© European Union, 1998 – 2026",
+   "license": "European Parliament"
+  },
+  "robert-abela": {
+   "file": "Robert Abela, 2025.06.26 (03) (cropped).jpg",
+   "author": "European Union",
+   "license": "Attribution"
+  }
+ }
+}

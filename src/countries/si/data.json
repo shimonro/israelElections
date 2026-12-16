@@ -10,7 +10,8 @@
    "en",
    "sl"
   ],
-  "emblem": "/countries/si/emblem.png"
+  "emblem": "/countries/si/emblem.png",
+  "flag": "/countries/si/flag.png"
  },
  "chamber": {
   "en": "National Assembly",

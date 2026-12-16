@@ -10,7 +10,8 @@
    "en",
    "cs"
   ],
-  "emblem": "/countries/cz/emblem.png"
+  "emblem": "/countries/cz/emblem.png",
+  "flag": "/countries/cz/flag.png"
  },
  "chamber": {
   "en": "Chamber of Deputies",

@@ -9,7 +9,8 @@
   "languages": [
    "en"
   ],
-  "emblem": "/countries/nz/emblem.png"
+  "emblem": "/countries/nz/emblem.png",
+  "flag": "/countries/nz/flag.png"
  },
  "chamber": {
   "en": "House of Representatives"

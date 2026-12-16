@@ -1,5 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, test } from 'vitest'
+import { compareOf } from '../scripts/lib/compare.mjs'
 import { metaOf } from '../scripts/lib/meta.mjs'
 import type { Country } from './data'
 
@@ -38,4 +39,9 @@ describe.each(codes)('%s', (code) => {
   test('meta.json is up to date (run scripts/write-meta.mjs)', () => {
     expect(read(code, 'meta.json')).toEqual(metaOf(data))
   })
+})
+
+test('compare.json is up to date (run scripts/write-compare.mjs)', () => {
+  const datas = codes.map((code) => read(code, 'data.json'))
+  expect(JSON.parse(readFileSync('src/compare.json', 'utf8'))).toEqual(JSON.parse(JSON.stringify(compareOf(datas))))
 })

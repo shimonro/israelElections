@@ -35,6 +35,7 @@ export interface CountryMeta {
   name: Text
   languages: string[]
   emblem: string | null
+  flag?: string | null
   years: [number, number]
   chamber: Text
   blocs: Bloc[]

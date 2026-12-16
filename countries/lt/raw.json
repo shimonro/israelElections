@@ -1,0 +1,729 @@
+{
+ "results": {
+  "1992": {
+   "wiki": "1992 Lithuanian parliamentary election",
+   "date": "1992-10-25",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party of Lithuania",
+     "link": "Democratic Labour Party of Lithuania",
+     "seats": 73
+    },
+    {
+     "name": "Sąjūdis",
+     "link": "Sąjūdis",
+     "seats": 19
+    },
+    {
+     "name": "Citizens' Charter of Lithuania",
+     "link": "Citizens' Charter of Lithuania",
+     "seats": 9
+    },
+    {
+     "name": "Lithuanian Political Prisoners' Union",
+     "link": "Lithuanian Political Prisoners' Union",
+     "seats": 2
+    },
+    {
+     "name": "Lithuanian Christian Democratic Party",
+     "link": "Lithuanian Christian Democratic Party",
+     "seats": 14
+    },
+    {
+     "name": "Union of Political Prisoners and Deportees",
+     "link": "Lithuanian Union of Political Prisoners and Deportees",
+     "seats": 4
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 8
+    },
+    {
+     "name": "Lithuanian Nationalist Youth Union",
+     "link": "Young Lithuania",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Centre Movement",
+     "link": "Lithuanian Centre Union",
+     "seats": 2
+    },
+    {
+     "name": "Association of Poles in Lithuania",
+     "link": "Association of Poles in Lithuania",
+     "seats": 4
+    },
+    {
+     "name": "Nationalist and Republican Union",
+     "link": "Lithuanian Nationalist and Republican Union",
+     "seats": 3
+    },
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Lithuania)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "1996": {
+   "wiki": "1996 Lithuanian parliamentary election",
+   "date": "1996-10-20",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Homeland Union – Lithuanian Conservatives",
+     "link": "Homeland Union",
+     "seats": 70
+    },
+    {
+     "name": "Lithuanian Christian Democratic Party",
+     "link": "Lithuanian Christian Democratic Party",
+     "seats": 16
+    },
+    {
+     "name": "Democratic Labour Party of Lithuania",
+     "link": "Democratic Labour Party of Lithuania",
+     "seats": 12
+    },
+    {
+     "name": "Lithuanian Centre Union",
+     "link": "Lithuanian Centre Union",
+     "seats": 13
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 12
+    },
+    {
+     "name": "Young Lithuania",
+     "link": "Young Lithuania",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Women's Party",
+     "link": "New Democracy Party (Lithuania)",
+     "seats": 1
+    },
+    {
+     "name": "Christian Democratic Union",
+     "link": "Christian Democratic Union (Lithuania)",
+     "seats": 1
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Nationalist Union",
+     "link": "Lithuanian Nationalist and Republican Union",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Democratic Party",
+     "link": "Lithuanian Democratic Party",
+     "seats": 2
+    },
+    {
+     "name": "Liberal Union of Lithuania",
+     "link": "Liberal Union of Lithuania",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Peasants Party",
+     "link": "Lithuanian Peasants Party",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Union of Political Prisoners and Deportees",
+     "link": "Lithuanian Union of Political Prisoners and Deportees",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2000": {
+   "wiki": "2000 Lithuanian parliamentary election",
+   "date": "2000-10-08",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party of Lithuania",
+     "link": "Democratic Labour Party of Lithuania",
+     "seats": 26
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 19
+    },
+    {
+     "name": "Lithuanian Russian Union",
+     "link": "Lithuanian Russian Union",
+     "seats": 3
+    },
+    {
+     "name": "New Democracy Party",
+     "link": "New Democracy Party (Lithuania)",
+     "seats": 3
+    },
+    {
+     "name": "New Union (Social Liberals)",
+     "link": "New Union (Social Liberals)",
+     "seats": 28
+    },
+    {
+     "name": "Liberal Union of Lithuania",
+     "link": "Liberal Union of Lithuania",
+     "seats": 33
+    },
+    {
+     "name": "Homeland Union – Lithuanian Conservatives",
+     "link": "Homeland Union",
+     "seats": 8
+    },
+    {
+     "name": "Christian Democratic Union",
+     "link": "Christian Democratic Union (Lithuania)",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Peasants Party",
+     "link": "Lithuanian Peasants Party",
+     "seats": 4
+    },
+    {
+     "name": "Lithuanian Christian Democratic Party",
+     "link": "Lithuanian Christian Democratic Party",
+     "seats": 2
+    },
+    {
+     "name": "Lithuanian Centre Union",
+     "link": "Lithuanian Centre Union",
+     "seats": 2
+    },
+    {
+     "name": "Union of Moderate Conservatives",
+     "link": "Christian Conservative Social Union",
+     "seats": 1
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania",
+     "seats": 2
+    },
+    {
+     "name": "Lithuanian Liberty Union",
+     "link": "Lithuanian Liberty Union",
+     "seats": 1
+    },
+    {
+     "name": "Union of Young Lithuania, New Nationalists and Political Prisoners",
+     "link": "Young Lithuania",
+     "seats": 1
+    },
+    {
+     "name": "Modern Christian-Democratic Union",
+     "link": "Modern Christian-Democratic Union",
+     "seats": 3
+    },
+    {
+     "name": "Lithuanian Union of Political Prisoners and Deportees",
+     "link": "Lithuanian Union of Political Prisoners and Deportees",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2004": {
+   "wiki": "2004 Lithuanian parliamentary election",
+   "date": "2004-10-24",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Lithuania)",
+     "seats": 39
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 20
+    },
+    {
+     "name": "New Union (Social Liberals)",
+     "link": "New Union (Social Liberals)",
+     "seats": 11
+    },
+    {
+     "name": "Homeland Union (Lithuanian Conservatives)",
+     "link": "Homeland Union",
+     "seats": 25
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Order and Justice",
+     "seats": 10
+    },
+    {
+     "name": "Liberal and Centre Union",
+     "link": "Liberal and Centre Union",
+     "seats": 18
+    },
+    {
+     "name": "Peasants and New Democratic Party Union",
+     "link": "Lithuanian Farmers and Greens Union",
+     "seats": 10
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independent politician",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2008": {
+   "wiki": "2008 Lithuanian parliamentary election",
+   "date": "2008-10-26",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Homeland Union",
+     "link": "Homeland Union",
+     "seats": 45
+    },
+    {
+     "name": "National Resurrection Party",
+     "link": "National Resurrection Party",
+     "seats": 16
+    },
+    {
+     "name": "Order and Justice",
+     "link": "Order and Justice",
+     "seats": 15
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 25
+    },
+    {
+     "name": "Labour Party + Youth",
+     "link": "Labour Party (Lithuania)",
+     "seats": 10
+    },
+    {
+     "name": "Liberal Movement",
+     "link": "Liberal Movement (Lithuania)",
+     "seats": 11
+    },
+    {
+     "name": "Liberal and Centre Union",
+     "link": "Liberal and Centre Union",
+     "seats": 8
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 3
+    },
+    {
+     "name": "Lithuanian Peasant Popular Union",
+     "link": "Lithuanian Farmers and Greens Union",
+     "seats": 3
+    },
+    {
+     "name": "New Union (Social Liberals)",
+     "link": "New Union (Social Liberals)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Lithuanian parliamentary election",
+   "date": "2012-10-28",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Lithuania)",
+     "seats": 29
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 38
+    },
+    {
+     "name": "Homeland Union",
+     "link": "Homeland Union",
+     "seats": 33
+    },
+    {
+     "name": "Liberal Movement",
+     "link": "Liberal Movement (Lithuania)",
+     "seats": 10
+    },
+    {
+     "name": "The Way of Courage",
+     "link": "The Way of Courage",
+     "seats": 7
+    },
+    {
+     "name": "Order and Justice",
+     "link": "Order and Justice",
+     "seats": 11
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 8
+    },
+    {
+     "name": "Peasant and Greens Union",
+     "link": "Lithuanian Farmers and Greens Union",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independent politician",
+     "seats": 3
+    },
+    {
+     "name": "Vacant",
+     "link": "Vacant",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Lithuanian parliamentary election",
+   "date": "2016-10-23",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Homeland Union",
+     "link": "Homeland Union",
+     "seats": 31
+    },
+    {
+     "name": "Lithuanian Farmers and Greens Union",
+     "link": "Lithuanian Farmers and Greens Union",
+     "seats": 54
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 17
+    },
+    {
+     "name": "Liberal Movement",
+     "link": "Liberal Movement (Lithuania)",
+     "seats": 14
+    },
+    {
+     "name": "Lithuanian Centre Party",
+     "link": "People and Justice Union",
+     "seats": 1
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 8
+    },
+    {
+     "name": "Order and Justice",
+     "link": "Order and Justice",
+     "seats": 8
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Lithuania)",
+     "seats": 2
+    },
+    {
+     "name": "Lithuanian Green Party",
+     "link": "Lithuanian Green Party",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian List",
+     "link": "Lithuanian List",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2020": {
+   "wiki": "2020 Lithuanian parliamentary election",
+   "date": "2020-10-25",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Homeland Union",
+     "link": "Homeland Union",
+     "seats": 50
+    },
+    {
+     "name": "Lithuanian Farmers and Greens Union",
+     "link": "Lithuanian Farmers and Greens Union",
+     "seats": 32
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Lithuania)",
+     "seats": 10
+    },
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 13
+    },
+    {
+     "name": "Freedom Party",
+     "link": "Freedom Party (Lithuania)",
+     "seats": 11
+    },
+    {
+     "name": "Liberal Movement",
+     "link": "Liberal Movement (Lithuania)",
+     "seats": 13
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 3
+    },
+    {
+     "name": "Social Democratic Labour Party of Lithuania",
+     "link": "Social Democratic Labour Party of Lithuania",
+     "seats": 3
+    },
+    {
+     "name": "Freedom and Justice",
+     "link": "Freedom and Justice",
+     "seats": 1
+    },
+    {
+     "name": "Lithuanian Green Party",
+     "link": "Lithuanian Green Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Lithuanian parliamentary election",
+   "date": "2024-10-13",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democratic Party of Lithuania",
+     "link": "Social Democratic Party of Lithuania",
+     "seats": 52
+    },
+    {
+     "name": "Homeland Union – Lithuanian Christian Democrats",
+     "link": "Homeland Union – Lithuanian Christian Democrats",
+     "seats": 28
+    },
+    {
+     "name": "Dawn of Nemunas",
+     "link": "Dawn of Nemunas",
+     "seats": 20
+    },
+    {
+     "name": "Union of Democrats \"For Lithuania\"",
+     "link": "Union of Democrats \"For Lithuania\"",
+     "seats": 14
+    },
+    {
+     "name": "Liberals' Movement",
+     "link": "Liberals' Movement (Lithuania)",
+     "seats": 12
+    },
+    {
+     "name": "Lithuanian Farmers and Greens Union",
+     "link": "Lithuanian Farmers and Greens Union",
+     "seats": 8
+    },
+    {
+     "name": "Electoral Action of Poles in Lithuania",
+     "link": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+     "seats": 3
+    },
+    {
+     "name": "National Alliance",
+     "link": "National Alliance (Lithuania)",
+     "seats": 1
+    },
+    {
+     "name": "Freedom and Justice Party",
+     "link": "Freedom and Justice",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independent politician",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Seimas",
+    "text": "Seimas"
+   }
+  }
+ },
+ "credits": {
+  "bronislovas-lubys": {
+   "file": "BronislLubys (cropped).jpg",
+   "author": "Kusurija",
+   "license": "CC BY-SA 3.0"
+  },
+  "rolandas-paksas": {
+   "file": "Rolandas Paksas EU.jpg",
+   "author": "Christian CREUTZ",
+   "license": "European Parliament"
+  },
+  "aleksandras-abisala": {
+   "file": "Aleksandras Abišala 2008.03.31.jpg",
+   "author": "Kapeksas",
+   "license": "CC BY-SA 3.0"
+  },
+  "gediminas-vagnorius": {
+   "file": "Visit of Gediminas Vagnorius, Lithuanian Prime Minister, to the EC (P-002486 01-4A) (cropped).jpg",
+   "author": "Mark Renders",
+   "license": "CC BY 4.0"
+  },
+  "andrius-kubilius": {
+   "file": "Kubilius EC Portrait 2024.jpg",
+   "author": "European Commission Audiovisual Service",
+   "license": "CC BY 4.0"
+  },
+  "algirdas-brazauskas": {
+   "file": "Litauens statsminister, Algirdis Mykolas Brazauskas, vid presskonferens under Nordiska radets session i Stockholm.jpg",
+   "author": "Magnus Fröderberg",
+   "license": "CC BY 2.5 dk"
+  },
+  "gediminas-kirkilas": {
+   "file": "Litauens statsminister Gediminas Kirkilas under Nordiska Radets session i Oslo. 2007-10-29. Foto- Magnus Froderberg-norden.org.jpg",
+   "author": "Magnus Fröderberg",
+   "license": "CC BY 2.5 dk"
+  },
+  "zigmantas-balcytis": {
+   "file": "Zigmantas Balcytis by Augustas Didzgalvis.jpg",
+   "author": "Augustas Didžgalvis",
+   "license": "CC BY-SA 4.0"
+  },
+  "algirdas-butkevicius": {
+   "file": "Algirdas Butkevičius 2015.jpg",
+   "author": "Magnus Fröderberg",
+   "license": "CC BY 2.5 dk"
+  },
+  "saulius-skvernelis": {
+   "file": "Saulius Skvernelis.jpg",
+   "author": "EU2016 NL from The Netherlands",
+   "license": "CC BY 2.0"
+  },
+  "gintautas-paluckas": {
+   "file": "Gintautas Paluckas by Augustas Didzgalvis (cropped)(correct angle version).jpg",
+   "author": "Augustas Didžgalvis",
+   "license": "CC BY 4.0"
+  },
+  "ingrida-simonyte": {
+   "file": "Ingrida Simonyte 2019.jpg",
+   "author": "Rokasdarulis",
+   "license": "CC BY-SA 4.0"
+  },
+  "rimantas-sadzius": {
+   "file": "Rimantas Šadžius EC 2025 (3x4 cropped).jpg",
+   "author": "Christophe Licoppe",
+   "license": "CC BY 4.0"
+  },
+  "mindaugas-sinkevicius": {
+   "file": "Mindaugas Sinkevičius in August 2026.jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 4.0"
+  },
+  "inga-ruginiene": {
+   "file": "Ruginienė meeting Metsola 2026 (cropped).jpg",
+   "author": "Daina Le Lardic / European Parliament",
+   "license": "European Parliament"
+  }
+ }
+}

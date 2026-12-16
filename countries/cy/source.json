@@ -1,0 +1,510 @@
+{
+  "code": "cy",
+  "slug": "cyprus",
+  "name": {
+    "en": "Cyprus",
+    "el": "Κύπρος",
+    "tr": "Kıbrıs"
+  },
+  "languages": [
+    "en",
+    "el",
+    "tr"
+  ],
+  "from": 1981,
+  "wikidata": "Q229",
+  "office": "Q841760",
+  "chamber": {
+    "en": "House of Representatives",
+    "el": "Βουλή των Αντιπροσώπων",
+    "tr": "Βουλή των Αντιπροσώπων"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "President",
+    "el": "Πρόεδρος"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "el": "Ακροαριστερά",
+        "tr": "aşırı sol"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "el": "Κεντροαριστερά",
+        "tr": "Merkez sol"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "el": "Κέντρο",
+        "tr": "Merkezcilik"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "el": "Κεντροδεξιά",
+        "tr": "Merkez sağ"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "el": "Δεξιά",
+        "tr": "sağcılık"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "el": "Ακροδεξιά",
+        "tr": "aşırı sağ"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1981,
+      "wiki": "1981 Cypriot legislative election",
+      "date": null,
+      "key": "1981"
+    },
+    {
+      "year": 1985,
+      "wiki": "1985 Cypriot legislative election",
+      "date": null,
+      "key": "1985"
+    },
+    {
+      "year": 1991,
+      "wiki": "1991 Cypriot legislative election",
+      "date": null,
+      "key": "1991"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Cypriot legislative election",
+      "date": null,
+      "key": "1996"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Cypriot legislative election",
+      "date": null,
+      "key": "2001"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Cypriot legislative election",
+      "date": "2006-05-21",
+      "key": "2006"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Cypriot legislative election",
+      "date": "2011-05-22",
+      "key": "2011"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Cypriot legislative election",
+      "date": "2016-05-22",
+      "key": "2016"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Cypriot legislative election",
+      "date": "2021-05-30",
+      "key": "2021"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Cypriot legislative election",
+      "date": "2026-05-24",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1981,
+      "date": "1981-01-01",
+      "election": "1981",
+      "pm": "spiros-cyprianou"
+    },
+    {
+      "year": 1985,
+      "date": "1985-01-01",
+      "election": "1985",
+      "pm": "spiros-cyprianou"
+    },
+    {
+      "year": 1988,
+      "date": "1988-02-28",
+      "election": "1985",
+      "pm": "giorgos-vasiliou"
+    },
+    {
+      "year": 1991,
+      "date": "1991-01-01",
+      "election": "1991",
+      "pm": "giorgos-vasiliou"
+    },
+    {
+      "year": 1993,
+      "date": "1993-02-28",
+      "election": "1991",
+      "pm": "glafcos-clerides"
+    },
+    {
+      "year": 1996,
+      "date": "1996-01-01",
+      "election": "1996",
+      "pm": "glafcos-clerides"
+    },
+    {
+      "year": 2001,
+      "date": "2001-01-01",
+      "election": "2001",
+      "pm": "glafcos-clerides"
+    },
+    {
+      "year": 2003,
+      "date": "2003-03-01",
+      "election": "2001",
+      "pm": "tassos-papadopoulos"
+    },
+    {
+      "year": 2006,
+      "date": "2006-05-21",
+      "election": "2006",
+      "pm": "tassos-papadopoulos"
+    },
+    {
+      "year": 2008,
+      "date": "2008-02-28",
+      "election": "2006",
+      "pm": "dimitris-christofias"
+    },
+    {
+      "year": 2011,
+      "date": "2011-05-22",
+      "election": "2011",
+      "pm": "dimitris-christofias"
+    },
+    {
+      "year": 2013,
+      "date": "2013-02-28",
+      "election": "2011",
+      "pm": "nikos-anastasiades"
+    },
+    {
+      "year": 2016,
+      "date": "2016-05-22",
+      "election": "2016",
+      "pm": "nikos-anastasiades"
+    },
+    {
+      "year": 2021,
+      "date": "2021-05-30",
+      "election": "2021",
+      "pm": "nikos-anastasiades"
+    },
+    {
+      "year": 2023,
+      "date": "2023-02-28",
+      "election": "2021",
+      "pm": "nicos-christodoulides"
+    },
+    {
+      "year": 2026,
+      "date": "2026-05-24",
+      "election": "2026",
+      "pm": "nicos-christodoulides"
+    }
+  ],
+  "pms": {
+    "spiros-cyprianou": {
+      "wiki": "Spyros Kyprianou",
+      "wikidata": "Q552389",
+      "image": "Spyros Kyprianou 1981 crop.jpg",
+      "name": {
+        "en": "Spiros Cyprianou",
+        "el": "Σπύρος Κυπριανού",
+        "tr": "Spiros Kiprianu"
+      }
+    },
+    "giorgos-vasiliou": {
+      "wiki": "George Vassiliou",
+      "wikidata": "Q39180",
+      "image": "George Vassiliou.jpg",
+      "name": {
+        "en": "Giorgos Vasiliou",
+        "el": "Γιώργος Βασιλείου",
+        "tr": "Yorgo Vasiliu"
+      }
+    },
+    "glafcos-clerides": {
+      "wiki": "Glafcos Clerides",
+      "wikidata": "Q317648",
+      "image": "Glafcos Clerides, 1993.jpg",
+      "name": {
+        "en": "Glafcos Clerides",
+        "el": "Γλαύκος Κληρίδης",
+        "tr": "Glafkos Kliridis"
+      }
+    },
+    "tassos-papadopoulos": {
+      "wiki": "Tassos Papadopoulos",
+      "wikidata": "Q200776",
+      "image": "Visit of Tassos Papadopoulos, President of Cyprus, to the EC (P-011163 00-02).jpg",
+      "name": {
+        "en": "Tassos Papadopoulos",
+        "el": "Τάσσος Παπαδόπουλος",
+        "tr": "Tasos Papadopulos"
+      }
+    },
+    "dimitris-christofias": {
+      "wiki": "Demetris Christofias",
+      "wikidata": "Q57334",
+      "image": "Demetris Christofias in February 2011.jpg",
+      "name": {
+        "en": "Dimitris Christofias",
+        "el": "Δημήτρης Χριστόφιας",
+        "tr": "Dimitris Hristofyas"
+      }
+    },
+    "nikos-anastasiades": {
+      "wiki": "Nicos Anastasiades",
+      "wikidata": "Q2112764",
+      "image": "Nicos Anastasiades, November 2022 (ABG GPO1).jpeg",
+      "name": {
+        "en": "Nikos Anastasiades",
+        "el": "Νίκος Αναστασιάδης",
+        "tr": "Nikos Anastasiadis"
+      }
+    },
+    "nicos-christodoulides": {
+      "wiki": "Nikos Christodoulides",
+      "wikidata": "Q48905549",
+      "image": "Nikos CHRISTODOULIDES (cropped).jpg",
+      "name": {
+        "en": "Nicos Christodoulides",
+        "el": "Νίκος Χριστοδουλίδης",
+        "tr": "Nikos Hristodulidis"
+      }
+    }
+  },
+  "parties": {
+    "Progressive Party of Working People": {
+      "key": "progressive-party-of-working-people",
+      "wikidata": "Q212158",
+      "name": {
+        "en": "Progressive Party of Working People",
+        "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+        "tr": "Emekçi Halkın İlerici Partisi"
+      },
+      "bloc": "far-left",
+      "color": "#B31B1B"
+    },
+    "Democratic Rally": {
+      "key": "democratic-rally",
+      "wikidata": "Q644973",
+      "name": {
+        "en": "Democratic Rally",
+        "el": "Δημοκρατικός Συναγερμός",
+        "tr": "Demokratik Seferberlik Partisi"
+      },
+      "bloc": "centre-right",
+      "color": "#1569C7"
+    },
+    "Democratic Party (Cyprus)": {
+      "key": "democratic-party",
+      "wikidata": "Q816863",
+      "name": {
+        "en": "Democratic Party",
+        "el": "Δημοκρατικό Κόμμα",
+        "tr": "Demokrat Parti"
+      },
+      "bloc": "centre",
+      "color": "#E07C00"
+    },
+    "Movement for Social Democracy": {
+      "key": "movement-for-social-democracy",
+      "wikidata": "Q259800",
+      "name": {
+        "en": "Movement for Social Democracy",
+        "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+        "tr": "Sosyal Demokrasi Hareketi"
+      },
+      "bloc": "centre-left",
+      "color": "#164f46"
+    },
+    "United Democrats": {
+      "key": "united-democrats",
+      "wikidata": "Q930328",
+      "name": {
+        "en": "United Democrats",
+        "el": "Ενωμένοι Δημοκράτες",
+        "tr": "Birleşik Demokratlar"
+      },
+      "bloc": "centre",
+      "color": "#FFD700"
+    },
+    "New Horizons (Cyprus)": {
+      "key": "new-horizons",
+      "wikidata": "Q3345097",
+      "name": {
+        "en": "New Horizons",
+        "el": "Νέοι Ορίζοντες",
+        "tr": "Νέοι Ορίζοντες"
+      },
+      "bloc": "other",
+      "color": "#222D65"
+    },
+    "Fighting Democratic Movement": {
+      "key": "fighting-democratic-movement",
+      "wikidata": "Q3025414",
+      "name": {
+        "en": "Fighting Democratic Movement",
+        "el": "Αγωνιστικό Δημοκρατικό Κίνημα",
+        "tr": "Savaşan Demokratlar Hareketi"
+      },
+      "bloc": "centre-right",
+      "color": "#49BAA7"
+    },
+    "Movement of Ecologists – Citizens' Cooperation": {
+      "key": "movement-of-ecologists-citizens-cooperation",
+      "wikidata": "Q1650110",
+      "name": {
+        "en": "Movement of Ecologists – Citizens' Cooperation",
+        "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+        "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+      },
+      "bloc": "centre-left",
+      "color": "#0A9748"
+    },
+    "European Party (Cyprus)": {
+      "key": "european-party",
+      "wikidata": "Q927007",
+      "name": {
+        "en": "European Party",
+        "el": "Ευρωπαϊκό Κόμμα",
+        "tr": "Avrupa Partisi"
+      },
+      "bloc": "centre",
+      "color": "#EFBF03"
+    },
+    "Citizens' Alliance (Cyprus)": {
+      "key": "citizens-alliance",
+      "wikidata": "Q20773826",
+      "name": {
+        "en": "Citizens' Alliance",
+        "el": "Συμμαχία Πολιτών",
+        "tr": "Συμμαχία Πολιτών"
+      },
+      "bloc": "other",
+      "color": "#9AB973"
+    },
+    "Solidarity Movement (Cyprus)": {
+      "key": "solidarity-movement",
+      "wikidata": "Q24045777",
+      "name": {
+        "en": "Solidarity Movement",
+        "el": "Αλληλεγγύη",
+        "tr": "Dayanışma Hareketi"
+      },
+      "bloc": "right",
+      "color": "#004B91"
+    },
+    "ELAM (Cyprus)": {
+      "key": "elam",
+      "wikidata": "Q2748384",
+      "name": {
+        "en": "ELAM",
+        "el": "Εθνικό Λαϊκό Μέτωπο",
+        "tr": "Ulusal Halk Cephesi"
+      },
+      "bloc": "far-right",
+      "color": "#101B3B"
+    },
+    "Movement for Social Democracy–Citizens' Alliance": {
+      "key": "movement-for-social-democracy-citizens-alliance",
+      "name": {
+        "en": "Movement for Social Democracy–Citizens' Alliance"
+      },
+      "bloc": "centre-left"
+    },
+    "Democratic Front (Cyprus)": {
+      "key": "democratic-front",
+      "wikidata": "Q60785287",
+      "name": {
+        "en": "Democratic Front",
+        "el": "Δημοκρατική Παράταξη",
+        "tr": "Demokratik Uyum"
+      },
+      "bloc": "centre-left",
+      "color": "#26ACE2"
+    },
+    "ALMA – Citizens for Cyprus": {
+      "key": "alma-citizens-for-cyprus",
+      "wikidata": "Q139552238",
+      "name": {
+        "en": "ALMA – Citizens for Cyprus",
+        "el": "Άλμα - Πολίτες για την Κύπρο",
+        "tr": "ALMA – Kıbrıs Vatandaşları"
+      },
+      "bloc": "other",
+      "color": "#99AC27"
+    },
+    "Direct Democracy Cyprus": {
+      "key": "direct-democracy-cyprus",
+      "wikidata": "Q138026801",
+      "name": {
+        "en": "Direct Democracy Cyprus",
+        "el": "Άμεση Δημοκρατία Κύπρου",
+        "tr": "Doğrudan Demokrasi Kıbrıs"
+      },
+      "bloc": "other",
+      "color": "#114576"
+    }
+  }
+}

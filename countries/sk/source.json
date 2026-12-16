@@ -1,0 +1,610 @@
+{
+  "code": "sk",
+  "slug": "slovakia",
+  "name": {
+    "en": "Slovakia",
+    "sk": "Slovensko"
+  },
+  "languages": [
+    "en",
+    "sk"
+  ],
+  "from": 1994,
+  "wikidata": "Q214",
+  "office": "Q45369",
+  "chamber": {
+    "en": "National Council",
+    "sk": "Národná rada Slovenskej republiky"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "sk": "Predseda vlády Slovenskej republiky"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "sk": "Krajná ľavica"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "sk": "Ľavica"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "sk": "Stredoľavica"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "sk": "politický stred"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "sk": "Stredopravica"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "sk": "Pravica"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "sk": "Krajná pravica"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1994,
+      "wiki": "1994 Slovak parliamentary election",
+      "date": "1994-10-01",
+      "key": "1994"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Slovak parliamentary election",
+      "date": "1998-09-25",
+      "key": "1998"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Slovak parliamentary election",
+      "date": "2002-09-20",
+      "key": "2002"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Slovak parliamentary election",
+      "date": "2006-06-17",
+      "key": "2006"
+    },
+    {
+      "year": 2010,
+      "wiki": "2010 Slovak parliamentary election",
+      "date": "2010-06-12",
+      "key": "2010"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Slovak parliamentary election",
+      "date": "2012-03-10",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Slovak parliamentary election",
+      "date": "2016-03-05",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Slovak parliamentary election",
+      "date": "2020-02-29",
+      "key": "2020"
+    },
+    {
+      "year": 2023,
+      "wiki": "2023 Slovak parliamentary election",
+      "date": "2023-09-30",
+      "key": "2023"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1994,
+      "date": "1994-12-13",
+      "election": "1994",
+      "pm": "vladimir-meciar"
+    },
+    {
+      "year": 1998,
+      "date": "1998-10-30",
+      "election": "1998",
+      "pm": "mikulas-dzurinda"
+    },
+    {
+      "year": 2002,
+      "date": "2002-09-20",
+      "election": "2002",
+      "pm": "mikulas-dzurinda"
+    },
+    {
+      "year": 2006,
+      "date": "2006-07-04",
+      "election": "2006",
+      "pm": "robert-fico"
+    },
+    {
+      "year": 2010,
+      "date": "2010-07-08",
+      "election": "2010",
+      "pm": "iveta-radicova"
+    },
+    {
+      "year": 2012,
+      "date": "2012-04-04",
+      "election": "2012",
+      "pm": "robert-fico"
+    },
+    {
+      "year": 2016,
+      "date": "2016-03-05",
+      "election": "2016",
+      "pm": "robert-fico"
+    },
+    {
+      "year": 2018,
+      "date": "2018-03-22",
+      "election": "2016",
+      "pm": "peter-pellegrini"
+    },
+    {
+      "year": 2020,
+      "date": "2020-03-21",
+      "election": "2020",
+      "pm": "igor-matovic"
+    },
+    {
+      "year": 2021,
+      "date": "2021-04-01",
+      "election": "2020",
+      "pm": "eduard-heger"
+    },
+    {
+      "year": 2023,
+      "date": "2023-05-15",
+      "election": "2020",
+      "pm": "ludovit-odor"
+    },
+    {
+      "year": 2023,
+      "date": "2023-10-25",
+      "election": "2023",
+      "pm": "robert-fico"
+    }
+  ],
+  "pms": {
+    "jozef-moravcik": {
+      "wiki": "Jozef Moravčík",
+      "wikidata": "Q705654",
+      "image": "Jozef Moravčík.jpg",
+      "name": {
+        "en": "Jozef Moravčík",
+        "sk": "Jozef Moravčík"
+      }
+    },
+    "vladimir-meciar": {
+      "wiki": "Vladimír Mečiar",
+      "wikidata": "Q316526",
+      "image": "Vladimir Meciar.jpg",
+      "name": {
+        "en": "Vladimír Mečiar",
+        "sk": "Vladimír Mečiar"
+      }
+    },
+    "mikulas-dzurinda": {
+      "wiki": "Mikuláš Dzurinda",
+      "wikidata": "Q212765",
+      "image": "EPP Political Assembly, 09-10 March, Helsinki (52736313344) (cropped).jpg",
+      "name": {
+        "en": "Mikuláš Dzurinda",
+        "sk": "Mikuláš Dzurinda"
+      }
+    },
+    "robert-fico": {
+      "wiki": "Robert Fico",
+      "wikidata": "Q57606",
+      "image": "Robert Fico (54359433078) (cropped).jpg",
+      "name": {
+        "en": "Robert Fico",
+        "sk": "Robert Fico"
+      }
+    },
+    "iveta-radicova": {
+      "wiki": "Iveta Radičová",
+      "wikidata": "Q211771",
+      "image": "Flickr - europeanpeoplesparty - EPP Summit October 2010 (135).jpg",
+      "name": {
+        "en": "Iveta Radičová",
+        "sk": "Iveta Radičová"
+      }
+    },
+    "peter-pellegrini": {
+      "wiki": "Peter Pellegrini",
+      "wikidata": "Q17330556",
+      "image": "Peter Pellegrini, 2024 (cropped).jpg",
+      "name": {
+        "en": "Peter Pellegrini",
+        "sk": "Peter Pellegrini"
+      }
+    },
+    "igor-matovic": {
+      "wiki": "Igor Matovič",
+      "wikidata": "Q552706",
+      "image": "Igor Matovič October 2020 (cropped).jpg",
+      "name": {
+        "en": "Igor Matovič",
+        "sk": "Igor Matovič"
+      }
+    },
+    "eduard-heger": {
+      "wiki": "Eduard Heger",
+      "wikidata": "Q46227987",
+      "image": "Eduard Heger in Finland, 2022 (cropped).jpg",
+      "name": {
+        "en": "Eduard Heger",
+        "sk": "Eduard Heger"
+      }
+    },
+    "ludovit-odor": {
+      "wiki": "Ľudovít Ódor",
+      "wikidata": "Q96747230",
+      "image": "Ľudovít Ódor — Ódor Lajos — 21. august — pietna spomienka, Šafárikovo námestie (cropped).jpg",
+      "name": {
+        "en": "Ľudovít Ódor",
+        "sk": "Ľudovít Ódor"
+      }
+    }
+  },
+  "parties": {
+    "Movement for a Democratic Slovakia–Peasants' Party of Slovakia": {
+      "key": "movement-for-a-democratic-slovakia-peasants-party-of-slovakia",
+      "name": {
+        "en": "Movement for a Democratic Slovakia–Peasants' Party of Slovakia"
+      },
+      "bloc": "centre"
+    },
+    "Common Choice": {
+      "key": "common-choice",
+      "wikidata": "Q3848925",
+      "name": {
+        "en": "Common Choice",
+        "sk": "Spoločná voľba"
+      },
+      "bloc": "centre-left",
+      "color": "#ED1B30"
+    },
+    "Hungarian Coalition (MKM–E–MPP)": {
+      "key": "hungarian-coalition",
+      "name": {
+        "en": "Hungarian Coalition"
+      },
+      "bloc": "other"
+    },
+    "Christian Democratic Movement": {
+      "key": "christian-democratic-movement",
+      "wikidata": "Q904070",
+      "name": {
+        "en": "Christian Democratic Movement",
+        "sk": "Kresťanskodemokratické hnutie"
+      },
+      "bloc": "centre-right",
+      "color": "#173a70"
+    },
+    "Democratic Union of Slovakia": {
+      "key": "democratic-union-of-slovakia",
+      "wikidata": "Q11774578",
+      "name": {
+        "en": "Democratic Union of Slovakia",
+        "sk": "Demokratická únia Slovenska"
+      },
+      "bloc": "centre-right",
+      "color": "#007BA7"
+    },
+    "Union of the Workers of Slovakia": {
+      "key": "union-of-the-workers-of-slovakia",
+      "wikidata": "Q169208",
+      "name": {
+        "en": "Union of the Workers of Slovakia",
+        "sk": "Združenie robotníkov Slovenska"
+      },
+      "bloc": "left",
+      "color": "#8B0000"
+    },
+    "Slovak National Party": {
+      "key": "slovak-national-party",
+      "wikidata": "Q221480",
+      "name": {
+        "en": "Slovak National Party",
+        "sk": "Slovenská národná strana"
+      },
+      "bloc": "right",
+      "color": "#253A79"
+    },
+    "Movement for a Democratic Slovakia": {
+      "key": "movement-for-a-democratic-slovakia",
+      "wikidata": "Q828392",
+      "name": {
+        "en": "Movement for a Democratic Slovakia",
+        "sk": "Ľudová strana – Hnutie za demokratické Slovensko"
+      },
+      "bloc": "centre",
+      "color": "#00CCFF"
+    },
+    "Slovak Democratic Coalition": {
+      "key": "slovak-democratic-coalition",
+      "wikidata": "Q1611985",
+      "name": {
+        "en": "Slovak Democratic Coalition",
+        "sk": "Slovenská demokratická koalícia"
+      },
+      "bloc": "centre",
+      "color": "#FFDD00"
+    },
+    "Party of the Democratic Left (Slovakia)": {
+      "key": "party-of-the-democratic-left",
+      "wikidata": "Q3079712",
+      "name": {
+        "en": "Party of the Democratic Left",
+        "sk": "Strana demokratickej ľavice"
+      },
+      "bloc": "centre-left",
+      "color": "#FF8080"
+    },
+    "Party of the Hungarian Community": {
+      "key": "party-of-the-hungarian-community",
+      "wikidata": "Q107224161",
+      "name": {
+        "en": "Party of the Hungarian Community",
+        "sk": "Magyar Szövetség – Maďarská aliancia"
+      },
+      "bloc": "centre-right",
+      "color": "#029C02"
+    },
+    "Party of Civic Understanding": {
+      "key": "party-of-civic-understanding",
+      "wikidata": "Q3498258",
+      "name": {
+        "en": "Party of Civic Understanding",
+        "sk": "Strana občianskeho porozumenia"
+      },
+      "bloc": "centre-left",
+      "color": "#F53E13"
+    },
+    "Slovak Democratic and Christian Union – Democratic Party": {
+      "key": "slovak-democratic-and-christian-union-democratic-party",
+      "wikidata": "Q837296",
+      "name": {
+        "en": "Slovak Democratic and Christian Union – Democratic Party",
+        "sk": "Slovenská demokratická a kresťanská únia – Demokratická strana"
+      },
+      "bloc": "centre-right",
+      "color": "#0750A4"
+    },
+    "Direction – Slovak Social Democracy": {
+      "key": "direction-slovak-social-democracy",
+      "wikidata": "Q821929",
+      "name": {
+        "en": "Direction – Slovak Social Democracy",
+        "sk": "SMER – sociálna demokracia"
+      },
+      "bloc": "centre-left",
+      "color": "#d82222"
+    },
+    "Alliance of the New Citizen": {
+      "key": "alliance-of-the-new-citizen",
+      "wikidata": "Q1552951",
+      "name": {
+        "en": "Alliance of the New Citizen",
+        "sk": "IDEA"
+      },
+      "bloc": "centre",
+      "color": "#FFB200"
+    },
+    "Communist Party of Slovakia": {
+      "key": "communist-party-of-slovakia",
+      "wikidata": "Q1325836",
+      "name": {
+        "en": "Communist Party of Slovakia",
+        "sk": "Komunistická strana Slovenska"
+      },
+      "bloc": "far-left",
+      "color": "#e70101"
+    },
+    "People's Party – Movement for a Democratic Slovakia": {
+      "key": "movement-for-a-democratic-slovakia",
+      "wikidata": "Q828392",
+      "name": {
+        "en": "People's Party – Movement for a Democratic Slovakia",
+        "sk": "Ľudová strana – Hnutie za demokratické Slovensko"
+      },
+      "bloc": "centre",
+      "color": "#185CB4"
+    },
+    "Freedom and Solidarity": {
+      "key": "freedom-and-solidarity",
+      "wikidata": "Q220847",
+      "name": {
+        "en": "Freedom and Solidarity",
+        "sk": "Sloboda a Solidarita"
+      },
+      "bloc": "centre-right",
+      "color": "#a7cf35"
+    },
+    "Most–Híd": {
+      "key": "most-hid",
+      "wikidata": "Q121255110",
+      "name": {
+        "en": "Most–Híd",
+        "sk": "MOST – HÍD 2023"
+      },
+      "bloc": "centre",
+      "color": "#FF5300"
+    },
+    "Ordinary People and Independent Personalities": {
+      "key": "ordinary-people-and-independent-personalities",
+      "wikidata": "Q372043",
+      "name": {
+        "en": "Ordinary People and Independent Personalities",
+        "sk": "Hnutie Slovensko"
+      },
+      "bloc": "centre-right",
+      "color": "#b2c933"
+    },
+    "OĽANO–NOVA": {
+      "key": "olano-nova",
+      "name": {
+        "en": "OĽANO–NOVA"
+      },
+      "bloc": "centre-right"
+    },
+    "People's Party Our Slovakia": {
+      "key": "people-s-party-our-slovakia",
+      "wikidata": "Q2532168",
+      "name": {
+        "en": "People's Party Our Slovakia",
+        "sk": "Kotlebovci – Ľudová strana Naše Slovensko"
+      },
+      "bloc": "far-right",
+      "color": "#005222"
+    },
+    "We Are Family (Slovakia)": {
+      "key": "we-are-family",
+      "wikidata": "Q23025082",
+      "name": {
+        "en": "We Are Family",
+        "sk": "SME RODINA A SULÍKOVCI"
+      },
+      "bloc": "right",
+      "color": "#034b9f"
+    },
+    "Slovak Conservative Party": {
+      "key": "slovak-conservative-party",
+      "wikidata": "Q17115560",
+      "name": {
+        "en": "Slovak Conservative Party",
+        "sk": "Slovenská konzervatívna strana"
+      },
+      "bloc": "centre-right",
+      "color": "#0F75BC"
+    },
+    "Slovakia (political party)": {
+      "key": "ordinary-people-and-independent-personalities",
+      "wikidata": "Q372043",
+      "name": {
+        "en": "Slovakia",
+        "sk": "Hnutie Slovensko"
+      },
+      "bloc": "centre",
+      "color": "#42b5c2"
+    },
+    "Direction – Social Democracy": {
+      "key": "direction-slovak-social-democracy",
+      "wikidata": "Q821929",
+      "name": {
+        "en": "Direction – Social Democracy",
+        "sk": "SMER – sociálna demokracia"
+      },
+      "bloc": "left",
+      "color": "#d82222"
+    },
+    "For the People (Slovakia)": {
+      "key": "for-the-people",
+      "wikidata": "Q64729826",
+      "name": {
+        "en": "For the People",
+        "sk": "Za ľudí"
+      },
+      "bloc": "centre",
+      "color": "#fdbb12"
+    },
+    "Progressive Slovakia": {
+      "key": "progressive-slovakia",
+      "wikidata": "Q48844389",
+      "name": {
+        "en": "Progressive Slovakia",
+        "sk": "Progresívne Slovensko"
+      },
+      "bloc": "centre",
+      "color": "#00bdff"
+    },
+    "Voice – Social Democracy": {
+      "key": "voice-social-democracy",
+      "wikidata": "Q96754424",
+      "name": {
+        "en": "Voice – Social Democracy",
+        "sk": "HLAS – sociálna demokracia"
+      },
+      "bloc": "centre-left",
+      "color": "#830F38"
+    },
+    "OĽaNO and Friends": {
+      "key": "olano-and-friends",
+      "wikidata": "Q122863832",
+      "name": {
+        "en": "OĽaNO and Friends",
+        "sk": "SLOVENSKO (politické hnutie)"
+      },
+      "bloc": "centre-right",
+      "color": "#485156"
+    }
+  }
+}

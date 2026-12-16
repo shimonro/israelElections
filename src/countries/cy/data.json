@@ -1,0 +1,1319 @@
+{
+ "meta": {
+  "code": "cy",
+  "slug": "cyprus",
+  "name": {
+   "en": "Cyprus",
+   "el": "Κύπρος",
+   "tr": "Kıbrıs"
+  },
+  "languages": [
+   "en",
+   "el",
+   "tr"
+  ],
+  "emblem": "/countries/cy/emblem.png",
+  "flag": "/countries/cy/flag.png"
+ },
+ "chamber": {
+  "en": "House of Representatives",
+  "el": "Βουλή των Αντιπροσώπων",
+  "tr": "Βουλή των Αντιπροσώπων"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "President",
+  "el": "Πρόεδρος"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "el": "Ακροαριστερά",
+    "tr": "aşırı sol"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "el": "Κεντροαριστερά",
+    "tr": "Merkez sol"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "el": "Κέντρο",
+    "tr": "Merkezcilik"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "el": "Κεντροδεξιά",
+    "tr": "Merkez sağ"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "el": "Δεξιά",
+    "tr": "sağcılık"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "el": "Ακροδεξιά",
+    "tr": "aşırı sağ"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "spiros-cyprianou": {
+   "name": {
+    "en": "Spiros Cyprianou",
+    "el": "Σπύρος Κυπριανού",
+    "tr": "Spiros Kiprianu"
+   },
+   "photo": "/countries/cy/pm/spiros-cyprianou.jpg"
+  },
+  "giorgos-vasiliou": {
+   "name": {
+    "en": "Giorgos Vasiliou",
+    "el": "Γιώργος Βασιλείου",
+    "tr": "Yorgo Vasiliu"
+   },
+   "photo": "/countries/cy/pm/giorgos-vasiliou.jpg"
+  },
+  "glafcos-clerides": {
+   "name": {
+    "en": "Glafcos Clerides",
+    "el": "Γλαύκος Κληρίδης",
+    "tr": "Glafkos Kliridis"
+   },
+   "photo": "/countries/cy/pm/glafcos-clerides.jpg"
+  },
+  "tassos-papadopoulos": {
+   "name": {
+    "en": "Tassos Papadopoulos",
+    "el": "Τάσσος Παπαδόπουλος",
+    "tr": "Tasos Papadopulos"
+   },
+   "photo": "/countries/cy/pm/tassos-papadopoulos.jpg"
+  },
+  "dimitris-christofias": {
+   "name": {
+    "en": "Dimitris Christofias",
+    "el": "Δημήτρης Χριστόφιας",
+    "tr": "Dimitris Hristofyas"
+   },
+   "photo": "/countries/cy/pm/dimitris-christofias.jpg"
+  },
+  "nikos-anastasiades": {
+   "name": {
+    "en": "Nikos Anastasiades",
+    "el": "Νίκος Αναστασιάδης",
+    "tr": "Nikos Anastasiadis"
+   },
+   "photo": "/countries/cy/pm/nikos-anastasiades.jpg"
+  },
+  "nicos-christodoulides": {
+   "name": {
+    "en": "Nicos Christodoulides",
+    "el": "Νίκος Χριστοδουλίδης",
+    "tr": "Nikos Hristodulidis"
+   },
+   "photo": "/countries/cy/pm/nicos-christodoulides.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1981–1985",
+   "year": 1981,
+   "pm": "spiros-cyprianou",
+   "seats": 35,
+   "results": [
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 12,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    }
+   ]
+  },
+  {
+   "term": "1985–1991",
+   "year": 1985,
+   "pm": "spiros-cyprianou",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    }
+   ]
+  },
+  {
+   "term": "1985–1991",
+   "year": 1988,
+   "pm": "giorgos-vasiliou",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    }
+   ]
+  },
+  {
+   "term": "1991–1996",
+   "year": 1991,
+   "pm": "giorgos-vasiliou",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 18,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    }
+   ]
+  },
+  {
+   "term": "1991–1996",
+   "year": 1993,
+   "pm": "glafcos-clerides",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 18,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    }
+   ]
+  },
+  {
+   "term": "1996–2001",
+   "year": 1996,
+   "pm": "glafcos-clerides",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 19,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "united-democrats",
+     "name": {
+      "en": "United Democrats",
+      "el": "Ενωμένοι Δημοκράτες",
+      "tr": "Birleşik Demokratlar"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "2001–2006",
+   "year": 2001,
+   "pm": "glafcos-clerides",
+   "seats": 56,
+   "results": [
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 20,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "new-horizons",
+     "name": {
+      "en": "New Horizons",
+      "el": "Νέοι Ορίζοντες",
+      "tr": "Νέοι Ορίζοντες"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#222D65"
+    },
+    {
+     "id": "united-democrats",
+     "name": {
+      "en": "United Democrats",
+      "el": "Ενωμένοι Δημοκράτες",
+      "tr": "Birleşik Demokratlar"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFD700"
+    },
+    {
+     "id": "fighting-democratic-movement",
+     "name": {
+      "en": "Fighting Democratic Movement",
+      "el": "Αγωνιστικό Δημοκρατικό Κίνημα",
+      "tr": "Savaşan Demokratlar Hareketi"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#49BAA7"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2001–2006",
+   "year": 2003,
+   "pm": "tassos-papadopoulos",
+   "seats": 56,
+   "results": [
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 20,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "new-horizons",
+     "name": {
+      "en": "New Horizons",
+      "el": "Νέοι Ορίζοντες",
+      "tr": "Νέοι Ορίζοντες"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#222D65"
+    },
+    {
+     "id": "united-democrats",
+     "name": {
+      "en": "United Democrats",
+      "el": "Ενωμένοι Δημοκράτες",
+      "tr": "Birleşik Demokratlar"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFD700"
+    },
+    {
+     "id": "fighting-democratic-movement",
+     "name": {
+      "en": "Fighting Democratic Movement",
+      "el": "Αγωνιστικό Δημοκρατικό Κίνημα",
+      "tr": "Savaşan Demokratlar Hareketi"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#49BAA7"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2006–2011",
+   "year": 2006,
+   "pm": "tassos-papadopoulos",
+   "seats": 56,
+   "results": [
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 18,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "european-party",
+     "name": {
+      "en": "European Party",
+      "el": "Ευρωπαϊκό Κόμμα",
+      "tr": "Avrupa Partisi"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#EFBF03"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2006–2011",
+   "year": 2008,
+   "pm": "dimitris-christofias",
+   "seats": 56,
+   "results": [
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 18,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "european-party",
+     "name": {
+      "en": "European Party",
+      "el": "Ευρωπαϊκό Κόμμα",
+      "tr": "Avrupa Partisi"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#EFBF03"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2011–2016",
+   "year": 2011,
+   "pm": "dimitris-christofias",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 19,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "european-party",
+     "name": {
+      "en": "European Party",
+      "el": "Ευρωπαϊκό Κόμμα",
+      "tr": "Avrupa Partisi"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#EFBF03"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2011–2016",
+   "year": 2013,
+   "pm": "nikos-anastasiades",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 19,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "european-party",
+     "name": {
+      "en": "European Party",
+      "el": "Ευρωπαϊκό Κόμμα",
+      "tr": "Avrupa Partisi"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#EFBF03"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2016–2021",
+   "year": 2016,
+   "pm": "nikos-anastasiades",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 16,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "movement-for-social-democracy",
+     "name": {
+      "en": "Movement for Social Democracy",
+      "el": "ΕΔΕΚ-Σοσιαλιστικό Κόμμα",
+      "tr": "Sosyal Demokrasi Hareketi"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#164f46"
+    },
+    {
+     "id": "citizens-alliance",
+     "name": {
+      "en": "Citizens' Alliance",
+      "el": "Συμμαχία Πολιτών",
+      "tr": "Συμμαχία Πολιτών"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#9AB973"
+    },
+    {
+     "id": "solidarity-movement",
+     "name": {
+      "en": "Solidarity Movement",
+      "el": "Αλληλεγγύη",
+      "tr": "Dayanışma Hareketi"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#004B91"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    },
+    {
+     "id": "elam",
+     "name": {
+      "en": "ELAM",
+      "el": "Εθνικό Λαϊκό Μέτωπο",
+      "tr": "Ulusal Halk Cephesi"
+     },
+     "seats": 2,
+     "bloc": "far-right",
+     "color": "#101B3B"
+    }
+   ]
+  },
+  {
+   "term": "2021–2026",
+   "year": 2021,
+   "pm": "nikos-anastasiades",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "elam",
+     "name": {
+      "en": "ELAM",
+      "el": "Εθνικό Λαϊκό Μέτωπο",
+      "tr": "Ulusal Halk Cephesi"
+     },
+     "seats": 4,
+     "bloc": "far-right",
+     "color": "#101B3B"
+    },
+    {
+     "id": "movement-for-social-democracy-citizens-alliance",
+     "name": {
+      "en": "Movement for Social Democracy–Citizens' Alliance"
+     },
+     "seats": 4,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "democratic-front",
+     "name": {
+      "en": "Democratic Front",
+      "el": "Δημοκρατική Παράταξη",
+      "tr": "Demokratik Uyum"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#26ACE2"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2021–2026",
+   "year": 2023,
+   "pm": "nicos-christodoulides",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "elam",
+     "name": {
+      "en": "ELAM",
+      "el": "Εθνικό Λαϊκό Μέτωπο",
+      "tr": "Ulusal Halk Cephesi"
+     },
+     "seats": 4,
+     "bloc": "far-right",
+     "color": "#101B3B"
+    },
+    {
+     "id": "movement-for-social-democracy-citizens-alliance",
+     "name": {
+      "en": "Movement for Social Democracy–Citizens' Alliance"
+     },
+     "seats": 4,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "democratic-front",
+     "name": {
+      "en": "Democratic Front",
+      "el": "Δημοκρατική Παράταξη",
+      "tr": "Demokratik Uyum"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#26ACE2"
+    },
+    {
+     "id": "movement-of-ecologists-citizens-cooperation",
+     "name": {
+      "en": "Movement of Ecologists – Citizens' Cooperation",
+      "el": "Κίνημα Οικολόγων-Συνεργασία Πολιτών",
+      "tr": "Ekolojistler Hareketi - Vatandaş İşbirliği"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#0A9748"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "nicos-christodoulides",
+   "seats": 56,
+   "results": [
+    {
+     "id": "democratic-rally",
+     "name": {
+      "en": "Democratic Rally",
+      "el": "Δημοκρατικός Συναγερμός",
+      "tr": "Demokratik Seferberlik Partisi"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#1569C7"
+    },
+    {
+     "id": "progressive-party-of-working-people",
+     "name": {
+      "en": "Progressive Party of Working People",
+      "el": "Ανορθωτικό Κόμμα Εργαζόμενου Λαού",
+      "tr": "Emekçi Halkın İlerici Partisi"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#B31B1B"
+    },
+    {
+     "id": "elam",
+     "name": {
+      "en": "ELAM",
+      "el": "Εθνικό Λαϊκό Μέτωπο",
+      "tr": "Ulusal Halk Cephesi"
+     },
+     "seats": 8,
+     "bloc": "far-right",
+     "color": "#101B3B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "el": "Δημοκρατικό Κόμμα",
+      "tr": "Demokrat Parti"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#E07C00"
+    },
+    {
+     "id": "alma-citizens-for-cyprus",
+     "name": {
+      "en": "ALMA – Citizens for Cyprus",
+      "el": "Άλμα - Πολίτες για την Κύπρο",
+      "tr": "ALMA – Kıbrıs Vatandaşları"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#99AC27"
+    },
+    {
+     "id": "direct-democracy-cyprus",
+     "name": {
+      "en": "Direct Democracy Cyprus",
+      "el": "Άμεση Δημοκρατία Κύπρου",
+      "tr": "Doğrudan Demokrasi Kıbrıs"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#114576"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Cypriot_legislative_election"
+  }
+ ],
+ "credits": [
+  "Giorgos Vasiliou: Ревтум, CC BY-SA 4.0, via Wikimedia Commons",
+  "Tassos Papadopoulos: Danny Gys, CC BY 4.0, via Wikimedia Commons",
+  "Glafcos Clerides: European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Spiros Cyprianou: Mary Anne Fackelman, Public domain, via Wikimedia Commons",
+  "Nicos Christodoulides: European Union, Attribution, via Wikimedia Commons",
+  "Dimitris Christofias: Υπουργείο Εξωτερικών, CC BY-SA 2.0, via Wikimedia Commons",
+  "Nikos Anastasiades: Amos Ben Gershom, CC BY-SA 3.0, via Wikimedia Commons"
+ ]
+}

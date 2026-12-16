@@ -10,7 +10,8 @@
    "en",
    "de"
   ],
-  "emblem": "/countries/at/emblem.png"
+  "emblem": "/countries/at/emblem.png",
+  "flag": "/countries/at/flag.png"
  },
  "chamber": {
   "en": "National Council",

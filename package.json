@@ -1,6 +1,6 @@
 {
   "name": "election-lapser",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -14,7 +14,9 @@
     "country:fetch": "node scripts/fetch-country.mjs",
     "country:build": "node scripts/build-country.mjs",
     "country:meta": "node scripts/write-meta.mjs",
-    "data:update": "node scripts/update-data.mjs"
+    "data:update": "node scripts/update-data.mjs",
+    "compare:build": "node scripts/write-compare.mjs",
+    "country:flags": "node scripts/fetch-flags.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

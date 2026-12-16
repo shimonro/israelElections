@@ -1,0 +1,842 @@
+{
+  "code": "lv",
+  "slug": "latvia",
+  "name": {
+    "en": "Latvia",
+    "lv": "Latvija"
+  },
+  "languages": [
+    "en",
+    "lv"
+  ],
+  "from": 1993,
+  "wikidata": "Q211",
+  "office": "Q369500",
+  "chamber": {
+    "en": "Saeima",
+    "lv": "Saeima"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "lv": "Latvijas Republikas Ministru prezidents"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "lv": "centriski kreisa politika"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "lv": "centrisms"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "lv": "Centriski labēja politika"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "lv": "labēja politika"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1993,
+      "wiki": "1993 Latvian parliamentary election",
+      "date": "1993-06-05",
+      "key": "1993"
+    },
+    {
+      "year": 1995,
+      "wiki": "1995 Latvian parliamentary election",
+      "date": "1995-10-01",
+      "key": "1995"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Latvian parliamentary election",
+      "date": "1998-10-03",
+      "key": "1998"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Latvian parliamentary election",
+      "date": "2002-10-05",
+      "key": "2002"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Latvian parliamentary election",
+      "date": "2006-10-07",
+      "key": "2006"
+    },
+    {
+      "year": 2010,
+      "wiki": "2010 Latvian parliamentary election",
+      "date": "2010-10-02",
+      "key": "2010"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Latvian parliamentary election",
+      "date": "2011-09-17",
+      "key": "2011"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Latvian parliamentary election",
+      "date": "2014-10-04",
+      "key": "2014"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Latvian parliamentary election",
+      "date": "2018-10-06",
+      "key": "2018"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Latvian parliamentary election",
+      "date": "2022-10-01",
+      "key": "2022"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Latvian parliamentary election",
+      "date": "2026-10-03",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1993,
+      "date": "1993-08-03",
+      "election": "1993",
+      "pm": "valdis-birkavs"
+    },
+    {
+      "year": 1994,
+      "date": "1994-09-15",
+      "election": "1993",
+      "pm": "maris-gailis"
+    },
+    {
+      "year": 1995,
+      "date": "1995-12-21",
+      "election": "1995",
+      "pm": "andris-skele"
+    },
+    {
+      "year": 1997,
+      "date": "1997-08-07",
+      "election": "1995",
+      "pm": "guntars-krasts"
+    },
+    {
+      "year": 1998,
+      "date": "1998-11-26",
+      "election": "1998",
+      "pm": "vilis-kristopans"
+    },
+    {
+      "year": 1999,
+      "date": "1999-07-16",
+      "election": "1998",
+      "pm": "andris-skele"
+    },
+    {
+      "year": 2000,
+      "date": "2000-05-05",
+      "election": "1998",
+      "pm": "andris-berzins"
+    },
+    {
+      "year": 2002,
+      "date": "2002-11-07",
+      "election": "2002",
+      "pm": "einars-repse"
+    },
+    {
+      "year": 2004,
+      "date": "2004-03-09",
+      "election": "2002",
+      "pm": "indulis-emsis"
+    },
+    {
+      "year": 2004,
+      "date": "2004-12-02",
+      "election": "2002",
+      "pm": "aigars-kalvitis"
+    },
+    {
+      "year": 2006,
+      "date": "2006-10-07",
+      "election": "2006",
+      "pm": "aigars-kalvitis"
+    },
+    {
+      "year": 2007,
+      "date": "2007-12-20",
+      "election": "2006",
+      "pm": "ivars-godmanis"
+    },
+    {
+      "year": 2009,
+      "date": "2009-03-12",
+      "election": "2006",
+      "pm": "valdis-dombrovskis"
+    },
+    {
+      "year": 2010,
+      "date": "2010-10-02",
+      "election": "2010",
+      "pm": "valdis-dombrovskis"
+    },
+    {
+      "year": 2011,
+      "date": "2011-09-17",
+      "election": "2011",
+      "pm": "valdis-dombrovskis"
+    },
+    {
+      "year": 2014,
+      "date": "2014-01-22",
+      "election": "2011",
+      "pm": "laimdota-straujuma"
+    },
+    {
+      "year": 2014,
+      "date": "2014-10-04",
+      "election": "2014",
+      "pm": "laimdota-straujuma"
+    },
+    {
+      "year": 2016,
+      "date": "2016-02-11",
+      "election": "2014",
+      "pm": "maris-kucinskis"
+    },
+    {
+      "year": 2019,
+      "date": "2019-01-23",
+      "election": "2018",
+      "pm": "krisjanis-karins"
+    },
+    {
+      "year": 2022,
+      "date": "2022-10-01",
+      "election": "2022",
+      "pm": "krisjanis-karins"
+    },
+    {
+      "year": 2023,
+      "date": "2023-09-15",
+      "election": "2022",
+      "pm": "evika-silina"
+    },
+    {
+      "year": 2026,
+      "date": "2026-05-28",
+      "election": "2022",
+      "pm": "andris-kulbergs"
+    },
+    {
+      "year": 2026,
+      "date": "2026-10-03",
+      "election": "2026",
+      "pm": "andris-kulbergs"
+    }
+  ],
+  "pms": {
+    "ivars-godmanis": {
+      "wiki": "Ivars Godmanis",
+      "wikidata": "Q210822",
+      "image": "Ivars Godmanis saeima.jpg",
+      "name": {
+        "en": "Ivars Godmanis",
+        "lv": "Ivars Godmanis"
+      }
+    },
+    "valdis-birkavs": {
+      "wiki": "Valdis Birkavs",
+      "wikidata": "Q960031",
+      "image": "Valdis Birkavs - Vintage Photograph.jpg",
+      "name": {
+        "en": "Valdis Birkavs",
+        "lv": "Valdis Birkavs"
+      }
+    },
+    "maris-gailis": {
+      "wiki": "Māris Gailis",
+      "wikidata": "Q710198",
+      "image": "Māris Gailis 2011-08-20.jpg",
+      "name": {
+        "en": "Māris Gailis",
+        "lv": "Māris Gailis"
+      }
+    },
+    "andris-skele": {
+      "wiki": "Andris Šķēle",
+      "wikidata": "Q511905",
+      "image": "Andris Šķēle, 10. Saeimas portrets.jpg",
+      "name": {
+        "en": "Andris Šķēle",
+        "lv": "Andris Šķēle"
+      }
+    },
+    "guntars-krasts": {
+      "wiki": "Guntars Krasts",
+      "wikidata": "Q523755",
+      "image": "Guntars Krasts 2011-08-20.jpg",
+      "name": {
+        "en": "Guntars Krasts",
+        "lv": "Guntars Krasts"
+      }
+    },
+    "vilis-kristopans": {
+      "wiki": "Vilis Krištopans",
+      "wikidata": "Q944216",
+      "image": "Member of the European Parliament for Latvia Vilis Krištopans.jpg",
+      "name": {
+        "en": "Vilis Krištopans",
+        "lv": "Vilis Krištopans"
+      }
+    },
+    "andris-berzins": {
+      "wiki": "Andris Bērziņš (prime minister)",
+      "wikidata": "Q380986",
+      "image": "Flickr - Saeima - 9.Saeimas deputāts Andris Bērziņš (LPP-LC).jpg",
+      "name": {
+        "en": "Andris Bērziņš",
+        "lv": "Andris Bērziņš"
+      }
+    },
+    "einars-repse": {
+      "wiki": "Einars Repše",
+      "wikidata": "Q471678",
+      "image": "Einars Repse.jpeg",
+      "name": {
+        "en": "Einars Repše",
+        "lv": "Einars Repše"
+      }
+    },
+    "indulis-emsis": {
+      "wiki": "Indulis Emsis",
+      "wikidata": "Q540255",
+      "image": "Flickr - Saeima - 9.Saeimas deputāts Indulis Emsis.jpg",
+      "name": {
+        "en": "Indulis Emsis",
+        "lv": "Indulis Emsis"
+      }
+    },
+    "aigars-kalvitis": {
+      "wiki": "Aigars Kalvītis",
+      "wikidata": "Q210715",
+      "image": "Aigars Kalvītis, Lettlands statsminister, deltar i Nordiskt-Baltiskt statsministermote i Reykjavik 2005-10-24.jpg",
+      "name": {
+        "en": "Aigars Kalvītis",
+        "lv": "Aigars Kalvītis"
+      }
+    },
+    "valdis-dombrovskis": {
+      "wiki": "Valdis Dombrovskis",
+      "wikidata": "Q57630",
+      "image": "Dombrovskis EC Portrait 2024 (cropped).jpg",
+      "name": {
+        "en": "Valdis Dombrovskis",
+        "lv": "Valdis Dombrovskis"
+      }
+    },
+    "laimdota-straujuma": {
+      "wiki": "Laimdota Straujuma",
+      "wikidata": "Q3089345",
+      "image": "26.janvāra Saeimas ārkārtas sēde (24621032625) (cropped).jpg",
+      "name": {
+        "en": "Laimdota Straujuma",
+        "lv": "Laimdota Straujuma"
+      }
+    },
+    "maris-kucinskis": {
+      "wiki": "Māris Kučinskis",
+      "wikidata": "Q6112509",
+      "image": "Flickr - Saeima - 10.Saeimas deputāts Māris Kučinskis.jpg",
+      "name": {
+        "en": "Māris Kučinskis",
+        "lv": "Māris Kučinskis"
+      }
+    },
+    "krisjanis-karins": {
+      "wiki": "Krišjānis Kariņš",
+      "wikidata": "Q3736499",
+      "image": "Karins, Krisjanis-9702.jpg",
+      "name": {
+        "en": "Krišjānis Kariņš",
+        "lv": "Arturs Krišjānis Kariņš"
+      }
+    },
+    "evika-silina": {
+      "wiki": "Evika Siliņa",
+      "wikidata": "Q61121565",
+      "image": "Evika Siliņa (2024) (cropped).jpg",
+      "name": {
+        "en": "Evika Siliņa",
+        "lv": "Evika Siliņa"
+      }
+    },
+    "andris-kulbergs": {
+      "wiki": "Andris Kulbergs",
+      "wikidata": "Q115604300",
+      "image": "Andris Kulbergs 2023 (cropped).jpg",
+      "name": {
+        "en": "Andris Kulbergs",
+        "lv": "Andris Kulbergs"
+      }
+    }
+  },
+  "parties": {
+    "Latvian Way": {
+      "key": "latvian-way",
+      "wikidata": "Q1507032",
+      "name": {
+        "en": "Latvian Way",
+        "lv": "Latvijas Ceļš"
+      },
+      "bloc": "centre",
+      "color": "#FFE200"
+    },
+    "Latvian National Independence Movement": {
+      "key": "latvian-national-independence-movement",
+      "wikidata": "Q1702540",
+      "name": {
+        "en": "Latvian National Independence Movement",
+        "lv": "Latvijas Nacionālās Neatkarības Kustība"
+      },
+      "bloc": "right",
+      "color": "#902E3B"
+    },
+    "National Harmony Party": {
+      "key": "national-harmony-party",
+      "wikidata": "Q2337323",
+      "name": {
+        "en": "National Harmony Party",
+        "lv": "Tautas saskaņas partija"
+      },
+      "bloc": "centre-left",
+      "color": "#8A2A30"
+    },
+    "Latvian Farmers' Union": {
+      "key": "latvian-farmers-union",
+      "wikidata": "Q1474484",
+      "name": {
+        "en": "Latvian Farmers' Union",
+        "lv": "Latvijas Zemnieku savienība"
+      },
+      "bloc": "centre",
+      "color": "#D5D900"
+    },
+    "Equal Rights (Latvia)": {
+      "key": "equal-rights",
+      "wikidata": "Q182488",
+      "name": {
+        "en": "Equal Rights",
+        "lv": "Līdztiesība"
+      },
+      "bloc": "left",
+      "color": "#BE1827"
+    },
+    "For Fatherland and Freedom/LNNK": {
+      "key": "for-fatherland-and-freedom-lnnk",
+      "wikidata": "Q1479723",
+      "name": {
+        "en": "For Fatherland and Freedom/LNNK",
+        "lv": "Tēvzemei un Brīvībai/LNNK"
+      },
+      "bloc": "right",
+      "color": "#FFC622"
+    },
+    "Christian Democratic Union (Latvia)": {
+      "key": "christian-democratic-union",
+      "wikidata": "Q763974",
+      "name": {
+        "en": "Christian Democratic Union",
+        "lv": "Kristīgi demokrātiskā savienība"
+      },
+      "bloc": "centre-right",
+      "color": "#F3AE12"
+    },
+    "Democratic Center Party of Latvia": {
+      "key": "democratic-center-party-of-latvia",
+      "wikidata": "Q5255566",
+      "name": {
+        "en": "Democratic Center Party of Latvia",
+        "lv": "Demokrātiskā Centra partija"
+      },
+      "bloc": "centre",
+      "color": "#861623"
+    },
+    "Democratic Party \"Saimnieks\"": {
+      "key": "democratic-party-saimnieks",
+      "wikidata": "Q2021893",
+      "name": {
+        "en": "Democratic Party \"Saimnieks\"",
+        "lv": "Demokrātiskā partija \"Saimnieks\""
+      },
+      "bloc": "centre",
+      "color": "#861623"
+    },
+    "People's Movement for Latvia": {
+      "key": "people-s-movement-for-latvia",
+      "wikidata": "Q106355",
+      "name": {
+        "en": "People's Movement for Latvia",
+        "lv": "Joahims Zīgerists"
+      },
+      "bloc": "right",
+      "color": "#9D2136"
+    },
+    "Latvian Unity Party": {
+      "key": "latvian-unity-party",
+      "wikidata": "Q3896841",
+      "name": {
+        "en": "Latvian Unity Party",
+        "lv": "Latvijas Vienības partija"
+      },
+      "bloc": "centre",
+      "color": "#DC5356"
+    },
+    "ZS–LKDS–LDP": {
+      "key": "zs-lkds-ldp",
+      "name": {
+        "en": "ZS–LKDS–LDP"
+      },
+      "bloc": "centre-right"
+    },
+    "NKP–ZP": {
+      "key": "nkp-zp",
+      "name": {
+        "en": "NKP–ZP"
+      },
+      "bloc": "centre-right"
+    },
+    "Socialist Party of Latvia": {
+      "key": "socialist-party-of-latvia",
+      "wikidata": "Q733925",
+      "name": {
+        "en": "Socialist Party of Latvia",
+        "lv": "Latvijas Sociālistiskā partija"
+      },
+      "bloc": "far-left",
+      "color": "#B4171E"
+    },
+    "People's Party (Latvia)": {
+      "key": "people-s-party",
+      "wikidata": "Q1250133",
+      "name": {
+        "en": "People's Party",
+        "lv": "Tautas partija"
+      },
+      "bloc": "centre-right",
+      "color": "#F79239"
+    },
+    "Latvian Social Democratic Workers' Party": {
+      "key": "latvian-social-democratic-workers-party",
+      "wikidata": "Q1573271",
+      "name": {
+        "en": "Latvian Social Democratic Workers' Party",
+        "lv": "Latvijas Sociāldemokrātiskā Strādnieku partija"
+      },
+      "bloc": "centre-left",
+      "color": "#830D30"
+    },
+    "New Party (Latvia)": {
+      "key": "new-party",
+      "wikidata": "Q2021874",
+      "name": {
+        "en": "New Party",
+        "lv": "Jaunā partija"
+      },
+      "bloc": "centre-right",
+      "color": "#113281"
+    },
+    "New Era Party": {
+      "key": "new-era-party",
+      "wikidata": "Q1357342",
+      "name": {
+        "en": "New Era Party",
+        "lv": "Jaunais laiks"
+      },
+      "bloc": "centre-right",
+      "color": "#26395D"
+    },
+    "For Human Rights in United Latvia": {
+      "key": "for-human-rights-in-united-latvia",
+      "wikidata": "Q1474490",
+      "name": {
+        "en": "For Human Rights in United Latvia",
+        "lv": "Latvijas Krievu savienība"
+      },
+      "bloc": "centre-left",
+      "color": "#2268C1"
+    },
+    "Latvia's First Party": {
+      "key": "latvia-s-first-party",
+      "wikidata": "Q3401675",
+      "name": {
+        "en": "Latvia's First Party",
+        "lv": "Latvijas Pirmā partija"
+      },
+      "bloc": "centre-right",
+      "color": "#582B64"
+    },
+    "Union of Greens and Farmers": {
+      "key": "union-of-greens-and-farmers",
+      "wikidata": "Q167928",
+      "name": {
+        "en": "Union of Greens and Farmers",
+        "lv": "Zaļo un Zemnieku savienība"
+      },
+      "bloc": "centre-right",
+      "color": "#02723A"
+    },
+    "Harmony Centre": {
+      "key": "harmony-centre",
+      "wikidata": "Q903671",
+      "name": {
+        "en": "Harmony Centre",
+        "lv": "Saskaņas Centrs"
+      },
+      "bloc": "centre-left",
+      "color": "#F37D5D"
+    },
+    "Latvia's First Party/Latvian Way": {
+      "key": "latvia-s-first-party-latvian-way",
+      "wikidata": "Q1756085",
+      "name": {
+        "en": "Latvia's First Party/Latvian Way",
+        "lv": "LPP/LC"
+      },
+      "bloc": "centre-right",
+      "color": "#682376"
+    },
+    "Latvian Russian Union": {
+      "key": "for-human-rights-in-united-latvia",
+      "wikidata": "Q1474490",
+      "name": {
+        "en": "Latvian Russian Union",
+        "lv": "Latvijas Krievu savienība"
+      },
+      "bloc": "centre-left",
+      "color": "#3560A9"
+    },
+    "Unity (Latvia)": {
+      "key": "unity",
+      "wikidata": "Q992046",
+      "name": {
+        "en": "Unity",
+        "lv": "Vienotība"
+      },
+      "bloc": "centre-right",
+      "color": "#85B821"
+    },
+    "National Alliance (Latvia)": {
+      "key": "national-alliance",
+      "wikidata": "Q1576026",
+      "name": {
+        "en": "National Alliance",
+        "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+      },
+      "bloc": "right",
+      "color": "#932330"
+    },
+    "For a Good Latvia": {
+      "key": "for-a-good-latvia",
+      "wikidata": "Q2577092",
+      "name": {
+        "en": "For a Good Latvia",
+        "lv": "Par Labu Latviju!"
+      },
+      "bloc": "centre-right",
+      "color": "#800000"
+    },
+    "Reform Party (Latvia)": {
+      "key": "reform-party",
+      "wikidata": "Q384826",
+      "name": {
+        "en": "Reform Party",
+        "lv": "Reformu partija"
+      },
+      "bloc": "centre-right",
+      "color": "#10A5DF"
+    },
+    "Social Democratic Party \"Harmony\"": {
+      "key": "social-democratic-party-harmony",
+      "wikidata": "Q2167704",
+      "name": {
+        "en": "Social Democratic Party \"Harmony\"",
+        "lv": "Saskaņa"
+      },
+      "bloc": "centre-left",
+      "color": "#EE222B"
+    },
+    "Awakening (political party)": {
+      "key": "awakening",
+      "wikidata": "Q16348038",
+      "name": {
+        "en": "Awakening",
+        "lv": "Atmoda"
+      },
+      "bloc": "centre-right",
+      "color": "#CF1F25"
+    },
+    "Latvian Association of Regions": {
+      "key": "latvian-association-of-regions",
+      "wikidata": "Q18189957",
+      "name": {
+        "en": "Latvian Association of Regions",
+        "lv": "Latvijas Reģionu apvienība"
+      },
+      "bloc": "centre",
+      "color": "#0E3267"
+    },
+    "For a Humane Latvia": {
+      "key": "for-a-humane-latvia",
+      "wikidata": "Q28023857",
+      "name": {
+        "en": "For a Humane Latvia",
+        "lv": "Par cilvēcīgu Latviju"
+      },
+      "bloc": "right",
+      "color": "#00ACB4"
+    },
+    "New Conservative Party (Latvia)": {
+      "key": "new-conservative-party",
+      "wikidata": "Q20575851",
+      "name": {
+        "en": "New Conservative Party",
+        "lv": "Jaunā konservatīvā partija"
+      },
+      "bloc": "centre-right",
+      "color": "#182956"
+    },
+    "Development/For!": {
+      "key": "development-for",
+      "wikidata": "Q57047035",
+      "name": {
+        "en": "Development/For!",
+        "lv": "Attīstībai/Par!"
+      },
+      "bloc": "centre",
+      "color": "#FFEC00"
+    },
+    "New Unity": {
+      "key": "new-unity",
+      "wikidata": "Q98104169",
+      "name": {
+        "en": "New Unity",
+        "lv": "Jaunā Vienotība"
+      },
+      "bloc": "centre-right",
+      "color": "#6AB647"
+    },
+    "United List (Latvia)": {
+      "key": "united-list",
+      "wikidata": "Q113163582",
+      "name": {
+        "en": "United List",
+        "lv": "Apvienotais saraksts"
+      },
+      "bloc": "centre",
+      "color": "#FFAC01"
+    },
+    "For Stability!": {
+      "key": "for-stability",
+      "wikidata": "Q112227296",
+      "name": {
+        "en": "For Stability!",
+        "lv": "Stabilitātei!"
+      },
+      "bloc": "centre",
+      "color": "#F08418"
+    },
+    "Latvia First": {
+      "key": "latvia-first",
+      "wikidata": "Q108096403",
+      "name": {
+        "en": "Latvia First",
+        "lv": "Latvija pirmajā vietā"
+      },
+      "bloc": "centre",
+      "color": "#A8343C"
+    },
+    "The Progressives (Latvia)": {
+      "key": "the-progressives",
+      "wikidata": "Q28966907",
+      "name": {
+        "en": "The Progressives",
+        "lv": "Progresīvie"
+      },
+      "bloc": "centre-left",
+      "color": "#E64632"
+    },
+    "United List": {
+      "key": "united-list",
+      "wikidata": "Q113163582",
+      "name": {
+        "en": "United List",
+        "lv": "Apvienotais saraksts"
+      },
+      "bloc": "centre",
+      "color": "#FFAC01"
+    },
+    "Sovereign Power–Alliance of Young Latvians": {
+      "key": "sovereign-power-alliance-of-young-latvians",
+      "name": {
+        "en": "Sovereign Power–Alliance of Young Latvians"
+      },
+      "bloc": "right"
+    }
+  }
+}

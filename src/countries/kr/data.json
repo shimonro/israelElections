@@ -1,0 +1,1347 @@
+{
+ "meta": {
+  "code": "kr",
+  "slug": "south-korea",
+  "name": {
+   "en": "South Korea",
+   "ko": "대한민국"
+  },
+  "languages": [
+   "en",
+   "ko"
+  ],
+  "emblem": "/countries/kr/emblem.png",
+  "flag": "/countries/kr/flag.png"
+ },
+ "chamber": {
+  "en": "National Assembly",
+  "ko": "대한민국 국회"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "President",
+  "ko": "대한민국 대통령"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "ko": "좌익"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "ko": "중도좌파"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "ko": "중도주의"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "ko": "중도우파"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "ko": "우익"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "roh-tae-woo": {
+   "name": {
+    "en": "Roh Tae-woo",
+    "ko": "노태우"
+   },
+   "photo": "/countries/kr/pm/roh-tae-woo.jpg"
+  },
+  "kim-young-sam": {
+   "name": {
+    "en": "Kim Young-sam",
+    "ko": "김영삼"
+   },
+   "photo": "/countries/kr/pm/kim-young-sam.jpg"
+  },
+  "kim-dae-jung": {
+   "name": {
+    "en": "Kim Dae-jung",
+    "ko": "김대중"
+   },
+   "photo": "/countries/kr/pm/kim-dae-jung.jpg"
+  },
+  "roh-moo-hyun": {
+   "name": {
+    "en": "Roh Moo-hyun",
+    "ko": "노무현"
+   },
+   "photo": "/countries/kr/pm/roh-moo-hyun.jpg"
+  },
+  "lee-myung-bak": {
+   "name": {
+    "en": "Lee Myung-bak",
+    "ko": "이명박"
+   },
+   "photo": "/countries/kr/pm/lee-myung-bak.jpg"
+  },
+  "park-geun-hye": {
+   "name": {
+    "en": "Park Geun-hye",
+    "ko": "박근혜"
+   },
+   "photo": "/countries/kr/pm/park-geun-hye.png"
+  },
+  "moon-jae-in": {
+   "name": {
+    "en": "Moon Jae-in",
+    "ko": "문재인"
+   },
+   "photo": "/countries/kr/pm/moon-jae-in.jpg"
+  },
+  "yoon-suk-yeol": {
+   "name": {
+    "en": "Yoon Suk Yeol",
+    "ko": "윤석열"
+   },
+   "photo": "/countries/kr/pm/yoon-suk-yeol.jpg"
+  },
+  "lee-jae-myung": {
+   "name": {
+    "en": "Lee Jae Myung",
+    "ko": "이재명"
+   },
+   "photo": "/countries/kr/pm/lee-jae-myung.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1988–1992",
+   "year": 1988,
+   "pm": "roh-tae-woo",
+   "seats": 299,
+   "results": [
+    {
+     "id": "democratic-justice-party",
+     "name": {
+      "en": "Democratic Justice Party",
+      "ko": "민주정의당"
+     },
+     "seats": 125,
+     "bloc": "right",
+     "color": "#004C97"
+    },
+    {
+     "id": "peace-democratic-party",
+     "name": {
+      "en": "Peace Democratic Party",
+      "ko": "신민주연합당"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#FADA5E"
+    },
+    {
+     "id": "reunification-democratic-party",
+     "name": {
+      "en": "Reunification Democratic Party",
+      "ko": "통일민주당"
+     },
+     "seats": 59,
+     "bloc": "centre-left",
+     "color": "#E60026"
+    },
+    {
+     "id": "new-democratic-republican-party",
+     "name": {
+      "en": "New Democratic Republican Party",
+      "ko": "신민주공화당"
+     },
+     "seats": 35,
+     "bloc": "right",
+     "color": "#59955E"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "hankyoreh-democratic-party",
+     "name": {
+      "en": "Hankyoreh Democratic Party",
+      "ko": "한겨레민주당"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#FF7F50"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "roh-tae-woo",
+   "seats": 299,
+   "results": [
+    {
+     "id": "new-korea-party",
+     "name": {
+      "en": "New Korea Party",
+      "ko": "신한국당"
+     },
+     "seats": 149,
+     "bloc": "right",
+     "color": "#003990"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 97,
+     "bloc": "centre-left",
+     "color": "#D82634"
+    },
+    {
+     "id": "unification-national-party",
+     "name": {
+      "en": "Unification National Party",
+      "ko": "통일국민당"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#22B14D"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-political-reform-party",
+     "name": {
+      "en": "New Political Reform Party",
+      "ko": "신정치개혁당"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#317873"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1993,
+   "pm": "kim-young-sam",
+   "seats": 299,
+   "results": [
+    {
+     "id": "new-korea-party",
+     "name": {
+      "en": "New Korea Party",
+      "ko": "신한국당"
+     },
+     "seats": 149,
+     "bloc": "right",
+     "color": "#003990"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 97,
+     "bloc": "centre-left",
+     "color": "#D82634"
+    },
+    {
+     "id": "unification-national-party",
+     "name": {
+      "en": "Unification National Party",
+      "ko": "통일국민당"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#22B14D"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-political-reform-party",
+     "name": {
+      "en": "New Political Reform Party",
+      "ko": "신정치개혁당"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#317873"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1996,
+   "pm": "kim-young-sam",
+   "seats": 299,
+   "results": [
+    {
+     "id": "new-korea-party",
+     "name": {
+      "en": "New Korea Party",
+      "ko": "신한국당"
+     },
+     "seats": 139,
+     "bloc": "right",
+     "color": "#003990"
+    },
+    {
+     "id": "national-congress-for-new-politics",
+     "name": {
+      "en": "National Congress for New Politics",
+      "ko": "새정치국민회의"
+     },
+     "seats": 79,
+     "bloc": "centre-left",
+     "color": "#009a44"
+    },
+    {
+     "id": "united-liberal-democrats",
+     "name": {
+      "en": "United Liberal Democrats",
+      "ko": "자유민주연합"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#009035"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 16,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "democratic-party-south-korea-1995",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "통합민주당"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#009D68"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1998,
+   "pm": "kim-dae-jung",
+   "seats": 299,
+   "results": [
+    {
+     "id": "new-korea-party",
+     "name": {
+      "en": "New Korea Party",
+      "ko": "신한국당"
+     },
+     "seats": 139,
+     "bloc": "right",
+     "color": "#003990"
+    },
+    {
+     "id": "national-congress-for-new-politics",
+     "name": {
+      "en": "National Congress for New Politics",
+      "ko": "새정치국민회의"
+     },
+     "seats": 79,
+     "bloc": "centre-left",
+     "color": "#009a44"
+    },
+    {
+     "id": "united-liberal-democrats",
+     "name": {
+      "en": "United Liberal Democrats",
+      "ko": "자유민주연합"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#009035"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 16,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "democratic-party-south-korea-1995",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "통합민주당"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#009D68"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2000,
+   "pm": "kim-dae-jung",
+   "seats": 273,
+   "results": [
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Liberty Korea Party",
+      "ko": "자유한국당"
+     },
+     "seats": 133,
+     "bloc": "right",
+     "color": "#C9151E"
+    },
+    {
+     "id": "democratic-party-south-korea-2000",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 115,
+     "bloc": "centre-left",
+     "color": "#00A594"
+    },
+    {
+     "id": "united-liberal-democrats",
+     "name": {
+      "en": "United Liberal Democrats",
+      "ko": "자유민주연합"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#009035"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "democratic-people-s-party",
+     "name": {
+      "en": "Democratic People's Party",
+      "ko": "대한민국의 보수정당#민주국민당 (2000)"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#353F9C"
+    },
+    {
+     "id": "new-korea-party-of-hope",
+     "name": {
+      "en": "New Korea Party of Hope",
+      "ko": "희망의한국신당"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#283C7B"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2003,
+   "pm": "roh-moo-hyun",
+   "seats": 273,
+   "results": [
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Liberty Korea Party",
+      "ko": "자유한국당"
+     },
+     "seats": 133,
+     "bloc": "right",
+     "color": "#C9151E"
+    },
+    {
+     "id": "democratic-party-south-korea-2000",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 115,
+     "bloc": "centre-left",
+     "color": "#00A594"
+    },
+    {
+     "id": "united-liberal-democrats",
+     "name": {
+      "en": "United Liberal Democrats",
+      "ko": "자유민주연합"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#009035"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "democratic-people-s-party",
+     "name": {
+      "en": "Democratic People's Party",
+      "ko": "대한민국의 보수정당#민주국민당 (2000)"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#353F9C"
+    },
+    {
+     "id": "new-korea-party-of-hope",
+     "name": {
+      "en": "New Korea Party of Hope",
+      "ko": "희망의한국신당"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#283C7B"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2004,
+   "pm": "roh-moo-hyun",
+   "seats": 299,
+   "results": [
+    {
+     "id": "uri-party",
+     "name": {
+      "en": "Uri Party",
+      "ko": "열린우리당"
+     },
+     "seats": 152,
+     "bloc": "centre-left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Liberty Korea Party",
+      "ko": "자유한국당"
+     },
+     "seats": 121,
+     "bloc": "right",
+     "color": "#C9151E"
+    },
+    {
+     "id": "democratic-labor-party",
+     "name": {
+      "en": "Democratic Labor Party",
+      "ko": "민주노동당"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#EE7700"
+    },
+    {
+     "id": "democratic-party-south-korea-2000",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#00736D"
+    },
+    {
+     "id": "united-liberal-democrats",
+     "name": {
+      "en": "United Liberal Democrats",
+      "ko": "자유민주연합"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#009035"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-integration-21",
+     "name": {
+      "en": "National Integration 21",
+      "ko": "국민통합21"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2008,
+   "pm": "lee-myung-bak",
+   "seats": 299,
+   "results": [
+    {
+     "id": "uri-party",
+     "name": {
+      "en": "Uri Party",
+      "ko": "열린우리당"
+     },
+     "seats": 152,
+     "bloc": "centre-left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Liberty Korea Party",
+      "ko": "자유한국당"
+     },
+     "seats": 121,
+     "bloc": "right",
+     "color": "#C9151E"
+    },
+    {
+     "id": "democratic-labor-party",
+     "name": {
+      "en": "Democratic Labor Party",
+      "ko": "민주노동당"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#EE7700"
+    },
+    {
+     "id": "democratic-party-south-korea-2000",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#00736D"
+    },
+    {
+     "id": "united-liberal-democrats",
+     "name": {
+      "en": "United Liberal Democrats",
+      "ko": "자유민주연합"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#009035"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-integration-21",
+     "name": {
+      "en": "National Integration 21",
+      "ko": "국민통합21"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "lee-myung-bak",
+   "seats": 299,
+   "results": [
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Liberty Korea Party",
+      "ko": "자유한국당"
+     },
+     "seats": 153,
+     "bloc": "right",
+     "color": "#C9151E"
+    },
+    {
+     "id": "democratic-party-south-korea-2008",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "민주당"
+     },
+     "seats": 81,
+     "bloc": "centre-left",
+     "color": "#019E33"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 25,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "liberty-forward-party",
+     "name": {
+      "en": "Liberty Forward Party",
+      "ko": "선진통일당"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#0067A5"
+    },
+    {
+     "id": "future-hope-alliance",
+     "name": {
+      "en": "Future Hope Alliance",
+      "ko": "미래희망연대"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#0065B3"
+    },
+    {
+     "id": "democratic-labor-party",
+     "name": {
+      "en": "Democratic Labor Party",
+      "ko": "민주노동당"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#EE7700"
+    },
+    {
+     "id": "creative-korea-party",
+     "name": {
+      "en": "Creative Korea Party",
+      "ko": "창조한국당"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#B30000"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "lee-myung-bak",
+   "seats": 300,
+   "results": [
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Saenuri Party",
+      "ko": "자유한국당"
+     },
+     "seats": 152,
+     "bloc": "right",
+     "color": "#C01920"
+    },
+    {
+     "id": "democratic-united-party",
+     "name": {
+      "en": "Democratic United Party",
+      "ko": "민주당"
+     },
+     "seats": 127,
+     "bloc": "centre-left",
+     "color": "#FAC71A"
+    },
+    {
+     "id": "unified-progressive-party",
+     "name": {
+      "en": "Unified Progressive Party",
+      "ko": "통합진보당"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#663399"
+    },
+    {
+     "id": "liberty-forward-party",
+     "name": {
+      "en": "Liberty Forward Party",
+      "ko": "선진통일당"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#0067A5"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2013,
+   "pm": "park-geun-hye",
+   "seats": 300,
+   "results": [
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Saenuri Party",
+      "ko": "자유한국당"
+     },
+     "seats": 152,
+     "bloc": "right",
+     "color": "#C01920"
+    },
+    {
+     "id": "democratic-united-party",
+     "name": {
+      "en": "Democratic United Party",
+      "ko": "민주당"
+     },
+     "seats": 127,
+     "bloc": "centre-left",
+     "color": "#FAC71A"
+    },
+    {
+     "id": "unified-progressive-party",
+     "name": {
+      "en": "Unified Progressive Party",
+      "ko": "통합진보당"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#663399"
+    },
+    {
+     "id": "liberty-forward-party",
+     "name": {
+      "en": "Liberty Forward Party",
+      "ko": "선진통일당"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#0067A5"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "park-geun-hye",
+   "seats": 300,
+   "results": [
+    {
+     "id": "democratic-party-of-korea",
+     "name": {
+      "en": "Democratic Party of Korea",
+      "ko": "더불어민주당"
+     },
+     "seats": 123,
+     "bloc": "centre-left",
+     "color": "#152484"
+    },
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Saenuri Party",
+      "ko": "자유한국당"
+     },
+     "seats": 122,
+     "bloc": "right",
+     "color": "#C01920"
+    },
+    {
+     "id": "people-party",
+     "name": {
+      "en": "People Party",
+      "ko": "국민의당"
+     },
+     "seats": 38,
+     "bloc": "centre",
+     "color": "#006241"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "justice-party",
+     "name": {
+      "en": "Justice Party",
+      "ko": "정의당"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#FFCC00"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2017,
+   "pm": "moon-jae-in",
+   "seats": 300,
+   "results": [
+    {
+     "id": "democratic-party-of-korea",
+     "name": {
+      "en": "Democratic Party of Korea",
+      "ko": "더불어민주당"
+     },
+     "seats": 123,
+     "bloc": "centre-left",
+     "color": "#152484"
+    },
+    {
+     "id": "liberty-korea-party",
+     "name": {
+      "en": "Saenuri Party",
+      "ko": "자유한국당"
+     },
+     "seats": 122,
+     "bloc": "right",
+     "color": "#C01920"
+    },
+    {
+     "id": "people-party",
+     "name": {
+      "en": "People Party",
+      "ko": "국민의당"
+     },
+     "seats": 38,
+     "bloc": "centre",
+     "color": "#006241"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "justice-party",
+     "name": {
+      "en": "Justice Party",
+      "ko": "정의당"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#FFCC00"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2020,
+   "pm": "moon-jae-in",
+   "seats": 300,
+   "results": [
+    {
+     "id": "democratic-party-platform-party",
+     "name": {
+      "en": "Democratic Party / Platform Party"
+     },
+     "seats": 180,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "united-future-party-future-korea-party",
+     "name": {
+      "en": "United Future Party / Future Korea Party"
+     },
+     "seats": 103,
+     "bloc": "right"
+    },
+    {
+     "id": "justice-party",
+     "name": {
+      "en": "Justice Party",
+      "ko": "정의당"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#FFCC00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-party-south-korea-2020",
+     "name": {
+      "en": "People Party",
+      "ko": "국민의당"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#EA5504"
+    },
+    {
+     "id": "open-democratic-party",
+     "name": {
+      "en": "Open Democratic Party",
+      "ko": "열린민주당"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#003E98"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2022,
+   "pm": "yoon-suk-yeol",
+   "seats": 300,
+   "results": [
+    {
+     "id": "democratic-party-platform-party",
+     "name": {
+      "en": "Democratic Party / Platform Party"
+     },
+     "seats": 180,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "united-future-party-future-korea-party",
+     "name": {
+      "en": "United Future Party / Future Korea Party"
+     },
+     "seats": 103,
+     "bloc": "right"
+    },
+    {
+     "id": "justice-party",
+     "name": {
+      "en": "Justice Party",
+      "ko": "정의당"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#FFCC00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-party-south-korea-2020",
+     "name": {
+      "en": "People Party",
+      "ko": "국민의당"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#EA5504"
+    },
+    {
+     "id": "open-democratic-party",
+     "name": {
+      "en": "Open Democratic Party",
+      "ko": "열린민주당"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#003E98"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "yoon-suk-yeol",
+   "seats": 300,
+   "results": [
+    {
+     "id": "democratic-party-of-korea",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "더불어민주당"
+     },
+     "seats": 169,
+     "bloc": "centre-left",
+     "color": "#152484"
+    },
+    {
+     "id": "people-power-party-people-future-party",
+     "name": {
+      "en": "People Power Party / People Future Party"
+     },
+     "seats": 108,
+     "bloc": "right"
+    },
+    {
+     "id": "rebuilding-korea-party",
+     "name": {
+      "en": "Rebuilding Korea Party",
+      "ko": "조국혁신당"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#2773BA"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "ko": "진보당"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#d6001c"
+    },
+    {
+     "id": "reform-party",
+     "name": {
+      "en": "Reform Party",
+      "ko": "개혁신당"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#ED6C00"
+    },
+    {
+     "id": "basic-income-party",
+     "name": {
+      "en": "Basic Income Party",
+      "ko": "기본소득당"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#00D2C3"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-future-party",
+     "name": {
+      "en": "New Future Party",
+      "ko": "새미래민주당"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#45BABD"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2025,
+   "pm": "lee-jae-myung",
+   "seats": 300,
+   "results": [
+    {
+     "id": "democratic-party-of-korea",
+     "name": {
+      "en": "Democratic Party",
+      "ko": "더불어민주당"
+     },
+     "seats": 169,
+     "bloc": "centre-left",
+     "color": "#152484"
+    },
+    {
+     "id": "people-power-party-people-future-party",
+     "name": {
+      "en": "People Power Party / People Future Party"
+     },
+     "seats": 108,
+     "bloc": "right"
+    },
+    {
+     "id": "rebuilding-korea-party",
+     "name": {
+      "en": "Rebuilding Korea Party",
+      "ko": "조국혁신당"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#2773BA"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "ko": "진보당"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#d6001c"
+    },
+    {
+     "id": "reform-party",
+     "name": {
+      "en": "Reform Party",
+      "ko": "개혁신당"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#ED6C00"
+    },
+    {
+     "id": "basic-income-party",
+     "name": {
+      "en": "Basic Income Party",
+      "ko": "기본소득당"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#00D2C3"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-future-party",
+     "name": {
+      "en": "New Future Party",
+      "ko": "새미래민주당"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#45BABD"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+  }
+ ],
+ "credits": [
+  "Kim Dae-jung: 대한민국 국가기록원, KOGL Type 1, via Wikimedia Commons",
+  "Roh Moo-hyun: 대한민국 국가기록원, KOGL Type 1, via Wikimedia Commons",
+  "Roh Tae-woo: CHERIE A. THURLBY, Public domain, via Wikimedia Commons",
+  "Kim Young-sam: 대한민국 국가기록원, KOGL Type 1, via Wikimedia Commons",
+  "Park Geun-hye: 대한민국 국가기록원, KOGL Type 1, via Wikimedia Commons",
+  "Moon Jae-in: Government of the Republic of Korea, KOGL Type 1, via Wikimedia Commons",
+  "Yoon Suk Yeol: Office of the President of South Korea, CC BY-SA 3.0, via Wikimedia Commons",
+  "Lee Myung-bak: 대한민국 국가기록원 (National Archives of Korea), KOGL Type 1, via Wikimedia Commons",
+  "Lee Jae Myung: Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0, via Wikimedia Commons"
+ ]
+}

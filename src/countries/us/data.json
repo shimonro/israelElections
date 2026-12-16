@@ -8,7 +8,8 @@
   "languages": [
    "en"
   ],
-  "emblem": "/countries/us/emblem.png"
+  "emblem": "/countries/us/emblem.png",
+  "flag": "/countries/us/flag.png"
  },
  "chamber": {
   "en": "House of Representatives"

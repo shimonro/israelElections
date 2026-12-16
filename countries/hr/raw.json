@@ -1,0 +1,746 @@
+{
+ "results": {
+  "1992": {
+   "wiki": "1992 Croatian parliamentary election",
+   "date": "1992-08-02",
+   "seats": 138,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Croatian Democratic Union",
+     "link": "Croatian Democratic Union",
+     "seats": 85
+    },
+    {
+     "name": "Croatian Social Liberal Party",
+     "link": "Croatian Social Liberal Party",
+     "seats": 14
+    },
+    {
+     "name": "Croatian Party of Rights",
+     "link": "Croatian Party of Rights",
+     "seats": 5
+    },
+    {
+     "name": "Croatian People's Party",
+     "link": "Croatian People's Party (1990)",
+     "seats": 6
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party of Croatia",
+     "seats": 11
+    },
+    {
+     "name": "Croatian Peasant Party",
+     "link": "Croatian Peasant Party",
+     "seats": 3
+    },
+    {
+     "name": "DA–IDS–RiDS",
+     "link": "DA–IDS–RiDS",
+     "seats": 6,
+     "parts": [
+      "Dalmatian Action",
+      "Istrian Democratic Assembly",
+      "Alliance of Primorje-Gorski Kotar"
+     ]
+    },
+    {
+     "name": "Serb People's Party",
+     "link": "Serb People's Party (Croatia)",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Hrvatski sabor",
+    "text": "Chamber of Representatives"
+   }
+  },
+  "1995": {
+   "wiki": "1995 Croatian parliamentary election",
+   "date": "1995-10-29",
+   "seats": 127,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Croatian Democratic Union",
+     "link": "Croatian Democratic Union",
+     "seats": 75
+    },
+    {
+     "name": "HSS–IDS–HNS–HKDU–SBHS",
+     "link": "HSS–IDS–HNS–HKDU–SBHS",
+     "seats": 16,
+     "parts": [
+      "Croatian Peasant Party",
+      "Istrian Democratic Assembly",
+      "Croatian People's Party (1990)",
+      "Croatian Christian Democratic Union",
+      "Slavonia-Baranja Croatian Party"
+     ]
+    },
+    {
+     "name": "Croatian Social Liberal Party",
+     "link": "Croatian Social Liberal Party",
+     "seats": 11
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party of Croatia",
+     "seats": 9
+    },
+    {
+     "name": "Croatian Party of Rights",
+     "link": "Croatian Party of Rights",
+     "seats": 4
+    },
+    {
+     "name": "HSS–HSLS–HNS–HKDU–HND–IDS–SDP–HSP1861",
+     "link": "HSS–HSLS–HNS–HKDU–HND–IDS–SDP–HSP1861",
+     "seats": 4,
+     "parts": [
+      "Croatian Peasant Party",
+      "Croatian Social Liberal Party",
+      "Croatian People's Party (1990)",
+      "Croatian Christian Democratic Union",
+      "Croatian Independent Democrats",
+      "Istrian Democratic Assembly",
+      "Social Democratic Party of Croatia",
+      "Croatian Party of Rights 1861"
+     ]
+    },
+    {
+     "name": "Istrian Democratic Assembly",
+     "link": "Istrian Democratic Assembly",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Hrvatski sabor",
+    "text": "Chamber of Representatives"
+   }
+  },
+  "2000": {
+   "wiki": "2000 Croatian parliamentary election",
+   "date": "2000-01-03",
+   "seats": 151,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "SDP–HSLS–SBHS–PGS",
+     "link": "SDP–HSLS–SBHS–PGS",
+     "seats": 71,
+     "parts": [
+      "Social Democratic Party of Croatia",
+      "Croatian Social Liberal Party",
+      "Slavonia-Baranja Croatian Party",
+      "Alliance of Primorje-Gorski Kotar"
+     ]
+    },
+    {
+     "name": "Croatian Democratic Union",
+     "link": "Croatian Democratic Union",
+     "seats": 46
+    },
+    {
+     "name": "HSS–IDS–LS–HNS–ASH",
+     "link": "HSS–IDS–LS–HNS–ASH",
+     "seats": 24,
+     "parts": [
+      "Croatian Peasant Party",
+      "Istrian Democratic Assembly",
+      "Liberal Party (Croatia)",
+      "Croatian People's Party (1990)",
+      "Social Democratic Action of Croatia"
+     ]
+    },
+    {
+     "name": "HSP–HKDU",
+     "link": "HSP–HKDU",
+     "seats": 5,
+     "parts": [
+      "Croatian Party of Rights",
+      "Croatian Christian Democratic Union"
+     ]
+    }
+   ],
+   "chamber": {
+    "link": "Hrvatski sabor",
+    "text": "Chamber of Representatives"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Croatian parliamentary election",
+   "date": "2003-11-23",
+   "seats": 152,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Croatian Democratic Union",
+     "link": "Croatian Democratic Union",
+     "seats": 66
+    },
+    {
+     "name": "SDP–IDS–SLD–LS",
+     "link": "SDP–IDS–SLD–LS",
+     "seats": 43,
+     "parts": [
+      "Social Democratic Party of Croatia",
+      "Istrian Democratic Assembly",
+      "Party of Liberal Democrats",
+      "Liberal Party (Croatia)"
+     ]
+    },
+    {
+     "name": "HNS–PGS–SBHS",
+     "link": "HNS–PGS–SBHS",
+     "seats": 11,
+     "parts": [
+      "Croatian People's Party (1990)",
+      "Alliance of Primorje-Gorski Kotar",
+      "Slavonia-Baranja Croatian Party"
+     ]
+    },
+    {
+     "name": "Croatian Peasant Party",
+     "link": "Croatian Peasant Party",
+     "seats": 9
+    },
+    {
+     "name": "HSP–ZDS–MS",
+     "link": "HSP–ZDS–MS",
+     "seats": 8,
+     "parts": [
+      "Croatian Party of Rights",
+      "Zagorje Democratic Party",
+      "Međimurje Party"
+     ]
+    },
+    {
+     "name": "HSLS–DC",
+     "link": "HSLS–DC",
+     "seats": 3,
+     "parts": [
+      "Croatian Social Liberal Party",
+      "Democratic Centre (Croatia)"
+     ]
+    },
+    {
+     "name": "Croatian Party of Pensioners",
+     "link": "Croatian Party of Pensioners",
+     "seats": 3
+    },
+    {
+     "name": "HČSP–HKDU–HDSS–HDC–DPS",
+     "link": "HČSP–HKDU–HDSS–HDC–DPS",
+     "seats": 1,
+     "parts": [
+      "Croatian Pure Party of Rights",
+      "Croatian Christian Democratic Union",
+      "Croatian Democratic Peasants Party"
+     ]
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Croatian parliamentary election",
+   "date": "2007-11-25",
+   "seats": 153,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Croatian Democratic Union",
+     "link": "Croatian Democratic Union",
+     "seats": 66
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party of Croatia",
+     "seats": 56
+    },
+    {
+     "name": "Croatian People's Party – Liberal Democrats",
+     "link": "Croatian People's Party – Liberal Democrats",
+     "seats": 7
+    },
+    {
+     "name": "HSS–HSLS–ZS–ZDS–PGS",
+     "link": "HSS–HSLS–ZS–ZDS–PGS",
+     "seats": 8,
+     "parts": [
+      "Croatian Peasant Party",
+      "Croatian Social Liberal Party",
+      "Zagorje Party",
+      "Democratic Party of Zagorje",
+      "Alliance of Primorje-Gorski Kotar"
+     ]
+    },
+    {
+     "name": "HSU–DSU",
+     "link": "Croatian Party of Pensioners",
+     "seats": 1
+    },
+    {
+     "name": "Croatian Party of Rights",
+     "link": "Croatian Party of Rights",
+     "seats": 1
+    },
+    {
+     "name": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "link": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "seats": 3
+    },
+    {
+     "name": "Istrian Democratic Assembly",
+     "link": "Istrian Democratic Assembly",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  },
+  "2011": {
+   "wiki": "2011 Croatian parliamentary election",
+   "date": "2011-12-04",
+   "seats": 151,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Kukuriku Coalition (SDP–HNS–LD–IDS–HSU)",
+     "link": "Kukuriku Coalition (SDP–HNS–LD–IDS–HSU)",
+     "seats": 80,
+     "parts": [
+      "Restart Coalition",
+      "Social Democratic Party of Croatia",
+      "Croatian People's Party – Liberal Democrats",
+      "Istrian Democratic Assembly",
+      "Croatian Party of Pensioners"
+     ]
+    },
+    {
+     "name": "HDZ Coalition (HDZ–HGS–DC)",
+     "link": "HDZ Coalition (HDZ–HGS–DC)",
+     "seats": 47,
+     "parts": [
+      "Croatian Democratic Union",
+      "Croatian Civic Party",
+      "Democratic Centre (Croatia)"
+     ]
+    },
+    {
+     "name": "Croatian Labourists – Labour Party",
+     "link": "Croatian Labourists – Labour Party",
+     "seats": 6
+    },
+    {
+     "name": "HSS–ZS–SP",
+     "link": "Croatian Peasant Party",
+     "seats": 1
+    },
+    {
+     "name": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "link": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "seats": 6
+    },
+    {
+     "name": "HSP AS–HČSP",
+     "link": "HSP AS–HČSP",
+     "seats": 1,
+     "parts": [
+      "Croatian Party of Rights Dr. Ante Starčević",
+      "Croatian Pure Party of Rights"
+     ]
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  },
+  "2015": {
+   "wiki": "2015 Croatian parliamentary election",
+   "date": "2015-11-08",
+   "seats": 151,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Coalition (HDZ–HSS–HSP AS–BUZ–HSLS–Hrast–HDS–ZDS)",
+     "link": "Patriotic Coalition (HDZ–HSS–HSP AS–BUZ–HSLS–Hrast–HDS–ZDS)",
+     "seats": 59,
+     "parts": [
+      "Patriotic Coalition (Croatia)",
+      "Croatian Democratic Union",
+      "Croatian Peasant Party",
+      "Croatian Party of Rights dr. Ante Starčević",
+      "Croatian Social Liberal Party",
+      "Croatian Growth",
+      "Croatian Christian Democratic Party",
+      "Democratic Party of Zagorje"
+     ]
+    },
+    {
+     "name": "Croatia is Growing (SDP–HNS–HSU–HLSR–A-HSS–ZS)",
+     "link": "Croatia is Growing (SDP–HNS–HSU–HLSR–A-HSS–ZS)",
+     "seats": 56,
+     "parts": [
+      "Restart Coalition",
+      "Social Democratic Party of Croatia",
+      "Croatian People's Party-Liberal Democrats",
+      "Croatian Party of Pensioners",
+      "Croatian Labourists – Labour Party",
+      "Authentic Croatian Peasant Party",
+      "Zagorje Party"
+     ]
+    },
+    {
+     "name": "Bridge of Independents",
+     "link": "The Bridge (Croatia)",
+     "seats": 19
+    },
+    {
+     "name": "Human Shield–Youth Action",
+     "link": "Human Shield–Youth Action",
+     "seats": 1,
+     "parts": [
+      "Human Shield (political party)",
+      "Youth Action (Croatia)"
+     ]
+    },
+    {
+     "name": "Labour and Solidarity (BM 365–DPS–DSŽ–HES–HRS–ID–MS–NSH–NV–SU–UDU–Zeleni–ZS)",
+     "link": "Labour and Solidarity (BM 365–DPS–DSŽ–HES–HRS–ID–MS–NSH–NV–SU–UDU–Zeleni–ZS)",
+     "seats": 2,
+     "parts": [
+      "Bandić Milan 365 – Labour and Solidarity Party",
+      "Women's Democratic Party",
+      "Croatian Workers Party",
+      "Međimurje Party"
+     ]
+    },
+    {
+     "name": "Right to Our Own (IDS–PGS–RI)",
+     "link": "Right to Our Own (IDS–PGS–RI)",
+     "seats": 3,
+     "parts": [
+      "Istrian Democratic Assembly",
+      "Alliance of Primorje-Gorski Kotar",
+      "Lista za Rijeku - Lista per Fiume"
+     ]
+    },
+    {
+     "name": "Successful Croatia (NS-R–NHPS–Pensioners–ZF–DDS)",
+     "link": "Successful Croatia (NS-R–NHPS–Pensioners–ZF–DDS)",
+     "seats": 1,
+     "parts": [
+      "Successful Croatia",
+      "People's Party – Reformists",
+      "Forward Croatia-Progressive Alliance"
+     ]
+    },
+    {
+     "name": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "link": "Croatian Democratic Alliance of Slavonia and Baranja",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Croatian parliamentary election",
+   "date": "2016-09-11",
+   "seats": 151,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "HDZ Coalition (HDZ–HSLS–HDS–HRAST)",
+     "link": "HDZ Coalition (HDZ–HSLS–HDS–HRAST)",
+     "seats": 61,
+     "parts": [
+      "Croatian Democratic Union",
+      "Croatian Democratic Union",
+      "Croatian Social Liberal Party",
+      "Croatian Christian Democratic Party",
+      "Croatian Growth"
+     ]
+    },
+    {
+     "name": "People's Coalition (SDP–HNS–HSU–HSS)",
+     "link": "People's Coalition (SDP–HNS–HSU–HSS)",
+     "seats": 54,
+     "parts": [
+      "Restart Coalition",
+      "Social Democratic Party of Croatia",
+      "Croatian People's Party-Liberal Democrats",
+      "Croatian Party of Pensioners",
+      "Croatian Peasant Party"
+     ]
+    },
+    {
+     "name": "Bridge of Independent Lists",
+     "link": "The Bridge (Croatia)",
+     "seats": 13
+    },
+    {
+     "name": "Only Option Coalition (ŽZ–PH–AM–AD–HDSS)",
+     "link": "Only Option Coalition (ŽZ–PH–AM–AD–HDSS)",
+     "seats": 8,
+     "parts": [
+      "Human Shield (political party)",
+      "Change Croatia",
+      "Youth Action (Croatia)",
+      ":hr:Abeceda demokracije",
+      "Croatian Democratic Peasant Party"
+     ]
+    },
+    {
+     "name": "For Prime Minister (BM 365–NS–R–NV–HSS SR–BUZ)",
+     "link": "For Prime Minister (BM 365–NS–R–NV–HSS SR–BUZ)",
+     "seats": 2,
+     "parts": [
+      "Bandić Milan 365 – Labour and Solidarity Party",
+      "People's Party – Reformists"
+     ]
+    },
+    {
+     "name": "Even Stronger Istria (IDS–PGS–LzR)",
+     "link": "Even Stronger Istria (IDS–PGS–LzR)",
+     "seats": 3,
+     "parts": [
+      "Istrian Democratic Assembly",
+      "Alliance of Primorje-Gorski Kotar",
+      "Lista za Rijeku – Lista per Fiume"
+     ]
+    },
+    {
+     "name": "HDSSB Coalition (HDSSB–HKS)",
+     "link": "HDSSB Coalition (HDSSB–HKS)",
+     "seats": 1,
+     "parts": [
+      "Croatian Democratic Alliance of Slavonia and Baranja",
+      "Croatian Democratic Alliance of Slavonia and Baranja",
+      "Croatian Conservative Party"
+     ]
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  },
+  "2020": {
+   "wiki": "2020 Croatian parliamentary election",
+   "date": "2020-07-05",
+   "seats": 151,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "HDZ–HSLS–HDS–HDSSB",
+     "link": "HDZ–HSLS–HDS–HDSSB",
+     "seats": 66,
+     "parts": [
+      "Croatian Democratic Union",
+      "Croatian Social Liberal Party",
+      "Croatian Christian Democratic Party",
+      "Croatian Democratic Alliance of Slavonia and Baranja"
+     ]
+    },
+    {
+     "name": "SDP–HSS–GLAS–IDS–HSU–SNAGA–PGS",
+     "link": "Restart Coalition",
+     "seats": 41
+    },
+    {
+     "name": "DPMŠ–HS–HKS–HRAST−BzH–ZL−SU",
+     "link": "DPMŠ–HS–HKS–HRAST−BzH–ZL−SU",
+     "seats": 16,
+     "parts": [
+      "Homeland Movement (Croatia)",
+      "Croatian Sovereignists",
+      "Croatian Conservative Party",
+      "Croatian Growth",
+      "Bloc for Croatia",
+      "Green List (2017)"
+     ]
+    },
+    {
+     "name": "Bridge of Independent Lists",
+     "link": "The Bridge (Croatia)",
+     "seats": 8
+    },
+    {
+     "name": "Green–Left (M!–RF–NL–ORaH)",
+     "link": "Green–Left (M!–RF–NL–ORaH)",
+     "seats": 7,
+     "parts": [
+      "Green–Left Coalition",
+      "We can! (Croatia)",
+      "Workers' Front (Croatia)",
+      "New Left (Croatia)",
+      "Sustainable Development of Croatia"
+     ]
+    },
+    {
+     "name": "IP–Smart–Focus",
+     "link": "IP–Smart–Focus",
+     "seats": 3,
+     "parts": [
+      "Party with a First and Last Name",
+      "Centre (Croatian political party)",
+      "Focus (Croatian political party)"
+     ]
+    },
+    {
+     "name": "Croatian People's Party – Liberal Democrats",
+     "link": "Croatian People's Party – Liberal Democrats",
+     "seats": 1
+    },
+    {
+     "name": "People's Party – Reformists",
+     "link": "People's Party – Reformists",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Croatian parliamentary election",
+   "date": "2024-04-17",
+   "seats": 151,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Croatian Democratic Union coalition",
+     "link": "Croatian Democratic Union",
+     "seats": 61
+    },
+    {
+     "name": "Rivers of Justice",
+     "link": "Rivers of Justice",
+     "seats": 42
+    },
+    {
+     "name": "Homeland Movement coalition",
+     "link": "Homeland Movement (Croatia)",
+     "seats": 14
+    },
+    {
+     "name": "We can!",
+     "link": "We can! (Croatia)",
+     "seats": 10
+    },
+    {
+     "name": "The Bridge–Croatian Sovereignists",
+     "link": "The Bridge–Croatian Sovereignists",
+     "seats": 11,
+     "parts": [
+      "The Bridge (Croatia)",
+      "Croatian Sovereignists"
+     ]
+    },
+    {
+     "name": "Focus–Republic",
+     "link": "Focus–Republic",
+     "seats": 1,
+     "parts": [
+      "Focus (Croatian political party)",
+      "Republic (Croatian political party)"
+     ]
+    },
+    {
+     "name": "Istrian Democratic Assembly",
+     "link": "Istrian Democratic Assembly",
+     "seats": 2
+    },
+    {
+     "name": "Independent Platform of the North",
+     "link": "Independent Platform of the North",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Croatian Parliament",
+    "text": "Croatian Parliament"
+   }
+  }
+ },
+ "credits": {
+  "hrvoje-sarinic": {
+   "file": "Hrvoje Šarinić.jpg",
+   "author": "Copyright © 2007 Vlada Republike Hrvatske.",
+   "license": "CC BY-SA 4.0"
+  },
+  "franjo-greguric": {
+   "file": "Cvjetni trg simul 20160601 DSC 5221 (cropped).jpg",
+   "author": "Branko Radovanović",
+   "license": "CC BY-SA 4.0"
+  },
+  "zlatko-matesa": {
+   "file": "Zlatko Mateša 1996.jpg",
+   "author": "European Commission",
+   "license": "CC BY 4.0"
+  },
+  "nikica-valentic": {
+   "file": "Dan OSRH Nikica Valentic 28052011 2.jpg",
+   "author": "Roberta F.",
+   "license": "CC BY-SA 3.0"
+  },
+  "ivica-racan": {
+   "file": "Ivica Račan EC.jpg",
+   "author": "European Commission",
+   "license": "CC BY 4.0"
+  },
+  "ivo-sanader": {
+   "file": "Ivo Sanader Svecanost podizanja NATOve zastave Zagreb 67 crop.jpg",
+   "author": "Roberta F.",
+   "license": "CC BY-SA 3.0"
+  },
+  "zoran-milanovic": {
+   "file": "Zoran Milanović (2021).jpg",
+   "author": "Presidenza della Repubblica",
+   "license": "Attribution"
+  },
+  "jadranka-kosor": {
+   "file": "Kosor and Putin (2010-06-19) 04 (cropped).jpg",
+   "author": "premier.gov.ru",
+   "license": "CC BY 4.0"
+  },
+  "andrej-plenkovic": {
+   "file": "Andrej Plenković.jpg",
+   "author": "© European Union 2024 - Source : European Commission",
+   "license": "Attribution"
+  },
+  "tihomir-oreskovic": {
+   "file": "TihomirOreskovic.jpg",
+   "author": "Toni Bitunjac",
+   "license": "Attribution"
+  }
+ }
+}

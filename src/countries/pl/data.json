@@ -11,7 +11,8 @@
    "en",
    "pl"
   ],
-  "emblem": "/countries/pl/emblem.png"
+  "emblem": "/countries/pl/emblem.png",
+  "flag": "/countries/pl/flag.png"
  },
  "chamber": {
   "en": "Sejm",

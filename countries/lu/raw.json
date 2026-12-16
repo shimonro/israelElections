@@ -1,0 +1,747 @@
+{
+ "results": {
+  "1945": {
+   "wiki": "1945 Luxembourg general election",
+   "date": "1945-10-21",
+   "seats": 51,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 25
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 11
+    },
+    {
+     "name": "Patriotic and Democratic Group",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 9
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 5
+    },
+    {
+     "name": "Party of Independents of the East",
+     "link": "Party of Independents of the East",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1948": {
+   "wiki": "1948 Luxembourg general election",
+   "date": "1948-06-06",
+   "seats": 26,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 15
+    },
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 22
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 5
+    },
+    {
+     "name": "Patriotic and Democratic Group",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1951": {
+   "wiki": "1951 Luxembourg general election",
+   "date": "1951-06-03",
+   "seats": 26,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 21
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 19
+    },
+    {
+     "name": "Patriotic and Democratic Group",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 8
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1954": {
+   "wiki": "1954 Luxembourg general election",
+   "date": "1954-05-30",
+   "seats": 52,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 26
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Group",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 6
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1959": {
+   "wiki": "1959 Luxembourg general election",
+   "date": "1959-02-01",
+   "seats": 52,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 21
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 11
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1964": {
+   "wiki": "1964 Luxembourg general election",
+   "date": "1964-06-07",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 21
+    },
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 22
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 5
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 6
+    },
+    {
+     "name": "Popular Independent Movement",
+     "link": "Popular Independent Movement",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1968": {
+   "wiki": "1968 Luxembourg general election",
+   "date": "1968-12-15",
+   "seats": 56,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 21
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 11
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1974": {
+   "wiki": "1974 Luxembourg general election",
+   "date": "1974-05-26",
+   "seats": 59,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 17
+    },
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 14
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 5
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Luxembourg)",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1979": {
+   "wiki": "1979 Luxembourg general election",
+   "date": "1979-06-10",
+   "seats": 59,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 24
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 14
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 15
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Luxembourg)",
+     "seats": 2
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 2
+    },
+    {
+     "name": "Enrôlés de Force",
+     "link": "Enrôlés de Force",
+     "seats": 1
+    },
+    {
+     "name": "Independent Socialist Party",
+     "link": "Independent Socialist Party (Luxembourg)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1984": {
+   "wiki": "1984 Luxembourg general election",
+   "date": "1984-06-17",
+   "seats": 64,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 25
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 21
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 14
+    },
+    {
+     "name": "Green Alternative",
+     "link": "The Greens (Luxembourg)",
+     "seats": 2
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of Luxembourg",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1989": {
+   "wiki": "1989 Luxembourg general election",
+   "date": "1989-06-18",
+   "seats": 60,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 22
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 11
+    },
+    {
+     "name": "Action Committee 5/6ths Pensions for Everyone",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 4
+    },
+    {
+     "name": "Communist Party of Luxembourg",
+     "link": "Communist Party of Luxembourg",
+     "seats": 1
+    },
+    {
+     "name": "Green List Ecological Initiative",
+     "link": "The Greens (Luxembourg)",
+     "seats": 2
+    },
+    {
+     "name": "Green Alternative Party",
+     "link": "The Greens (Luxembourg)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of Luxembourg",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1994": {
+   "wiki": "1994 Luxembourg general election",
+   "date": "1994-06-12",
+   "seats": 60,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 21
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 12
+    },
+    {
+     "name": "Green List Ecological Initiative–Green Alternative Party",
+     "link": "The Greens (Luxembourg)",
+     "seats": 5
+    },
+    {
+     "name": "Action Committee for Democracy and Pensions Justice",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of Luxembourg",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1999": {
+   "wiki": "1999 Luxembourg general election",
+   "date": "1999-06-13",
+   "seats": 60,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 19
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 13
+    },
+    {
+     "name": "Democratic Party (Luxembourg)",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 15
+    },
+    {
+     "name": "The Greens (Luxembourg)",
+     "link": "The Greens (Luxembourg)",
+     "seats": 5
+    },
+    {
+     "name": "Alternative Democratic Reform Party",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 7
+    },
+    {
+     "name": "The Left (Luxembourg)",
+     "link": "The Left (Luxembourg)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of Luxembourg",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2004": {
+   "wiki": "2004 Luxembourg general election",
+   "date": "2004-06-13",
+   "seats": 60,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 24
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 14
+    },
+    {
+     "name": "Democratic Party (Luxembourg)",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 10
+    },
+    {
+     "name": "The Greens (Luxembourg)",
+     "link": "The Greens (Luxembourg)",
+     "seats": 7
+    },
+    {
+     "name": "Alternative Democratic Reform Party",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of Luxembourg",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2009": {
+   "wiki": "2009 Luxembourg general election",
+   "date": "2009-06-07",
+   "seats": 60,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 26
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 13
+    },
+    {
+     "name": "Democratic Party (Luxembourg)",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 9
+    },
+    {
+     "name": "The Greens (Luxembourg)",
+     "link": "The Greens (Luxembourg)",
+     "seats": 7
+    },
+    {
+     "name": "Alternative Democratic Reform Party",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 4
+    },
+    {
+     "name": "The Left (Luxembourg)",
+     "link": "The Left (Luxembourg)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of Luxembourg",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Luxembourg general election",
+   "date": "2013-10-20",
+   "seats": 60,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 23
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 13
+    },
+    {
+     "name": "Democratic Party (Luxembourg)",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 13
+    },
+    {
+     "name": "The Greens (Luxembourg)",
+     "link": "The Greens (Luxembourg)",
+     "seats": 6
+    },
+    {
+     "name": "Alternative Democratic Reform Party",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 3
+    },
+    {
+     "name": "The Left (Luxembourg)",
+     "link": "The Left (Luxembourg)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2018": {
+   "wiki": "2018 Luxembourg general election",
+   "date": "2018-10-14",
+   "seats": 60,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 21
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 10
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 12
+    },
+    {
+     "name": "The Greens",
+     "link": "The Greens (Luxembourg)",
+     "seats": 9
+    },
+    {
+     "name": "Alternative Democratic Reform Party",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 4
+    },
+    {
+     "name": "Pirate Party Luxembourg",
+     "link": "Pirate Party Luxembourg",
+     "seats": 2
+    },
+    {
+     "name": "The Left",
+     "link": "The Left (Luxembourg)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2023": {
+   "wiki": "2023 Luxembourg general election",
+   "date": "2023-10-08",
+   "seats": 60,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Christian Social People's Party",
+     "link": "Christian Social People's Party",
+     "seats": 21
+    },
+    {
+     "name": "Democratic Party (Luxembourg)",
+     "link": "Democratic Party (Luxembourg)",
+     "seats": 14
+    },
+    {
+     "name": "Luxembourg Socialist Workers' Party",
+     "link": "Luxembourg Socialist Workers' Party",
+     "seats": 11
+    },
+    {
+     "name": "Alternative Democratic Reform Party",
+     "link": "Alternative Democratic Reform Party",
+     "seats": 5
+    },
+    {
+     "name": "The Greens (Luxembourg)",
+     "link": "The Greens (Luxembourg)",
+     "seats": 4
+    },
+    {
+     "name": "Pirate Party Luxembourg",
+     "link": "Pirate Party Luxembourg",
+     "seats": 3
+    },
+    {
+     "name": "The Left (Luxembourg)",
+     "link": "The Left (Luxembourg)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies (Luxembourg)",
+    "text": "Chamber of Deputies"
+   }
+  }
+ },
+ "credits": {
+  "pierre-dupong": {
+   "file": "Pierre Dupong, Benelux conference The Hague March 1949, Luxembourg Delegation.jpg",
+   "author": "Merk, Ben / Anefo",
+   "license": "CC BY-SA 3.0 nl"
+  },
+  "pierre-frieden": {
+   "file": "Pierre Frieden 1954.jpg",
+   "author": "Unknown author",
+   "license": "Public domain"
+  },
+  "joseph-bech": {
+   "file": "Joseph Bech (detail).jpg",
+   "author": "Brigade Piron",
+   "license": "CC BY-SA 3.0"
+  },
+  "pierre-werner": {
+   "file": "Pierre Werner 204g.jpg",
+   "author": "Marcel Tockert",
+   "license": "CC BY-SA 3.0 lu"
+  },
+  "gaston-thorn": {
+   "file": "Gaston Thorn 1990 (cropped).jpg",
+   "author": "Jean-Pierre van der Elst - European Commission",
+   "license": "CC BY 4.0"
+  },
+  "jacques-santer": {
+   "file": "Jacques Santer 2025 (cropped).jpg",
+   "author": "Unknown",
+   "license": "CC BY 4.0"
+  },
+  "jean-claude-juncker": {
+   "file": "Jean-Claude Juncker April 2019.jpg",
+   "author": "euranet_plus",
+   "license": "CC BY-SA 2.0"
+  },
+  "xavier-bettel": {
+   "file": "Xavier Bettel 2025 (cropped).jpg",
+   "author": "Anthony Dehez - European Commission",
+   "license": "CC BY 4.0"
+  },
+  "luc-frieden": {
+   "file": "Luc Frieden EP 2025 (cropped).jpg",
+   "author": "European Parliament",
+   "license": "European Parliament"
+  }
+ }
+}

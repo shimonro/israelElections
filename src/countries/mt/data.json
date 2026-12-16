@@ -1,0 +1,984 @@
+{
+ "meta": {
+  "code": "mt",
+  "slug": "malta",
+  "name": {
+   "en": "Malta",
+   "mt": "Malta"
+  },
+  "languages": [
+   "en",
+   "mt"
+  ],
+  "emblem": "/countries/mt/emblem.png",
+  "flag": "/countries/mt/flag.png"
+ },
+ "chamber": {
+  "en": "House of Representatives",
+  "mt": "Kamra tad-Deputati ta' Malta"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "mt": "Prim Ministru ta' Malta"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "paul-boffa": {
+   "name": {
+    "en": "Paul Boffa",
+    "mt": "Pawlu Boffa"
+   },
+   "photo": "/countries/mt/pm/paul-boffa.jpg"
+  },
+  "enrico-mizzi": {
+   "name": {
+    "en": "Enrico Mizzi",
+    "mt": "Enrico Mizzi"
+   },
+   "photo": "/countries/mt/pm/enrico-mizzi.jpg"
+  },
+  "george-borg-olivier": {
+   "name": {
+    "en": "George Borg Olivier",
+    "mt": "Ġorġ Borg Olivier"
+   },
+   "photo": "/countries/mt/pm/george-borg-olivier.jpg"
+  },
+  "dom-mintoff": {
+   "name": {
+    "en": "Dom Mintoff",
+    "mt": "Dom Mintoff"
+   },
+   "photo": "/countries/mt/pm/dom-mintoff.jpg"
+  },
+  "karmenu-mifsud-bonnici": {
+   "name": {
+    "en": "Karmenu Mifsud Bonnici",
+    "mt": "Karmenu Mifsud Bonnici"
+   }
+  },
+  "eddie-fenech-adami": {
+   "name": {
+    "en": "Eddie Fenech Adami",
+    "mt": "Eddie Fenech Adami"
+   },
+   "photo": "/countries/mt/pm/eddie-fenech-adami.jpg"
+  },
+  "alfred-sant": {
+   "name": {
+    "en": "Alfred Sant",
+    "mt": "Alfred Sant"
+   },
+   "photo": "/countries/mt/pm/alfred-sant.jpg"
+  },
+  "lawrence-gonzi": {
+   "name": {
+    "en": "Lawrence Gonzi",
+    "mt": "Lawrence Gonzi"
+   },
+   "photo": "/countries/mt/pm/lawrence-gonzi.jpg"
+  },
+  "joseph-muscat": {
+   "name": {
+    "en": "Joseph Muscat",
+    "mt": "Joseph Muscat"
+   },
+   "photo": "/countries/mt/pm/joseph-muscat.jpg"
+  },
+  "robert-abela": {
+   "name": {
+    "en": "Robert Abela",
+    "mt": "Robert Abela"
+   },
+   "photo": "/countries/mt/pm/robert-abela.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1947–1950",
+   "year": 1947,
+   "pm": "paul-boffa",
+   "seats": 40,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#2D1B7F"
+    },
+    {
+     "id": "gozo-party",
+     "name": {
+      "en": "Gozo Party"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "jones-party",
+     "name": {
+      "en": "Jones Party"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#D1796B"
+    }
+   ]
+  },
+  {
+   "term": "1947–1950",
+   "year": 1950,
+   "pm": "enrico-mizzi",
+   "seats": 40,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#2D1B7F"
+    },
+    {
+     "id": "gozo-party",
+     "name": {
+      "en": "Gozo Party"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "jones-party",
+     "name": {
+      "en": "Jones Party"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#D1796B"
+    }
+   ]
+  },
+  {
+   "term": "1950–1951",
+   "year": 1950,
+   "pm": "george-borg-olivier",
+   "seats": 40,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "malta-workers-party",
+     "name": {
+      "en": "Malta Workers Party"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#B87333"
+    },
+    {
+     "id": "constitutional-party",
+     "name": {
+      "en": "Constitutional Party",
+      "mt": "Partit Kostituzzjonali"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#C71585"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#2D1B7F"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1951–1953",
+   "year": 1951,
+   "pm": "george-borg-olivier",
+   "seats": 40,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "malta-workers-party",
+     "name": {
+      "en": "Malta Workers Party"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#B87333"
+    },
+    {
+     "id": "constitutional-party",
+     "name": {
+      "en": "Constitutional Party",
+      "mt": "Partit Kostituzzjonali"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#C71585"
+    }
+   ]
+  },
+  {
+   "term": "1953–1955",
+   "year": 1953,
+   "pm": "george-borg-olivier",
+   "seats": 40,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "malta-workers-party",
+     "name": {
+      "en": "Malta Workers Party"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#B87333"
+    }
+   ]
+  },
+  {
+   "term": "1955–1962",
+   "year": 1955,
+   "pm": "dom-mintoff",
+   "seats": 40,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "1962–1966",
+   "year": 1962,
+   "pm": "george-borg-olivier",
+   "seats": 25,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "christian-workers-party",
+     "name": {
+      "en": "Christian Workers' Party"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-nationalist-party",
+     "name": {
+      "en": "Democratic Nationalist Party"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#A02C2C"
+    },
+    {
+     "id": "progressive-constitutionalist-party",
+     "name": {
+      "en": "Progressive Constitutionalist Party",
+      "mt": "Progressive Constitutional Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#3581DD"
+    }
+   ]
+  },
+  {
+   "term": "1966–1971",
+   "year": 1966,
+   "pm": "george-borg-olivier",
+   "seats": 50,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "1971–1976",
+   "year": 1971,
+   "pm": "dom-mintoff",
+   "seats": 55,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "1976–1981",
+   "year": 1976,
+   "pm": "dom-mintoff",
+   "seats": 65,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "1981–1987",
+   "year": 1981,
+   "pm": "dom-mintoff",
+   "seats": 65,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "1981–1987",
+   "year": 1984,
+   "pm": "karmenu-mifsud-bonnici",
+   "seats": 65,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "1987–1992",
+   "year": 1987,
+   "pm": "eddie-fenech-adami",
+   "seats": 69,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "eddie-fenech-adami",
+   "seats": 65,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "1996–1998",
+   "year": 1996,
+   "pm": "alfred-sant",
+   "seats": 69,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "1998–2003",
+   "year": 1998,
+   "pm": "eddie-fenech-adami",
+   "seats": 65,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "2003–2008",
+   "year": 2003,
+   "pm": "eddie-fenech-adami",
+   "seats": 65,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "2003–2008",
+   "year": 2004,
+   "pm": "lawrence-gonzi",
+   "seats": 65,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "2008–2013",
+   "year": 2008,
+   "pm": "lawrence-gonzi",
+   "seats": 69,
+   "results": [
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    }
+   ]
+  },
+  {
+   "term": "2013–2017",
+   "year": 2013,
+   "pm": "joseph-muscat",
+   "seats": 69,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 39,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "2017–2022",
+   "year": 2017,
+   "pm": "joseph-muscat",
+   "seats": 67,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 37,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mt": "Partit Demokratiku"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#f37121"
+    }
+   ]
+  },
+  {
+   "term": "2017–2022",
+   "year": 2020,
+   "pm": "robert-abela",
+   "seats": 67,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 37,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mt": "Partit Demokratiku"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#f37121"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2022,
+   "pm": "robert-abela",
+   "seats": 79,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 44,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "robert-abela",
+   "seats": 79,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "mt": "Partit Laburista"
+     },
+     "seats": 42,
+     "bloc": "centre-left",
+     "color": "#EE3224"
+    },
+    {
+     "id": "nationalist-party",
+     "name": {
+      "en": "Nationalist Party",
+      "mt": "Partit Nazzjonalista"
+     },
+     "seats": 37,
+     "bloc": "centre-right",
+     "color": "#5087B2"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Maltese_general_election"
+  }
+ ],
+ "credits": [
+  "Dom Mintoff: W. Punt for Anefo, CC BY-SA 3.0, via Wikimedia Commons",
+  "Paul Boffa: Stefan Bellini, CC0, via Wikimedia Commons",
+  "Enrico Mizzi: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+  "George Borg Olivier: Marie-Lan Nguyen, CC BY 2.5, via Wikimedia Commons",
+  "Joseph Muscat: PI malta?, CC BY-SA 3.0, via Wikimedia Commons",
+  "Eddie Fenech Adami: Department of Information (Malta) and Lino Arrigo Azzopardi, CC BY-SA 3.0, via Wikimedia Commons",
+  "Lawrence Gonzi: European People's Party, CC BY 2.0, via Wikimedia Commons",
+  "Alfred Sant: © European Union, 1998 – 2026, European Parliament, via Wikimedia Commons",
+  "Robert Abela: European Union, Attribution, via Wikimedia Commons"
+ ]
+}

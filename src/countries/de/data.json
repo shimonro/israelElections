@@ -10,7 +10,8 @@
    "en",
    "de"
   ],
-  "emblem": "/countries/de/emblem.png"
+  "emblem": "/countries/de/emblem.png",
+  "flag": "/countries/de/flag.png"
  },
  "chamber": {
   "en": "Bundestag",

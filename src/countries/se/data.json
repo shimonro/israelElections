@@ -10,7 +10,8 @@
    "en",
    "sv"
   ],
-  "emblem": "/countries/se/emblem.png"
+  "emblem": "/countries/se/emblem.png",
+  "flag": "/countries/se/flag.png"
  },
  "chamber": {
   "en": "Riksdag",

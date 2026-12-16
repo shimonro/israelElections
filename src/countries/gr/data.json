@@ -10,7 +10,8 @@
    "en",
    "el"
   ],
-  "emblem": "/countries/gr/emblem.png"
+  "emblem": "/countries/gr/emblem.png",
+  "flag": "/countries/gr/flag.png"
  },
  "chamber": {
   "en": "Hellenic Parliament",

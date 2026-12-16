@@ -10,7 +10,8 @@
    "en",
    "ja"
   ],
-  "emblem": "/countries/jp/emblem.png"
+  "emblem": "/countries/jp/emblem.png",
+  "flag": "/countries/jp/flag.png"
  },
  "chamber": {
   "en": "House of Representatives",

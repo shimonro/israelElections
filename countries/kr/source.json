@@ -1,0 +1,761 @@
+{
+  "code": "kr",
+  "slug": "south-korea",
+  "name": {
+    "en": "South Korea",
+    "ko": "대한민국"
+  },
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "from": 1988,
+  "wikidata": "Q884",
+  "office": "Q6296418",
+  "chamber": {
+    "en": "National Assembly",
+    "ko": "대한민국 국회"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "President",
+    "ko": "대한민국 대통령"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "ko": "좌익"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "ko": "중도좌파"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "ko": "중도주의"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "ko": "중도우파"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "ko": "우익"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "ko": "극우"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_South_Korean_legislative_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1988,
+      "wiki": "1988 South Korean legislative election",
+      "date": "1988-04-26",
+      "key": "1988"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 South Korean legislative election",
+      "date": "1992-03-24",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 South Korean legislative election",
+      "date": "1996-04-11",
+      "key": "1996"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 South Korean legislative election",
+      "date": "2000-04-13",
+      "key": "2000"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 South Korean legislative election",
+      "date": "2004-04-15",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 South Korean legislative election",
+      "date": "2008-04-09",
+      "key": "2008"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 South Korean legislative election",
+      "date": "2012-04-11",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 South Korean legislative election",
+      "date": "2016-04-13",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 South Korean legislative election",
+      "date": "2020-04-15",
+      "key": "2020"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 South Korean legislative election",
+      "date": "2024-04-10",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1988,
+      "date": "1988-04-26",
+      "election": "1988",
+      "pm": "roh-tae-woo"
+    },
+    {
+      "year": 1992,
+      "date": "1992-03-24",
+      "election": "1992",
+      "pm": "roh-tae-woo"
+    },
+    {
+      "year": 1993,
+      "date": "1993-02-25",
+      "election": "1992",
+      "pm": "kim-young-sam"
+    },
+    {
+      "year": 1996,
+      "date": "1996-04-11",
+      "election": "1996",
+      "pm": "kim-young-sam"
+    },
+    {
+      "year": 1998,
+      "date": "1998-02-25",
+      "election": "1996",
+      "pm": "kim-dae-jung"
+    },
+    {
+      "year": 2000,
+      "date": "2000-04-13",
+      "election": "2000",
+      "pm": "kim-dae-jung"
+    },
+    {
+      "year": 2003,
+      "date": "2003-02-25",
+      "election": "2000",
+      "pm": "roh-moo-hyun"
+    },
+    {
+      "year": 2004,
+      "date": "2004-04-15",
+      "election": "2004",
+      "pm": "roh-moo-hyun"
+    },
+    {
+      "year": 2008,
+      "date": "2008-02-25",
+      "election": "2004",
+      "pm": "lee-myung-bak"
+    },
+    {
+      "year": 2008,
+      "date": "2008-04-09",
+      "election": "2008",
+      "pm": "lee-myung-bak"
+    },
+    {
+      "year": 2012,
+      "date": "2012-04-11",
+      "election": "2012",
+      "pm": "lee-myung-bak"
+    },
+    {
+      "year": 2013,
+      "date": "2013-02-25",
+      "election": "2012",
+      "pm": "park-geun-hye"
+    },
+    {
+      "year": 2016,
+      "date": "2016-04-13",
+      "election": "2016",
+      "pm": "park-geun-hye"
+    },
+    {
+      "year": 2017,
+      "date": "2017-05-10",
+      "election": "2016",
+      "pm": "moon-jae-in"
+    },
+    {
+      "year": 2020,
+      "date": "2020-04-15",
+      "election": "2020",
+      "pm": "moon-jae-in"
+    },
+    {
+      "year": 2022,
+      "date": "2022-05-10",
+      "election": "2020",
+      "pm": "yoon-suk-yeol"
+    },
+    {
+      "year": 2024,
+      "date": "2024-04-10",
+      "election": "2024",
+      "pm": "yoon-suk-yeol"
+    },
+    {
+      "year": 2025,
+      "date": "2025-06-04",
+      "election": "2024",
+      "pm": "lee-jae-myung"
+    }
+  ],
+  "pms": {
+    "roh-tae-woo": {
+      "wiki": "Roh Tae-woo",
+      "wikidata": "Q242651",
+      "image": "Roh Tae-woo - cropped, 1989-Mar-13.jpg",
+      "name": {
+        "en": "Roh Tae-woo",
+        "ko": "노태우"
+      }
+    },
+    "kim-young-sam": {
+      "wiki": "Kim Young-sam",
+      "wikidata": "Q165210",
+      "image": "Kim Young-sam presidential portrait.jpg",
+      "name": {
+        "en": "Kim Young-sam",
+        "ko": "김영삼"
+      }
+    },
+    "kim-dae-jung": {
+      "wiki": "Kim Dae-jung",
+      "wikidata": "Q45785",
+      "image": "Kim Dae-jung presidential portrait.jpg",
+      "name": {
+        "en": "Kim Dae-jung",
+        "ko": "김대중"
+      }
+    },
+    "roh-moo-hyun": {
+      "wiki": "Roh Moo-hyun",
+      "wikidata": "Q14345",
+      "image": "Roh Moo-hyun presidential portrait.jpg",
+      "name": {
+        "en": "Roh Moo-hyun",
+        "ko": "노무현"
+      }
+    },
+    "lee-myung-bak": {
+      "wiki": "Lee Myung-bak",
+      "wikidata": "Q14342",
+      "image": "Lee Myung-bak presidential portrait.jpg",
+      "name": {
+        "en": "Lee Myung-bak",
+        "ko": "이명박"
+      }
+    },
+    "park-geun-hye": {
+      "wiki": "Park Geun-hye",
+      "wikidata": "Q138048",
+      "image": "Park Geun-hye presidential portrait.png",
+      "name": {
+        "en": "Park Geun-hye",
+        "ko": "박근혜"
+      }
+    },
+    "moon-jae-in": {
+      "wiki": "Moon Jae-in",
+      "wikidata": "Q21001",
+      "image": "President Moon Jae In.jpg",
+      "name": {
+        "en": "Moon Jae-in",
+        "ko": "문재인"
+      }
+    },
+    "yoon-suk-yeol": {
+      "wiki": "Yoon Suk Yeol",
+      "wikidata": "Q16090635",
+      "image": "South Korea President Yoon Suk Yeol portrait.jpg",
+      "name": {
+        "en": "Yoon Suk Yeol",
+        "ko": "윤석열"
+      }
+    },
+    "lee-jae-myung": {
+      "wiki": "Lee Jae Myung",
+      "wikidata": "Q12612463",
+      "image": "President Lee Jae-myung 2025 (cropped).jpg",
+      "name": {
+        "en": "Lee Jae Myung",
+        "ko": "이재명"
+      }
+    }
+  },
+  "parties": {
+    "Democratic Justice Party": {
+      "key": "democratic-justice-party",
+      "wikidata": "Q489162",
+      "name": {
+        "en": "Democratic Justice Party",
+        "ko": "민주정의당"
+      },
+      "bloc": "right",
+      "color": "#004C97"
+    },
+    "Reunification Democratic Party": {
+      "key": "reunification-democratic-party",
+      "wikidata": "Q11279167",
+      "name": {
+        "en": "Reunification Democratic Party",
+        "ko": "통일민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#E60026"
+    },
+    "Peace Democratic Party": {
+      "key": "peace-democratic-party",
+      "wikidata": "Q23994817",
+      "name": {
+        "en": "Peace Democratic Party",
+        "ko": "신민주연합당"
+      },
+      "bloc": "centre-left",
+      "color": "#FADA5E"
+    },
+    "New Democratic Republican Party": {
+      "key": "new-democratic-republican-party",
+      "wikidata": "Q11254989",
+      "name": {
+        "en": "New Democratic Republican Party",
+        "ko": "신민주공화당"
+      },
+      "bloc": "right",
+      "color": "#59955E"
+    },
+    "Hankyoreh Democratic Party": {
+      "key": "hankyoreh-democratic-party",
+      "wikidata": "Q11284846",
+      "name": {
+        "en": "Hankyoreh Democratic Party",
+        "ko": "한겨레민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#FF7F50"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "New Korea Party": {
+      "key": "new-korea-party",
+      "wikidata": "Q7009697",
+      "name": {
+        "en": "New Korea Party",
+        "ko": "신한국당"
+      },
+      "bloc": "right",
+      "color": "#003990"
+    },
+    "Democratic Party (South Korea, 1991)": {
+      "key": "democratic-party",
+      "wikidata": "Q4423134",
+      "name": {
+        "en": "Democratic Party",
+        "ko": "민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#D82634"
+    },
+    "Unification National Party": {
+      "key": "unification-national-party",
+      "wikidata": "Q11279164",
+      "name": {
+        "en": "Unification National Party",
+        "ko": "통일국민당"
+      },
+      "bloc": "centre-right",
+      "color": "#22B14D"
+    },
+    "New Political Reform Party": {
+      "key": "new-political-reform-party",
+      "wikidata": "Q16220068",
+      "name": {
+        "en": "New Political Reform Party",
+        "ko": "신정치개혁당"
+      },
+      "bloc": "centre-right",
+      "color": "#317873"
+    },
+    "National Congress for New Politics": {
+      "key": "national-congress-for-new-politics",
+      "wikidata": "Q11249759",
+      "name": {
+        "en": "National Congress for New Politics",
+        "ko": "새정치국민회의"
+      },
+      "bloc": "centre-left",
+      "color": "#009a44"
+    },
+    "United Liberal Democrats": {
+      "key": "united-liberal-democrats",
+      "wikidata": "Q482723",
+      "name": {
+        "en": "United Liberal Democrats",
+        "ko": "자유민주연합"
+      },
+      "bloc": "centre-right",
+      "color": "#009035"
+    },
+    "Democratic Party (South Korea, 1995)": {
+      "key": "democratic-party-south-korea-1995",
+      "wikidata": "Q11279190",
+      "name": {
+        "en": "Democratic Party",
+        "ko": "통합민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#009D68"
+    },
+    "Liberty Korea Party": {
+      "key": "liberty-korea-party",
+      "wikidata": "Q20916",
+      "name": {
+        "en": "Liberty Korea Party",
+        "ko": "자유한국당"
+      },
+      "bloc": "right",
+      "color": "#C9151E"
+    },
+    "Democratic Party (South Korea, 2000)": {
+      "key": "democratic-party-south-korea-2000",
+      "wikidata": "Q488952",
+      "name": {
+        "en": "Democratic Party",
+        "ko": "민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#00A594"
+    },
+    "Democratic People's Party (South Korea)": {
+      "key": "democratic-people-s-party",
+      "wikidata": "Q11547852",
+      "name": {
+        "en": "Democratic People's Party",
+        "ko": "대한민국의 보수정당#민주국민당 (2000)"
+      },
+      "bloc": "right",
+      "color": "#353F9C"
+    },
+    "New Korea Party of Hope": {
+      "key": "new-korea-party-of-hope",
+      "wikidata": "Q16185164",
+      "name": {
+        "en": "New Korea Party of Hope",
+        "ko": "희망의한국신당"
+      },
+      "bloc": "centre-right",
+      "color": "#283C7B"
+    },
+    "Uri Party": {
+      "key": "uri-party",
+      "wikidata": "Q489124",
+      "name": {
+        "en": "Uri Party",
+        "ko": "열린우리당"
+      },
+      "bloc": "centre-left",
+      "color": "#FFD700"
+    },
+    "Democratic Labor Party (South Korea)": {
+      "key": "democratic-labor-party",
+      "wikidata": "Q484125",
+      "name": {
+        "en": "Democratic Labor Party",
+        "ko": "민주노동당"
+      },
+      "bloc": "left",
+      "color": "#EE7700"
+    },
+    "Democratic Party (South Korea, 2005)": {
+      "key": "democratic-party-south-korea-2000",
+      "wikidata": "Q488952",
+      "name": {
+        "en": "Democratic Party",
+        "ko": "민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#00736D"
+    },
+    "National Integration 21": {
+      "key": "national-integration-21",
+      "wikidata": "Q10855576",
+      "name": {
+        "en": "National Integration 21",
+        "ko": "국민통합21"
+      },
+      "bloc": "other"
+    },
+    "Democratic Party (South Korea, 2008)": {
+      "key": "democratic-party-south-korea-2008",
+      "wikidata": "Q15070101",
+      "name": {
+        "en": "Democratic Party",
+        "ko": "민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#019E33"
+    },
+    "Future Hope Alliance": {
+      "key": "future-hope-alliance",
+      "wikidata": "Q483807",
+      "name": {
+        "en": "Future Hope Alliance",
+        "ko": "미래희망연대"
+      },
+      "bloc": "right",
+      "color": "#0065B3"
+    },
+    "Liberty Forward Party": {
+      "key": "liberty-forward-party",
+      "wikidata": "Q485704",
+      "name": {
+        "en": "Liberty Forward Party",
+        "ko": "선진통일당"
+      },
+      "bloc": "centre-right",
+      "color": "#0067A5"
+    },
+    "Creative Korea Party": {
+      "key": "creative-korea-party",
+      "wikidata": "Q490133",
+      "name": {
+        "en": "Creative Korea Party",
+        "ko": "창조한국당"
+      },
+      "bloc": "centre-left",
+      "color": "#B30000"
+    },
+    "Saenuri Party": {
+      "key": "liberty-korea-party",
+      "wikidata": "Q20916",
+      "name": {
+        "en": "Saenuri Party",
+        "ko": "자유한국당"
+      },
+      "bloc": "right",
+      "color": "#C01920"
+    },
+    "Democratic United Party": {
+      "key": "democratic-united-party",
+      "wikidata": "Q22794",
+      "name": {
+        "en": "Democratic United Party",
+        "ko": "민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#FAC71A"
+    },
+    "Unified Progressive Party": {
+      "key": "unified-progressive-party",
+      "wikidata": "Q483365",
+      "name": {
+        "en": "Unified Progressive Party",
+        "ko": "통합진보당"
+      },
+      "bloc": "left",
+      "color": "#663399"
+    },
+    "People Party (South Korea, 2016)": {
+      "key": "people-party",
+      "wikidata": "Q22262466",
+      "name": {
+        "en": "People Party",
+        "ko": "국민의당"
+      },
+      "bloc": "centre",
+      "color": "#006241"
+    },
+    "Democratic Party of Korea": {
+      "key": "democratic-party-of-korea",
+      "wikidata": "Q15978686",
+      "name": {
+        "en": "Democratic Party of Korea",
+        "ko": "더불어민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#152484"
+    },
+    "Justice Party (South Korea)": {
+      "key": "justice-party",
+      "wikidata": "Q487520",
+      "name": {
+        "en": "Justice Party",
+        "ko": "정의당"
+      },
+      "bloc": "left",
+      "color": "#FFCC00"
+    },
+    "United Future Party / Future Korea Party": {
+      "key": "united-future-party-future-korea-party",
+      "name": {
+        "en": "United Future Party / Future Korea Party"
+      },
+      "bloc": "right"
+    },
+    "Democratic Party / Platform Party": {
+      "key": "democratic-party-platform-party",
+      "name": {
+        "en": "Democratic Party / Platform Party"
+      },
+      "bloc": "centre-left"
+    },
+    "People Party (South Korea, 2020)": {
+      "key": "people-party-south-korea-2020",
+      "wikidata": "Q86021688",
+      "name": {
+        "en": "People Party",
+        "ko": "국민의당"
+      },
+      "bloc": "centre",
+      "color": "#EA5504"
+    },
+    "Open Democratic Party": {
+      "key": "open-democratic-party",
+      "wikidata": "Q87273917",
+      "name": {
+        "en": "Open Democratic Party",
+        "ko": "열린민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#003E98"
+    },
+    "People Power Party / People Future Party": {
+      "key": "people-power-party-people-future-party",
+      "name": {
+        "en": "People Power Party / People Future Party"
+      },
+      "bloc": "right"
+    },
+    "Democratic Party (South Korea, 2015)": {
+      "key": "democratic-party-of-korea",
+      "wikidata": "Q15978686",
+      "name": {
+        "en": "Democratic Party",
+        "ko": "더불어민주당"
+      },
+      "bloc": "centre-left",
+      "color": "#152484"
+    },
+    "Progressive Party (South Korea, 2017)": {
+      "key": "progressive-party",
+      "wikidata": "Q42109033",
+      "name": {
+        "en": "Progressive Party",
+        "ko": "진보당"
+      },
+      "bloc": "left",
+      "color": "#d6001c"
+    },
+    "Basic Income Party": {
+      "key": "basic-income-party",
+      "wikidata": "Q85974516",
+      "name": {
+        "en": "Basic Income Party",
+        "ko": "기본소득당"
+      },
+      "bloc": "centre-left",
+      "color": "#00D2C3"
+    },
+    "Rebuilding Korea Party": {
+      "key": "rebuilding-korea-party",
+      "wikidata": "Q124657368",
+      "name": {
+        "en": "Rebuilding Korea Party",
+        "ko": "조국혁신당"
+      },
+      "bloc": "centre-left",
+      "color": "#2773BA"
+    },
+    "Reform Party (South Korea)": {
+      "key": "reform-party",
+      "wikidata": "Q124335482",
+      "name": {
+        "en": "Reform Party",
+        "ko": "개혁신당"
+      },
+      "bloc": "centre-right",
+      "color": "#ED6C00"
+    },
+    "New Future Party (South Korea)": {
+      "key": "new-future-party",
+      "wikidata": "Q124427745",
+      "name": {
+        "en": "New Future Party",
+        "ko": "새미래민주당"
+      },
+      "bloc": "other",
+      "color": "#45BABD"
+    }
+  }
+}

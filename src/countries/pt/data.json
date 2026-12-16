@@ -10,7 +10,8 @@
    "en",
    "pt"
   ],
-  "emblem": "/countries/pt/emblem.png"
+  "emblem": "/countries/pt/emblem.png",
+  "flag": "/countries/pt/flag.png"
  },
  "chamber": {
   "en": "Assembly of the Republic",

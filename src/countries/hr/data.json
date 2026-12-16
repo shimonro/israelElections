@@ -1,0 +1,1186 @@
+{
+ "meta": {
+  "code": "hr",
+  "slug": "croatia",
+  "name": {
+   "en": "Croatia",
+   "hr": "Hrvatska"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/hr/emblem.png",
+  "flag": "/countries/hr/flag.png"
+ },
+ "chamber": {
+  "en": "Croatian Parliament",
+  "hr": "Hrvatski sabor"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "hr": "Predsjednik Vlade Republike Hrvatske"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "hr": "lijevi centar"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "hr": "politički centar"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "hr": "desni centar"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "hr": "politička desnica"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "hr": "ekstremna desnica"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "hrvoje-sarinic": {
+   "name": {
+    "en": "Hrvoje Šarinić",
+    "hr": "Hrvoje Šarinić"
+   },
+   "photo": "/countries/hr/pm/hrvoje-sarinic.jpg"
+  },
+  "nikica-valentic": {
+   "name": {
+    "en": "Nikica Valentić",
+    "hr": "Nikica Valentić"
+   },
+   "photo": "/countries/hr/pm/nikica-valentic.jpg"
+  },
+  "zlatko-matesa": {
+   "name": {
+    "en": "Zlatko Mateša",
+    "hr": "Zlatko Mateša"
+   },
+   "photo": "/countries/hr/pm/zlatko-matesa.jpg"
+  },
+  "ivica-racan": {
+   "name": {
+    "en": "Ivica Račan",
+    "hr": "Ivica Račan"
+   },
+   "photo": "/countries/hr/pm/ivica-racan.jpg"
+  },
+  "ivo-sanader": {
+   "name": {
+    "en": "Ivo Sanader",
+    "hr": "Ivo Sanader"
+   },
+   "photo": "/countries/hr/pm/ivo-sanader.jpg"
+  },
+  "jadranka-kosor": {
+   "name": {
+    "en": "Jadranka Kosor",
+    "hr": "Jadranka Kosor"
+   },
+   "photo": "/countries/hr/pm/jadranka-kosor.jpg"
+  },
+  "zoran-milanovic": {
+   "name": {
+    "en": "Zoran Milanović",
+    "hr": "Zoran Milanović"
+   },
+   "photo": "/countries/hr/pm/zoran-milanovic.jpg"
+  },
+  "tihomir-oreskovic": {
+   "name": {
+    "en": "Tihomir Orešković",
+    "hr": "Tihomir Orešković"
+   },
+   "photo": "/countries/hr/pm/tihomir-oreskovic.jpg"
+  },
+  "andrej-plenkovic": {
+   "name": {
+    "en": "Andrej Plenković",
+    "hr": "Andrej Plenković"
+   },
+   "photo": "/countries/hr/pm/andrej-plenkovic.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1995",
+   "year": 1992,
+   "pm": "hrvoje-sarinic",
+   "seats": 138,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 85,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "croatian-social-liberal-party",
+     "name": {
+      "en": "Croatian Social Liberal Party",
+      "hr": "Hrvatska socijalno-liberalna stranka"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#F9EB10"
+    },
+    {
+     "id": "social-democratic-party-of-croatia",
+     "name": {
+      "en": "Social Democratic Party of Croatia",
+      "hr": "Socijaldemokratska partija Hrvatske"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "croatian-people-s-party",
+     "name": {
+      "en": "Croatian People's Party",
+      "hr": "Hrvatska narodna stranka - liberalni demokrati"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FF931E"
+    },
+    {
+     "id": "da-ids-rids",
+     "name": {
+      "en": "DA–IDS–RiDS"
+     },
+     "seats": 6,
+     "bloc": "centre"
+    },
+    {
+     "id": "croatian-party-of-rights",
+     "name": {
+      "en": "Croatian Party of Rights",
+      "hr": "Hrvatska stranka prava"
+     },
+     "seats": 5,
+     "bloc": "far-right",
+     "color": "#000000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "croatian-peasant-party",
+     "name": {
+      "en": "Croatian Peasant Party",
+      "hr": "Hrvatska seljačka stranka"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#02B14B"
+    },
+    {
+     "id": "serb-people-s-party",
+     "name": {
+      "en": "Serb People's Party",
+      "hr": "Srpska narodna stranka"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#C6363C"
+    }
+   ]
+  },
+  {
+   "term": "1992–1995",
+   "year": 1993,
+   "pm": "nikica-valentic",
+   "seats": 138,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 85,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "croatian-social-liberal-party",
+     "name": {
+      "en": "Croatian Social Liberal Party",
+      "hr": "Hrvatska socijalno-liberalna stranka"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#F9EB10"
+    },
+    {
+     "id": "social-democratic-party-of-croatia",
+     "name": {
+      "en": "Social Democratic Party of Croatia",
+      "hr": "Socijaldemokratska partija Hrvatske"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "croatian-people-s-party",
+     "name": {
+      "en": "Croatian People's Party",
+      "hr": "Hrvatska narodna stranka - liberalni demokrati"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FF931E"
+    },
+    {
+     "id": "da-ids-rids",
+     "name": {
+      "en": "DA–IDS–RiDS"
+     },
+     "seats": 6,
+     "bloc": "centre"
+    },
+    {
+     "id": "croatian-party-of-rights",
+     "name": {
+      "en": "Croatian Party of Rights",
+      "hr": "Hrvatska stranka prava"
+     },
+     "seats": 5,
+     "bloc": "far-right",
+     "color": "#000000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "croatian-peasant-party",
+     "name": {
+      "en": "Croatian Peasant Party",
+      "hr": "Hrvatska seljačka stranka"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#02B14B"
+    },
+    {
+     "id": "serb-people-s-party",
+     "name": {
+      "en": "Serb People's Party",
+      "hr": "Srpska narodna stranka"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#C6363C"
+    }
+   ]
+  },
+  {
+   "term": "1995–2000",
+   "year": 1995,
+   "pm": "zlatko-matesa",
+   "seats": 127,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 75,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "hss-ids-hns-hkdu-sbhs",
+     "name": {
+      "en": "HSS–IDS–HNS–HKDU–SBHS"
+     },
+     "seats": 16,
+     "bloc": "centre"
+    },
+    {
+     "id": "croatian-social-liberal-party",
+     "name": {
+      "en": "Croatian Social Liberal Party",
+      "hr": "Hrvatska socijalno-liberalna stranka"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#F9EB10"
+    },
+    {
+     "id": "social-democratic-party-of-croatia",
+     "name": {
+      "en": "Social Democratic Party of Croatia",
+      "hr": "Socijaldemokratska partija Hrvatske"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 7,
+     "bloc": "other"
+    },
+    {
+     "id": "croatian-party-of-rights",
+     "name": {
+      "en": "Croatian Party of Rights",
+      "hr": "Hrvatska stranka prava"
+     },
+     "seats": 4,
+     "bloc": "far-right",
+     "color": "#000000"
+    },
+    {
+     "id": "hss-hsls-hns-hkdu-hnd-ids-sdp-hsp1861",
+     "name": {
+      "en": "HSS–HSLS–HNS–HKDU–HND–IDS–SDP–HSP1861"
+     },
+     "seats": 4,
+     "bloc": "centre"
+    },
+    {
+     "id": "istrian-democratic-assembly",
+     "name": {
+      "en": "Istrian Democratic Assembly",
+      "hr": "Istarski demokratski sabor"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0CB14B"
+    }
+   ]
+  },
+  {
+   "term": "2000–2003",
+   "year": 2000,
+   "pm": "ivica-racan",
+   "seats": 151,
+   "results": [
+    {
+     "id": "sdp-hsls-sbhs-pgs",
+     "name": {
+      "en": "SDP–HSLS–SBHS–PGS"
+     },
+     "seats": 71,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "hss-ids-ls-hns-ash",
+     "name": {
+      "en": "HSS–IDS–LS–HNS–ASH"
+     },
+     "seats": 24,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "hsp-hkdu",
+     "name": {
+      "en": "HSP–HKDU"
+     },
+     "seats": 5,
+     "bloc": "right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2003,
+   "pm": "ivo-sanader",
+   "seats": 152,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 66,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "sdp-ids-sld-ls",
+     "name": {
+      "en": "SDP–IDS–SLD–LS"
+     },
+     "seats": 43,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "hns-pgs-sbhs",
+     "name": {
+      "en": "HNS–PGS–SBHS"
+     },
+     "seats": 11,
+     "bloc": "centre"
+    },
+    {
+     "id": "croatian-peasant-party",
+     "name": {
+      "en": "Croatian Peasant Party",
+      "hr": "Hrvatska seljačka stranka"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#02B14B"
+    },
+    {
+     "id": "hsp-zds-ms",
+     "name": {
+      "en": "HSP–ZDS–MS"
+     },
+     "seats": 8,
+     "bloc": "far-right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "hsls-dc",
+     "name": {
+      "en": "HSLS–DC"
+     },
+     "seats": 3,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "croatian-party-of-pensioners",
+     "name": {
+      "en": "Croatian Party of Pensioners",
+      "hr": "Hrvatska stranka umirovljenika"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#004B88"
+    },
+    {
+     "id": "hcsp-hkdu-hdss-hdc-dps",
+     "name": {
+      "en": "HČSP–HKDU–HDSS–HDC–DPS"
+     },
+     "seats": 1,
+     "bloc": "centre-right"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2007,
+   "pm": "ivo-sanader",
+   "seats": 153,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 66,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "social-democratic-party-of-croatia",
+     "name": {
+      "en": "Social Democratic Party of Croatia",
+      "hr": "Socijaldemokratska partija Hrvatske"
+     },
+     "seats": 56,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "hss-hsls-zs-zds-pgs",
+     "name": {
+      "en": "HSS–HSLS–ZS–ZDS–PGS"
+     },
+     "seats": 8,
+     "bloc": "centre"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "croatian-people-s-party",
+     "name": {
+      "en": "Croatian People's Party – Liberal Democrats",
+      "hr": "Hrvatska narodna stranka - liberalni demokrati"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FF931E"
+    },
+    {
+     "id": "croatian-democratic-alliance-of-slavonia-and-baranja",
+     "name": {
+      "en": "Croatian Democratic Alliance of Slavonia and Baranja",
+      "hr": "Hrvatski demokratski savez Slavonije i Baranje"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#990000"
+    },
+    {
+     "id": "istrian-democratic-assembly",
+     "name": {
+      "en": "Istrian Democratic Assembly",
+      "hr": "Istarski demokratski sabor"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#0CB14B"
+    },
+    {
+     "id": "croatian-party-of-pensioners",
+     "name": {
+      "en": "Croatian Party of Pensioners",
+      "hr": "Hrvatska stranka umirovljenika"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#004B88"
+    },
+    {
+     "id": "croatian-party-of-rights",
+     "name": {
+      "en": "Croatian Party of Rights",
+      "hr": "Hrvatska stranka prava"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#000000"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2009,
+   "pm": "jadranka-kosor",
+   "seats": 153,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 66,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "social-democratic-party-of-croatia",
+     "name": {
+      "en": "Social Democratic Party of Croatia",
+      "hr": "Socijaldemokratska partija Hrvatske"
+     },
+     "seats": 56,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "hss-hsls-zs-zds-pgs",
+     "name": {
+      "en": "HSS–HSLS–ZS–ZDS–PGS"
+     },
+     "seats": 8,
+     "bloc": "centre"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "croatian-people-s-party",
+     "name": {
+      "en": "Croatian People's Party – Liberal Democrats",
+      "hr": "Hrvatska narodna stranka - liberalni demokrati"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FF931E"
+    },
+    {
+     "id": "croatian-democratic-alliance-of-slavonia-and-baranja",
+     "name": {
+      "en": "Croatian Democratic Alliance of Slavonia and Baranja",
+      "hr": "Hrvatski demokratski savez Slavonije i Baranje"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#990000"
+    },
+    {
+     "id": "istrian-democratic-assembly",
+     "name": {
+      "en": "Istrian Democratic Assembly",
+      "hr": "Istarski demokratski sabor"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#0CB14B"
+    },
+    {
+     "id": "croatian-party-of-pensioners",
+     "name": {
+      "en": "Croatian Party of Pensioners",
+      "hr": "Hrvatska stranka umirovljenika"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#004B88"
+    },
+    {
+     "id": "croatian-party-of-rights",
+     "name": {
+      "en": "Croatian Party of Rights",
+      "hr": "Hrvatska stranka prava"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#000000"
+    }
+   ]
+  },
+  {
+   "term": "2011–2015",
+   "year": 2011,
+   "pm": "zoran-milanovic",
+   "seats": 151,
+   "results": [
+    {
+     "id": "kukuriku-coalition",
+     "name": {
+      "en": "Kukuriku Coalition"
+     },
+     "seats": 80,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "hdz-coalition",
+     "name": {
+      "en": "HDZ Coalition"
+     },
+     "seats": 47,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "croatian-labourists-labour-party",
+     "name": {
+      "en": "Croatian Labourists – Labour Party",
+      "hr": "Hrvatski laburisti - Stranka rada"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#F4A460"
+    },
+    {
+     "id": "croatian-democratic-alliance-of-slavonia-and-baranja",
+     "name": {
+      "en": "Croatian Democratic Alliance of Slavonia and Baranja",
+      "hr": "Hrvatski demokratski savez Slavonije i Baranje"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#990000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "croatian-peasant-party",
+     "name": {
+      "en": "Croatian Peasant Party",
+      "hr": "Hrvatska seljačka stranka"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#02B14B"
+    },
+    {
+     "id": "hsp-as-hcsp",
+     "name": {
+      "en": "HSP AS–HČSP"
+     },
+     "seats": 1,
+     "bloc": "far-right"
+    }
+   ]
+  },
+  {
+   "term": "2015–2016",
+   "year": 2016,
+   "pm": "tihomir-oreskovic",
+   "seats": 151,
+   "results": [
+    {
+     "id": "patriotic-coalition",
+     "name": {
+      "en": "Patriotic Coalition"
+     },
+     "seats": 59,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "croatia-is-growing",
+     "name": {
+      "en": "Croatia is Growing"
+     },
+     "seats": 56,
+     "bloc": "centre"
+    },
+    {
+     "id": "the-bridge",
+     "name": {
+      "en": "The Bridge",
+      "hr": "Most (hrvatska politička stranka)"
+     },
+     "seats": 19,
+     "bloc": "centre",
+     "color": "#E85726"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "right-to-our-own",
+     "name": {
+      "en": "Right to Our Own"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "labour-and-solidarity",
+     "name": {
+      "en": "Labour and Solidarity"
+     },
+     "seats": 2,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "croatian-democratic-alliance-of-slavonia-and-baranja",
+     "name": {
+      "en": "Croatian Democratic Alliance of Slavonia and Baranja",
+      "hr": "Hrvatski demokratski savez Slavonije i Baranje"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#990000"
+    },
+    {
+     "id": "human-shield-youth-action",
+     "name": {
+      "en": "Human Shield–Youth Action"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "successful-croatia",
+     "name": {
+      "en": "Successful Croatia"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "andrej-plenkovic",
+   "seats": 151,
+   "results": [
+    {
+     "id": "hdz-coalition-hdz-hsls-hds-hrast",
+     "name": {
+      "en": "HDZ Coalition"
+     },
+     "seats": 61,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "people-s-coalition",
+     "name": {
+      "en": "People's Coalition"
+     },
+     "seats": 54,
+     "bloc": "centre"
+    },
+    {
+     "id": "the-bridge",
+     "name": {
+      "en": "The Bridge",
+      "hr": "Most (hrvatska politička stranka)"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#E85726"
+    },
+    {
+     "id": "only-option-coalition",
+     "name": {
+      "en": "Only Option Coalition"
+     },
+     "seats": 8,
+     "bloc": "centre"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "even-stronger-istria",
+     "name": {
+      "en": "Even Stronger Istria"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "for-prime-minister",
+     "name": {
+      "en": "For Prime Minister"
+     },
+     "seats": 2,
+     "bloc": "centre"
+    },
+    {
+     "id": "hdssb-coalition",
+     "name": {
+      "en": "HDSSB Coalition"
+     },
+     "seats": 1,
+     "bloc": "right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2020,
+   "pm": "andrej-plenkovic",
+   "seats": 151,
+   "results": [
+    {
+     "id": "hdz-hsls-hds-hdssb",
+     "name": {
+      "en": "HDZ–HSLS–HDS–HDSSB"
+     },
+     "seats": 66,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "restart-coalition",
+     "name": {
+      "en": "Restart Coalition",
+      "hr": "Rijeke pravde"
+     },
+     "seats": 41,
+     "bloc": "centre-left",
+     "color": "#e00f20"
+    },
+    {
+     "id": "dpms-hs-hks-hrast-bzh-zl-su",
+     "name": {
+      "en": "DPMŠ–HS–HKS–HRAST−BzH–ZL−SU"
+     },
+     "seats": 16,
+     "bloc": "right"
+    },
+    {
+     "id": "the-bridge",
+     "name": {
+      "en": "The Bridge",
+      "hr": "Most (hrvatska politička stranka)"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#E85726"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "green-left",
+     "name": {
+      "en": "Green–Left"
+     },
+     "seats": 7,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "ip-smart-focus",
+     "name": {
+      "en": "IP–Smart–Focus"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "croatian-people-s-party",
+     "name": {
+      "en": "Croatian People's Party – Liberal Democrats",
+      "hr": "Hrvatska narodna stranka - liberalni demokrati"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FF931E"
+    },
+    {
+     "id": "people-s-party-reformists",
+     "name": {
+      "en": "People's Party – Reformists",
+      "hr": "Narodna stranka - Reformisti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#692783"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "andrej-plenkovic",
+   "seats": 151,
+   "results": [
+    {
+     "id": "croatian-democratic-union",
+     "name": {
+      "en": "Croatian Democratic Union",
+      "hr": "Hrvatska demokratska zajednica"
+     },
+     "seats": 61,
+     "bloc": "centre-right",
+     "color": "#005BAA"
+    },
+    {
+     "id": "restart-coalition",
+     "name": {
+      "en": "Rivers of Justice",
+      "hr": "Rijeke pravde"
+     },
+     "seats": 42,
+     "bloc": "other",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "homeland-movement",
+     "name": {
+      "en": "Homeland Movement",
+      "hr": "Domovinski pokret"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#A5A5A5"
+    },
+    {
+     "id": "the-bridge-croatian-sovereignists",
+     "name": {
+      "en": "The Bridge–Croatian Sovereignists"
+     },
+     "seats": 11,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "we-can",
+     "name": {
+      "en": "We can!",
+      "hr": "Možemo!"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#C3D746"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 8,
+     "bloc": "other"
+    },
+    {
+     "id": "istrian-democratic-assembly",
+     "name": {
+      "en": "Istrian Democratic Assembly",
+      "hr": "Istarski demokratski sabor"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#0CB14B"
+    },
+    {
+     "id": "independent-platform-of-the-north",
+     "name": {
+      "en": "Independent Platform of the North",
+      "hr": "Nezavisna platforma Sjevera"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#2c9180"
+    },
+    {
+     "id": "focus-republic",
+     "name": {
+      "en": "Focus–Republic"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Croatian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Hrvoje Šarinić: Copyright © 2007 Vlada Republike Hrvatske., CC BY-SA 4.0, via Wikimedia Commons",
+  "Zlatko Mateša: European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Nikica Valentić: Roberta F., CC BY-SA 3.0, via Wikimedia Commons",
+  "Ivica Račan: European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Ivo Sanader: Roberta F., CC BY-SA 3.0, via Wikimedia Commons",
+  "Zoran Milanović: Presidenza della Repubblica, Attribution, via Wikimedia Commons",
+  "Jadranka Kosor: premier.gov.ru, CC BY 4.0, via Wikimedia Commons",
+  "Andrej Plenković: © European Union 2024 - Source : European Commission, Attribution, via Wikimedia Commons",
+  "Tihomir Orešković: Toni Bitunjac, Attribution, via Wikimedia Commons"
+ ]
+}

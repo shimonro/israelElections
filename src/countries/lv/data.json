@@ -1,0 +1,1915 @@
+{
+ "meta": {
+  "code": "lv",
+  "slug": "latvia",
+  "name": {
+   "en": "Latvia",
+   "lv": "Latvija"
+  },
+  "languages": [
+   "en",
+   "lv"
+  ],
+  "emblem": "/countries/lv/emblem.png",
+  "flag": "/countries/lv/flag.png"
+ },
+ "chamber": {
+  "en": "Saeima",
+  "lv": "Saeima"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "lv": "Latvijas Republikas Ministru prezidents"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "lv": "centriski kreisa politika"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "lv": "centrisms"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "lv": "Centriski labēja politika"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "lv": "labēja politika"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  }
+ ],
+ "pms": {
+  "valdis-birkavs": {
+   "name": {
+    "en": "Valdis Birkavs",
+    "lv": "Valdis Birkavs"
+   },
+   "photo": "/countries/lv/pm/valdis-birkavs.jpg"
+  },
+  "maris-gailis": {
+   "name": {
+    "en": "Māris Gailis",
+    "lv": "Māris Gailis"
+   },
+   "photo": "/countries/lv/pm/maris-gailis.jpg"
+  },
+  "andris-skele": {
+   "name": {
+    "en": "Andris Šķēle",
+    "lv": "Andris Šķēle"
+   },
+   "photo": "/countries/lv/pm/andris-skele.jpg"
+  },
+  "guntars-krasts": {
+   "name": {
+    "en": "Guntars Krasts",
+    "lv": "Guntars Krasts"
+   },
+   "photo": "/countries/lv/pm/guntars-krasts.jpg"
+  },
+  "vilis-kristopans": {
+   "name": {
+    "en": "Vilis Krištopans",
+    "lv": "Vilis Krištopans"
+   },
+   "photo": "/countries/lv/pm/vilis-kristopans.jpg"
+  },
+  "andris-berzins": {
+   "name": {
+    "en": "Andris Bērziņš",
+    "lv": "Andris Bērziņš"
+   },
+   "photo": "/countries/lv/pm/andris-berzins.jpg"
+  },
+  "einars-repse": {
+   "name": {
+    "en": "Einars Repše",
+    "lv": "Einars Repše"
+   },
+   "photo": "/countries/lv/pm/einars-repse.jpg"
+  },
+  "indulis-emsis": {
+   "name": {
+    "en": "Indulis Emsis",
+    "lv": "Indulis Emsis"
+   },
+   "photo": "/countries/lv/pm/indulis-emsis.jpg"
+  },
+  "aigars-kalvitis": {
+   "name": {
+    "en": "Aigars Kalvītis",
+    "lv": "Aigars Kalvītis"
+   },
+   "photo": "/countries/lv/pm/aigars-kalvitis.jpg"
+  },
+  "ivars-godmanis": {
+   "name": {
+    "en": "Ivars Godmanis",
+    "lv": "Ivars Godmanis"
+   },
+   "photo": "/countries/lv/pm/ivars-godmanis.jpg"
+  },
+  "valdis-dombrovskis": {
+   "name": {
+    "en": "Valdis Dombrovskis",
+    "lv": "Valdis Dombrovskis"
+   },
+   "photo": "/countries/lv/pm/valdis-dombrovskis.jpg"
+  },
+  "laimdota-straujuma": {
+   "name": {
+    "en": "Laimdota Straujuma",
+    "lv": "Laimdota Straujuma"
+   },
+   "photo": "/countries/lv/pm/laimdota-straujuma.jpg"
+  },
+  "maris-kucinskis": {
+   "name": {
+    "en": "Māris Kučinskis",
+    "lv": "Māris Kučinskis"
+   },
+   "photo": "/countries/lv/pm/maris-kucinskis.jpg"
+  },
+  "krisjanis-karins": {
+   "name": {
+    "en": "Krišjānis Kariņš",
+    "lv": "Arturs Krišjānis Kariņš"
+   },
+   "photo": "/countries/lv/pm/krisjanis-karins.jpg"
+  },
+  "evika-silina": {
+   "name": {
+    "en": "Evika Siliņa",
+    "lv": "Evika Siliņa"
+   },
+   "photo": "/countries/lv/pm/evika-silina.jpg"
+  },
+  "andris-kulbergs": {
+   "name": {
+    "en": "Andris Kulbergs",
+    "lv": "Andris Kulbergs"
+   },
+   "photo": "/countries/lv/pm/andris-kulbergs.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1993–1995",
+   "year": 1993,
+   "pm": "valdis-birkavs",
+   "seats": 100,
+   "results": [
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "latvian-national-independence-movement",
+     "name": {
+      "en": "Latvian National Independence Movement",
+      "lv": "Latvijas Nacionālās Neatkarības Kustība"
+     },
+     "seats": 15,
+     "bloc": "right",
+     "color": "#902E3B"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "latvian-farmers-union",
+     "name": {
+      "en": "Latvian Farmers' Union",
+      "lv": "Latvijas Zemnieku savienība"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#D5D900"
+    },
+    {
+     "id": "equal-rights",
+     "name": {
+      "en": "Equal Rights",
+      "lv": "Līdztiesība"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#BE1827"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lv": "Kristīgi demokrātiskā savienība"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#F3AE12"
+    },
+    {
+     "id": "democratic-center-party-of-latvia",
+     "name": {
+      "en": "Democratic Center Party of Latvia",
+      "lv": "Demokrātiskā Centra partija"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#861623"
+    }
+   ]
+  },
+  {
+   "term": "1993–1995",
+   "year": 1994,
+   "pm": "maris-gailis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "latvian-national-independence-movement",
+     "name": {
+      "en": "Latvian National Independence Movement",
+      "lv": "Latvijas Nacionālās Neatkarības Kustība"
+     },
+     "seats": 15,
+     "bloc": "right",
+     "color": "#902E3B"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "latvian-farmers-union",
+     "name": {
+      "en": "Latvian Farmers' Union",
+      "lv": "Latvijas Zemnieku savienība"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#D5D900"
+    },
+    {
+     "id": "equal-rights",
+     "name": {
+      "en": "Equal Rights",
+      "lv": "Līdztiesība"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#BE1827"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lv": "Kristīgi demokrātiskā savienība"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#F3AE12"
+    },
+    {
+     "id": "democratic-center-party-of-latvia",
+     "name": {
+      "en": "Democratic Center Party of Latvia",
+      "lv": "Demokrātiskā Centra partija"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#861623"
+    }
+   ]
+  },
+  {
+   "term": "1995–1998",
+   "year": 1995,
+   "pm": "andris-skele",
+   "seats": 100,
+   "results": [
+    {
+     "id": "democratic-party-saimnieks",
+     "name": {
+      "en": "Democratic Party \"Saimnieks\"",
+      "lv": "Demokrātiskā partija \"Saimnieks\""
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#861623"
+    },
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "people-s-movement-for-latvia",
+     "name": {
+      "en": "People's Movement for Latvia",
+      "lv": "Joahims Zīgerists"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#9D2136"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "latvian-unity-party",
+     "name": {
+      "en": "Latvian Unity Party",
+      "lv": "Latvijas Vienības partija"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#DC5356"
+    },
+    {
+     "id": "zs-lkds-ldp",
+     "name": {
+      "en": "ZS–LKDS–LDP"
+     },
+     "seats": 8,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "nkp-zp",
+     "name": {
+      "en": "NKP–ZP"
+     },
+     "seats": 8,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "socialist-party-of-latvia",
+     "name": {
+      "en": "Socialist Party of Latvia",
+      "lv": "Latvijas Sociālistiskā partija"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#B4171E"
+    }
+   ]
+  },
+  {
+   "term": "1995–1998",
+   "year": 1997,
+   "pm": "guntars-krasts",
+   "seats": 100,
+   "results": [
+    {
+     "id": "democratic-party-saimnieks",
+     "name": {
+      "en": "Democratic Party \"Saimnieks\"",
+      "lv": "Demokrātiskā partija \"Saimnieks\""
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#861623"
+    },
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "people-s-movement-for-latvia",
+     "name": {
+      "en": "People's Movement for Latvia",
+      "lv": "Joahims Zīgerists"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#9D2136"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "latvian-unity-party",
+     "name": {
+      "en": "Latvian Unity Party",
+      "lv": "Latvijas Vienības partija"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#DC5356"
+    },
+    {
+     "id": "zs-lkds-ldp",
+     "name": {
+      "en": "ZS–LKDS–LDP"
+     },
+     "seats": 8,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "nkp-zp",
+     "name": {
+      "en": "NKP–ZP"
+     },
+     "seats": 8,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "socialist-party-of-latvia",
+     "name": {
+      "en": "Socialist Party of Latvia",
+      "lv": "Latvijas Sociālistiskā partija"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#B4171E"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 1998,
+   "pm": "vilis-kristopans",
+   "seats": 100,
+   "results": [
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 24,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 21,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "latvian-social-democratic-workers-party",
+     "name": {
+      "en": "Latvian Social Democratic Workers' Party",
+      "lv": "Latvijas Sociāldemokrātiskā Strādnieku partija"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#830D30"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "lv": "Jaunā partija"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#113281"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 1999,
+   "pm": "andris-skele",
+   "seats": 100,
+   "results": [
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 24,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 21,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "latvian-social-democratic-workers-party",
+     "name": {
+      "en": "Latvian Social Democratic Workers' Party",
+      "lv": "Latvijas Sociāldemokrātiskā Strādnieku partija"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#830D30"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "lv": "Jaunā partija"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#113281"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 2000,
+   "pm": "andris-berzins",
+   "seats": 100,
+   "results": [
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 24,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "latvian-way",
+     "name": {
+      "en": "Latvian Way",
+      "lv": "Latvijas Ceļš"
+     },
+     "seats": 21,
+     "bloc": "centre",
+     "color": "#FFE200"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "national-harmony-party",
+     "name": {
+      "en": "National Harmony Party",
+      "lv": "Tautas saskaņas partija"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#8A2A30"
+    },
+    {
+     "id": "latvian-social-democratic-workers-party",
+     "name": {
+      "en": "Latvian Social Democratic Workers' Party",
+      "lv": "Latvijas Sociāldemokrātiskā Strādnieku partija"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#830D30"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "lv": "Jaunā partija"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#113281"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2002,
+   "pm": "einars-repse",
+   "seats": 100,
+   "results": [
+    {
+     "id": "new-era-party",
+     "name": {
+      "en": "New Era Party",
+      "lv": "Jaunais laiks"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#26395D"
+    },
+    {
+     "id": "for-human-rights-in-united-latvia",
+     "name": {
+      "en": "For Human Rights in United Latvia",
+      "lv": "Latvijas Krievu savienība"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#2268C1"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "latvia-s-first-party",
+     "name": {
+      "en": "Latvia's First Party",
+      "lv": "Latvijas Pirmā partija"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#582B64"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#FFC622"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2004,
+   "pm": "indulis-emsis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "new-era-party",
+     "name": {
+      "en": "New Era Party",
+      "lv": "Jaunais laiks"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#26395D"
+    },
+    {
+     "id": "for-human-rights-in-united-latvia",
+     "name": {
+      "en": "For Human Rights in United Latvia",
+      "lv": "Latvijas Krievu savienība"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#2268C1"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "latvia-s-first-party",
+     "name": {
+      "en": "Latvia's First Party",
+      "lv": "Latvijas Pirmā partija"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#582B64"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#FFC622"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2004,
+   "pm": "aigars-kalvitis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "new-era-party",
+     "name": {
+      "en": "New Era Party",
+      "lv": "Jaunais laiks"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#26395D"
+    },
+    {
+     "id": "for-human-rights-in-united-latvia",
+     "name": {
+      "en": "For Human Rights in United Latvia",
+      "lv": "Latvijas Krievu savienība"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#2268C1"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "latvia-s-first-party",
+     "name": {
+      "en": "Latvia's First Party",
+      "lv": "Latvijas Pirmā partija"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#582B64"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#FFC622"
+    }
+   ]
+  },
+  {
+   "term": "2006–2010",
+   "year": 2006,
+   "pm": "aigars-kalvitis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "new-era-party",
+     "name": {
+      "en": "New Era Party",
+      "lv": "Jaunais laiks"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#26395D"
+    },
+    {
+     "id": "harmony-centre",
+     "name": {
+      "en": "Harmony Centre",
+      "lv": "Saskaņas Centrs"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F37D5D"
+    },
+    {
+     "id": "latvia-s-first-party-latvian-way",
+     "name": {
+      "en": "Latvia's First Party/Latvian Way",
+      "lv": "LPP/LC"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#682376"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "for-human-rights-in-united-latvia",
+     "name": {
+      "en": "Latvian Russian Union",
+      "lv": "Latvijas Krievu savienība"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#3560A9"
+    }
+   ]
+  },
+  {
+   "term": "2006–2010",
+   "year": 2007,
+   "pm": "ivars-godmanis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "new-era-party",
+     "name": {
+      "en": "New Era Party",
+      "lv": "Jaunais laiks"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#26395D"
+    },
+    {
+     "id": "harmony-centre",
+     "name": {
+      "en": "Harmony Centre",
+      "lv": "Saskaņas Centrs"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F37D5D"
+    },
+    {
+     "id": "latvia-s-first-party-latvian-way",
+     "name": {
+      "en": "Latvia's First Party/Latvian Way",
+      "lv": "LPP/LC"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#682376"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "for-human-rights-in-united-latvia",
+     "name": {
+      "en": "Latvian Russian Union",
+      "lv": "Latvijas Krievu savienība"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#3560A9"
+    }
+   ]
+  },
+  {
+   "term": "2006–2010",
+   "year": 2009,
+   "pm": "valdis-dombrovskis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "lv": "Tautas partija"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#F79239"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "new-era-party",
+     "name": {
+      "en": "New Era Party",
+      "lv": "Jaunais laiks"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#26395D"
+    },
+    {
+     "id": "harmony-centre",
+     "name": {
+      "en": "Harmony Centre",
+      "lv": "Saskaņas Centrs"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F37D5D"
+    },
+    {
+     "id": "latvia-s-first-party-latvian-way",
+     "name": {
+      "en": "Latvia's First Party/Latvian Way",
+      "lv": "LPP/LC"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#682376"
+    },
+    {
+     "id": "for-fatherland-and-freedom-lnnk",
+     "name": {
+      "en": "For Fatherland and Freedom/LNNK",
+      "lv": "Tēvzemei un Brīvībai/LNNK"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FFC622"
+    },
+    {
+     "id": "for-human-rights-in-united-latvia",
+     "name": {
+      "en": "Latvian Russian Union",
+      "lv": "Latvijas Krievu savienība"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#3560A9"
+    }
+   ]
+  },
+  {
+   "term": "2010–2011",
+   "year": 2010,
+   "pm": "valdis-dombrovskis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity",
+      "lv": "Vienotība"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#85B821"
+    },
+    {
+     "id": "harmony-centre",
+     "name": {
+      "en": "Harmony Centre",
+      "lv": "Saskaņas Centrs"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#F37D5D"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "for-a-good-latvia",
+     "name": {
+      "en": "For a Good Latvia",
+      "lv": "Par Labu Latviju!"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#800000"
+    }
+   ]
+  },
+  {
+   "term": "2011–2014",
+   "year": 2011,
+   "pm": "valdis-dombrovskis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "harmony-centre",
+     "name": {
+      "en": "Harmony Centre",
+      "lv": "Saskaņas Centrs"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#F37D5D"
+    },
+    {
+     "id": "reform-party",
+     "name": {
+      "en": "Reform Party",
+      "lv": "Reformu partija"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#10A5DF"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity",
+      "lv": "Vienotība"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#85B821"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    }
+   ]
+  },
+  {
+   "term": "2011–2014",
+   "year": 2014,
+   "pm": "laimdota-straujuma",
+   "seats": 100,
+   "results": [
+    {
+     "id": "harmony-centre",
+     "name": {
+      "en": "Harmony Centre",
+      "lv": "Saskaņas Centrs"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#F37D5D"
+    },
+    {
+     "id": "reform-party",
+     "name": {
+      "en": "Reform Party",
+      "lv": "Reformu partija"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#10A5DF"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity",
+      "lv": "Vienotība"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#85B821"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    }
+   ]
+  },
+  {
+   "term": "2014–2018",
+   "year": 2014,
+   "pm": "laimdota-straujuma",
+   "seats": 100,
+   "results": [
+    {
+     "id": "social-democratic-party-harmony",
+     "name": {
+      "en": "Social Democratic Party \"Harmony\"",
+      "lv": "Saskaņa"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#EE222B"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity",
+      "lv": "Vienotība"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#85B821"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "latvian-association-of-regions",
+     "name": {
+      "en": "Latvian Association of Regions",
+      "lv": "Latvijas Reģionu apvienība"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#0E3267"
+    },
+    {
+     "id": "awakening",
+     "name": {
+      "en": "Awakening",
+      "lv": "Atmoda"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#CF1F25"
+    }
+   ]
+  },
+  {
+   "term": "2014–2018",
+   "year": 2016,
+   "pm": "maris-kucinskis",
+   "seats": 100,
+   "results": [
+    {
+     "id": "social-democratic-party-harmony",
+     "name": {
+      "en": "Social Democratic Party \"Harmony\"",
+      "lv": "Saskaņa"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#EE222B"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity",
+      "lv": "Vienotība"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#85B821"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "latvian-association-of-regions",
+     "name": {
+      "en": "Latvian Association of Regions",
+      "lv": "Latvijas Reģionu apvienība"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#0E3267"
+    },
+    {
+     "id": "awakening",
+     "name": {
+      "en": "Awakening",
+      "lv": "Atmoda"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#CF1F25"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2019,
+   "pm": "krisjanis-karins",
+   "seats": 100,
+   "results": [
+    {
+     "id": "social-democratic-party-harmony",
+     "name": {
+      "en": "Social Democratic Party \"Harmony\"",
+      "lv": "Saskaņa"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#EE222B"
+    },
+    {
+     "id": "for-a-humane-latvia",
+     "name": {
+      "en": "For a Humane Latvia",
+      "lv": "Par cilvēcīgu Latviju"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#00ACB4"
+    },
+    {
+     "id": "new-conservative-party",
+     "name": {
+      "en": "New Conservative Party",
+      "lv": "Jaunā konservatīvā partija"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#182956"
+    },
+    {
+     "id": "development-for",
+     "name": {
+      "en": "Development/For!",
+      "lv": "Attīstībai/Par!"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "new-unity",
+     "name": {
+      "en": "New Unity",
+      "lv": "Jaunā Vienotība"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#6AB647"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2022,
+   "pm": "krisjanis-karins",
+   "seats": 100,
+   "results": [
+    {
+     "id": "new-unity",
+     "name": {
+      "en": "New Unity",
+      "lv": "Jaunā Vienotība"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#6AB647"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "united-list",
+     "name": {
+      "en": "United List",
+      "lv": "Apvienotais saraksts"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#FFAC01"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "for-stability",
+     "name": {
+      "en": "For Stability!",
+      "lv": "Stabilitātei!"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#F08418"
+    },
+    {
+     "id": "the-progressives",
+     "name": {
+      "en": "The Progressives",
+      "lv": "Progresīvie"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E64632"
+    },
+    {
+     "id": "latvia-first",
+     "name": {
+      "en": "Latvia First",
+      "lv": "Latvija pirmajā vietā"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#A8343C"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2023,
+   "pm": "evika-silina",
+   "seats": 100,
+   "results": [
+    {
+     "id": "new-unity",
+     "name": {
+      "en": "New Unity",
+      "lv": "Jaunā Vienotība"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#6AB647"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "united-list",
+     "name": {
+      "en": "United List",
+      "lv": "Apvienotais saraksts"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#FFAC01"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "for-stability",
+     "name": {
+      "en": "For Stability!",
+      "lv": "Stabilitātei!"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#F08418"
+    },
+    {
+     "id": "the-progressives",
+     "name": {
+      "en": "The Progressives",
+      "lv": "Progresīvie"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E64632"
+    },
+    {
+     "id": "latvia-first",
+     "name": {
+      "en": "Latvia First",
+      "lv": "Latvija pirmajā vietā"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#A8343C"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2026,
+   "pm": "andris-kulbergs",
+   "seats": 100,
+   "results": [
+    {
+     "id": "new-unity",
+     "name": {
+      "en": "New Unity",
+      "lv": "Jaunā Vienotība"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#6AB647"
+    },
+    {
+     "id": "union-of-greens-and-farmers",
+     "name": {
+      "en": "Union of Greens and Farmers",
+      "lv": "Zaļo un Zemnieku savienība"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#02723A"
+    },
+    {
+     "id": "united-list",
+     "name": {
+      "en": "United List",
+      "lv": "Apvienotais saraksts"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#FFAC01"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "for-stability",
+     "name": {
+      "en": "For Stability!",
+      "lv": "Stabilitātei!"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#F08418"
+    },
+    {
+     "id": "the-progressives",
+     "name": {
+      "en": "The Progressives",
+      "lv": "Progresīvie"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E64632"
+    },
+    {
+     "id": "latvia-first",
+     "name": {
+      "en": "Latvia First",
+      "lv": "Latvija pirmajā vietā"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#A8343C"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "andris-kulbergs",
+   "seats": 100,
+   "results": [
+    {
+     "id": "united-list",
+     "name": {
+      "en": "United List",
+      "lv": "Apvienotais saraksts"
+     },
+     "seats": 41,
+     "bloc": "centre",
+     "color": "#FFAC01"
+    },
+    {
+     "id": "latvia-first",
+     "name": {
+      "en": "Latvia First",
+      "lv": "Latvija pirmajā vietā"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#A8343C"
+    },
+    {
+     "id": "sovereign-power-alliance-of-young-latvians",
+     "name": {
+      "en": "Sovereign Power–Alliance of Young Latvians"
+     },
+     "seats": 15,
+     "bloc": "right"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lv": "Nacionālā apvienība \"Visu Latvijai!\"—\"Tēvzemei un Brīvībai/LNNK\""
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#932330"
+    },
+    {
+     "id": "the-progressives",
+     "name": {
+      "en": "The Progressives",
+      "lv": "Progresīvie"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E64632"
+    },
+    {
+     "id": "new-unity",
+     "name": {
+      "en": "New Unity",
+      "lv": "Jaunā Vienotība"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#6AB647"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Ivars Godmanis: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Māris Gailis: State Chancellery of Latvia, CC BY-SA 2.0, via Wikimedia Commons",
+  "Andris Šķēle: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Valdis Birkavs: International Magazine Services, CC BY-SA 4.0, via Wikimedia Commons",
+  "Guntars Krasts: Valsts kanceleja/ State Chancellery from Rīga, Latvija, CC BY-SA 2.0, via Wikimedia Commons",
+  "Andris Bērziņš: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Einars Repše: Dardedze, CC BY-SA 3.0, via Wikimedia Commons",
+  "Vilis Krištopans: © European Union, 1998 – 2026, European Parliament, via Wikimedia Commons",
+  "Indulis Emsis: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Valdis Dombrovskis: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+  "Laimdota Straujuma: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Aigars Kalvītis: Magnus Fröderberg, CC BY 2.5 dk, via Wikimedia Commons",
+  "Māris Kučinskis: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Krišjānis Kariņš: Foto-AG Gymnasium Melle, CC BY-SA 3.0, via Wikimedia Commons",
+  "Andris Kulbergs: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Evika Siliņa: European Union, Attribution, via Wikimedia Commons"
+ ]
+}

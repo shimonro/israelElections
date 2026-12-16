@@ -1,0 +1,576 @@
+{
+  "code": "lu",
+  "slug": "luxembourg",
+  "name": {
+    "en": "Luxembourg",
+    "lb": "Lëtzebuerg",
+    "fr": "Luxembourg"
+  },
+  "languages": [
+    "en",
+    "lb",
+    "fr"
+  ],
+  "from": 1945,
+  "wikidata": "Q32",
+  "office": "Q1344632",
+  "chamber": {
+    "en": "Chamber of Deputies",
+    "lb": "Chamber",
+    "fr": "Chamber"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "lb": "Premierminister vu Lëtzebuerg",
+    "fr": "Premier ministre"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "lb": "Lénksextremismus",
+        "fr": "extrême gauche"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "lb": "Lénks (Politik)",
+        "fr": "gauche"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "lb": "Mëtt-lénks",
+        "fr": "centre gauche"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "lb": "Zentrum (Politik)",
+        "fr": "centrisme"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "fr": "centre droit"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "lb": "Riets (Politik)",
+        "fr": "droite"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2023_Luxembourg_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1945,
+      "wiki": "1945 Luxembourg general election",
+      "date": "1945-10-21",
+      "key": "1945"
+    },
+    {
+      "year": 1948,
+      "wiki": "1948 Luxembourg general election",
+      "date": "1948-06-06",
+      "key": "1948"
+    },
+    {
+      "year": 1951,
+      "wiki": "1951 Luxembourg general election",
+      "date": "1951-06-03",
+      "key": "1951"
+    },
+    {
+      "year": 1954,
+      "wiki": "1954 Luxembourg general election",
+      "date": "1954-05-30",
+      "key": "1954"
+    },
+    {
+      "year": 1959,
+      "wiki": "1959 Luxembourg general election",
+      "date": "1959-02-01",
+      "key": "1959"
+    },
+    {
+      "year": 1964,
+      "wiki": "1964 Luxembourg general election",
+      "date": "1964-06-07",
+      "key": "1964"
+    },
+    {
+      "year": 1968,
+      "wiki": "1968 Luxembourg general election",
+      "date": "1968-12-15",
+      "key": "1968"
+    },
+    {
+      "year": 1974,
+      "wiki": "1974 Luxembourg general election",
+      "date": "1974-05-26",
+      "key": "1974"
+    },
+    {
+      "year": 1979,
+      "wiki": "1979 Luxembourg general election",
+      "date": "1979-06-10",
+      "key": "1979"
+    },
+    {
+      "year": 1984,
+      "wiki": "1984 Luxembourg general election",
+      "date": "1984-06-17",
+      "key": "1984"
+    },
+    {
+      "year": 1989,
+      "wiki": "1989 Luxembourg general election",
+      "date": "1989-06-18",
+      "key": "1989"
+    },
+    {
+      "year": 1994,
+      "wiki": "1994 Luxembourg general election",
+      "date": "1994-06-12",
+      "key": "1994"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Luxembourg general election",
+      "date": "1999-06-13",
+      "key": "1999"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Luxembourg general election",
+      "date": "2004-06-13",
+      "key": "2004"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Luxembourg general election",
+      "date": "2009-06-07",
+      "key": "2009"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Luxembourg general election",
+      "date": "2013-10-20",
+      "key": "2013"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Luxembourg general election",
+      "date": "2018-10-14",
+      "key": "2018"
+    },
+    {
+      "year": 2023,
+      "wiki": "2023 Luxembourg general election",
+      "date": "2023-10-08",
+      "key": "2023"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1945,
+      "date": "1945-10-21",
+      "election": "1945",
+      "pm": "pierre-dupong"
+    },
+    {
+      "year": 1948,
+      "date": "1948-06-06",
+      "election": "1948",
+      "pm": "pierre-dupong"
+    },
+    {
+      "year": 1951,
+      "date": "1951-06-03",
+      "election": "1951",
+      "pm": "pierre-dupong"
+    },
+    {
+      "year": 1953,
+      "date": "1953-12-29",
+      "election": "1951",
+      "pm": "joseph-bech"
+    },
+    {
+      "year": 1954,
+      "date": "1954-05-30",
+      "election": "1954",
+      "pm": "joseph-bech"
+    },
+    {
+      "year": 1958,
+      "date": "1958-03-29",
+      "election": "1954",
+      "pm": "pierre-frieden"
+    },
+    {
+      "year": 1959,
+      "date": "1959-03-02",
+      "election": "1959",
+      "pm": "pierre-werner"
+    },
+    {
+      "year": 1964,
+      "date": "1964-06-07",
+      "election": "1964",
+      "pm": "pierre-werner"
+    },
+    {
+      "year": 1968,
+      "date": "1968-12-15",
+      "election": "1968",
+      "pm": "pierre-werner"
+    },
+    {
+      "year": 1974,
+      "date": "1974-06-15",
+      "election": "1974",
+      "pm": "gaston-thorn"
+    },
+    {
+      "year": 1979,
+      "date": "1979-07-16",
+      "election": "1979",
+      "pm": "pierre-werner"
+    },
+    {
+      "year": 1984,
+      "date": "1984-07-20",
+      "election": "1984",
+      "pm": "jacques-santer"
+    },
+    {
+      "year": 1989,
+      "date": "1989-06-18",
+      "election": "1989",
+      "pm": "jacques-santer"
+    },
+    {
+      "year": 1994,
+      "date": "1994-06-12",
+      "election": "1994",
+      "pm": "jacques-santer"
+    },
+    {
+      "year": 1995,
+      "date": "1995-01-20",
+      "election": "1994",
+      "pm": "jean-claude-juncker"
+    },
+    {
+      "year": 1999,
+      "date": "1999-06-13",
+      "election": "1999",
+      "pm": "jean-claude-juncker"
+    },
+    {
+      "year": 2004,
+      "date": "2004-06-13",
+      "election": "2004",
+      "pm": "jean-claude-juncker"
+    },
+    {
+      "year": 2009,
+      "date": "2009-06-07",
+      "election": "2009",
+      "pm": "jean-claude-juncker"
+    },
+    {
+      "year": 2013,
+      "date": "2013-12-05",
+      "election": "2013",
+      "pm": "xavier-bettel"
+    },
+    {
+      "year": 2018,
+      "date": "2018-10-14",
+      "election": "2018",
+      "pm": "xavier-bettel"
+    },
+    {
+      "year": 2023,
+      "date": "2023-11-17",
+      "election": "2023",
+      "pm": "luc-frieden"
+    }
+  ],
+  "pms": {
+    "pierre-dupong": {
+      "wiki": "Pierre Dupong",
+      "wikidata": "Q945927",
+      "image": "Pierre Dupong, Benelux conference The Hague March 1949, Luxembourg Delegation.jpg",
+      "name": {
+        "en": "Pierre Dupong",
+        "lb": "Pierre Dupong",
+        "fr": "Pierre Dupong"
+      }
+    },
+    "joseph-bech": {
+      "wiki": "Joseph Bech",
+      "wikidata": "Q315685",
+      "image": "Joseph Bech (detail).jpg",
+      "name": {
+        "en": "Joseph Bech",
+        "lb": "Joseph Bech",
+        "fr": "Joseph Bech"
+      }
+    },
+    "pierre-frieden": {
+      "wiki": "Pierre Frieden",
+      "wikidata": "Q706106",
+      "image": "Pierre Frieden 1954.jpg",
+      "name": {
+        "en": "Pierre Frieden",
+        "lb": "Pierre Frieden",
+        "fr": "Pierre Frieden"
+      }
+    },
+    "pierre-werner": {
+      "wiki": "Pierre Werner",
+      "wikidata": "Q315661",
+      "image": "Pierre Werner 204g.jpg",
+      "name": {
+        "en": "Pierre Werner",
+        "lb": "Pierre Werner",
+        "fr": "Pierre Werner"
+      }
+    },
+    "gaston-thorn": {
+      "wiki": "Gaston Thorn",
+      "wikidata": "Q295128",
+      "image": "Gaston Thorn 1990 (cropped).jpg",
+      "name": {
+        "en": "Gaston Thorn",
+        "lb": "Gaston Thorn",
+        "fr": "Gaston Thorn"
+      }
+    },
+    "jacques-santer": {
+      "wiki": "Jacques Santer",
+      "wikidata": "Q39659",
+      "image": "Jacques Santer 2025 (cropped).jpg",
+      "name": {
+        "en": "Jacques Santer",
+        "lb": "Jacques Santer",
+        "fr": "Jacques Santer"
+      }
+    },
+    "jean-claude-juncker": {
+      "wiki": "Jean-Claude Juncker",
+      "wikidata": "Q57661",
+      "image": "Jean-Claude Juncker April 2019.jpg",
+      "name": {
+        "en": "Jean-Claude Juncker",
+        "lb": "Jean-Claude Juncker",
+        "fr": "Jean-Claude Juncker"
+      }
+    },
+    "xavier-bettel": {
+      "wiki": "Xavier Bettel",
+      "wikidata": "Q561213",
+      "image": "Xavier Bettel 2025 (cropped).jpg",
+      "name": {
+        "en": "Xavier Bettel",
+        "lb": "Xavier Bettel",
+        "fr": "Xavier Bettel"
+      }
+    },
+    "luc-frieden": {
+      "wiki": "Luc Frieden",
+      "wikidata": "Q592101",
+      "image": "Luc Frieden EP 2025 (cropped).jpg",
+      "name": {
+        "en": "Luc Frieden",
+        "lb": "Luc Frieden",
+        "fr": "Luc Frieden"
+      }
+    }
+  },
+  "parties": {
+    "Christian Social People's Party": {
+      "key": "christian-social-people-s-party",
+      "wikidata": "Q1344670",
+      "name": {
+        "en": "Christian Social People's Party",
+        "lb": "CSV",
+        "fr": "Parti populaire chrétien-social"
+      },
+      "bloc": "centre-right",
+      "color": "#FFC300"
+    },
+    "Luxembourg Socialist Workers' Party": {
+      "key": "luxembourg-socialist-workers-party",
+      "wikidata": "Q1070311",
+      "name": {
+        "en": "Luxembourg Socialist Workers' Party",
+        "lb": "LSAP",
+        "fr": "Parti ouvrier socialiste luxembourgeois"
+      },
+      "bloc": "centre-left",
+      "color": "#F10035"
+    },
+    "Democratic Party (Luxembourg)": {
+      "key": "democratic-party",
+      "wikidata": "Q1029792",
+      "name": {
+        "en": "Democratic Party",
+        "lb": "Demokratesch Partei",
+        "fr": "Parti démocratique"
+      },
+      "bloc": "centre",
+      "color": "#002C4F"
+    },
+    "Communist Party of Luxembourg": {
+      "key": "communist-party-of-luxembourg",
+      "wikidata": "Q321673",
+      "name": {
+        "en": "Communist Party of Luxembourg",
+        "lb": "KPL",
+        "fr": "Parti communiste luxembourgeois"
+      },
+      "bloc": "far-left",
+      "color": "#CC0000"
+    },
+    "Party of Independents of the East": {
+      "key": "party-of-independents-of-the-east",
+      "wikidata": "Q21714689",
+      "name": {
+        "en": "Party of Independents of the East",
+        "lb": "Onofhängeg Lénkspartei",
+        "fr": "Parti des indépendants de l'Est"
+      },
+      "bloc": "other",
+      "color": "#00FFFF"
+    },
+    "Popular Independent Movement": {
+      "key": "popular-independent-movement",
+      "wikidata": "Q7229703",
+      "name": {
+        "en": "Popular Independent Movement",
+        "lb": "Mouvement indépendant populaire",
+        "fr": "Mouvement indépendant populaire"
+      },
+      "bloc": "other"
+    },
+    "Social Democratic Party (Luxembourg)": {
+      "key": "social-democratic-party",
+      "wikidata": "Q3246842",
+      "name": {
+        "en": "Social Democratic Party",
+        "lb": "SDP",
+        "fr": "Parti social-démocrate"
+      },
+      "bloc": "centre-left"
+    },
+    "Enrôlés de Force": {
+      "key": "enroles-de-force",
+      "wikidata": "Q5379896",
+      "name": {
+        "en": "Enrôlés de Force",
+        "lb": "Enrôlés de force",
+        "fr": "Enrôlés de force"
+      },
+      "bloc": "other"
+    },
+    "Independent Socialist Party (Luxembourg)": {
+      "key": "independent-socialist-party",
+      "wikidata": "Q15978798",
+      "name": {
+        "en": "Independent Socialist Party",
+        "lb": "Parti socialiste indépendant",
+        "fr": "Parti socialiste indépendant"
+      },
+      "bloc": "other",
+      "color": "#F8D821"
+    },
+    "The Greens (Luxembourg)": {
+      "key": "the-greens",
+      "wikidata": "Q767761",
+      "name": {
+        "en": "The Greens",
+        "lb": "déi gréng",
+        "fr": "Les Verts"
+      },
+      "bloc": "centre-left",
+      "color": "#8EB74A"
+    },
+    "Alternative Democratic Reform Party": {
+      "key": "alternative-democratic-reform-party",
+      "wikidata": "Q339280",
+      "name": {
+        "en": "Alternative Democratic Reform Party",
+        "lb": "ADR",
+        "fr": "Parti réformiste d'alternative démocratique"
+      },
+      "bloc": "right",
+      "color": "#00AAE5"
+    },
+    "The Left (Luxembourg)": {
+      "key": "the-left",
+      "wikidata": "Q1270494",
+      "name": {
+        "en": "The Left",
+        "lb": "Déi Lénk",
+        "fr": "La Gauche"
+      },
+      "bloc": "left",
+      "color": "#8F0109"
+    },
+    "Pirate Party Luxembourg": {
+      "key": "pirate-party-luxembourg",
+      "wikidata": "Q3079953",
+      "name": {
+        "en": "Pirate Party Luxembourg",
+        "lb": "Piratepartei Lëtzebuerg",
+        "fr": "Parti pirate"
+      },
+      "bloc": "other",
+      "color": "#993399"
+    }
+  }
+}

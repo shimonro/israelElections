@@ -12,7 +12,8 @@
    "nb",
    "nn"
   ],
-  "emblem": "/countries/no/emblem.png"
+  "emblem": "/countries/no/emblem.png",
+  "flag": "/countries/no/flag.png"
  },
  "chamber": {
   "en": "Storting"

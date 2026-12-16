@@ -1,0 +1,1721 @@
+{
+ "meta": {
+  "code": "tw",
+  "slug": "taiwan",
+  "name": {
+   "en": "Taiwan",
+   "zh-tw": "中華民國",
+   "ami": "Taywan"
+  },
+  "languages": [
+   "en",
+   "zh-tw"
+  ],
+  "emblem": "/countries/tw/emblem.png",
+  "flag": "/countries/tw/flag.png"
+ },
+ "chamber": {
+  "en": "Legislative Yuan"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Premier",
+  "zh-tw": "行政院院長",
+  "ami": "行政院院長"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "zh-tw": "左派"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "zh-tw": "中間偏左"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "zh-tw": "中間派"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "lien-chan": {
+   "name": {
+    "en": "Lien Chan",
+    "zh-tw": "連戰"
+   },
+   "photo": "/countries/tw/pm/lien-chan.jpg"
+  },
+  "vincent-siew": {
+   "name": {
+    "en": "Vincent Siew",
+    "zh-tw": "蕭萬長"
+   },
+   "photo": "/countries/tw/pm/vincent-siew.jpg"
+  },
+  "tang-fei": {
+   "name": {
+    "en": "Tang Fei",
+    "zh-tw": "唐飛"
+   },
+   "photo": "/countries/tw/pm/tang-fei.jpg"
+  },
+  "chang-chun-hsiung": {
+   "name": {
+    "en": "Chang Chun-hsiung"
+   },
+   "photo": "/countries/tw/pm/chang-chun-hsiung.jpg"
+  },
+  "yu-shyi-kun": {
+   "name": {
+    "en": "Yu Shyi-kun",
+    "zh-tw": "游錫堃"
+   },
+   "photo": "/countries/tw/pm/yu-shyi-kun.jpg"
+  },
+  "frank-hsieh": {
+   "name": {
+    "en": "Frank Hsieh",
+    "zh-tw": "謝長廷"
+   },
+   "photo": "/countries/tw/pm/frank-hsieh.jpg"
+  },
+  "su-tseng-chang": {
+   "name": {
+    "en": "Su Tseng-chang",
+    "zh-tw": "蘇貞昌"
+   },
+   "photo": "/countries/tw/pm/su-tseng-chang.png"
+  },
+  "liu-chao-shiuan": {
+   "name": {
+    "en": "Liu Chao-shiuan",
+    "zh-tw": "劉兆玄"
+   },
+   "photo": "/countries/tw/pm/liu-chao-shiuan.jpg"
+  },
+  "wu-den-yih": {
+   "name": {
+    "en": "Wu Den-yih",
+    "zh-tw": "吳敦義"
+   },
+   "photo": "/countries/tw/pm/wu-den-yih.jpg"
+  },
+  "sean-chen": {
+   "name": {
+    "en": "Sean Chen",
+    "zh-tw": "陳沖"
+   },
+   "photo": "/countries/tw/pm/sean-chen.jpg"
+  },
+  "jiang-yi-huah": {
+   "name": {
+    "en": "Jiang Yi-huah",
+    "zh-tw": "江宜樺",
+    "ami": "Jiang Yi-huah"
+   },
+   "photo": "/countries/tw/pm/jiang-yi-huah.jpg"
+  },
+  "mao-chi-kuo": {
+   "name": {
+    "en": "Mao Chi-kuo",
+    "zh-tw": "毛治國"
+   },
+   "photo": "/countries/tw/pm/mao-chi-kuo.jpg"
+  },
+  "simon-chang": {
+   "name": {
+    "en": "Simon Chang",
+    "zh-tw": "張善政"
+   },
+   "photo": "/countries/tw/pm/simon-chang.jpg"
+  },
+  "lin-chuan": {
+   "name": {
+    "en": "Lin Chuan",
+    "zh-tw": "林全"
+   },
+   "photo": "/countries/tw/pm/lin-chuan.jpg"
+  },
+  "lai-ching-te": {
+   "name": {
+    "en": "Lai Ching-te",
+    "zh-tw": "賴清德",
+    "ami": "Lay Cingte"
+   },
+   "photo": "/countries/tw/pm/lai-ching-te.jpg"
+  },
+  "chen-chien-jen": {
+   "name": {
+    "en": "Chen Chien-jen",
+    "zh-tw": "陳建仁"
+   },
+   "photo": "/countries/tw/pm/chen-chien-jen.png"
+  },
+  "cho-jung-tai": {
+   "name": {
+    "en": "Cho Jung-tai",
+    "zh-tw": "卓榮泰"
+   },
+   "photo": "/countries/tw/pm/cho-jung-tai.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1995",
+   "year": 1993,
+   "pm": "lien-chan",
+   "seats": 162,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 95,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 51,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 14,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "chinese-social-democratic-party",
+     "name": {
+      "en": "Chinese Social Democratic Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FFD900"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1995–1998",
+   "year": 1995,
+   "pm": "lien-chan",
+   "seats": 164,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 85,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 54,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 21,
+     "bloc": "right",
+     "color": "#FFD700"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1995–1998",
+   "year": 1997,
+   "pm": "vincent-siew",
+   "seats": 164,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 85,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 54,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 21,
+     "bloc": "right",
+     "color": "#FFD700"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 1998,
+   "pm": "vincent-siew",
+   "seats": 225,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 123,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#FFD700"
+    },
+    {
+     "id": "democratic-union-of-taiwan",
+     "name": {
+      "en": "Democratic Union of Taiwan"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#FF9826"
+    },
+    {
+     "id": "democratic-non-partisan-alliance",
+     "name": {
+      "en": "Democratic Non-Partisan Alliance"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#FF0D6C"
+    },
+    {
+     "id": "new-nation-alliance",
+     "name": {
+      "en": "New Nation Alliance"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5D2971"
+    },
+    {
+     "id": "taiwan-independence-party",
+     "name": {
+      "en": "Taiwan Independence Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#6EC5DC"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 2000,
+   "pm": "tang-fei",
+   "seats": 225,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 123,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#FFD700"
+    },
+    {
+     "id": "democratic-union-of-taiwan",
+     "name": {
+      "en": "Democratic Union of Taiwan"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#FF9826"
+    },
+    {
+     "id": "democratic-non-partisan-alliance",
+     "name": {
+      "en": "Democratic Non-Partisan Alliance"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#FF0D6C"
+    },
+    {
+     "id": "new-nation-alliance",
+     "name": {
+      "en": "New Nation Alliance"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5D2971"
+    },
+    {
+     "id": "taiwan-independence-party",
+     "name": {
+      "en": "Taiwan Independence Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#6EC5DC"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 2000,
+   "pm": "chang-chun-hsiung",
+   "seats": 225,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 123,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#FFD700"
+    },
+    {
+     "id": "democratic-union-of-taiwan",
+     "name": {
+      "en": "Democratic Union of Taiwan"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#FF9826"
+    },
+    {
+     "id": "democratic-non-partisan-alliance",
+     "name": {
+      "en": "Democratic Non-Partisan Alliance"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#FF0D6C"
+    },
+    {
+     "id": "new-nation-alliance",
+     "name": {
+      "en": "New Nation Alliance"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5D2971"
+    },
+    {
+     "id": "taiwan-independence-party",
+     "name": {
+      "en": "Taiwan Independence Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#6EC5DC"
+    }
+   ]
+  },
+  {
+   "term": "2001–2004",
+   "year": 2002,
+   "pm": "yu-shyi-kun",
+   "seats": 225,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 87,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 68,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FFD700"
+    },
+    {
+     "id": "taiwan-number-one-party",
+     "name": {
+      "en": "Taiwan Number One Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#C20F51"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2005,
+   "pm": "frank-hsieh",
+   "seats": 225,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 89,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 79,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2006,
+   "pm": "su-tseng-chang",
+   "seats": 225,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 89,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 79,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2007,
+   "pm": "chang-chun-hsiung",
+   "seats": 225,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 89,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 79,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party",
+     "name": {
+      "en": "New Party",
+      "zh-tw": "新黨"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "liu-chao-shiuan",
+   "seats": 113,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 81,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 27,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "zh-tw": "無黨籍"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2009,
+   "pm": "wu-den-yih",
+   "seats": 113,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 81,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 27,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "zh-tw": "無黨籍"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "sean-chen",
+   "seats": 113,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 64,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 40,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2013,
+   "pm": "jiang-yi-huah",
+   "seats": 113,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 64,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 40,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2014,
+   "pm": "mao-chi-kuo",
+   "seats": 113,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 64,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 40,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "taiwan-solidarity-union",
+     "name": {
+      "en": "Taiwan Solidarity Union",
+      "zh-tw": "台聯黨"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#C69E6A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "simon-chang",
+   "seats": 113,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "new-power-party",
+     "name": {
+      "en": "New Power Party",
+      "zh-tw": "時代力量"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FFE31A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "lin-chuan",
+   "seats": 113,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "new-power-party",
+     "name": {
+      "en": "New Power Party",
+      "zh-tw": "時代力量"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FFE31A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2017,
+   "pm": "lai-ching-te",
+   "seats": 113,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "new-power-party",
+     "name": {
+      "en": "New Power Party",
+      "zh-tw": "時代力量"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FFE31A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2019,
+   "pm": "su-tseng-chang",
+   "seats": 113,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "new-power-party",
+     "name": {
+      "en": "New Power Party",
+      "zh-tw": "時代力量"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FFE31A"
+    },
+    {
+     "id": "people-first-party",
+     "name": {
+      "en": "People First Party",
+      "zh-tw": "親民黨"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF6310"
+    },
+    {
+     "id": "non-partisan-solidarity-union",
+     "name": {
+      "en": "Non-Partisan Solidarity Union",
+      "zh-tw": "無黨團結聯盟"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#C20F51"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2020,
+   "pm": "su-tseng-chang",
+   "seats": 113,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 61,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "taiwan-people-s-party",
+     "name": {
+      "en": "Taiwan People's Party",
+      "zh-tw": "台灣民眾黨"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#28C7C7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-power-party",
+     "name": {
+      "en": "New Power Party",
+      "zh-tw": "時代力量"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FFE31A"
+    },
+    {
+     "id": "taiwan-statebuilding-party",
+     "name": {
+      "en": "Taiwan Statebuilding Party",
+      "zh-tw": "台灣基進"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#A73F24"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2023,
+   "pm": "chen-chien-jen",
+   "seats": 113,
+   "results": [
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 61,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "taiwan-people-s-party",
+     "name": {
+      "en": "Taiwan People's Party",
+      "zh-tw": "台灣民眾黨"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#28C7C7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-power-party",
+     "name": {
+      "en": "New Power Party",
+      "zh-tw": "時代力量"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FFE31A"
+    },
+    {
+     "id": "taiwan-statebuilding-party",
+     "name": {
+      "en": "Taiwan Statebuilding Party",
+      "zh-tw": "台灣基進"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#A73F24"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "cho-jung-tai",
+   "seats": 113,
+   "results": [
+    {
+     "id": "kuomintang",
+     "name": {
+      "en": "Kuomintang",
+      "zh-tw": "中國國民黨",
+      "ami": "Kuomintang"
+     },
+     "seats": 52,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "democratic-progressive-party",
+     "name": {
+      "en": "Democratic Progressive Party",
+      "zh-tw": "民主進步黨"
+     },
+     "seats": 51,
+     "bloc": "centre-left",
+     "color": "#1B9431"
+    },
+    {
+     "id": "taiwan-people-s-party",
+     "name": {
+      "en": "Taiwan People's Party",
+      "zh-tw": "台灣民眾黨"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#28C7C7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Taiwanese_legislative_election"
+  }
+ ],
+ "credits": [
+  "Tang Fei: Armed Forces Museum, Ministry of National Defense (museum.mnd.gov.tw), Attribution, via Wikimedia Commons",
+  "Vincent Siew: 中華民國總統府(國史館提供), Attribution, via Wikimedia Commons",
+  "Lien Chan: Head shot modified by Rico Shen, CC BY-SA 3.0, via Wikimedia Commons",
+  "Yu Shyi-kun: 中華民國立法院, Attribution, via Wikimedia Commons",
+  "Chang Chun-hsiung: 行政院, Attribution, via Wikimedia Commons",
+  "Frank Hsieh: MiNe (sfmine79), cropped by uploader, CC BY 2.0, via Wikimedia Commons",
+  "Su Tseng-chang: Voice of America, Public domain, via Wikimedia Commons",
+  "Liu Chao-shiuan: Rico Shen, CC BY-SA 4.0, via Wikimedia Commons",
+  "Wu Den-yih: 中華民國總統府(國史館提供), Attribution, via Wikimedia Commons",
+  "Jiang Yi-huah: 美國之音楊晨拍攝, Public domain, via Wikimedia Commons",
+  "Sean Chen: Da Wei (大卫), journalist of Voice Of America, Public domain, via Wikimedia Commons",
+  "Mao Chi-kuo: Rico Shen, CC BY-SA 3.0, via Wikimedia Commons",
+  "Simon Chang: 中華民國行政院/剪裁:adece033090, Attribution, via Wikimedia Commons",
+  "Lai Ching-te: 總統府, Attribution, via Wikimedia Commons",
+  "Lin Chuan: 行政院全球資訊網站資料開放宣告, Attribution, via Wikimedia Commons",
+  "Chen Chien-jen: 總統府, Attribution, via Wikimedia Commons",
+  "Cho Jung-tai: 總統府, CC BY 2.0, via Wikimedia Commons"
+ ]
+}

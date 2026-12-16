@@ -1,0 +1,2662 @@
+{
+ "meta": {
+  "code": "lt",
+  "slug": "lithuania",
+  "name": {
+   "en": "Lithuania",
+   "lt": "Lietuva"
+  },
+  "languages": [
+   "en",
+   "lt"
+  ],
+  "emblem": "/countries/lt/emblem.png",
+  "flag": "/countries/lt/flag.png"
+ },
+ "chamber": {
+  "en": "Seimas",
+  "lt": "Lietuvos Respublikos Seimas"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "lt": "Lietuvos Respublikos Ministras Pirmininkas"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "lt": "Centrizmas"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "lt": "dešinė"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "lt": "kraštutiniai dešinieji"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "bronislovas-lubys": {
+   "name": {
+    "en": "Bronislovas Lubys",
+    "lt": "Bronislovas Lubys"
+   },
+   "photo": "/countries/lt/pm/bronislovas-lubys.jpg"
+  },
+  "adolfas-slezevicius": {
+   "name": {
+    "en": "Adolfas Šleževičius",
+    "lt": "Adolfas Šleževičius"
+   }
+  },
+  "laurynas-stankevicius": {
+   "name": {
+    "en": "Laurynas Stankevičius",
+    "lt": "Laurynas Mindaugas Stankevičius"
+   }
+  },
+  "gediminas-vagnorius": {
+   "name": {
+    "en": "Gediminas Vagnorius",
+    "lt": "Gediminas Vagnorius"
+   },
+   "photo": "/countries/lt/pm/gediminas-vagnorius.jpg"
+  },
+  "rolandas-paksas": {
+   "name": {
+    "en": "Rolandas Paksas",
+    "lt": "Rolandas Paksas"
+   },
+   "photo": "/countries/lt/pm/rolandas-paksas.jpg"
+  },
+  "andrius-kubilius": {
+   "name": {
+    "en": "Andrius Kubilius",
+    "lt": "Andrius Kubilius"
+   },
+   "photo": "/countries/lt/pm/andrius-kubilius.jpg"
+  },
+  "algirdas-brazauskas": {
+   "name": {
+    "en": "Algirdas Brazauskas",
+    "lt": "Algirdas Brazauskas"
+   },
+   "photo": "/countries/lt/pm/algirdas-brazauskas.jpg"
+  },
+  "zigmantas-balcytis": {
+   "name": {
+    "en": "Zigmantas Balčytis",
+    "lt": "Zigmantas Balčytis"
+   },
+   "photo": "/countries/lt/pm/zigmantas-balcytis.jpg"
+  },
+  "gediminas-kirkilas": {
+   "name": {
+    "en": "Gediminas Kirkilas",
+    "lt": "Gediminas Kirkilas"
+   },
+   "photo": "/countries/lt/pm/gediminas-kirkilas.jpg"
+  },
+  "algirdas-butkevicius": {
+   "name": {
+    "en": "Algirdas Butkevičius",
+    "lt": "Algirdas Butkevičius"
+   },
+   "photo": "/countries/lt/pm/algirdas-butkevicius.jpg"
+  },
+  "saulius-skvernelis": {
+   "name": {
+    "en": "Saulius Skvernelis",
+    "lt": "Saulius Skvernelis"
+   },
+   "photo": "/countries/lt/pm/saulius-skvernelis.jpg"
+  },
+  "ingrida-simonyte": {
+   "name": {
+    "en": "Ingrida Šimonytė",
+    "lt": "Ingrida Šimonytė"
+   },
+   "photo": "/countries/lt/pm/ingrida-simonyte.jpg"
+  },
+  "gintautas-paluckas": {
+   "name": {
+    "en": "Gintautas Paluckas",
+    "lt": "Gintautas Paluckas"
+   },
+   "photo": "/countries/lt/pm/gintautas-paluckas.jpg"
+  },
+  "rimantas-sadzius": {
+   "name": {
+    "en": "Rimantas Šadžius",
+    "lt": "Rimantas Šadžius"
+   },
+   "photo": "/countries/lt/pm/rimantas-sadzius.jpg"
+  },
+  "inga-ruginiene": {
+   "name": {
+    "en": "Inga Ruginienė",
+    "lt": "Inga Ruginienė"
+   },
+   "photo": "/countries/lt/pm/inga-ruginiene.jpg"
+  },
+  "mindaugas-sinkevicius": {
+   "name": {
+    "en": "Mindaugas Sinkevičius",
+    "lt": "Mindaugas Sinkevičius"
+   },
+   "photo": "/countries/lt/pm/mindaugas-sinkevicius.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "bronislovas-lubys",
+   "seats": 141,
+   "results": [
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "sajudis",
+     "name": {
+      "en": "Sąjūdis",
+      "lt": "Lietuvos Persitvarkymo Sąjūdis"
+     },
+     "seats": 19,
+     "bloc": "right",
+     "color": "#3A923A"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "citizens-charter-of-lithuania",
+     "name": {
+      "en": "Citizens' Charter of Lithuania"
+     },
+     "seats": 9,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#216319"
+    },
+    {
+     "id": "association-of-poles-in-lithuania",
+     "name": {
+      "en": "Association of Poles in Lithuania",
+      "lt": "Lietuvos lenkų sąjunga"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#F23F43"
+    },
+    {
+     "id": "lithuanian-nationalist-and-republican-union",
+     "name": {
+      "en": "Lithuanian Nationalist and Republican Union",
+      "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#FDC52A"
+    },
+    {
+     "id": "lithuanian-political-prisoners-union",
+     "name": {
+      "en": "Lithuanian Political Prisoners' Union"
+     },
+     "seats": 2,
+     "bloc": "right"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "lt": "Nepriklausomybės partija"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1993,
+   "pm": "adolfas-slezevicius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "sajudis",
+     "name": {
+      "en": "Sąjūdis",
+      "lt": "Lietuvos Persitvarkymo Sąjūdis"
+     },
+     "seats": 19,
+     "bloc": "right",
+     "color": "#3A923A"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "citizens-charter-of-lithuania",
+     "name": {
+      "en": "Citizens' Charter of Lithuania"
+     },
+     "seats": 9,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#216319"
+    },
+    {
+     "id": "association-of-poles-in-lithuania",
+     "name": {
+      "en": "Association of Poles in Lithuania",
+      "lt": "Lietuvos lenkų sąjunga"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#F23F43"
+    },
+    {
+     "id": "lithuanian-nationalist-and-republican-union",
+     "name": {
+      "en": "Lithuanian Nationalist and Republican Union",
+      "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#FDC52A"
+    },
+    {
+     "id": "lithuanian-political-prisoners-union",
+     "name": {
+      "en": "Lithuanian Political Prisoners' Union"
+     },
+     "seats": 2,
+     "bloc": "right"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "lt": "Nepriklausomybės partija"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1996,
+   "pm": "laurynas-stankevicius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "sajudis",
+     "name": {
+      "en": "Sąjūdis",
+      "lt": "Lietuvos Persitvarkymo Sąjūdis"
+     },
+     "seats": 19,
+     "bloc": "right",
+     "color": "#3A923A"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "citizens-charter-of-lithuania",
+     "name": {
+      "en": "Citizens' Charter of Lithuania"
+     },
+     "seats": 9,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#216319"
+    },
+    {
+     "id": "association-of-poles-in-lithuania",
+     "name": {
+      "en": "Association of Poles in Lithuania",
+      "lt": "Lietuvos lenkų sąjunga"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#F23F43"
+    },
+    {
+     "id": "lithuanian-nationalist-and-republican-union",
+     "name": {
+      "en": "Lithuanian Nationalist and Republican Union",
+      "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#FDC52A"
+    },
+    {
+     "id": "lithuanian-political-prisoners-union",
+     "name": {
+      "en": "Lithuanian Political Prisoners' Union"
+     },
+     "seats": 2,
+     "bloc": "right"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "lt": "Nepriklausomybės partija"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1996,
+   "pm": "gediminas-vagnorius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 70,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "lithuanian-democratic-party",
+     "name": {
+      "en": "Lithuanian Democratic Party",
+      "lt": "Lietuvių demokratų partija"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#007272"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "new-democracy-party",
+     "name": {
+      "en": "New Democracy Party",
+      "lt": "Naujoji demokratija - Moterų partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#210083"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lt": "Krikščionių demokratų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5DA782"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "lithuanian-nationalist-and-republican-union",
+     "name": {
+      "en": "Lithuanian Nationalist and Republican Union",
+      "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FDC52A"
+    },
+    {
+     "id": "liberal-union-of-lithuania",
+     "name": {
+      "en": "Liberal Union of Lithuania",
+      "lt": "Lietuvos liberalų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#E8CA58"
+    },
+    {
+     "id": "lithuanian-peasants-party",
+     "name": {
+      "en": "Lithuanian Peasants Party",
+      "lt": "Lietuvos valstiečių partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#BAD759"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#216319"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1999,
+   "pm": "rolandas-paksas",
+   "seats": 141,
+   "results": [
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 70,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "lithuanian-democratic-party",
+     "name": {
+      "en": "Lithuanian Democratic Party",
+      "lt": "Lietuvių demokratų partija"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#007272"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "new-democracy-party",
+     "name": {
+      "en": "New Democracy Party",
+      "lt": "Naujoji demokratija - Moterų partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#210083"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lt": "Krikščionių demokratų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5DA782"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "lithuanian-nationalist-and-republican-union",
+     "name": {
+      "en": "Lithuanian Nationalist and Republican Union",
+      "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FDC52A"
+    },
+    {
+     "id": "liberal-union-of-lithuania",
+     "name": {
+      "en": "Liberal Union of Lithuania",
+      "lt": "Lietuvos liberalų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#E8CA58"
+    },
+    {
+     "id": "lithuanian-peasants-party",
+     "name": {
+      "en": "Lithuanian Peasants Party",
+      "lt": "Lietuvos valstiečių partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#BAD759"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#216319"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1999,
+   "pm": "andrius-kubilius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 70,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "lithuanian-democratic-party",
+     "name": {
+      "en": "Lithuanian Democratic Party",
+      "lt": "Lietuvių demokratų partija"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#007272"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "new-democracy-party",
+     "name": {
+      "en": "New Democracy Party",
+      "lt": "Naujoji demokratija - Moterų partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#210083"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lt": "Krikščionių demokratų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5DA782"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "lithuanian-nationalist-and-republican-union",
+     "name": {
+      "en": "Lithuanian Nationalist and Republican Union",
+      "lt": "Lietuvos tautininkų ir respublikonų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#FDC52A"
+    },
+    {
+     "id": "liberal-union-of-lithuania",
+     "name": {
+      "en": "Liberal Union of Lithuania",
+      "lt": "Lietuvos liberalų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#E8CA58"
+    },
+    {
+     "id": "lithuanian-peasants-party",
+     "name": {
+      "en": "Lithuanian Peasants Party",
+      "lt": "Lietuvos valstiečių partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#BAD759"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#216319"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2000,
+   "pm": "rolandas-paksas",
+   "seats": 141,
+   "results": [
+    {
+     "id": "liberal-union-of-lithuania",
+     "name": {
+      "en": "Liberal Union of Lithuania",
+      "lt": "Lietuvos liberalų sąjunga"
+     },
+     "seats": 33,
+     "bloc": "centre",
+     "color": "#E8CA58"
+    },
+    {
+     "id": "new-union",
+     "name": {
+      "en": "New Union",
+      "lt": "Naujoji sąjunga"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#2A3177"
+    },
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "lithuanian-peasants-party",
+     "name": {
+      "en": "Lithuanian Peasants Party",
+      "lt": "Lietuvos valstiečių partija"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#BAD759"
+    },
+    {
+     "id": "lithuanian-russian-union",
+     "name": {
+      "en": "Lithuanian Russian Union",
+      "lt": "Lietuvos rusų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "new-democracy-party",
+     "name": {
+      "en": "New Democracy Party",
+      "lt": "Naujoji demokratija - Moterų partija"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#210083"
+    },
+    {
+     "id": "modern-christian-democratic-union",
+     "name": {
+      "en": "Modern Christian-Democratic Union",
+      "lt": "Modernieji krikščionys demokratai"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF9E23"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lt": "Krikščionių demokratų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5DA782"
+    },
+    {
+     "id": "christian-conservative-social-union",
+     "name": {
+      "en": "Christian Conservative Social Union",
+      "lt": "Krikščionių konservatorių socialinė sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#332F83"
+    },
+    {
+     "id": "lithuanian-liberty-union",
+     "name": {
+      "en": "Lithuanian Liberty Union",
+      "lt": "Lietuvos laisvės sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FBB800"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#216319"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2001,
+   "pm": "algirdas-brazauskas",
+   "seats": 141,
+   "results": [
+    {
+     "id": "liberal-union-of-lithuania",
+     "name": {
+      "en": "Liberal Union of Lithuania",
+      "lt": "Lietuvos liberalų sąjunga"
+     },
+     "seats": 33,
+     "bloc": "centre",
+     "color": "#E8CA58"
+    },
+    {
+     "id": "new-union",
+     "name": {
+      "en": "New Union",
+      "lt": "Naujoji sąjunga"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#2A3177"
+    },
+    {
+     "id": "democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Democratic Labour Party of Lithuania",
+      "lt": "LDDP"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#E75480"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "lithuanian-peasants-party",
+     "name": {
+      "en": "Lithuanian Peasants Party",
+      "lt": "Lietuvos valstiečių partija"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#BAD759"
+    },
+    {
+     "id": "lithuanian-russian-union",
+     "name": {
+      "en": "Lithuanian Russian Union",
+      "lt": "Lietuvos rusų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "new-democracy-party",
+     "name": {
+      "en": "New Democracy Party",
+      "lt": "Naujoji demokratija - Moterų partija"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#210083"
+    },
+    {
+     "id": "modern-christian-democratic-union",
+     "name": {
+      "en": "Modern Christian-Democratic Union",
+      "lt": "Modernieji krikščionys demokratai"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF9E23"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "lithuanian-christian-democratic-party",
+     "name": {
+      "en": "Lithuanian Christian Democratic Party",
+      "lt": "Lietuvos krikščionių demokratų partija"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#3D6DBF"
+    },
+    {
+     "id": "lithuanian-centre-union",
+     "name": {
+      "en": "Lithuanian Centre Union",
+      "lt": "Lietuvos centro sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#D6D40F"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "christian-democratic-union",
+     "name": {
+      "en": "Christian Democratic Union",
+      "lt": "Krikščionių demokratų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5DA782"
+    },
+    {
+     "id": "christian-conservative-social-union",
+     "name": {
+      "en": "Christian Conservative Social Union",
+      "lt": "Krikščionių konservatorių socialinė sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#332F83"
+    },
+    {
+     "id": "lithuanian-liberty-union",
+     "name": {
+      "en": "Lithuanian Liberty Union",
+      "lt": "Lietuvos laisvės sąjunga"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FBB800"
+    },
+    {
+     "id": "young-lithuania",
+     "name": {
+      "en": "Young Lithuania",
+      "lt": "Sąjūdis už miškus - Jaunoji Lietuva"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#B12F2B"
+    },
+    {
+     "id": "lithuanian-union-of-political-prisoners-and-deportees",
+     "name": {
+      "en": "Lithuanian Union of Political Prisoners and Deportees",
+      "lt": "Lietuvos politinių kalinių ir tremtinių sąjunga"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#216319"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2004,
+   "pm": "algirdas-brazauskas",
+   "seats": 141,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 39,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "liberal-and-centre-union",
+     "name": {
+      "en": "Liberal and Centre Union",
+      "lt": "Liberalų ir centro sąjunga"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#FFD126"
+    },
+    {
+     "id": "new-union",
+     "name": {
+      "en": "New Union",
+      "lt": "Naujoji sąjunga"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#2A3177"
+    },
+    {
+     "id": "order-and-justice",
+     "name": {
+      "en": "Order and Justice",
+      "lt": "Tvarka ir teisingumas"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#781323"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2006,
+   "pm": "zigmantas-balcytis",
+   "seats": 141,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 39,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "liberal-and-centre-union",
+     "name": {
+      "en": "Liberal and Centre Union",
+      "lt": "Liberalų ir centro sąjunga"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#FFD126"
+    },
+    {
+     "id": "new-union",
+     "name": {
+      "en": "New Union",
+      "lt": "Naujoji sąjunga"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#2A3177"
+    },
+    {
+     "id": "order-and-justice",
+     "name": {
+      "en": "Order and Justice",
+      "lt": "Tvarka ir teisingumas"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#781323"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2006,
+   "pm": "gediminas-kirkilas",
+   "seats": 141,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 39,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "liberal-and-centre-union",
+     "name": {
+      "en": "Liberal and Centre Union",
+      "lt": "Liberalų ir centro sąjunga"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#FFD126"
+    },
+    {
+     "id": "new-union",
+     "name": {
+      "en": "New Union",
+      "lt": "Naujoji sąjunga"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#2A3177"
+    },
+    {
+     "id": "order-and-justice",
+     "name": {
+      "en": "Order and Justice",
+      "lt": "Tvarka ir teisingumas"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#781323"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "andrius-kubilius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "national-resurrection-party",
+     "name": {
+      "en": "National Resurrection Party",
+      "lt": "Tautos prisikėlimo partija"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#EB7C11"
+    },
+    {
+     "id": "order-and-justice",
+     "name": {
+      "en": "Order and Justice",
+      "lt": "Tvarka ir teisingumas"
+     },
+     "seats": 15,
+     "bloc": "right",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberal Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "liberal-and-centre-union",
+     "name": {
+      "en": "Liberal and Centre Union",
+      "lt": "Liberalų ir centro sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#FFD126"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "new-union",
+     "name": {
+      "en": "New Union",
+      "lt": "Naujoji sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#2A3177"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "algirdas-butkevicius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 38,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "order-and-justice",
+     "name": {
+      "en": "Order and Justice",
+      "lt": "Tvarka ir teisingumas"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberal Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "the-way-of-courage",
+     "name": {
+      "en": "The Way of Courage",
+      "lt": "Drąsos kelias"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#4F276B"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "vacant",
+     "name": {
+      "en": "Vacant"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FFFFFF"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "saulius-skvernelis",
+   "seats": 141,
+   "results": [
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 54,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberal Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "order-and-justice",
+     "name": {
+      "en": "Order and Justice",
+      "lt": "Tvarka ir teisingumas"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FFEC00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "people-and-justice-union",
+     "name": {
+      "en": "People and Justice Union",
+      "lt": "Tautos ir teisingumo sąjunga (centristai, tautininkai)"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#013861"
+    },
+    {
+     "id": "lithuanian-green-party",
+     "name": {
+      "en": "Lithuanian Green Party",
+      "lt": "Lietuvos žaliųjų partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#00B183"
+    },
+    {
+     "id": "lithuanian-list",
+     "name": {
+      "en": "Lithuanian List",
+      "lt": "Lietuvos Sąrašas"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#810305"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2020,
+   "pm": "ingrida-simonyte",
+   "seats": 141,
+   "results": [
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 32,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberal Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "freedom-party",
+     "name": {
+      "en": "Freedom Party",
+      "lt": "Laisvės partija"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#E852CC"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "lt": "Darbo partija"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#1D578C"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "social-democratic-labour-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Labour Party of Lithuania",
+      "lt": "Lietuvos regionų partija"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#C1272D"
+    },
+    {
+     "id": "freedom-and-justice",
+     "name": {
+      "en": "Freedom and Justice",
+      "lt": "Laisvė ir teisingumas"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FBBA00"
+    },
+    {
+     "id": "lithuanian-green-party",
+     "name": {
+      "en": "Lithuanian Green Party",
+      "lt": "Lietuvos žaliųjų partija"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#00B183"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "gintautas-paluckas",
+   "seats": 141,
+   "results": [
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union – Lithuanian Christian Democrats",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "dawn-of-nemunas",
+     "name": {
+      "en": "Dawn of Nemunas",
+      "lt": "Nemuno aušra"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#F25D23"
+    },
+    {
+     "id": "union-of-democrats-for-lithuania",
+     "name": {
+      "en": "Union of Democrats \"For Lithuania\"",
+      "lt": "Demokratų sąjunga Vardan Lietuvos"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#002060"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberals' Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lt": "Nacionalinis susivienijimas"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#bb2212"
+    },
+    {
+     "id": "freedom-and-justice",
+     "name": {
+      "en": "Freedom and Justice",
+      "lt": "Laisvė ir teisingumas"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FBBA00"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2025,
+   "pm": "rimantas-sadzius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union – Lithuanian Christian Democrats",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "dawn-of-nemunas",
+     "name": {
+      "en": "Dawn of Nemunas",
+      "lt": "Nemuno aušra"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#F25D23"
+    },
+    {
+     "id": "union-of-democrats-for-lithuania",
+     "name": {
+      "en": "Union of Democrats \"For Lithuania\"",
+      "lt": "Demokratų sąjunga Vardan Lietuvos"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#002060"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberals' Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lt": "Nacionalinis susivienijimas"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#bb2212"
+    },
+    {
+     "id": "freedom-and-justice",
+     "name": {
+      "en": "Freedom and Justice",
+      "lt": "Laisvė ir teisingumas"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FBBA00"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2025,
+   "pm": "inga-ruginiene",
+   "seats": 141,
+   "results": [
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union – Lithuanian Christian Democrats",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "dawn-of-nemunas",
+     "name": {
+      "en": "Dawn of Nemunas",
+      "lt": "Nemuno aušra"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#F25D23"
+    },
+    {
+     "id": "union-of-democrats-for-lithuania",
+     "name": {
+      "en": "Union of Democrats \"For Lithuania\"",
+      "lt": "Demokratų sąjunga Vardan Lietuvos"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#002060"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberals' Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lt": "Nacionalinis susivienijimas"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#bb2212"
+    },
+    {
+     "id": "freedom-and-justice",
+     "name": {
+      "en": "Freedom and Justice",
+      "lt": "Laisvė ir teisingumas"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FBBA00"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2026,
+   "pm": "mindaugas-sinkevicius",
+   "seats": 141,
+   "results": [
+    {
+     "id": "social-democratic-party-of-lithuania",
+     "name": {
+      "en": "Social Democratic Party of Lithuania",
+      "lt": "Lietuvos socialdemokratų partija"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#E10514"
+    },
+    {
+     "id": "homeland-union",
+     "name": {
+      "en": "Homeland Union – Lithuanian Christian Democrats",
+      "lt": "Tėvynės sąjunga-Lietuvos krikščionys demokratai"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#3359A3"
+    },
+    {
+     "id": "dawn-of-nemunas",
+     "name": {
+      "en": "Dawn of Nemunas",
+      "lt": "Nemuno aušra"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#F25D23"
+    },
+    {
+     "id": "union-of-democrats-for-lithuania",
+     "name": {
+      "en": "Union of Democrats \"For Lithuania\"",
+      "lt": "Demokratų sąjunga Vardan Lietuvos"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#002060"
+    },
+    {
+     "id": "liberal-movement",
+     "name": {
+      "en": "Liberals' Movement",
+      "lt": "Liberalų sąjūdis"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#FF9300"
+    },
+    {
+     "id": "lithuanian-farmers-and-greens-union",
+     "name": {
+      "en": "Lithuanian Farmers and Greens Union",
+      "lt": "Lietuvos valstiečių ir žaliųjų sąjunga"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#00A54F"
+    },
+    {
+     "id": "electoral-action-of-poles-in-lithuania-christian-families-alliance",
+     "name": {
+      "en": "Electoral Action of Poles in Lithuania – Christian Families Alliance",
+      "lt": "Lietuvos lenkų rinkimų akcija-Krikščioniškų šeimų sąjunga"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#781323"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician",
+      "lt": "nepriklausomas politikas"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-alliance",
+     "name": {
+      "en": "National Alliance",
+      "lt": "Nacionalinis susivienijimas"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#bb2212"
+    },
+    {
+     "id": "freedom-and-justice",
+     "name": {
+      "en": "Freedom and Justice",
+      "lt": "Laisvė ir teisingumas"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FBBA00"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Lithuanian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Bronislovas Lubys: Kusurija, CC BY-SA 3.0, via Wikimedia Commons",
+  "Rolandas Paksas: Christian CREUTZ, European Parliament, via Wikimedia Commons",
+  "Gediminas Vagnorius: Mark Renders, CC BY 4.0, via Wikimedia Commons",
+  "Andrius Kubilius: European Commission Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+  "Algirdas Brazauskas: Magnus Fröderberg, CC BY 2.5 dk, via Wikimedia Commons",
+  "Gediminas Kirkilas: Magnus Fröderberg, CC BY 2.5 dk, via Wikimedia Commons",
+  "Zigmantas Balčytis: Augustas Didžgalvis, CC BY-SA 4.0, via Wikimedia Commons",
+  "Algirdas Butkevičius: Magnus Fröderberg, CC BY 2.5 dk, via Wikimedia Commons",
+  "Saulius Skvernelis: EU2016 NL from The Netherlands, CC BY 2.0, via Wikimedia Commons",
+  "Gintautas Paluckas: Augustas Didžgalvis, CC BY 4.0, via Wikimedia Commons",
+  "Ingrida Šimonytė: Rokasdarulis, CC BY-SA 4.0, via Wikimedia Commons",
+  "Rimantas Šadžius: Christophe Licoppe, CC BY 4.0, via Wikimedia Commons",
+  "Mindaugas Sinkevičius: Saeima, CC BY-SA 4.0, via Wikimedia Commons",
+  "Inga Ruginienė: Daina Le Lardic / European Parliament, European Parliament, via Wikimedia Commons"
+ ]
+}

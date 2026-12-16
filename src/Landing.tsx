@@ -31,6 +31,9 @@ export default function Landing() {
           </div>
         </div>
         <nav className="controls" aria-label="Menu">
+          <Link className="button" href="/compare">
+            {s.compare}
+          </Link>
           <select className="picker" value="" onChange={(e) => e.target.value && navigate(`/${e.target.value}`)} aria-label={s.goTo}>
             <option value="">{s.goTo}</option>
             {sorted.map((c) => (
@@ -53,6 +56,7 @@ export default function Landing() {
         {countries.map((c) => (
           <li key={c.code}>
             <Link className="card country" href={`/${c.slug}`}>
+              {c.flag && <img className="flag" src={c.flag} alt="" height="22" />}
               <div className="country-head">
                 {c.emblem && <img src={c.emblem} alt="" height="56" />}
                 <div>

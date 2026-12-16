@@ -45,6 +45,7 @@ for (const code of codes) {
 }
 for (const code of skipped) console.log(`- ${code}: hand-curated, update by hand`)
 
+run('write-compare.mjs')
 if (!wanted.length) {
   writeFileSync('src/updated.json', `${JSON.stringify({ date: new Date().toISOString().slice(0, 10) })}\n`)
   console.log('Stamped src/updated.json')

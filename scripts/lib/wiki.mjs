@@ -1,4 +1,5 @@
 // Small helpers for reading Wikipedia election articles through the MediaWiki API.
+import { writeFileSync } from 'node:fs'
 const API = 'https://en.wikipedia.org/w/api.php'
 const HEADERS = { 'User-Agent': 'election-lapser-bot/1.0 (https://github.com/shimonro/election-lapser)' }
 
@@ -271,4 +272,21 @@ export async function commonsCredit(file) {
   const meta = data.query.pages[0]?.imageinfo?.[0]?.extmetadata ?? {}
   const strip = (s = '') => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
   return { author: strip(meta.Artist?.value) || 'Unknown', license: strip(meta.LicenseShortName?.value) || 'see Commons' }
+}
+
+/** A Commons file as a picture `width` pixels wide (vector images such as flags become PNG). */
+export const commonsUrl = (file, width) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${width}`
+
+/** Downloads an image to `<base>.<ext>`, retrying when throttled. Returns false when it gives up. */
+export async function downloadImage(url, base) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: HEADERS })
+    if (res.ok) {
+      const ext = { 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' }[res.headers.get('content-type')] ?? 'jpg'
+      writeFileSync(`${base}.${ext}`, Buffer.from(await res.arrayBuffer()))
+      return true
+    }
+    if (attempt >= 4) return false
+    await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt))
+  }
 }

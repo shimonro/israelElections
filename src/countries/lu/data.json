@@ -1,0 +1,1544 @@
+{
+ "meta": {
+  "code": "lu",
+  "slug": "luxembourg",
+  "name": {
+   "en": "Luxembourg",
+   "lb": "Lëtzebuerg",
+   "fr": "Luxembourg"
+  },
+  "languages": [
+   "en",
+   "lb",
+   "fr"
+  ],
+  "emblem": "/countries/lu/emblem.png",
+  "flag": "/countries/lu/flag.png"
+ },
+ "chamber": {
+  "en": "Chamber of Deputies",
+  "lb": "Chamber",
+  "fr": "Chamber"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "lb": "Premierminister vu Lëtzebuerg",
+  "fr": "Premier ministre"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "lb": "Lénksextremismus",
+    "fr": "extrême gauche"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "lb": "Lénks (Politik)",
+    "fr": "gauche"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "lb": "Mëtt-lénks",
+    "fr": "centre gauche"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "lb": "Zentrum (Politik)",
+    "fr": "centrisme"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "fr": "centre droit"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "lb": "Riets (Politik)",
+    "fr": "droite"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "pierre-dupong": {
+   "name": {
+    "en": "Pierre Dupong",
+    "lb": "Pierre Dupong",
+    "fr": "Pierre Dupong"
+   },
+   "photo": "/countries/lu/pm/pierre-dupong.jpg"
+  },
+  "joseph-bech": {
+   "name": {
+    "en": "Joseph Bech",
+    "lb": "Joseph Bech",
+    "fr": "Joseph Bech"
+   },
+   "photo": "/countries/lu/pm/joseph-bech.jpg"
+  },
+  "pierre-frieden": {
+   "name": {
+    "en": "Pierre Frieden",
+    "lb": "Pierre Frieden",
+    "fr": "Pierre Frieden"
+   },
+   "photo": "/countries/lu/pm/pierre-frieden.jpg"
+  },
+  "pierre-werner": {
+   "name": {
+    "en": "Pierre Werner",
+    "lb": "Pierre Werner",
+    "fr": "Pierre Werner"
+   },
+   "photo": "/countries/lu/pm/pierre-werner.jpg"
+  },
+  "gaston-thorn": {
+   "name": {
+    "en": "Gaston Thorn",
+    "lb": "Gaston Thorn",
+    "fr": "Gaston Thorn"
+   },
+   "photo": "/countries/lu/pm/gaston-thorn.jpg"
+  },
+  "jacques-santer": {
+   "name": {
+    "en": "Jacques Santer",
+    "lb": "Jacques Santer",
+    "fr": "Jacques Santer"
+   },
+   "photo": "/countries/lu/pm/jacques-santer.jpg"
+  },
+  "jean-claude-juncker": {
+   "name": {
+    "en": "Jean-Claude Juncker",
+    "lb": "Jean-Claude Juncker",
+    "fr": "Jean-Claude Juncker"
+   },
+   "photo": "/countries/lu/pm/jean-claude-juncker.jpg"
+  },
+  "xavier-bettel": {
+   "name": {
+    "en": "Xavier Bettel",
+    "lb": "Xavier Bettel",
+    "fr": "Xavier Bettel"
+   },
+   "photo": "/countries/lu/pm/xavier-bettel.jpg"
+  },
+  "luc-frieden": {
+   "name": {
+    "en": "Luc Frieden",
+    "lb": "Luc Frieden",
+    "fr": "Luc Frieden"
+   },
+   "photo": "/countries/lu/pm/luc-frieden.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1945–1948",
+   "year": 1945,
+   "pm": "pierre-dupong",
+   "seats": 51,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "party-of-independents-of-the-east",
+     "name": {
+      "en": "Party of Independents of the East",
+      "lb": "Onofhängeg Lénkspartei",
+      "fr": "Parti des indépendants de l'Est"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#00FFFF"
+    }
+   ]
+  },
+  {
+   "term": "1948–1951",
+   "year": 1948,
+   "pm": "pierre-dupong",
+   "seats": 51,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1951–1954",
+   "year": 1951,
+   "pm": "pierre-dupong",
+   "seats": 52,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1951–1954",
+   "year": 1953,
+   "pm": "joseph-bech",
+   "seats": 52,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1954–1959",
+   "year": 1954,
+   "pm": "joseph-bech",
+   "seats": 52,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 3,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1954–1959",
+   "year": 1958,
+   "pm": "pierre-frieden",
+   "seats": 52,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 3,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1959–1964",
+   "year": 1959,
+   "pm": "pierre-werner",
+   "seats": 52,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 3,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1964–1968",
+   "year": 1964,
+   "pm": "pierre-werner",
+   "seats": 56,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 21,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "popular-independent-movement",
+     "name": {
+      "en": "Popular Independent Movement",
+      "lb": "Mouvement indépendant populaire",
+      "fr": "Mouvement indépendant populaire"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1968–1974",
+   "year": 1968,
+   "pm": "pierre-werner",
+   "seats": 56,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 18,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1974–1979",
+   "year": 1974,
+   "pm": "gaston-thorn",
+   "seats": 59,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "lb": "SDP",
+      "fr": "Parti social-démocrate"
+     },
+     "seats": 5,
+     "bloc": "centre-left"
+    }
+   ]
+  },
+  {
+   "term": "1979–1984",
+   "year": 1979,
+   "pm": "pierre-werner",
+   "seats": 59,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 24,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "lb": "SDP",
+      "fr": "Parti social-démocrate"
+     },
+     "seats": 2,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 2,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "enroles-de-force",
+     "name": {
+      "en": "Enrôlés de Force",
+      "lb": "Enrôlés de force",
+      "fr": "Enrôlés de force"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "independent-socialist-party",
+     "name": {
+      "en": "Independent Socialist Party",
+      "lb": "Parti socialiste indépendant",
+      "fr": "Parti socialiste indépendant"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#F8D821"
+    }
+   ]
+  },
+  {
+   "term": "1984–1989",
+   "year": 1984,
+   "pm": "jacques-santer",
+   "seats": 64,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 21,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 2,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1989–1994",
+   "year": 1989,
+   "pm": "jacques-santer",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 18,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00AAE5"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "communist-party-of-luxembourg",
+     "name": {
+      "en": "Communist Party of Luxembourg",
+      "lb": "KPL",
+      "fr": "Parti communiste luxembourgeois"
+     },
+     "seats": 1,
+     "bloc": "far-left",
+     "color": "#CC0000"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1994,
+   "pm": "jacques-santer",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#00AAE5"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1995,
+   "pm": "jean-claude-juncker",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#00AAE5"
+    }
+   ]
+  },
+  {
+   "term": "1999–2004",
+   "year": 1999,
+   "pm": "jean-claude-juncker",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#00AAE5"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "lb": "Déi Lénk",
+      "fr": "La Gauche"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#8F0109"
+    }
+   ]
+  },
+  {
+   "term": "2004–2009",
+   "year": 2004,
+   "pm": "jean-claude-juncker",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 24,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#00AAE5"
+    }
+   ]
+  },
+  {
+   "term": "2009–2013",
+   "year": 2009,
+   "pm": "jean-claude-juncker",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00AAE5"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "lb": "Déi Lénk",
+      "fr": "La Gauche"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#8F0109"
+    }
+   ]
+  },
+  {
+   "term": "2013–2018",
+   "year": 2013,
+   "pm": "xavier-bettel",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00AAE5"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "lb": "Déi Lénk",
+      "fr": "La Gauche"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#8F0109"
+    }
+   ]
+  },
+  {
+   "term": "2018–2023",
+   "year": 2018,
+   "pm": "xavier-bettel",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00AAE5"
+    },
+    {
+     "id": "pirate-party-luxembourg",
+     "name": {
+      "en": "Pirate Party Luxembourg",
+      "lb": "Piratepartei Lëtzebuerg",
+      "fr": "Parti pirate"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#993399"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "lb": "Déi Lénk",
+      "fr": "La Gauche"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#8F0109"
+    }
+   ]
+  },
+  {
+   "term": "2023–",
+   "year": 2023,
+   "pm": "luc-frieden",
+   "seats": 60,
+   "results": [
+    {
+     "id": "christian-social-people-s-party",
+     "name": {
+      "en": "Christian Social People's Party",
+      "lb": "CSV",
+      "fr": "Parti populaire chrétien-social"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#FFC300"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "lb": "Demokratesch Partei",
+      "fr": "Parti démocratique"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#002C4F"
+    },
+    {
+     "id": "luxembourg-socialist-workers-party",
+     "name": {
+      "en": "Luxembourg Socialist Workers' Party",
+      "lb": "LSAP",
+      "fr": "Parti ouvrier socialiste luxembourgeois"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#F10035"
+    },
+    {
+     "id": "alternative-democratic-reform-party",
+     "name": {
+      "en": "Alternative Democratic Reform Party",
+      "lb": "ADR",
+      "fr": "Parti réformiste d'alternative démocratique"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#00AAE5"
+    },
+    {
+     "id": "the-greens",
+     "name": {
+      "en": "The Greens",
+      "lb": "déi gréng",
+      "fr": "Les Verts"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#8EB74A"
+    },
+    {
+     "id": "pirate-party-luxembourg",
+     "name": {
+      "en": "Pirate Party Luxembourg",
+      "lb": "Piratepartei Lëtzebuerg",
+      "fr": "Parti pirate"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#993399"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "lb": "Déi Lénk",
+      "fr": "La Gauche"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#8F0109"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2023_Luxembourg_general_election"
+  }
+ ],
+ "credits": [
+  "Pierre Dupong: Merk, Ben / Anefo, CC BY-SA 3.0 nl, via Wikimedia Commons",
+  "Pierre Frieden: Unknown author, Public domain, via Wikimedia Commons",
+  "Joseph Bech: Brigade Piron, CC BY-SA 3.0, via Wikimedia Commons",
+  "Pierre Werner: Marcel Tockert, CC BY-SA 3.0 lu, via Wikimedia Commons",
+  "Gaston Thorn: Jean-Pierre van der Elst - European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Jacques Santer: Unknown, CC BY 4.0, via Wikimedia Commons",
+  "Jean-Claude Juncker: euranet_plus, CC BY-SA 2.0, via Wikimedia Commons",
+  "Xavier Bettel: Anthony Dehez - European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Luc Frieden: European Parliament, European Parliament, via Wikimedia Commons"
+ ]
+}

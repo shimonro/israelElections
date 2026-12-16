@@ -10,7 +10,7 @@
 // filled in. Delete a field (such as "governments") to have it generated again. Then run
 // build-country.mjs. See docs/adding-a-country.md.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { api, clean, commonsCredit, electionChain, electionResults, langTitles, latestElection, mapLimit, previousByTitle, wikitext } from './lib/wiki.mjs'
+import { api, clean, commonsCredit, commonsUrl, downloadImage, electionChain, electionResults, langTitles, latestElection, mapLimit, previousByTitle, wikitext } from './lib/wiki.mjs'
 import { STANDARD_BLOCS } from './lib/blocs.mjs'
 import { ALIGNMENTS, alignmentBloc, claimIds, ideologyBloc, entities, label, officeHolders, qidsOf } from './lib/wikidata.mjs'
 
@@ -81,9 +81,16 @@ for (const [i, e] of elections.entries()) {
 }
 
 // 3. The country, from the latest infobox: languages, head-of-government office, emblem.
-const countryTitle = source.countryWiki ?? latestChain.country ?? latest?.replace(/^\d{4}\s+/, '').split(' ')[0]
-const countryQid = source.wikidata ?? (await qidsOf([countryTitle]))[countryTitle]
-if (!countryQid) throw new Error(`No Wikidata item for country "${countryTitle}"; set "countryWiki" in ${sourcePath}`)
+const countryTitle = source.countryWiki ?? latestChain.country
+let countryQid = source.wikidata
+// Without a country in the infobox, the legislature's own country is the most reliable guess.
+if (!countryQid && !countryTitle && latestChain.chamber) {
+  const [legislature] = Object.values(await entities(Object.values(await qidsOf([latestChain.chamber.link])), 'claims'))
+  countryQid = claimIds(legislature, 'P17')[0]
+}
+const guess = countryTitle ?? latest?.replace(/^\d{4}\s+/, '').split(' ')[0]
+countryQid ??= (await qidsOf([guess]))[guess]
+if (!countryQid) throw new Error(`No Wikidata item for country "${guess}"; set "countryWiki" in ${sourcePath}`)
 let country = (await entities([countryQid]))[countryQid]
 // Official languages of the whole country only: statements limited to a region or part
 // (qualifiers "applies to part" P518, "applies to jurisdiction" P1001, "valid in place" P3005) are skipped.
@@ -267,6 +274,8 @@ await mapLimit(Object.entries(pms).filter(([, pm]) => pm.image), 4, async ([key,
 })
 const arms = source.emblemFile ?? claimIds(country, 'P94')[0]
 if (arms && !image(`${publicDir}/emblem`)) await download(filePath(arms, 160), `${publicDir}/emblem`)
+const flagImage = source.flagFile ?? claimIds(country, 'P41')[0]
+if (flagImage && !image(`${publicDir}/flag`)) await download(filePath(flagImage, 160), `${publicDir}/flag`)
 
 // 7. Labels. The chamber and the head of government's title come from the infobox and Wikidata.
 const chamber = latestChain.chamber
@@ -330,19 +339,10 @@ function image(base) {
 }
 
 function filePath(file, width) {
-  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${width}`
+  return commonsUrl(file, width)
 }
 
 /** Saves an image as <base>.jpg, .png or .webp, matching what the server sent. */
 async function download(url, base) {
-  for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url, { headers: { 'User-Agent': 'election-lapser-bot/1.0 (https://github.com/shimonro/election-lapser)' } })
-    if (res.ok) {
-      const ext = { 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' }[res.headers.get('content-type')] ?? 'jpg'
-      writeFileSync(`${base}.${ext}`, Buffer.from(await res.arrayBuffer()))
-      return
-    }
-    if (attempt >= 4) return warn(`Could not download ${url} (${res.status})`)
-    await new Promise((r) => setTimeout(r, 2000 * 2 ** attempt))
-  }
+  if (!(await downloadImage(url, base))) warn(`Could not download ${url}`)
 }

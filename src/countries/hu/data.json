@@ -10,7 +10,8 @@
    "en",
    "hu"
   ],
-  "emblem": "/countries/hu/emblem.png"
+  "emblem": "/countries/hu/emblem.png",
+  "flag": "/countries/hu/flag.png"
  },
  "chamber": {
   "en": "National Assembly",

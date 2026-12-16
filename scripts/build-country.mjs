@@ -111,6 +111,7 @@ const data = {
     name: source.name,
     languages: source.languages,
     emblem: image(`/countries/${code}/emblem`) ?? null,
+    flag: image(`/countries/${code}/flag`) ?? null,
   },
   chamber: source.chamber,
   termLabel: source.termLabel,

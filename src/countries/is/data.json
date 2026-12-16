@@ -10,7 +10,8 @@
    "en",
    "is"
   ],
-  "emblem": "/countries/is/emblem.png"
+  "emblem": "/countries/is/emblem.png",
+  "flag": "/countries/is/flag.png"
  },
  "chamber": {
   "en": "Althing",

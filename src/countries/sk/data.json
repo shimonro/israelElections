@@ -1,0 +1,1053 @@
+{
+ "meta": {
+  "code": "sk",
+  "slug": "slovakia",
+  "name": {
+   "en": "Slovakia",
+   "sk": "Slovensko"
+  },
+  "languages": [
+   "en",
+   "sk"
+  ],
+  "emblem": "/countries/sk/emblem.png",
+  "flag": "/countries/sk/flag.png"
+ },
+ "chamber": {
+  "en": "National Council",
+  "sk": "Národná rada Slovenskej republiky"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "sk": "Predseda vlády Slovenskej republiky"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "sk": "Krajná ľavica"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "sk": "Ľavica"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "sk": "Stredoľavica"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "sk": "politický stred"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "sk": "Stredopravica"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "sk": "Pravica"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "sk": "Krajná pravica"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "vladimir-meciar": {
+   "name": {
+    "en": "Vladimír Mečiar",
+    "sk": "Vladimír Mečiar"
+   },
+   "photo": "/countries/sk/pm/vladimir-meciar.jpg"
+  },
+  "mikulas-dzurinda": {
+   "name": {
+    "en": "Mikuláš Dzurinda",
+    "sk": "Mikuláš Dzurinda"
+   },
+   "photo": "/countries/sk/pm/mikulas-dzurinda.jpg"
+  },
+  "robert-fico": {
+   "name": {
+    "en": "Robert Fico",
+    "sk": "Robert Fico"
+   },
+   "photo": "/countries/sk/pm/robert-fico.jpg"
+  },
+  "iveta-radicova": {
+   "name": {
+    "en": "Iveta Radičová",
+    "sk": "Iveta Radičová"
+   },
+   "photo": "/countries/sk/pm/iveta-radicova.jpg"
+  },
+  "peter-pellegrini": {
+   "name": {
+    "en": "Peter Pellegrini",
+    "sk": "Peter Pellegrini"
+   },
+   "photo": "/countries/sk/pm/peter-pellegrini.jpg"
+  },
+  "igor-matovic": {
+   "name": {
+    "en": "Igor Matovič",
+    "sk": "Igor Matovič"
+   },
+   "photo": "/countries/sk/pm/igor-matovic.jpg"
+  },
+  "eduard-heger": {
+   "name": {
+    "en": "Eduard Heger",
+    "sk": "Eduard Heger"
+   },
+   "photo": "/countries/sk/pm/eduard-heger.jpg"
+  },
+  "ludovit-odor": {
+   "name": {
+    "en": "Ľudovít Ódor",
+    "sk": "Ľudovít Ódor"
+   },
+   "photo": "/countries/sk/pm/ludovit-odor.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1994–1998",
+   "year": 1994,
+   "pm": "vladimir-meciar",
+   "seats": 150,
+   "results": [
+    {
+     "id": "movement-for-a-democratic-slovakia-peasants-party-of-slovakia",
+     "name": {
+      "en": "Movement for a Democratic Slovakia–Peasants' Party of Slovakia"
+     },
+     "seats": 61,
+     "bloc": "centre"
+    },
+    {
+     "id": "common-choice",
+     "name": {
+      "en": "Common Choice",
+      "sk": "Spoločná voľba"
+     },
+     "seats": 18,
+     "bloc": "centre-left",
+     "color": "#ED1B30"
+    },
+    {
+     "id": "hungarian-coalition",
+     "name": {
+      "en": "Hungarian Coalition"
+     },
+     "seats": 17,
+     "bloc": "other"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian Democratic Movement",
+      "sk": "Kresťanskodemokratické hnutie"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#173a70"
+    },
+    {
+     "id": "democratic-union-of-slovakia",
+     "name": {
+      "en": "Democratic Union of Slovakia",
+      "sk": "Demokratická únia Slovenska"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#007BA7"
+    },
+    {
+     "id": "union-of-the-workers-of-slovakia",
+     "name": {
+      "en": "Union of the Workers of Slovakia",
+      "sk": "Združenie robotníkov Slovenska"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#8B0000"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 9,
+     "bloc": "right",
+     "color": "#253A79"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 1998,
+   "pm": "mikulas-dzurinda",
+   "seats": 150,
+   "results": [
+    {
+     "id": "movement-for-a-democratic-slovakia",
+     "name": {
+      "en": "Movement for a Democratic Slovakia",
+      "sk": "Ľudová strana – Hnutie za demokratické Slovensko"
+     },
+     "seats": 43,
+     "bloc": "centre",
+     "color": "#00CCFF"
+    },
+    {
+     "id": "slovak-democratic-coalition",
+     "name": {
+      "en": "Slovak Democratic Coalition",
+      "sk": "Slovenská demokratická koalícia"
+     },
+     "seats": 42,
+     "bloc": "centre",
+     "color": "#FFDD00"
+    },
+    {
+     "id": "party-of-the-democratic-left",
+     "name": {
+      "en": "Party of the Democratic Left",
+      "sk": "Strana demokratickej ľavice"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#FF8080"
+    },
+    {
+     "id": "party-of-the-hungarian-community",
+     "name": {
+      "en": "Party of the Hungarian Community",
+      "sk": "Magyar Szövetség – Maďarská aliancia"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#029C02"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#253A79"
+    },
+    {
+     "id": "party-of-civic-understanding",
+     "name": {
+      "en": "Party of Civic Understanding",
+      "sk": "Strana občianskeho porozumenia"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#F53E13"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2002,
+   "pm": "mikulas-dzurinda",
+   "seats": 150,
+   "results": [
+    {
+     "id": "movement-for-a-democratic-slovakia",
+     "name": {
+      "en": "Movement for a Democratic Slovakia",
+      "sk": "Ľudová strana – Hnutie za demokratické Slovensko"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#00CCFF"
+    },
+    {
+     "id": "slovak-democratic-and-christian-union-democratic-party",
+     "name": {
+      "en": "Slovak Democratic and Christian Union – Democratic Party",
+      "sk": "Slovenská demokratická a kresťanská únia – Demokratická strana"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#0750A4"
+    },
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Slovak Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#d82222"
+    },
+    {
+     "id": "party-of-the-hungarian-community",
+     "name": {
+      "en": "Party of the Hungarian Community",
+      "sk": "Magyar Szövetség – Maďarská aliancia"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#029C02"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian Democratic Movement",
+      "sk": "Kresťanskodemokratické hnutie"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#173a70"
+    },
+    {
+     "id": "alliance-of-the-new-citizen",
+     "name": {
+      "en": "Alliance of the New Citizen",
+      "sk": "IDEA"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#FFB200"
+    },
+    {
+     "id": "communist-party-of-slovakia",
+     "name": {
+      "en": "Communist Party of Slovakia",
+      "sk": "Komunistická strana Slovenska"
+     },
+     "seats": 11,
+     "bloc": "far-left",
+     "color": "#e70101"
+    }
+   ]
+  },
+  {
+   "term": "2006–2010",
+   "year": 2006,
+   "pm": "robert-fico",
+   "seats": 150,
+   "results": [
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Slovak Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 50,
+     "bloc": "centre-left",
+     "color": "#d82222"
+    },
+    {
+     "id": "slovak-democratic-and-christian-union-democratic-party",
+     "name": {
+      "en": "Slovak Democratic and Christian Union – Democratic Party",
+      "sk": "Slovenská demokratická a kresťanská únia – Demokratická strana"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#0750A4"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#253A79"
+    },
+    {
+     "id": "party-of-the-hungarian-community",
+     "name": {
+      "en": "Party of the Hungarian Community",
+      "sk": "Magyar Szövetség – Maďarská aliancia"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#029C02"
+    },
+    {
+     "id": "movement-for-a-democratic-slovakia",
+     "name": {
+      "en": "People's Party – Movement for a Democratic Slovakia",
+      "sk": "Ľudová strana – Hnutie za demokratické Slovensko"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#185CB4"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian Democratic Movement",
+      "sk": "Kresťanskodemokratické hnutie"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#173a70"
+    }
+   ]
+  },
+  {
+   "term": "2010–2012",
+   "year": 2010,
+   "pm": "iveta-radicova",
+   "seats": 150,
+   "results": [
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Slovak Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 62,
+     "bloc": "centre-left",
+     "color": "#d82222"
+    },
+    {
+     "id": "slovak-democratic-and-christian-union-democratic-party",
+     "name": {
+      "en": "Slovak Democratic and Christian Union – Democratic Party",
+      "sk": "Slovenská demokratická a kresťanská únia – Demokratická strana"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#0750A4"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian Democratic Movement",
+      "sk": "Kresťanskodemokratické hnutie"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#173a70"
+    },
+    {
+     "id": "most-hid",
+     "name": {
+      "en": "Most–Híd",
+      "sk": "MOST – HÍD 2023"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#FF5300"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 9,
+     "bloc": "right",
+     "color": "#253A79"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "robert-fico",
+   "seats": 150,
+   "results": [
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Slovak Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 83,
+     "bloc": "centre-left",
+     "color": "#d82222"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian Democratic Movement",
+      "sk": "Kresťanskodemokratické hnutie"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#173a70"
+    },
+    {
+     "id": "ordinary-people-and-independent-personalities",
+     "name": {
+      "en": "Ordinary People and Independent Personalities",
+      "sk": "Hnutie Slovensko"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#b2c933"
+    },
+    {
+     "id": "most-hid",
+     "name": {
+      "en": "Most–Híd",
+      "sk": "MOST – HÍD 2023"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#FF5300"
+    },
+    {
+     "id": "slovak-democratic-and-christian-union-democratic-party",
+     "name": {
+      "en": "Slovak Democratic and Christian Union – Democratic Party",
+      "sk": "Slovenská demokratická a kresťanská únia – Demokratická strana"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#0750A4"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "robert-fico",
+   "seats": 150,
+   "results": [
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Slovak Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 49,
+     "bloc": "centre-left",
+     "color": "#d82222"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "olano-nova",
+     "name": {
+      "en": "OĽANO–NOVA"
+     },
+     "seats": 19,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 15,
+     "bloc": "right",
+     "color": "#253A79"
+    },
+    {
+     "id": "people-s-party-our-slovakia",
+     "name": {
+      "en": "People's Party Our Slovakia",
+      "sk": "Kotlebovci – Ľudová strana Naše Slovensko"
+     },
+     "seats": 14,
+     "bloc": "far-right",
+     "color": "#005222"
+    },
+    {
+     "id": "we-are-family",
+     "name": {
+      "en": "We Are Family",
+      "sk": "SME RODINA A SULÍKOVCI"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#034b9f"
+    },
+    {
+     "id": "most-hid",
+     "name": {
+      "en": "Most–Híd",
+      "sk": "MOST – HÍD 2023"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#FF5300"
+    },
+    {
+     "id": "slovak-conservative-party",
+     "name": {
+      "en": "Slovak Conservative Party",
+      "sk": "Slovenská konzervatívna strana"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#0F75BC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2018,
+   "pm": "peter-pellegrini",
+   "seats": 150,
+   "results": [
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Slovak Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 49,
+     "bloc": "centre-left",
+     "color": "#d82222"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "olano-nova",
+     "name": {
+      "en": "OĽANO–NOVA"
+     },
+     "seats": 19,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 15,
+     "bloc": "right",
+     "color": "#253A79"
+    },
+    {
+     "id": "people-s-party-our-slovakia",
+     "name": {
+      "en": "People's Party Our Slovakia",
+      "sk": "Kotlebovci – Ľudová strana Naše Slovensko"
+     },
+     "seats": 14,
+     "bloc": "far-right",
+     "color": "#005222"
+    },
+    {
+     "id": "we-are-family",
+     "name": {
+      "en": "We Are Family",
+      "sk": "SME RODINA A SULÍKOVCI"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#034b9f"
+    },
+    {
+     "id": "most-hid",
+     "name": {
+      "en": "Most–Híd",
+      "sk": "MOST – HÍD 2023"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#FF5300"
+    },
+    {
+     "id": "slovak-conservative-party",
+     "name": {
+      "en": "Slovak Conservative Party",
+      "sk": "Slovenská konzervatívna strana"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#0F75BC"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2020,
+   "pm": "igor-matovic",
+   "seats": 150,
+   "results": [
+    {
+     "id": "ordinary-people-and-independent-personalities",
+     "name": {
+      "en": "Slovakia",
+      "sk": "Hnutie Slovensko"
+     },
+     "seats": 53,
+     "bloc": "centre",
+     "color": "#42b5c2"
+    },
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 38,
+     "bloc": "left",
+     "color": "#d82222"
+    },
+    {
+     "id": "we-are-family",
+     "name": {
+      "en": "We Are Family",
+      "sk": "SME RODINA A SULÍKOVCI"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#034b9f"
+    },
+    {
+     "id": "people-s-party-our-slovakia",
+     "name": {
+      "en": "People's Party Our Slovakia",
+      "sk": "Kotlebovci – Ľudová strana Naše Slovensko"
+     },
+     "seats": 17,
+     "bloc": "far-right",
+     "color": "#005222"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "for-the-people",
+     "name": {
+      "en": "For the People",
+      "sk": "Za ľudí"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#fdbb12"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2021,
+   "pm": "eduard-heger",
+   "seats": 150,
+   "results": [
+    {
+     "id": "ordinary-people-and-independent-personalities",
+     "name": {
+      "en": "Slovakia",
+      "sk": "Hnutie Slovensko"
+     },
+     "seats": 53,
+     "bloc": "centre",
+     "color": "#42b5c2"
+    },
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 38,
+     "bloc": "left",
+     "color": "#d82222"
+    },
+    {
+     "id": "we-are-family",
+     "name": {
+      "en": "We Are Family",
+      "sk": "SME RODINA A SULÍKOVCI"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#034b9f"
+    },
+    {
+     "id": "people-s-party-our-slovakia",
+     "name": {
+      "en": "People's Party Our Slovakia",
+      "sk": "Kotlebovci – Ľudová strana Naše Slovensko"
+     },
+     "seats": 17,
+     "bloc": "far-right",
+     "color": "#005222"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "for-the-people",
+     "name": {
+      "en": "For the People",
+      "sk": "Za ľudí"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#fdbb12"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2023,
+   "pm": "ludovit-odor",
+   "seats": 150,
+   "results": [
+    {
+     "id": "ordinary-people-and-independent-personalities",
+     "name": {
+      "en": "Slovakia",
+      "sk": "Hnutie Slovensko"
+     },
+     "seats": 53,
+     "bloc": "centre",
+     "color": "#42b5c2"
+    },
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 38,
+     "bloc": "left",
+     "color": "#d82222"
+    },
+    {
+     "id": "we-are-family",
+     "name": {
+      "en": "We Are Family",
+      "sk": "SME RODINA A SULÍKOVCI"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#034b9f"
+    },
+    {
+     "id": "people-s-party-our-slovakia",
+     "name": {
+      "en": "People's Party Our Slovakia",
+      "sk": "Kotlebovci – Ľudová strana Naše Slovensko"
+     },
+     "seats": 17,
+     "bloc": "far-right",
+     "color": "#005222"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "for-the-people",
+     "name": {
+      "en": "For the People",
+      "sk": "Za ľudí"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#fdbb12"
+    }
+   ]
+  },
+  {
+   "term": "2023–",
+   "year": 2023,
+   "pm": "robert-fico",
+   "seats": 150,
+   "results": [
+    {
+     "id": "direction-slovak-social-democracy",
+     "name": {
+      "en": "Direction – Social Democracy",
+      "sk": "SMER – sociálna demokracia"
+     },
+     "seats": 42,
+     "bloc": "left",
+     "color": "#d82222"
+    },
+    {
+     "id": "progressive-slovakia",
+     "name": {
+      "en": "Progressive Slovakia",
+      "sk": "Progresívne Slovensko"
+     },
+     "seats": 32,
+     "bloc": "centre",
+     "color": "#00bdff"
+    },
+    {
+     "id": "voice-social-democracy",
+     "name": {
+      "en": "Voice – Social Democracy",
+      "sk": "HLAS – sociálna demokracia"
+     },
+     "seats": 27,
+     "bloc": "centre-left",
+     "color": "#830F38"
+    },
+    {
+     "id": "olano-and-friends",
+     "name": {
+      "en": "OĽaNO and Friends",
+      "sk": "SLOVENSKO (politické hnutie)"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#485156"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian Democratic Movement",
+      "sk": "Kresťanskodemokratické hnutie"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#173a70"
+    },
+    {
+     "id": "freedom-and-solidarity",
+     "name": {
+      "en": "Freedom and Solidarity",
+      "sk": "Sloboda a Solidarita"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#a7cf35"
+    },
+    {
+     "id": "slovak-national-party",
+     "name": {
+      "en": "Slovak National Party",
+      "sk": "Slovenská národná strana"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#253A79"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Vladimír Mečiar: Péter Kamocsai, Public domain, via Wikimedia Commons",
+  "Robert Fico: Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0, via Wikimedia Commons",
+  "Mikuláš Dzurinda: European People's Party, CC BY-SA 4.0, via Wikimedia Commons",
+  "Igor Matovič: European People's Party, CC BY 2.0, via Wikimedia Commons",
+  "Iveta Radičová: European People's Party, CC BY 2.0, via Wikimedia Commons",
+  "Peter Pellegrini: Xavier Lejeune, CC BY 4.0, via Wikimedia Commons",
+  "Eduard Heger: Lauri Heikkinen – Finnish Government, CC BY 2.0, via Wikimedia Commons",
+  "Ľudovít Ódor: Bratislavský kraj (BSK), CC BY 2.0, via Wikimedia Commons"
+ ]
+}

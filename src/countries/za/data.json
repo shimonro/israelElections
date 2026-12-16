@@ -10,7 +10,8 @@
   "languages": [
    "en"
   ],
-  "emblem": "/countries/za/emblem.png"
+  "emblem": "/countries/za/emblem.png",
+  "flag": "/countries/za/flag.png"
  },
  "chamber": {
   "en": "National Assembly",

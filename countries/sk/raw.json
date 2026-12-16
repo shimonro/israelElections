@@ -1,0 +1,467 @@
+{
+ "results": {
+  "1994": {
+   "wiki": "1994 Slovak parliamentary election",
+   "date": "1994-10-01",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Movement for a Democratic Slovakia–Peasants' Party of Slovakia",
+     "link": "Movement for a Democratic Slovakia–Peasants' Party of Slovakia",
+     "seats": 61,
+     "parts": [
+      "People's Party – Movement for a Democratic Slovakia",
+      "Peasants' Party of Slovakia"
+     ]
+    },
+    {
+     "name": "Common Choice",
+     "link": "Common Choice",
+     "seats": 18
+    },
+    {
+     "name": "Hungarian Coalition (MKM–E–MPP)",
+     "link": "Hungarian Coalition (MKM–E–MPP)",
+     "seats": 17,
+     "parts": [
+      "Hungarian Christian Democratic Movement",
+      "Coexistence (political party)",
+      "Hungarian Civic Party (Slovakia)"
+     ]
+    },
+    {
+     "name": "Christian Democratic Movement",
+     "link": "Christian Democratic Movement",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Union of Slovakia",
+     "link": "Democratic Union of Slovakia",
+     "seats": 15
+    },
+    {
+     "name": "Union of the Workers of Slovakia",
+     "link": "Union of the Workers of Slovakia",
+     "seats": 13
+    },
+    {
+     "name": "Slovak National Party",
+     "link": "Slovak National Party",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "1998": {
+   "wiki": "1998 Slovak parliamentary election",
+   "date": "1998-09-25",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Movement for a Democratic Slovakia",
+     "link": "Movement for a Democratic Slovakia",
+     "seats": 43
+    },
+    {
+     "name": "Slovak Democratic Coalition",
+     "link": "Slovak Democratic Coalition",
+     "seats": 42
+    },
+    {
+     "name": "Party of the Democratic Left",
+     "link": "Party of the Democratic Left (Slovakia)",
+     "seats": 23
+    },
+    {
+     "name": "Party of the Hungarian Coalition",
+     "link": "Party of the Hungarian Community",
+     "seats": 15
+    },
+    {
+     "name": "Slovak National Party",
+     "link": "Slovak National Party",
+     "seats": 14
+    },
+    {
+     "name": "Party of Civic Understanding",
+     "link": "Party of Civic Understanding",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2002": {
+   "wiki": "2002 Slovak parliamentary election",
+   "date": "2002-09-20",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Movement for a Democratic Slovakia",
+     "link": "Movement for a Democratic Slovakia",
+     "seats": 36
+    },
+    {
+     "name": "Slovak Democratic and Christian Union",
+     "link": "Slovak Democratic and Christian Union – Democratic Party",
+     "seats": 28
+    },
+    {
+     "name": "Direction",
+     "link": "Direction – Slovak Social Democracy",
+     "seats": 25
+    },
+    {
+     "name": "Party of the Hungarian Coalition",
+     "link": "Party of the Hungarian Community",
+     "seats": 20
+    },
+    {
+     "name": "Christian Democratic Movement",
+     "link": "Christian Democratic Movement",
+     "seats": 15
+    },
+    {
+     "name": "Alliance of the New Citizen",
+     "link": "Alliance of the New Citizen",
+     "seats": 15
+    },
+    {
+     "name": "Communist Party of Slovakia",
+     "link": "Communist Party of Slovakia",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2006": {
+   "wiki": "2006 Slovak parliamentary election",
+   "date": "2006-06-17",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Direction – Social Democracy",
+     "link": "Direction – Slovak Social Democracy",
+     "seats": 50
+    },
+    {
+     "name": "Slovak Democratic and Christian Union – Democratic Party",
+     "link": "Slovak Democratic and Christian Union – Democratic Party",
+     "seats": 31
+    },
+    {
+     "name": "Slovak National Party",
+     "link": "Slovak National Party",
+     "seats": 20
+    },
+    {
+     "name": "Party of the Hungarian Coalition",
+     "link": "Party of the Hungarian Community",
+     "seats": 20
+    },
+    {
+     "name": "People's Party – Movement for a Democratic Slovakia",
+     "link": "People's Party – Movement for a Democratic Slovakia",
+     "seats": 15
+    },
+    {
+     "name": "Christian Democratic Movement",
+     "link": "Christian Democratic Movement",
+     "seats": 14
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2010": {
+   "wiki": "2010 Slovak parliamentary election",
+   "date": "2010-06-12",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Direction – Social Democracy",
+     "link": "Direction – Slovak Social Democracy",
+     "seats": 62
+    },
+    {
+     "name": "Slovak Democratic and Christian Union – Democratic Party",
+     "link": "Slovak Democratic and Christian Union – Democratic Party",
+     "seats": 28
+    },
+    {
+     "name": "Freedom and Solidarity",
+     "link": "Freedom and Solidarity",
+     "seats": 22
+    },
+    {
+     "name": "Christian Democratic Movement",
+     "link": "Christian Democratic Movement",
+     "seats": 15
+    },
+    {
+     "name": "Most–Híd",
+     "link": "Most–Híd",
+     "seats": 14
+    },
+    {
+     "name": "Slovak National Party",
+     "link": "Slovak National Party",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Slovak parliamentary election",
+   "date": "2012-03-10",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Direction – Social Democracy",
+     "link": "Direction – Slovak Social Democracy",
+     "seats": 83
+    },
+    {
+     "name": "Christian Democratic Movement",
+     "link": "Christian Democratic Movement",
+     "seats": 16
+    },
+    {
+     "name": "Ordinary People and Independent Personalities",
+     "link": "Ordinary People and Independent Personalities",
+     "seats": 16
+    },
+    {
+     "name": "Most–Híd",
+     "link": "Most–Híd",
+     "seats": 13
+    },
+    {
+     "name": "Slovak Democratic and Christian Union – Democratic Party",
+     "link": "Slovak Democratic and Christian Union – Democratic Party",
+     "seats": 11
+    },
+    {
+     "name": "Freedom and Solidarity",
+     "link": "Freedom and Solidarity",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Slovak parliamentary election",
+   "date": "2016-03-05",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Direction – Social Democracy",
+     "link": "Direction – Slovak Social Democracy",
+     "seats": 49
+    },
+    {
+     "name": "Freedom and Solidarity",
+     "link": "Freedom and Solidarity",
+     "seats": 21
+    },
+    {
+     "name": "OĽANO–NOVA",
+     "link": "OĽANO–NOVA",
+     "seats": 19,
+     "parts": [
+      "Ordinary People and Independent Personalities",
+      "NOVA (Slovakia)"
+     ]
+    },
+    {
+     "name": "Slovak National Party",
+     "link": "Slovak National Party",
+     "seats": 15
+    },
+    {
+     "name": "Kotleba – People's Party Our Slovakia",
+     "link": "People's Party Our Slovakia",
+     "seats": 14
+    },
+    {
+     "name": "We Are Family",
+     "link": "We Are Family (Slovakia)",
+     "seats": 11
+    },
+    {
+     "name": "Most–Híd",
+     "link": "Most–Híd",
+     "seats": 11
+    },
+    {
+     "name": "Network",
+     "link": "Slovak Conservative Party",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2020": {
+   "wiki": "2020 Slovak parliamentary election",
+   "date": "2020-02-29",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "OĽANO–NOVA–KÚ–ZZ",
+     "link": "Slovakia (political party)",
+     "seats": 53
+    },
+    {
+     "name": "Direction – Social Democracy",
+     "link": "Direction – Social Democracy",
+     "seats": 38
+    },
+    {
+     "name": "We Are Family",
+     "link": "We Are Family (Slovakia)",
+     "seats": 17
+    },
+    {
+     "name": "Kotlebists – People's Party Our Slovakia",
+     "link": "People's Party Our Slovakia",
+     "seats": 17
+    },
+    {
+     "name": "Freedom and Solidarity",
+     "link": "Freedom and Solidarity",
+     "seats": 13
+    },
+    {
+     "name": "For the People",
+     "link": "For the People (Slovakia)",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  },
+  "2023": {
+   "wiki": "2023 Slovak parliamentary election",
+   "date": "2023-09-30",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Direction – Social Democracy",
+     "link": "Direction – Social Democracy",
+     "seats": 42
+    },
+    {
+     "name": "Progressive Slovakia",
+     "link": "Progressive Slovakia",
+     "seats": 32
+    },
+    {
+     "name": "Voice – Social Democracy",
+     "link": "Voice – Social Democracy",
+     "seats": 27
+    },
+    {
+     "name": "OĽaNO and Friends",
+     "link": "OĽaNO and Friends",
+     "seats": 16
+    },
+    {
+     "name": "Christian Democratic Movement",
+     "link": "Christian Democratic Movement",
+     "seats": 12
+    },
+    {
+     "name": "Freedom and Solidarity",
+     "link": "Freedom and Solidarity",
+     "seats": 11
+    },
+    {
+     "name": "Slovak National Party",
+     "link": "Slovak National Party",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "National Council (Slovakia)",
+    "text": "National Council"
+   }
+  }
+ },
+ "credits": {
+  "vladimir-meciar": {
+   "file": "Vladimir Meciar.jpg",
+   "author": "Péter Kamocsai",
+   "license": "Public domain"
+  },
+  "jozef-moravcik": {
+   "file": "Jozef Moravčík.jpg",
+   "author": "European Comission",
+   "license": "CC BY 4.0"
+  },
+  "robert-fico": {
+   "file": "Robert Fico (54359433078) (cropped).jpg",
+   "author": "Gage Skidmore from Surprise, AZ, United States of America",
+   "license": "CC BY-SA 2.0"
+  },
+  "mikulas-dzurinda": {
+   "file": "EPP Political Assembly, 09-10 March, Helsinki (52736313344) (cropped).jpg",
+   "author": "European People's Party",
+   "license": "CC BY-SA 4.0"
+  },
+  "igor-matovic": {
+   "file": "Igor Matovič October 2020 (cropped).jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  },
+  "iveta-radicova": {
+   "file": "Flickr - europeanpeoplesparty - EPP Summit October 2010 (135).jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  },
+  "peter-pellegrini": {
+   "file": "Peter Pellegrini, 2024 (cropped).jpg",
+   "author": "Xavier Lejeune",
+   "license": "CC BY 4.0"
+  },
+  "eduard-heger": {
+   "file": "Eduard Heger in Finland, 2022 (cropped).jpg",
+   "author": "Lauri Heikkinen – Finnish Government",
+   "license": "CC BY 2.0"
+  },
+  "ludovit-odor": {
+   "file": "Ľudovít Ódor — Ódor Lajos — 21. august — pietna spomienka, Šafárikovo námestie (cropped).jpg",
+   "author": "Bratislavský kraj (BSK)",
+   "license": "CC BY 2.0"
+  }
+ }
+}

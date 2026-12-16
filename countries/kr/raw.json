@@ -1,0 +1,483 @@
+{
+ "results": {
+  "1988": {
+   "wiki": "1988 South Korean legislative election",
+   "date": "1988-04-26",
+   "seats": 299,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Justice Party",
+     "link": "Democratic Justice Party",
+     "seats": 125
+    },
+    {
+     "name": "Reunification Democratic Party",
+     "link": "Reunification Democratic Party",
+     "seats": 59
+    },
+    {
+     "name": "Peace Democratic Party",
+     "link": "Peace Democratic Party",
+     "seats": 70
+    },
+    {
+     "name": "New Democratic Republican Party",
+     "link": "New Democratic Republican Party",
+     "seats": 35
+    },
+    {
+     "name": "Hankyoreh Democratic Party",
+     "link": "Hankyoreh Democratic Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "1992": {
+   "wiki": "1992 South Korean legislative election",
+   "date": "1992-03-24",
+   "seats": 299,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Liberal Party",
+     "link": "New Korea Party",
+     "seats": 149
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (South Korea, 1991)",
+     "seats": 97
+    },
+    {
+     "name": "Unification National Party",
+     "link": "Unification National Party",
+     "seats": 31
+    },
+    {
+     "name": "New Political Reform Party",
+     "link": "New Political Reform Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 21
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "1996": {
+   "wiki": "1996 South Korean legislative election",
+   "date": "1996-04-11",
+   "seats": 299,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Korea Party",
+     "link": "New Korea Party",
+     "seats": 139
+    },
+    {
+     "name": "National Congress for New Politics",
+     "link": "National Congress for New Politics",
+     "seats": 79
+    },
+    {
+     "name": "United Liberal Democrats",
+     "link": "United Liberal Democrats",
+     "seats": 50
+    },
+    {
+     "name": "United Democratic Party",
+     "link": "Democratic Party (South Korea, 1995)",
+     "seats": 15
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 16
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2000": {
+   "wiki": "2000 South Korean legislative election",
+   "date": "2000-04-13",
+   "seats": 273,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Grand National Party",
+     "link": "Liberty Korea Party",
+     "seats": 133
+    },
+    {
+     "name": "Millennium Democratic Party",
+     "link": "Democratic Party (South Korea, 2000)",
+     "seats": 115
+    },
+    {
+     "name": "United Liberal Democrats",
+     "link": "United Liberal Democrats",
+     "seats": 17
+    },
+    {
+     "name": "Democratic People's Party",
+     "link": "Democratic People's Party (South Korea)",
+     "seats": 2
+    },
+    {
+     "name": "New Korea Party of Hope",
+     "link": "New Korea Party of Hope",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2004": {
+   "wiki": "2004 South Korean legislative election",
+   "date": "2004-04-15",
+   "seats": 299,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Uri Party",
+     "link": "Uri Party",
+     "seats": 152
+    },
+    {
+     "name": "Grand National Party",
+     "link": "Liberty Korea Party",
+     "seats": 121
+    },
+    {
+     "name": "Democratic Labor Party",
+     "link": "Democratic Labor Party (South Korea)",
+     "seats": 10
+    },
+    {
+     "name": "Millennium Democratic Party",
+     "link": "Democratic Party (South Korea, 2005)",
+     "seats": 9
+    },
+    {
+     "name": "United Liberal Democrats",
+     "link": "United Liberal Democrats",
+     "seats": 4
+    },
+    {
+     "name": "National Integration 21",
+     "link": "National Integration 21",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2008": {
+   "wiki": "2008 South Korean legislative election",
+   "date": "2008-04-09",
+   "seats": 299,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Grand National Party",
+     "link": "Liberty Korea Party",
+     "seats": 153
+    },
+    {
+     "name": "United Democratic Party",
+     "link": "Democratic Party (South Korea, 2008)",
+     "seats": 81
+    },
+    {
+     "name": "Pro-Park Alliance",
+     "link": "Future Hope Alliance",
+     "seats": 14
+    },
+    {
+     "name": "Liberty Forward Party",
+     "link": "Liberty Forward Party",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Labor Party",
+     "link": "Democratic Labor Party (South Korea)",
+     "seats": 5
+    },
+    {
+     "name": "Creative Korea Party",
+     "link": "Creative Korea Party",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 25
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2012": {
+   "wiki": "2012 South Korean legislative election",
+   "date": "2012-04-11",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Saenuri Party",
+     "link": "Saenuri Party",
+     "seats": 152
+    },
+    {
+     "name": "Democratic United Party",
+     "link": "Democratic United Party",
+     "seats": 127
+    },
+    {
+     "name": "Unified Progressive Party",
+     "link": "Unified Progressive Party",
+     "seats": 13
+    },
+    {
+     "name": "Liberty Forward Party",
+     "link": "Liberty Forward Party",
+     "seats": 5
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2016": {
+   "wiki": "2016 South Korean legislative election",
+   "date": "2016-04-13",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Saenuri Party",
+     "link": "Saenuri Party",
+     "seats": 122
+    },
+    {
+     "name": "People Party",
+     "link": "People Party (South Korea, 2016)",
+     "seats": 38
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party of Korea",
+     "seats": 123
+    },
+    {
+     "name": "Justice Party",
+     "link": "Justice Party (South Korea)",
+     "seats": 6
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2020": {
+   "wiki": "2020 South Korean legislative election",
+   "date": "2020-04-15",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "United Future Party / Future Korea Party",
+     "link": "United Future Party / Future Korea Party",
+     "seats": 103,
+     "parts": [
+      "United Future Party",
+      "Future Korea Party"
+     ]
+    },
+    {
+     "name": "Democratic Party / Platform Party",
+     "link": "Democratic Party / Platform Party",
+     "seats": 180,
+     "parts": [
+      "Democratic Party of Korea",
+      "Platform Party"
+     ]
+    },
+    {
+     "name": "Justice Party",
+     "link": "Justice Party (South Korea)",
+     "seats": 6
+    },
+    {
+     "name": "People Party",
+     "link": "People Party (South Korea, 2020)",
+     "seats": 3
+    },
+    {
+     "name": "Open Democratic Party",
+     "link": "Open Democratic Party",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  },
+  "2024": {
+   "wiki": "2024 South Korean legislative election",
+   "date": "2024-04-10",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People Power Party / People Future Party",
+     "link": "People Power Party / People Future Party",
+     "seats": 108,
+     "parts": [
+      "People Power Party",
+      "People Future Party"
+     ]
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (South Korea, 2015)",
+     "seats": 169
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (South Korea, 2017)",
+     "seats": 3
+    },
+    {
+     "name": "New Progressive Alliance",
+     "link": "Basic Income Party",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    },
+    {
+     "name": "Rebuilding Korea Party",
+     "link": "Rebuilding Korea Party",
+     "seats": 12
+    },
+    {
+     "name": "Reform Party",
+     "link": "Reform Party (South Korea)",
+     "seats": 3
+    },
+    {
+     "name": "New Future Party",
+     "link": "New Future Party (South Korea)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (South Korea)",
+    "text": "National Assembly"
+   }
+  }
+ },
+ "credits": {
+  "kim-dae-jung": {
+   "file": "Kim Dae-jung presidential portrait.jpg",
+   "author": "대한민국 국가기록원",
+   "license": "KOGL Type 1"
+  },
+  "roh-moo-hyun": {
+   "file": "Roh Moo-hyun presidential portrait.jpg",
+   "author": "대한민국 국가기록원",
+   "license": "KOGL Type 1"
+  },
+  "roh-tae-woo": {
+   "file": "Roh Tae-woo - cropped, 1989-Mar-13.jpg",
+   "author": "CHERIE A. THURLBY",
+   "license": "Public domain"
+  },
+  "kim-young-sam": {
+   "file": "Kim Young-sam presidential portrait.jpg",
+   "author": "대한민국 국가기록원",
+   "license": "KOGL Type 1"
+  },
+  "park-geun-hye": {
+   "file": "Park Geun-hye presidential portrait.png",
+   "author": "대한민국 국가기록원",
+   "license": "KOGL Type 1"
+  },
+  "moon-jae-in": {
+   "file": "President Moon Jae In.jpg",
+   "author": "Government of the Republic of Korea",
+   "license": "KOGL Type 1"
+  },
+  "yoon-suk-yeol": {
+   "file": "South Korea President Yoon Suk Yeol portrait.jpg",
+   "author": "Office of the President of South Korea",
+   "license": "CC BY-SA 3.0"
+  },
+  "lee-myung-bak": {
+   "file": "Lee Myung-bak presidential portrait.jpg",
+   "author": "대한민국 국가기록원 (National Archives of Korea)",
+   "license": "KOGL Type 1"
+  },
+  "lee-jae-myung": {
+   "file": "President Lee Jae-myung 2025 (cropped).jpg",
+   "author": "Republic of Korea from Seoul, Republic of Korea",
+   "license": "CC BY-SA 2.0"
+  }
+ }
+}

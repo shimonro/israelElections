@@ -12,7 +12,8 @@
    "fi",
    "sv"
   ],
-  "emblem": "/countries/fi/emblem.png"
+  "emblem": "/countries/fi/emblem.png",
+  "flag": "/countries/fi/flag.png"
  },
  "chamber": {
   "en": "Parliament of Finland",

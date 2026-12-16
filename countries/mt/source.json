@@ -1,0 +1,537 @@
+{
+  "code": "mt",
+  "slug": "malta",
+  "name": {
+    "en": "Malta",
+    "mt": "Malta"
+  },
+  "languages": [
+    "en",
+    "mt"
+  ],
+  "from": 1947,
+  "wikidata": "Q233",
+  "office": "Q152814",
+  "chamber": {
+    "en": "House of Representatives",
+    "mt": "Kamra tad-Deputati ta' Malta"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "mt": "Prim Ministru ta' Malta"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Maltese_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1947,
+      "wiki": "1947 Maltese general election",
+      "date": "1947-10-25",
+      "key": "1947"
+    },
+    {
+      "year": 1950,
+      "wiki": "1950 Maltese general election",
+      "date": "1950-09-02",
+      "key": "1950"
+    },
+    {
+      "year": 1951,
+      "wiki": "1951 Maltese general election",
+      "date": "1951-05-05",
+      "key": "1951"
+    },
+    {
+      "year": 1953,
+      "wiki": "1953 Maltese general election",
+      "date": "1953-12-12",
+      "key": "1953"
+    },
+    {
+      "year": 1955,
+      "wiki": "1955 Maltese general election",
+      "date": "1955-02-26",
+      "key": "1955"
+    },
+    {
+      "year": 1962,
+      "wiki": "1962 Maltese general election",
+      "date": "1962-02-17",
+      "key": "1962"
+    },
+    {
+      "year": 1966,
+      "wiki": "1966 Maltese general election",
+      "date": "1966-03-26",
+      "key": "1966"
+    },
+    {
+      "year": 1971,
+      "wiki": "1971 Maltese general election",
+      "date": "1971-06-12",
+      "key": "1971"
+    },
+    {
+      "year": 1976,
+      "wiki": "1976 Maltese general election",
+      "date": "1976-09-17",
+      "key": "1976"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 Maltese general election",
+      "date": "1981-12-12",
+      "key": "1981"
+    },
+    {
+      "year": 1987,
+      "wiki": "1987 Maltese general election",
+      "date": "1987-05-09",
+      "key": "1987"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 Maltese general election",
+      "date": "1992-02-22",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Maltese general election",
+      "date": "1996-10-26",
+      "key": "1996"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Maltese general election",
+      "date": "1998-09-05",
+      "key": "1998"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Maltese general election",
+      "date": "2003-04-12",
+      "key": "2003"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Maltese general election",
+      "date": "2008-03-08",
+      "key": "2008"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Maltese general election",
+      "date": "2013-03-09",
+      "key": "2013"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Maltese general election",
+      "date": "2017-06-03",
+      "key": "2017"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Maltese general election",
+      "date": "2022-03-26",
+      "key": "2022"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Maltese general election",
+      "date": "2026-05-30",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1947,
+      "date": "1947-11-04",
+      "election": "1947",
+      "pm": "paul-boffa"
+    },
+    {
+      "year": 1950,
+      "date": "1950-09-01",
+      "election": "1947",
+      "pm": "enrico-mizzi"
+    },
+    {
+      "year": 1950,
+      "date": "1950-12-20",
+      "election": "1950",
+      "pm": "george-borg-olivier"
+    },
+    {
+      "year": 1951,
+      "date": "1951-05-05",
+      "election": "1951",
+      "pm": "george-borg-olivier"
+    },
+    {
+      "year": 1953,
+      "date": "1953-12-12",
+      "election": "1953",
+      "pm": "george-borg-olivier"
+    },
+    {
+      "year": 1955,
+      "date": "1955-03-11",
+      "election": "1955",
+      "pm": "dom-mintoff"
+    },
+    {
+      "year": 1962,
+      "date": "1962-03-05",
+      "election": "1962",
+      "pm": "george-borg-olivier"
+    },
+    {
+      "year": 1966,
+      "date": "1966-03-26",
+      "election": "1966",
+      "pm": "george-borg-olivier"
+    },
+    {
+      "year": 1971,
+      "date": "1971-06-21",
+      "election": "1971",
+      "pm": "dom-mintoff"
+    },
+    {
+      "year": 1976,
+      "date": "1976-09-17",
+      "election": "1976",
+      "pm": "dom-mintoff"
+    },
+    {
+      "year": 1981,
+      "date": "1981-12-12",
+      "election": "1981",
+      "pm": "dom-mintoff"
+    },
+    {
+      "year": 1984,
+      "date": "1984-12-22",
+      "election": "1981",
+      "pm": "karmenu-mifsud-bonnici"
+    },
+    {
+      "year": 1987,
+      "date": "1987-05-12",
+      "election": "1987",
+      "pm": "eddie-fenech-adami"
+    },
+    {
+      "year": 1992,
+      "date": "1992-02-22",
+      "election": "1992",
+      "pm": "eddie-fenech-adami"
+    },
+    {
+      "year": 1996,
+      "date": "1996-10-28",
+      "election": "1996",
+      "pm": "alfred-sant"
+    },
+    {
+      "year": 1998,
+      "date": "1998-09-06",
+      "election": "1998",
+      "pm": "eddie-fenech-adami"
+    },
+    {
+      "year": 2003,
+      "date": "2003-04-12",
+      "election": "2003",
+      "pm": "eddie-fenech-adami"
+    },
+    {
+      "year": 2004,
+      "date": "2004-03-23",
+      "election": "2003",
+      "pm": "lawrence-gonzi"
+    },
+    {
+      "year": 2008,
+      "date": "2008-03-08",
+      "election": "2008",
+      "pm": "lawrence-gonzi"
+    },
+    {
+      "year": 2013,
+      "date": "2013-03-09",
+      "election": "2013",
+      "pm": "joseph-muscat"
+    },
+    {
+      "year": 2017,
+      "date": "2017-06-03",
+      "election": "2017",
+      "pm": "joseph-muscat"
+    },
+    {
+      "year": 2020,
+      "date": "2020-01-13",
+      "election": "2017",
+      "pm": "robert-abela"
+    },
+    {
+      "year": 2022,
+      "date": "2022-03-26",
+      "election": "2022",
+      "pm": "robert-abela"
+    },
+    {
+      "year": 2026,
+      "date": "2026-05-30",
+      "election": "2026",
+      "pm": "robert-abela"
+    }
+  ],
+  "pms": {
+    "paul-boffa": {
+      "wiki": "Paul Boffa",
+      "wikidata": "Q736796",
+      "image": "Pawlu Boffa.JPG",
+      "name": {
+        "en": "Paul Boffa",
+        "mt": "Pawlu Boffa"
+      }
+    },
+    "enrico-mizzi": {
+      "wiki": "Enrico Mizzi",
+      "wikidata": "Q989815",
+      "image": "Dr Enrico Mizzi.jpg",
+      "name": {
+        "en": "Enrico Mizzi",
+        "mt": "Enrico Mizzi"
+      }
+    },
+    "george-borg-olivier": {
+      "wiki": "George Borg Olivier",
+      "wikidata": "Q983140",
+      "image": "Statue Giorgio Borg Olivier Castille Square Valletta n2.jpg",
+      "name": {
+        "en": "George Borg Olivier",
+        "mt": "Ġorġ Borg Olivier"
+      }
+    },
+    "dom-mintoff": {
+      "wiki": "Dom Mintoff",
+      "wikidata": "Q167307",
+      "image": "Dom Mintoff (1974).jpg",
+      "name": {
+        "en": "Dom Mintoff",
+        "mt": "Dom Mintoff"
+      }
+    },
+    "karmenu-mifsud-bonnici": {
+      "wiki": "Karmenu Mifsud Bonnici",
+      "wikidata": "Q1043593",
+      "name": {
+        "en": "Karmenu Mifsud Bonnici",
+        "mt": "Karmenu Mifsud Bonnici"
+      }
+    },
+    "eddie-fenech-adami": {
+      "wiki": "Eddie Fenech Adami",
+      "wikidata": "Q152511",
+      "image": "Edward Fenech Adami.jpg",
+      "name": {
+        "en": "Eddie Fenech Adami",
+        "mt": "Eddie Fenech Adami"
+      }
+    },
+    "alfred-sant": {
+      "wiki": "Alfred Sant",
+      "wikidata": "Q559545",
+      "image": "Member of the European Parliament for Malta Alfred Sant.jpg",
+      "name": {
+        "en": "Alfred Sant",
+        "mt": "Alfred Sant"
+      }
+    },
+    "lawrence-gonzi": {
+      "wiki": "Lawrence Gonzi",
+      "wikidata": "Q57620",
+      "image": "EPP Congress Marseille 7444.jpg",
+      "name": {
+        "en": "Lawrence Gonzi",
+        "mt": "Lawrence Gonzi"
+      }
+    },
+    "joseph-muscat": {
+      "wiki": "Joseph Muscat",
+      "wikidata": "Q938224",
+      "image": "Joseph Muscat, cropped.jpg",
+      "name": {
+        "en": "Joseph Muscat",
+        "mt": "Joseph Muscat"
+      }
+    },
+    "robert-abela": {
+      "wiki": "Robert Abela",
+      "wikidata": "Q37860840",
+      "image": "Robert Abela, 2025.06.26 (03) (cropped).jpg",
+      "name": {
+        "en": "Robert Abela",
+        "mt": "Robert Abela"
+      }
+    }
+  },
+  "parties": {
+    "Labour Party (Malta)": {
+      "key": "labour-party",
+      "wikidata": "Q684886",
+      "name": {
+        "en": "Labour Party",
+        "mt": "Partit Laburista"
+      },
+      "bloc": "centre-left",
+      "color": "#EE3224"
+    },
+    "Nationalist Party (Malta)": {
+      "key": "nationalist-party",
+      "wikidata": "Q594056",
+      "name": {
+        "en": "Nationalist Party",
+        "mt": "Partit Nazzjonalista"
+      },
+      "bloc": "centre-right",
+      "color": "#5087B2"
+    },
+    "Democratic Action Party (Malta)": {
+      "key": "democratic-action-party",
+      "wikidata": "Q16938937",
+      "name": {
+        "en": "Democratic Action Party"
+      },
+      "bloc": "centre-left",
+      "color": "#2D1B7F"
+    },
+    "Gozo Party": {
+      "key": "gozo-party",
+      "wikidata": "Q16930459",
+      "name": {
+        "en": "Gozo Party"
+      },
+      "bloc": "other"
+    },
+    "Jones Party": {
+      "key": "jones-party",
+      "wikidata": "Q16935667",
+      "name": {
+        "en": "Jones Party"
+      },
+      "bloc": "other",
+      "color": "#D1796B"
+    },
+    "Malta Workers Party": {
+      "key": "malta-workers-party",
+      "wikidata": "Q6744699",
+      "name": {
+        "en": "Malta Workers Party"
+      },
+      "bloc": "left",
+      "color": "#B87333"
+    },
+    "Constitutional Party (Malta)": {
+      "key": "constitutional-party",
+      "wikidata": "Q5164299",
+      "name": {
+        "en": "Constitutional Party",
+        "mt": "Partit Kostituzzjonali"
+      },
+      "bloc": "centre-right",
+      "color": "#C71585"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Christian Workers' Party": {
+      "key": "christian-workers-party",
+      "wikidata": "Q2168679",
+      "name": {
+        "en": "Christian Workers' Party"
+      },
+      "bloc": "other"
+    },
+    "Democratic Nationalist Party (Malta, 1959–1966)": {
+      "key": "democratic-nationalist-party",
+      "wikidata": "Q17002036",
+      "name": {
+        "en": "Democratic Nationalist Party"
+      },
+      "bloc": "other",
+      "color": "#A02C2C"
+    },
+    "Progressive Constitutionalist Party (Malta)": {
+      "key": "progressive-constitutionalist-party",
+      "wikidata": "Q7248718",
+      "name": {
+        "en": "Progressive Constitutionalist Party",
+        "mt": "Progressive Constitutional Party"
+      },
+      "bloc": "other",
+      "color": "#3581DD"
+    },
+    "Democratic Party (Malta)": {
+      "key": "democratic-party",
+      "wikidata": "Q25338957",
+      "name": {
+        "en": "Democratic Party",
+        "mt": "Partit Demokratiku"
+      },
+      "bloc": "centre",
+      "color": "#f37121"
+    }
+  }
+}
