@@ -1,0 +1,1610 @@
+{
+ "meta": {
+  "code": "am",
+  "slug": "armenia",
+  "name": {
+   "en": "Armenia",
+   "hy": "Հայաստան"
+  },
+  "languages": [
+   "en",
+   "hy"
+  ],
+  "emblem": "/countries/am/emblem.png",
+  "flag": "/countries/am/flag.png"
+ },
+ "chamber": {
+  "en": "National Assembly",
+  "hy": "Հայաստանի Ազգային ժողով"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "hy": "Հայաստանի վարչապետ"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "hy": "ձախ ուժեր"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "hy": "ձախակենտրոն"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "hy": "ցենտրիզմ"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "hy": "աջակենտրոն"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "hy": "աջական"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "hrant-bagratyan": {
+   "name": {
+    "en": "Hrant Bagratyan",
+    "hy": "Հրանտ Բագրատյան"
+   },
+   "photo": "/countries/am/pm/hrant-bagratyan.jpg"
+  },
+  "armen-sarkissian": {
+   "name": {
+    "en": "Armen Sarkissian",
+    "hy": "Արմեն Սարգսյան"
+   },
+   "photo": "/countries/am/pm/armen-sarkissian.jpg"
+  },
+  "robert-kocharyan": {
+   "name": {
+    "en": "Robert Kocharyan",
+    "hy": "Ռոբերտ Քոչարյան"
+   },
+   "photo": "/countries/am/pm/robert-kocharyan.jpg"
+  },
+  "armen-darbinyan": {
+   "name": {
+    "en": "Armen Darbinyan",
+    "hy": "Արմեն Դարբինյան"
+   },
+   "photo": "/countries/am/pm/armen-darbinyan.jpg"
+  },
+  "vazgen-sargsyan": {
+   "name": {
+    "en": "Vazgen Sargsyan",
+    "hy": "Վազգեն Սարգսյան"
+   },
+   "photo": "/countries/am/pm/vazgen-sargsyan.jpg"
+  },
+  "aram-sargsyan": {
+   "name": {
+    "en": "Aram Sargsyan",
+    "hy": "Արամ Զ. Սարգսյան"
+   },
+   "photo": "/countries/am/pm/aram-sargsyan.jpg"
+  },
+  "andranik-margaryan": {
+   "name": {
+    "en": "Andranik Margaryan",
+    "hy": "Անդրանիկ Մարգարյան"
+   },
+   "photo": "/countries/am/pm/andranik-margaryan.jpg"
+  },
+  "serzh-sargsyan": {
+   "name": {
+    "en": "Serzh Sargsyan",
+    "hy": "Սերժ Սարգսյան"
+   },
+   "photo": "/countries/am/pm/serzh-sargsyan.jpg"
+  },
+  "tigran-sargsyan": {
+   "name": {
+    "en": "Tigran Sargsyan",
+    "hy": "Տիգրան Սարգսյան"
+   },
+   "photo": "/countries/am/pm/tigran-sargsyan.jpg"
+  },
+  "hovik-abrahamyan": {
+   "name": {
+    "en": "Hovik Abrahamyan",
+    "hy": "Հովիկ Աբրահամյան"
+   },
+   "photo": "/countries/am/pm/hovik-abrahamyan.jpg"
+  },
+  "karen-karapetyan": {
+   "name": {
+    "en": "Karen Karapetyan",
+    "hy": "Կարեն Կարապետյան"
+   },
+   "photo": "/countries/am/pm/karen-karapetyan.jpg"
+  },
+  "nikol-pashinyan": {
+   "name": {
+    "en": "Nikol Pashinyan",
+    "hy": "Նիկոլ Փաշինյան"
+   },
+   "photo": "/countries/am/pm/nikol-pashinyan.png"
+  }
+ },
+ "terms": [
+  {
+   "term": "1995–1999",
+   "year": 1995,
+   "pm": "hrant-bagratyan",
+   "seats": 190,
+   "results": [
+    {
+     "id": "republic-bloc",
+     "name": {
+      "en": "Republic Bloc"
+     },
+     "seats": 88,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 72,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "shamiram",
+     "name": {
+      "en": "Shamiram"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#FF1D9A"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#011166"
+    },
+    {
+     "id": "union-for-national-self-determination",
+     "name": {
+      "en": "Union for National Self-Determination",
+      "hy": "Ազգային ինքնորոշում միավորում"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#000000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "ramgavar",
+     "name": {
+      "en": "Ramgavar",
+      "hy": "Ռամկավար ազատական կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#2554C7"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#AA0000"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1996,
+   "pm": "armen-sarkissian",
+   "seats": 190,
+   "results": [
+    {
+     "id": "republic-bloc",
+     "name": {
+      "en": "Republic Bloc"
+     },
+     "seats": 88,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 72,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "shamiram",
+     "name": {
+      "en": "Shamiram"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#FF1D9A"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#011166"
+    },
+    {
+     "id": "union-for-national-self-determination",
+     "name": {
+      "en": "Union for National Self-Determination",
+      "hy": "Ազգային ինքնորոշում միավորում"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#000000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "ramgavar",
+     "name": {
+      "en": "Ramgavar",
+      "hy": "Ռամկավար ազատական կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#2554C7"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#AA0000"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1997,
+   "pm": "robert-kocharyan",
+   "seats": 190,
+   "results": [
+    {
+     "id": "republic-bloc",
+     "name": {
+      "en": "Republic Bloc"
+     },
+     "seats": 88,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 72,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "shamiram",
+     "name": {
+      "en": "Shamiram"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#FF1D9A"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#011166"
+    },
+    {
+     "id": "union-for-national-self-determination",
+     "name": {
+      "en": "Union for National Self-Determination",
+      "hy": "Ազգային ինքնորոշում միավորում"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#000000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "ramgavar",
+     "name": {
+      "en": "Ramgavar",
+      "hy": "Ռամկավար ազատական կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#2554C7"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#AA0000"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1998,
+   "pm": "armen-darbinyan",
+   "seats": 190,
+   "results": [
+    {
+     "id": "republic-bloc",
+     "name": {
+      "en": "Republic Bloc"
+     },
+     "seats": 88,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 72,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "shamiram",
+     "name": {
+      "en": "Shamiram"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#FF1D9A"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#011166"
+    },
+    {
+     "id": "union-for-national-self-determination",
+     "name": {
+      "en": "Union for National Self-Determination",
+      "hy": "Ազգային ինքնորոշում միավորում"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#000000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "ramgavar",
+     "name": {
+      "en": "Ramgavar",
+      "hy": "Ռամկավար ազատական կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#2554C7"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#AA0000"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 1999,
+   "pm": "vazgen-sargsyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "unity-bloc",
+     "name": {
+      "en": "Unity Bloc"
+     },
+     "seats": 62,
+     "bloc": "centre"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 32,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "law-and-unity-bloc",
+     "name": {
+      "en": "Law and Unity Bloc"
+     },
+     "seats": 7,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#011166"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 1999,
+   "pm": "aram-sargsyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "unity-bloc",
+     "name": {
+      "en": "Unity Bloc"
+     },
+     "seats": 62,
+     "bloc": "centre"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 32,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "law-and-unity-bloc",
+     "name": {
+      "en": "Law and Unity Bloc"
+     },
+     "seats": 7,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#011166"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 2000,
+   "pm": "andranik-margaryan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "unity-bloc",
+     "name": {
+      "en": "Unity Bloc"
+     },
+     "seats": 62,
+     "bloc": "centre"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 32,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-communist-party",
+     "name": {
+      "en": "Armenian Communist Party",
+      "hy": "Հայաստանի կոմունիստական կուսակցություն"
+     },
+     "seats": 10,
+     "bloc": "left"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "law-and-unity-bloc",
+     "name": {
+      "en": "Law and Unity Bloc"
+     },
+     "seats": 7,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "national-democratic-union",
+     "name": {
+      "en": "National Democratic Union",
+      "hy": "Ազգային ժողովրդավարական միություն"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#011166"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2003,
+   "pm": "andranik-margaryan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 37,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 33,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "justice",
+     "name": {
+      "en": "Justice",
+      "hy": "Արդարություն"
+     },
+     "seats": 14,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "national-unity",
+     "name": {
+      "en": "National Unity",
+      "hy": "«Ազգային միաբանություն» կուսակցություն"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#2B3A8D"
+    },
+    {
+     "id": "united-labour-party",
+     "name": {
+      "en": "United Labour Party",
+      "hy": "Միավոված աշխատանքային կուսակցություն"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#2A5E41"
+    },
+    {
+     "id": "hanrapetutyun-party",
+     "name": {
+      "en": "Hanrapetutyun Party",
+      "hy": "Հանրապետություն կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F8B202"
+    },
+    {
+     "id": "all-armenian-labour-party",
+     "name": {
+      "en": "All Armenian Labour Party",
+      "hy": "Համահայկական աշխատավորական կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "centre-left"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2007,
+   "pm": "serzh-sargsyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 37,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 33,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "justice",
+     "name": {
+      "en": "Justice",
+      "hy": "Արդարություն"
+     },
+     "seats": 14,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "national-unity",
+     "name": {
+      "en": "National Unity",
+      "hy": "«Ազգային միաբանություն» կուսակցություն"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#2B3A8D"
+    },
+    {
+     "id": "united-labour-party",
+     "name": {
+      "en": "United Labour Party",
+      "hy": "Միավոված աշխատանքային կուսակցություն"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#2A5E41"
+    },
+    {
+     "id": "hanrapetutyun-party",
+     "name": {
+      "en": "Hanrapetutyun Party",
+      "hy": "Հանրապետություն կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F8B202"
+    },
+    {
+     "id": "all-armenian-labour-party",
+     "name": {
+      "en": "All Armenian Labour Party",
+      "hy": "Համահայկական աշխատավորական կուսակցություն"
+     },
+     "seats": 1,
+     "bloc": "centre-left"
+    }
+   ]
+  },
+  {
+   "term": "2007–2012",
+   "year": 2007,
+   "pm": "serzh-sargsyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 59,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "prosperous-armenia",
+     "name": {
+      "en": "Prosperous Armenia",
+      "hy": "Բարգավաճ Հայաստան կուսակցություն"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#183883"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 13,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "heritage",
+     "name": {
+      "en": "Heritage",
+      "hy": "Ժառանգություն"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#0A628C"
+    },
+    {
+     "id": "dashink-party",
+     "name": {
+      "en": "Dashink Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2007–2012",
+   "year": 2008,
+   "pm": "tigran-sargsyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 59,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "prosperous-armenia",
+     "name": {
+      "en": "Prosperous Armenia",
+      "hy": "Բարգավաճ Հայաստան կուսակցություն"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#183883"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 13,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "heritage",
+     "name": {
+      "en": "Heritage",
+      "hy": "Ժառանգություն"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#0A628C"
+    },
+    {
+     "id": "dashink-party",
+     "name": {
+      "en": "Dashink Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2012–2017",
+   "year": 2012,
+   "pm": "tigran-sargsyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 62,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "prosperous-armenia",
+     "name": {
+      "en": "Prosperous Armenia",
+      "hy": "Բարգավաճ Հայաստան կուսակցություն"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#183883"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-national-congress",
+     "name": {
+      "en": "Armenian National Congress",
+      "hy": "Հայ ազգային կոնգրես"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#0033A0"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "heritage",
+     "name": {
+      "en": "Heritage",
+      "hy": "Ժառանգություն"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#0A628C"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "hanrapetutyun-party",
+     "name": {
+      "en": "Hanrapetutyun Party",
+      "hy": "Հանրապետություն կուսակցություն"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8B202"
+    },
+    {
+     "id": "pan-armenian-national-movement",
+     "name": {
+      "en": "Pan-Armenian National Movement",
+      "hy": "Հայոց համազգային շարժում"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFC601"
+    }
+   ]
+  },
+  {
+   "term": "2012–2017",
+   "year": 2014,
+   "pm": "hovik-abrahamyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 62,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "prosperous-armenia",
+     "name": {
+      "en": "Prosperous Armenia",
+      "hy": "Բարգավաճ Հայաստան կուսակցություն"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#183883"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-national-congress",
+     "name": {
+      "en": "Armenian National Congress",
+      "hy": "Հայ ազգային կոնգրես"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#0033A0"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "heritage",
+     "name": {
+      "en": "Heritage",
+      "hy": "Ժառանգություն"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#0A628C"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "hanrapetutyun-party",
+     "name": {
+      "en": "Hanrapetutyun Party",
+      "hy": "Հանրապետություն կուսակցություն"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8B202"
+    },
+    {
+     "id": "pan-armenian-national-movement",
+     "name": {
+      "en": "Pan-Armenian National Movement",
+      "hy": "Հայոց համազգային շարժում"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFC601"
+    }
+   ]
+  },
+  {
+   "term": "2012–2017",
+   "year": 2016,
+   "pm": "karen-karapetyan",
+   "seats": 131,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 62,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "prosperous-armenia",
+     "name": {
+      "en": "Prosperous Armenia",
+      "hy": "Բարգավաճ Հայաստան կուսակցություն"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#183883"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "armenian-national-congress",
+     "name": {
+      "en": "Armenian National Congress",
+      "hy": "Հայ ազգային կոնգրես"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#0033A0"
+    },
+    {
+     "id": "orinats-yerkir",
+     "name": {
+      "en": "Orinats Yerkir",
+      "hy": "Օրինաց երկիր"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#022161"
+    },
+    {
+     "id": "heritage",
+     "name": {
+      "en": "Heritage",
+      "hy": "Ժառանգություն"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#0A628C"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "hanrapetutyun-party",
+     "name": {
+      "en": "Hanrapetutyun Party",
+      "hy": "Հանրապետություն կուսակցություն"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8B202"
+    },
+    {
+     "id": "pan-armenian-national-movement",
+     "name": {
+      "en": "Pan-Armenian National Movement",
+      "hy": "Հայոց համազգային շարժում"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFC601"
+    }
+   ]
+  },
+  {
+   "term": "2017–2018",
+   "year": 2017,
+   "pm": "karen-karapetyan",
+   "seats": 105,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 58,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "tsarukyan-alliance",
+     "name": {
+      "en": "Tsarukyan Alliance",
+      "hy": "Ծառուկյան դաշինք"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#6495ED"
+    },
+    {
+     "id": "way-out-alliance",
+     "name": {
+      "en": "Way Out Alliance",
+      "hy": "«Ելք» դաշինք"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#F2A800"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#AA0000"
+    }
+   ]
+  },
+  {
+   "term": "2017–2018",
+   "year": 2018,
+   "pm": "nikol-pashinyan",
+   "seats": 105,
+   "results": [
+    {
+     "id": "republican-party-of-armenia",
+     "name": {
+      "en": "Republican Party of Armenia",
+      "hy": "Հայաստանի հանրապետական կուսակցություն"
+     },
+     "seats": 58,
+     "bloc": "right",
+     "color": "#D2691E"
+    },
+    {
+     "id": "tsarukyan-alliance",
+     "name": {
+      "en": "Tsarukyan Alliance",
+      "hy": "Ծառուկյան դաշինք"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#6495ED"
+    },
+    {
+     "id": "way-out-alliance",
+     "name": {
+      "en": "Way Out Alliance",
+      "hy": "«Ելք» դաշինք"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#F2A800"
+    },
+    {
+     "id": "armenian-revolutionary-federation",
+     "name": {
+      "en": "Armenian Revolutionary Federation",
+      "hy": "Հայ Հեղափոխական Դաշնակցություն"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#AA0000"
+    }
+   ]
+  },
+  {
+   "term": "2018–2021",
+   "year": 2018,
+   "pm": "nikol-pashinyan",
+   "seats": 132,
+   "results": [
+    {
+     "id": "my-step-alliance",
+     "name": {
+      "en": "My Step Alliance",
+      "hy": "«Իմ քայլը» դաշինք"
+     },
+     "seats": 88,
+     "bloc": "centre",
+     "color": "#ED1A24"
+    },
+    {
+     "id": "prosperous-armenia",
+     "name": {
+      "en": "Prosperous Armenia",
+      "hy": "Բարգավաճ Հայաստան կուսակցություն"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#183883"
+    },
+    {
+     "id": "bright-armenia",
+     "name": {
+      "en": "Bright Armenia",
+      "hy": "Լուսավոր Հայաստան"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#6D2889"
+    }
+   ]
+  },
+  {
+   "term": "2021–2026",
+   "year": 2021,
+   "pm": "nikol-pashinyan",
+   "seats": 107,
+   "results": [
+    {
+     "id": "civil-contract",
+     "name": {
+      "en": "Civil Contract",
+      "hy": "Քաղաքացիական պայմանագիր"
+     },
+     "seats": 71,
+     "bloc": "centre",
+     "color": "#5169B1"
+    },
+    {
+     "id": "armenia-alliance",
+     "name": {
+      "en": "Armenia Alliance",
+      "hy": "Հայաստան դաշինք"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#1D2E69"
+    },
+    {
+     "id": "i-have-honor-alliance",
+     "name": {
+      "en": "I Have Honor Alliance",
+      "hy": "Պատիվ ունեմ դաշինք"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#D9222A"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "nikol-pashinyan",
+   "seats": 105,
+   "results": [
+    {
+     "id": "civil-contract",
+     "name": {
+      "en": "Civil Contract",
+      "hy": "Քաղաքացիական պայմանագիր"
+     },
+     "seats": 64,
+     "bloc": "centre",
+     "color": "#5169B1"
+    },
+    {
+     "id": "strong-armenia",
+     "name": {
+      "en": "Strong Armenia",
+      "hy": "Ուժեղ Հայաստան"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#001489"
+    },
+    {
+     "id": "armenia-alliance",
+     "name": {
+      "en": "Armenia Alliance",
+      "hy": "Հայաստան դաշինք"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#1D2E69"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Armen Sarkissian: Press Service of the President of the Republic of Armenia, CC BY-SA 3.0, via Wikimedia Commons",
+  "Robert Kocharyan: Press Service of the President of the Republic of Armenia, CC BY-SA 3.0, via Wikimedia Commons",
+  "Hrant Bagratyan: infomartuni, CC BY 3.0, via Wikimedia Commons",
+  "Armen Darbinyan: Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons",
+  "Vazgen Sargsyan: Hovhannes Armenakyan, CC BY-SA 3.0, via Wikimedia Commons",
+  "Aram Sargsyan: Voice of America: Armenian, Public domain, via Wikimedia Commons",
+  "Andranik Margaryan: Ashot Arzumanyan, CC BY-SA 3.0, via Wikimedia Commons",
+  "Serzh Sargsyan: Пресс-служба Президента Армении, CC BY-SA 3.0, via Wikimedia Commons",
+  "Hovik Abrahamyan: Muchacha 208, CC BY-SA 3.0, via Wikimedia Commons",
+  "Karen Karapetyan: Government.ru, CC BY 4.0, via Wikimedia Commons",
+  "Tigran Sargsyan: Вени Марковски, CC BY 3.0, via Wikimedia Commons",
+  "Nikol Pashinyan: kremlin.ru, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

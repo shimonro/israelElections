@@ -5,3 +5,4 @@ build
 .amp/in
 .amp/portals
 *.tsbuildinfo
+coverage

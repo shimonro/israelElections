@@ -416,3 +416,7 @@ select.picker { width: 200px; }
 .compare .chart { min-width: 0; }
 .heat .scroll { overflow-x: auto; }
 .heat table { min-width: 460px; }
+
+.with-icon { display: inline-flex; align-items: center; gap: 8px; }
+.globe { flex: none; vertical-align: -3px; }
+.compare h1 .globe { margin-inline-end: 6px; vertical-align: -4px; }

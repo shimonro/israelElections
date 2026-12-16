@@ -11,6 +11,7 @@ const r1 = (x) => Math.round(x * 10) / 10
 const r2 = (x) => Math.round(x * 100) / 100
 const median = (xs) => {
   const s = xs.filter((x) => x != null).sort((a, b) => a - b)
+  /* v8 ignore next -- unreachable: trend() only aggregates 3+ values and the insights only take medians of full lists */
   if (!s.length) return null
   const m = s.length >> 1
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2
@@ -24,12 +25,14 @@ const decadeOf = (year) => Math.floor(year / 10) * 10
 /** One country: a point per election, plus summary figures. */
 function countryOf(data) {
   const elections = []
-  const seen = new Set()
+  let seen = null
   let prev = null
   for (const t of data.terms) {
-    const signature = t.results.map((r) => `${r.id}:${r.seats}`).join()
-    if (seen.has(signature)) continue
-    seen.add(signature)
+    // A change of government inside one parliament repeats its term and results; a new election changes the term,
+    // even when a small chamber happens to return the same seats.
+    const signature = `${t.term}|${t.results.map((r) => `${r.id}:${r.seats}`).join()}`
+    if (signature === seen) continue
+    seen = signature
     const total = t.results.reduce((a, r) => a + r.seats, 0) || 1
     const named = t.results.filter((r) => r.id !== 'others')
     const share = Object.fromEntries(named.map((r) => [r.id, r.seats / total]))
@@ -157,12 +160,13 @@ function insightsOf(countries, long, t, decades) {
   out.push({ topic: 'Stability', text: `Median seat volatility rose from ${r1(avgOf(t.volatility.long, 1955, 1985))}% (1955–84) to ${r1(avgOf(t.volatility.long, 2015, 2030))}% (since 2015). Highest over their whole history: ${list(byVol.slice(0, 3), (c) => `${c.name} (${r1(vol(c))}%)`)}; lowest: ${list(byVol.slice(-3).reverse(), (c) => `${c.name} (${r1(vol(c))}%)`)}. A party that renames or merges counts as a change, so new democracies score high.` })
   const cyc = [...countries].sort((a, b) => a.summary.avgCycle - b.summary.avgCycle)
   const gaps = decades.filter((d) => d.electionGap != null)
-  out.push({ topic: 'Parliament timeframe', text: `Parliaments last ${r1(median(countries.map((c) => c.summary.avgCycle)))} years on average between elections. Shortest cycles: ${list(cyc.slice(0, 3), (c) => `${c.name} (${c.summary.avgCycle} years)`)}; longest: ${list(cyc.slice(-3).reverse(), (c) => `${c.name} (${c.summary.avgCycle})`)}. The average gap was ${gaps[0].electionGap} years in the ${gaps[0].decade}s and ${gaps[gaps.length - 1].electionGap} in the ${gaps[gaps.length - 1].decade}s.` })
+  if (gaps.length) out.push({ topic: 'Parliament timeframe', text: `Parliaments last ${r1(median(countries.map((c) => c.summary.avgCycle)))} years on average between elections. Shortest cycles: ${list(cyc.slice(0, 3), (c) => `${c.name} (${c.summary.avgCycle} years)`)}; longest: ${list(cyc.slice(-3).reverse(), (c) => `${c.name} (${c.summary.avgCycle})`)}. The average gap was ${gaps[0].electionGap} years in the ${gaps[0].decade}s and ${gaps[gaps.length - 1].electionGap} in the ${gaps[gaps.length - 1].decade}s.` })
   const ten = countries.filter((c) => c.summary.avgTenure != null).sort((a, b) => b.summary.avgTenure - a.summary.avgTenure)
   const top = countries.map((c) => ({ c, l: c.summary.longestLeader })).filter((x) => x.l).sort((a, b) => b.l.years - a.l.years)[0]
-  out.push({ topic: 'Leaders', text: `Heads of government stay longest in ${list(ten.slice(0, 3), (c) => `${c.name} (${c.summary.avgTenure} years)`)} and shortest in ${list(ten.slice(-3).reverse(), (c) => `${c.name} (${c.summary.avgTenure})`)}. The longest single stretch in the data: ${top.l.name}, ${top.l.years} years (${top.c.name}).` })
+  if (top) out.push({ topic: 'Leaders', text: `Heads of government stay longest in ${list(ten.slice(0, 3), (c) => `${c.name} (${c.summary.avgTenure} years)`)} and shortest in ${list(ten.slice(-3).reverse(), (c) => `${c.name} (${c.summary.avgTenure})`)}. The longest single stretch in the data: ${top.l.name}, ${top.l.years} years (${top.c.name}).` })
   const rr = pearson(ten.map((c) => c.summary.latest.enp), ten.map((c) => c.summary.avgTenure))
-  out.push({ topic: 'Leaders', text: `Across countries, the correlation between today's effective parties and average leader tenure is ${r2(rr)}: ${Math.abs(rr) < 0.3 ? 'a weak link, so more parties does not clearly mean shorter-serving leaders' : rr < 0 ? 'fragmented parliaments tend to have shorter-serving leaders' : 'more fragmented parliaments tend to have longer-serving leaders'}.` })
+  // With no spread in either figure there is nothing to correlate.
+  if (Number.isFinite(rr)) out.push({ topic: 'Leaders', text: `Across countries, the correlation between today's effective parties and average leader tenure is ${r2(rr)}: ${Math.abs(rr) < 0.3 ? 'a weak link, so more parties does not clearly mean shorter-serving leaders' : rr < 0 ? 'fragmented parliaments tend to have shorter-serving leaders' : 'more fragmented parliaments tend to have longer-serving leaders'}.` })
 
   // Politics
   const farNow = byLatest('farRight')

@@ -1,0 +1,341 @@
+{
+  "code": "gy",
+  "slug": "guyana",
+  "name": {
+    "en": "Guyana"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1992,
+  "wikidata": "Q734",
+  "office": "Q376006",
+  "chamber": {
+    "en": "National Assembly"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Guyanese_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1992,
+      "wiki": "1992 Guyanese general election",
+      "date": "1992-10-05",
+      "key": "1992"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Guyanese general election",
+      "date": "1997-12-15",
+      "key": "1997"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Guyanese general election",
+      "date": "2001-03-19",
+      "key": "2001"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Guyanese general election",
+      "date": "2006-08-28",
+      "key": "2006"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Guyanese general election",
+      "date": "2011-11-28",
+      "key": "2011"
+    },
+    {
+      "year": 2015,
+      "wiki": "2015 Guyanese general election",
+      "date": "2015-05-11",
+      "key": "2015"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Guyanese general election",
+      "date": "2020-03-02",
+      "key": "2020"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Guyanese general election",
+      "date": "2025-09-01",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1992,
+      "date": "1992-10-09",
+      "election": "1992",
+      "pm": "sam-hinds"
+    },
+    {
+      "year": 1997,
+      "date": "1997-03-17",
+      "election": "1992",
+      "pm": "janet-jagan"
+    },
+    {
+      "year": 1997,
+      "date": "1997-12-19",
+      "election": "1997",
+      "pm": "sam-hinds"
+    },
+    {
+      "year": 2001,
+      "date": "2001-03-19",
+      "election": "2001",
+      "pm": "sam-hinds"
+    },
+    {
+      "year": 2006,
+      "date": "2006-08-28",
+      "election": "2006",
+      "pm": "sam-hinds"
+    },
+    {
+      "year": 2011,
+      "date": "2011-11-28",
+      "election": "2011",
+      "pm": "sam-hinds"
+    },
+    {
+      "year": 2015,
+      "date": "2015-05-20",
+      "election": "2015",
+      "pm": "moses-nagamootoo"
+    },
+    {
+      "year": 2020,
+      "date": "2020-03-02",
+      "election": "2020",
+      "pm": "moses-nagamootoo"
+    },
+    {
+      "year": 2020,
+      "date": "2020-08-03",
+      "election": "2020",
+      "pm": "hugo-chavez"
+    },
+    {
+      "year": 2025,
+      "date": "2025-09-01",
+      "election": "2025",
+      "pm": "hugo-chavez"
+    }
+  ],
+  "pms": {
+    "sam-hinds": {
+      "wiki": "Sam Hinds",
+      "wikidata": "Q57697",
+      "image": "Sam Hinds 2006.jpg",
+      "name": {
+        "en": "Sam Hinds"
+      }
+    },
+    "janet-jagan": {
+      "wiki": "Janet Jagan",
+      "wikidata": "Q239709",
+      "image": "Janet Jagan.png",
+      "name": {
+        "en": "Janet Jagan"
+      }
+    },
+    "moses-nagamootoo": {
+      "wiki": "Moses Nagamootoo",
+      "wikidata": "Q6915896",
+      "image": "Fotografía Oficial Cumbre de Jefas y Jefes de Estados Partes del MERCOSUR y Estados Asociados (23265837203) cropped.jpg",
+      "name": {
+        "en": "Moses Nagamootoo"
+      }
+    },
+    "hugo-chavez": {
+      "wiki": "Mark Phillips (Guyanese politician)",
+      "wikidata": "Q98053664",
+      "image": "PM Mark Phillips (cropped).jpg",
+      "name": {
+        "en": "Hugo Chávez"
+      }
+    }
+  },
+  "parties": {
+    "People's Progressive Party/Civic": {
+      "key": "people-s-progressive-party-civic",
+      "wikidata": "Q1972521",
+      "name": {
+        "en": "People's Progressive Party/Civic"
+      },
+      "bloc": "centre-left",
+      "color": "#BF1B2C"
+    },
+    "People's National Congress (Guyana)": {
+      "key": "people-s-national-congress",
+      "wikidata": "Q647210",
+      "name": {
+        "en": "People's National Congress"
+      },
+      "bloc": "centre-left",
+      "color": "#006600"
+    },
+    "Working People's Alliance": {
+      "key": "working-people-s-alliance",
+      "wikidata": "Q17111428",
+      "name": {
+        "en": "Working People's Alliance"
+      },
+      "bloc": "left",
+      "color": "#EB3237"
+    },
+    "The United Force": {
+      "key": "the-united-force",
+      "wikidata": "Q7771570",
+      "name": {
+        "en": "The United Force"
+      },
+      "bloc": "centre-right",
+      "color": "#0066FF"
+    },
+    "Working People's Alliance–Guyana Labour Party": {
+      "key": "working-people-s-alliance-guyana-labour-party",
+      "name": {
+        "en": "Working People's Alliance–Guyana Labour Party"
+      },
+      "bloc": "left"
+    },
+    "Guyana Democratic Party": {
+      "key": "guyana-democratic-party",
+      "wikidata": "Q11271030",
+      "name": {
+        "en": "Guyana Democratic Party"
+      },
+      "bloc": "other"
+    },
+    "People's National Congress Reform": {
+      "key": "people-s-national-congress",
+      "wikidata": "Q647210",
+      "name": {
+        "en": "People's National Congress Reform"
+      },
+      "bloc": "centre-left",
+      "color": "#006600"
+    },
+    "Guyana Action Party–Working People's Alliance": {
+      "key": "guyana-action-party-working-people-s-alliance",
+      "name": {
+        "en": "Guyana Action Party–Working People's Alliance"
+      },
+      "bloc": "left"
+    },
+    "Rise Organise and Rebuild Guyana": {
+      "key": "rise-organise-and-rebuild-guyana",
+      "wikidata": "Q7335904",
+      "name": {
+        "en": "Rise Organise and Rebuild Guyana"
+      },
+      "bloc": "other"
+    },
+    "Alliance for Change (Guyana)": {
+      "key": "alliance-for-change",
+      "wikidata": "Q3625443",
+      "name": {
+        "en": "Alliance for Change"
+      },
+      "bloc": "centre-left",
+      "color": "#FFCC01"
+    },
+    "Guyana Action Party–ROAR": {
+      "key": "guyana-action-party-roar",
+      "name": {
+        "en": "Guyana Action Party–ROAR"
+      },
+      "bloc": "other"
+    },
+    "A Partnership for National Unity": {
+      "key": "a-partnership-for-national-unity",
+      "wikidata": "Q16824207",
+      "name": {
+        "en": "A Partnership for National Unity"
+      },
+      "bloc": "centre-left",
+      "color": "#1C9F43"
+    },
+    "A Partnership for National Unity+Alliance for Change": {
+      "key": "a-partnership-for-national-unity-alliance-for-change",
+      "name": {
+        "en": "A Partnership for National Unity+Alliance for Change"
+      },
+      "bloc": "centre-left"
+    },
+    "APNU+AFC": {
+      "key": "apnu-afc",
+      "name": {
+        "en": "APNU+AFC"
+      },
+      "bloc": "centre-left"
+    },
+    "Liberty and Justice Party": {
+      "key": "liberty-and-justice-party",
+      "wikidata": "Q98915726",
+      "name": {
+        "en": "Liberty and Justice Party"
+      },
+      "bloc": "other",
+      "color": "#0000FF"
+    },
+    "We Invest in Nationhood": {
+      "key": "we-invest-in-nationhood",
+      "wikidata": "Q136327194",
+      "name": {
+        "en": "We Invest in Nationhood"
+      },
+      "bloc": "centre",
+      "color": "#3E35E8"
+    },
+    "Forward Guyana Movement": {
+      "key": "forward-guyana-movement",
+      "name": {
+        "en": "Forward Guyana Movement"
+      },
+      "bloc": "other",
+      "color": "#4E0B8C"
+    }
+  }
+}

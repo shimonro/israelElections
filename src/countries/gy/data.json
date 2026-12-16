@@ -1,0 +1,518 @@
+{
+ "meta": {
+  "code": "gy",
+  "slug": "guyana",
+  "name": {
+   "en": "Guyana"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/gy/emblem.png",
+  "flag": "/countries/gy/flag.png"
+ },
+ "chamber": {
+  "en": "National Assembly"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "sam-hinds": {
+   "name": {
+    "en": "Sam Hinds"
+   },
+   "photo": "/countries/gy/pm/sam-hinds.jpg"
+  },
+  "janet-jagan": {
+   "name": {
+    "en": "Janet Jagan"
+   },
+   "photo": "/countries/gy/pm/janet-jagan.png"
+  },
+  "moses-nagamootoo": {
+   "name": {
+    "en": "Moses Nagamootoo"
+   },
+   "photo": "/countries/gy/pm/moses-nagamootoo.jpg"
+  },
+  "hugo-chavez": {
+   "name": {
+    "en": "Hugo Chávez"
+   },
+   "photo": "/countries/gy/pm/hugo-chavez.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1997",
+   "year": 1992,
+   "pm": "sam-hinds",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "people-s-national-congress",
+     "name": {
+      "en": "People's National Congress"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#006600"
+    },
+    {
+     "id": "working-people-s-alliance",
+     "name": {
+      "en": "Working People's Alliance"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#EB3237"
+    },
+    {
+     "id": "the-united-force",
+     "name": {
+      "en": "The United Force"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0066FF"
+    }
+   ]
+  },
+  {
+   "term": "1992–1997",
+   "year": 1997,
+   "pm": "janet-jagan",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "people-s-national-congress",
+     "name": {
+      "en": "People's National Congress"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#006600"
+    },
+    {
+     "id": "working-people-s-alliance",
+     "name": {
+      "en": "Working People's Alliance"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#EB3237"
+    },
+    {
+     "id": "the-united-force",
+     "name": {
+      "en": "The United Force"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0066FF"
+    }
+   ]
+  },
+  {
+   "term": "1997–2001",
+   "year": 1997,
+   "pm": "sam-hinds",
+   "seats": 63,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "people-s-national-congress",
+     "name": {
+      "en": "People's National Congress"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#006600"
+    },
+    {
+     "id": "the-united-force",
+     "name": {
+      "en": "The United Force"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0066FF"
+    },
+    {
+     "id": "working-people-s-alliance-guyana-labour-party",
+     "name": {
+      "en": "Working People's Alliance–Guyana Labour Party"
+     },
+     "seats": 1,
+     "bloc": "left"
+    },
+    {
+     "id": "guyana-democratic-party",
+     "name": {
+      "en": "Guyana Democratic Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2001–2006",
+   "year": 2001,
+   "pm": "sam-hinds",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "people-s-national-congress",
+     "name": {
+      "en": "People's National Congress Reform"
+     },
+     "seats": 27,
+     "bloc": "centre-left",
+     "color": "#006600"
+    },
+    {
+     "id": "guyana-action-party-working-people-s-alliance",
+     "name": {
+      "en": "Guyana Action Party–Working People's Alliance"
+     },
+     "seats": 2,
+     "bloc": "left"
+    },
+    {
+     "id": "rise-organise-and-rebuild-guyana",
+     "name": {
+      "en": "Rise Organise and Rebuild Guyana"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "the-united-force",
+     "name": {
+      "en": "The United Force"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0066FF"
+    }
+   ]
+  },
+  {
+   "term": "2006–2011",
+   "year": 2006,
+   "pm": "sam-hinds",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 36,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "people-s-national-congress",
+     "name": {
+      "en": "People's National Congress Reform"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#006600"
+    },
+    {
+     "id": "alliance-for-change",
+     "name": {
+      "en": "Alliance for Change"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FFCC01"
+    },
+    {
+     "id": "guyana-action-party-roar",
+     "name": {
+      "en": "Guyana Action Party–ROAR"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "the-united-force",
+     "name": {
+      "en": "The United Force"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0066FF"
+    }
+   ]
+  },
+  {
+   "term": "2011–2015",
+   "year": 2011,
+   "pm": "sam-hinds",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "a-partnership-for-national-unity",
+     "name": {
+      "en": "A Partnership for National Unity"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#1C9F43"
+    },
+    {
+     "id": "alliance-for-change",
+     "name": {
+      "en": "Alliance for Change"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#FFCC01"
+    }
+   ]
+  },
+  {
+   "term": "2015–2020",
+   "year": 2015,
+   "pm": "moses-nagamootoo",
+   "seats": 65,
+   "results": [
+    {
+     "id": "a-partnership-for-national-unity-alliance-for-change",
+     "name": {
+      "en": "A Partnership for National Unity+Alliance for Change"
+     },
+     "seats": 33,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    }
+   ]
+  },
+  {
+   "term": "2020–2025",
+   "year": 2020,
+   "pm": "moses-nagamootoo",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "apnu-afc",
+     "name": {
+      "en": "APNU+AFC"
+     },
+     "seats": 31,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "liberty-and-justice-party",
+     "name": {
+      "en": "Liberty and Justice Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#0000FF"
+    }
+   ]
+  },
+  {
+   "term": "2020–2025",
+   "year": 2020,
+   "pm": "hugo-chavez",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "apnu-afc",
+     "name": {
+      "en": "APNU+AFC"
+     },
+     "seats": 31,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "liberty-and-justice-party",
+     "name": {
+      "en": "Liberty and Justice Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#0000FF"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2025,
+   "pm": "hugo-chavez",
+   "seats": 65,
+   "results": [
+    {
+     "id": "people-s-progressive-party-civic",
+     "name": {
+      "en": "People's Progressive Party/Civic"
+     },
+     "seats": 36,
+     "bloc": "centre-left",
+     "color": "#BF1B2C"
+    },
+    {
+     "id": "we-invest-in-nationhood",
+     "name": {
+      "en": "We Invest in Nationhood"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#3E35E8"
+    },
+    {
+     "id": "a-partnership-for-national-unity",
+     "name": {
+      "en": "A Partnership for National Unity"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#1C9F43"
+    },
+    {
+     "id": "forward-guyana-movement",
+     "name": {
+      "en": "Forward Guyana Movement"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#4E0B8C"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Guyanese_general_election"
+  }
+ ],
+ "credits": [
+  "Sam Hinds: Government Information Agency (GINA), Copyrighted free use, via Wikimedia Commons",
+  "Hugo Chávez: PMO Barbados, Public domain, via Wikimedia Commons",
+  "Janet Jagan: Government Information Agency, Guyana, Copyrighted free use, via Wikimedia Commons",
+  "Moses Nagamootoo: Gobierno de Chile. Cropped by User:Andrew Dalby, CC BY 2.0, via Wikimedia Commons"
+ ]
+}

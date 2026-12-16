@@ -1,0 +1,911 @@
+{
+ "meta": {
+  "code": "mu",
+  "slug": "mauritius",
+  "name": {
+   "en": "Mauritius"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/mu/emblem.png",
+  "flag": "/countries/mu/flag.png"
+ },
+ "chamber": {
+  "en": "National Assembly"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "seewoosagur-ramgoolam": {
+   "name": {
+    "en": "Seewoosagur Ramgoolam"
+   },
+   "photo": "/countries/mu/pm/seewoosagur-ramgoolam.jpg"
+  },
+  "anerood-jugnauth": {
+   "name": {
+    "en": "Anerood Jugnauth"
+   },
+   "photo": "/countries/mu/pm/anerood-jugnauth.jpg"
+  },
+  "paul-berenger": {
+   "name": {
+    "en": "Paul Bérenger"
+   },
+   "photo": "/countries/mu/pm/paul-berenger.jpg"
+  },
+  "navin-ramgoolam": {
+   "name": {
+    "en": "Navin Ramgoolam"
+   },
+   "photo": "/countries/mu/pm/navin-ramgoolam.jpg"
+  },
+  "pravind-jugnauth": {
+   "name": {
+    "en": "Pravind Jugnauth"
+   },
+   "photo": "/countries/mu/pm/pravind-jugnauth.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1967–1976",
+   "year": 1968,
+   "pm": "seewoosagur-ramgoolam",
+   "seats": 70,
+   "results": [
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "independent-forward-bloc",
+     "name": {
+      "en": "Independent Forward Bloc"
+     },
+     "seats": 12,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "muslim-committee-of-action",
+     "name": {
+      "en": "Muslim Committee of Action"
+     },
+     "seats": 5,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1976–1982",
+   "year": 1976,
+   "pm": "seewoosagur-ramgoolam",
+   "seats": 70,
+   "results": [
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 34,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    }
+   ]
+  },
+  {
+   "term": "1982–1983",
+   "year": 1982,
+   "pm": "anerood-jugnauth",
+   "seats": 66,
+   "results": [
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 42,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "parti-socialiste-mauricien",
+     "name": {
+      "en": "Parti Socialiste Mauricien"
+     },
+     "seats": 18,
+     "bloc": "left",
+     "color": "#E65F55"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    }
+   ]
+  },
+  {
+   "term": "1983–1987",
+   "year": 1983,
+   "pm": "anerood-jugnauth",
+   "seats": 70,
+   "results": [
+    {
+     "id": "militant-socialist-movement",
+     "name": {
+      "en": "Militant Socialist Movement"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#f5881f"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 22,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    }
+   ]
+  },
+  {
+   "term": "1987–1991",
+   "year": 1987,
+   "pm": "anerood-jugnauth",
+   "seats": 70,
+   "results": [
+    {
+     "id": "alliance",
+     "name": {
+      "en": "Alliance"
+     },
+     "seats": 40,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "union",
+     "name": {
+      "en": "Union"
+     },
+     "seats": 24,
+     "bloc": "left"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Mauritian Social Democrat Party"
+     },
+     "seats": 4,
+     "bloc": "left"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    }
+   ]
+  },
+  {
+   "term": "1991–1995",
+   "year": 1991,
+   "pm": "anerood-jugnauth",
+   "seats": 66,
+   "results": [
+    {
+     "id": "militant-socialist-movement",
+     "name": {
+      "en": "Militant Socialist Movement"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#f5881f"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "democratic-labour-movement",
+     "name": {
+      "en": "Democratic Labour Movement"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    }
+   ]
+  },
+  {
+   "term": "1995–2000",
+   "year": 1995,
+   "pm": "anerood-jugnauth",
+   "seats": 66,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 25,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "rodrigues-movement",
+     "name": {
+      "en": "Rodrigues Movement"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#21FF21"
+    },
+    {
+     "id": "parti-gaetan-duval",
+     "name": {
+      "en": "Parti Gaëtan Duval"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#0000FF"
+    },
+    {
+     "id": "mauritian-solidarity-front",
+     "name": {
+      "en": "Mauritian Solidarity Front"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#294F36"
+    }
+   ]
+  },
+  {
+   "term": "2000–2005",
+   "year": 2000,
+   "pm": "anerood-jugnauth",
+   "seats": 70,
+   "results": [
+    {
+     "id": "msm-mmm",
+     "name": {
+      "en": "MSM-MMM"
+     },
+     "seats": 58,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "labour-party-pmxd",
+     "name": {
+      "en": "Labour Party–PMXD"
+     },
+     "seats": 8,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "rodrigues-movement",
+     "name": {
+      "en": "Rodrigues Movement"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#21FF21"
+    }
+   ]
+  },
+  {
+   "term": "2000–2005",
+   "year": 2003,
+   "pm": "paul-berenger",
+   "seats": 70,
+   "results": [
+    {
+     "id": "msm-mmm",
+     "name": {
+      "en": "MSM-MMM"
+     },
+     "seats": 58,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "labour-party-pmxd",
+     "name": {
+      "en": "Labour Party–PMXD"
+     },
+     "seats": 8,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "rodrigues-movement",
+     "name": {
+      "en": "Rodrigues Movement"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#21FF21"
+    }
+   ]
+  },
+  {
+   "term": "2005–2010",
+   "year": 2005,
+   "pm": "navin-ramgoolam",
+   "seats": 70,
+   "results": [
+    {
+     "id": "alliance-sociale",
+     "name": {
+      "en": "Alliance Sociale"
+     },
+     "seats": 42,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "msm-mmm-mmm-msm-pmsd",
+     "name": {
+      "en": "MSM/MMM"
+     },
+     "seats": 24,
+     "bloc": "left"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "rodrigues-movement",
+     "name": {
+      "en": "Rodrigues Movement"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#21FF21"
+    }
+   ]
+  },
+  {
+   "term": "2010–2014",
+   "year": 2010,
+   "pm": "navin-ramgoolam",
+   "seats": 69,
+   "results": [
+    {
+     "id": "alliance-de-l-avenir",
+     "name": {
+      "en": "Alliance de L'Avenir"
+     },
+     "seats": 45,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "alliance-du-coeur",
+     "name": {
+      "en": "Alliance du Coeur"
+     },
+     "seats": 20,
+     "bloc": "left"
+    },
+    {
+     "id": "rodrigues-movement",
+     "name": {
+      "en": "Rodrigues Movement"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#21FF21"
+    },
+    {
+     "id": "mauritian-solidarity-front",
+     "name": {
+      "en": "Mauritian Solidarity Front"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#294F36"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#5E171D"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2014,
+   "pm": "anerood-jugnauth",
+   "seats": 69,
+   "results": [
+    {
+     "id": "militant-socialist-movement",
+     "name": {
+      "en": "Militant Socialist Movement"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#f5881f"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 12,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    },
+    {
+     "id": "muvman-liberater",
+     "name": {
+      "en": "Muvman Liberater"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#941e41"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2017,
+   "pm": "pravind-jugnauth",
+   "seats": 69,
+   "results": [
+    {
+     "id": "militant-socialist-movement",
+     "name": {
+      "en": "Militant Socialist Movement"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#f5881f"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 12,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    },
+    {
+     "id": "muvman-liberater",
+     "name": {
+      "en": "Muvman Liberater"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#941e41"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    }
+   ]
+  },
+  {
+   "term": "2019–2024",
+   "year": 2019,
+   "pm": "pravind-jugnauth",
+   "seats": 70,
+   "results": [
+    {
+     "id": "militant-socialist-movement",
+     "name": {
+      "en": "Militant Socialist Movement"
+     },
+     "seats": 36,
+     "bloc": "centre-left",
+     "color": "#f5881f"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    },
+    {
+     "id": "muvman-liberater",
+     "name": {
+      "en": "Muvman Liberater"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#941e41"
+    },
+    {
+     "id": "mouvement-alan-ganoo",
+     "name": {
+      "en": "Mouvement Alan Ganoo"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#D1E231"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "plateforme-militante",
+     "name": {
+      "en": "Plateforme Militante"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#7EFF54"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "pravind-jugnauth",
+   "seats": 66,
+   "results": [
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#EC0000"
+    },
+    {
+     "id": "mauritian-militant-movement",
+     "name": {
+      "en": "Mauritian Militant Movement"
+     },
+     "seats": 19,
+     "bloc": "left",
+     "color": "#8c51a1"
+    },
+    {
+     "id": "new-democrats",
+     "name": {
+      "en": "New Democrats"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#1034A6"
+    },
+    {
+     "id": "rezistans-ek-alternativ",
+     "name": {
+      "en": "Rezistans ek Alternativ"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#fad400"
+    },
+    {
+     "id": "rodrigues-people-s-organisation",
+     "name": {
+      "en": "Rodrigues People's Organisation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#5E171D"
+    },
+    {
+     "id": "alliance-liberation",
+     "name": {
+      "en": "Alliance Liberation"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#EE008C"
+    },
+    {
+     "id": "militant-socialist-movement",
+     "name": {
+      "en": "Militant Socialist Movement"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#f5881f"
+    },
+    {
+     "id": "parti-mauricien-social-democrate",
+     "name": {
+      "en": "Parti Mauricien Social Démocrate"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0000CD"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election"
+  }
+ ],
+ "credits": [
+  "Anerood Jugnauth: President's Secretariat, GODL-India, via Wikimedia Commons",
+  "Paul Bérenger: President's Secretariat, GODL-India, via Wikimedia Commons",
+  "Navin Ramgoolam: Ministry of External Affairs, GODL-India, via Wikimedia Commons",
+  "Seewoosagur Ramgoolam: GPO, Public domain, via Wikimedia Commons",
+  "Pravind Jugnauth: Prime Minister's Office, GODL-India, via Wikimedia Commons"
+ ]
+}

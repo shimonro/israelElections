@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Hemicycle } from './charts'
 import { RTL, countries, tr } from './data'
 import { languageName, ui } from './i18n'
+import { GlobeIcon } from './icons'
 import { Link, navigate } from './nav'
 import { SoundButton } from './sound'
 import updated from './updated.json'
@@ -12,7 +13,7 @@ export default function Landing() {
   const [lang, setLang] = useState(() => LANGS.find((l) => navigator.language.startsWith(l)) ?? 'en')
   const s = ui(lang)
   const sorted = [...countries].sort((a, b) => tr(a.name, lang).localeCompare(tr(b.name, lang), lang))
-  const updatedOn = new Intl.DateTimeFormat(lang, { dateStyle: 'medium' }).format(new Date(updated.date))
+  const updatedOn = new Intl.DateTimeFormat(lang, { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(updated.date))
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -31,8 +32,8 @@ export default function Landing() {
           </div>
         </div>
         <nav className="controls" aria-label="Menu">
-          <Link className="button" href="/compare">
-            {s.compare}
+          <Link className="button with-icon" href="/compare">
+            <GlobeIcon /> {s.compare}
           </Link>
           <select className="picker" value="" onChange={(e) => e.target.value && navigate(`/${e.target.value}`)} aria-label={s.goTo}>
             <option value="">{s.goTo}</option>

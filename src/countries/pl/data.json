@@ -4,8 +4,7 @@
   "slug": "poland",
   "name": {
    "en": "Poland",
-   "pl": "Polska",
-   "be": "Польшча"
+   "pl": "Polska"
   },
   "languages": [
    "en",
@@ -23,16 +22,14 @@
  },
  "leaderTitle": {
   "en": "Prime Minister",
-  "pl": "Prezes Rady Ministrów",
-  "be": "Прэм’ер-міністр Польшчы"
+  "pl": "Prezes Rady Ministrów"
  },
  "blocs": [
   {
    "key": "left",
    "name": {
     "en": "Left",
-    "pl": "lewica",
-    "be": "левыя"
+    "pl": "lewica"
    },
    "hue": 0,
    "color": "#dc2626"
@@ -41,8 +38,7 @@
    "key": "centre-left",
    "name": {
     "en": "Centre-left",
-    "pl": "centrolewica",
-    "be": "Левацэнтрызм"
+    "pl": "centrolewica"
    },
    "hue": 12,
    "color": "#f87171"
@@ -51,8 +47,7 @@
    "key": "centre",
    "name": {
     "en": "Centre",
-    "pl": "centrum",
-    "be": "цэнтрызм"
+    "pl": "centrum"
    },
    "hue": 48,
    "color": "#eab308"
@@ -70,8 +65,7 @@
    "key": "right",
    "name": {
     "en": "Right",
-    "pl": "prawica",
-    "be": "правыя"
+    "pl": "prawica"
    },
    "hue": 222,
    "color": "#2563eb"
@@ -80,8 +74,7 @@
    "key": "far-right",
    "name": {
     "en": "Far-right",
-    "pl": "skrajna prawica",
-    "be": "ультраправыя"
+    "pl": "skrajna prawica"
    },
    "hue": 262,
    "color": "#7c3aed"
@@ -98,112 +91,98 @@
   "jan-olszewski": {
    "name": {
     "en": "Jan Olszewski",
-    "pl": "Jan Olszewski",
-    "be": "Ян Альшэўскі"
+    "pl": "Jan Olszewski"
    },
    "photo": "/countries/pl/pm/jan-olszewski.jpg"
   },
   "waldemar-pawlak": {
    "name": {
     "en": "Waldemar Pawlak",
-    "pl": "Waldemar Pawlak",
-    "be": "Вальдэмар Паўляк"
+    "pl": "Waldemar Pawlak"
    },
    "photo": "/countries/pl/pm/waldemar-pawlak.jpg"
   },
   "hanna-suchocka": {
    "name": {
     "en": "Hanna Suchocka",
-    "pl": "Hanna Suchocka",
-    "be": "Ганна Сухоцкая"
+    "pl": "Hanna Suchocka"
    },
    "photo": "/countries/pl/pm/hanna-suchocka.jpg"
   },
   "jozef-oleksy": {
    "name": {
     "en": "Józef Oleksy",
-    "pl": "Józef Oleksy",
-    "be": "Юзаф Алексы"
+    "pl": "Józef Oleksy"
    },
    "photo": "/countries/pl/pm/jozef-oleksy.jpg"
   },
   "w-odzimierz-cimoszewicz": {
    "name": {
     "en": "Włodzimierz Cimoszewicz",
-    "pl": "Włodzimierz Cimoszewicz",
-    "be": "Уладзімеж Цімашэвіч"
+    "pl": "Włodzimierz Cimoszewicz"
    },
    "photo": "/countries/pl/pm/w-odzimierz-cimoszewicz.jpg"
   },
   "jerzy-buzek": {
    "name": {
     "en": "Jerzy Buzek",
-    "pl": "Jerzy Buzek",
-    "be": "Ежы Бузек"
+    "pl": "Jerzy Buzek"
    },
    "photo": "/countries/pl/pm/jerzy-buzek.jpg"
   },
   "leszek-miller": {
    "name": {
     "en": "Leszek Miller",
-    "pl": "Leszek Miller",
-    "be": "Лешак Мілер"
+    "pl": "Leszek Miller"
    },
    "photo": "/countries/pl/pm/leszek-miller.jpg"
   },
   "marek-belka": {
    "name": {
     "en": "Marek Belka",
-    "pl": "Marek Belka",
-    "be": "Марак Бэлька"
+    "pl": "Marek Belka"
    },
    "photo": "/countries/pl/pm/marek-belka.jpg"
   },
   "kazimierz-marcinkiewicz": {
    "name": {
     "en": "Kazimierz Marcinkiewicz",
-    "pl": "Kazimierz Marcinkiewicz",
-    "be": "Казімеж Марцінкевіч"
+    "pl": "Kazimierz Marcinkiewicz"
    },
    "photo": "/countries/pl/pm/kazimierz-marcinkiewicz.jpg"
   },
   "jaros-aw-kaczynski": {
    "name": {
     "en": "Jarosław Kaczyński",
-    "pl": "Jarosław Kaczyński",
-    "be": "Яраслаў Качыньскі"
+    "pl": "Jarosław Kaczyński"
    },
    "photo": "/countries/pl/pm/jaros-aw-kaczynski.jpg"
   },
   "donald-tusk": {
    "name": {
     "en": "Donald Tusk",
-    "pl": "Donald Tusk",
-    "be": "Дональд Туск"
+    "pl": "Donald Tusk"
    },
    "photo": "/countries/pl/pm/donald-tusk.jpg"
   },
   "ewa-kopacz": {
    "name": {
     "en": "Ewa Kopacz",
-    "pl": "Ewa Kopacz",
-    "be": "Эва Копач"
+    "pl": "Ewa Kopacz"
    },
    "photo": "/countries/pl/pm/ewa-kopacz.jpg"
   },
   "beata-szyd-o": {
    "name": {
     "en": "Beata Szydło",
-    "pl": "Beata Szydło",
-    "be": "Беата Шыдла"
+    "pl": "Beata Szydło"
    },
    "photo": "/countries/pl/pm/beata-szyd-o.jpg"
   },
   "mateusz-morawiecki": {
    "name": {
     "en": "Mateusz Morawiecki",
-    "pl": "Mateusz Morawiecki",
-    "be": "Матэвуш Маравецкі"
+    "pl": "Mateusz Morawiecki"
    },
    "photo": "/countries/pl/pm/mateusz-morawiecki.jpg"
   }
@@ -219,8 +198,7 @@
      "id": "democratic-union",
      "name": {
       "en": "Democratic Union",
-      "pl": "Unia Demokratyczna",
-      "be": "Дэмакратычная унія"
+      "pl": "Unia Demokratyczna"
      },
      "seats": 62,
      "bloc": "centre",
@@ -230,8 +208,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 60,
      "bloc": "centre-left",
@@ -241,8 +218,7 @@
      "id": "catholic-electoral-action",
      "name": {
       "en": "Catholic Electoral Action",
-      "pl": "Wyborcza Akcja Katolicka",
-      "be": "Wyborcza Akcja Katolicka"
+      "pl": "Wyborcza Akcja Katolicka"
      },
      "seats": 50,
      "bloc": "right",
@@ -252,8 +228,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 49,
      "bloc": "centre-right",
@@ -263,8 +238,7 @@
      "id": "confederation-of-independent-poland",
      "name": {
       "en": "Confederation of Independent Poland",
-      "pl": "Konfederacja Polski Niepodległej",
-      "be": "Канфедэрацыя незалежнай Польшчы"
+      "pl": "Konfederacja Polski Niepodległej"
      },
      "seats": 47,
      "bloc": "centre-right",
@@ -274,8 +248,7 @@
      "id": "centre-civic-alliance",
      "name": {
       "en": "Centre Civic Alliance",
-      "pl": "Porozumienie Obywatelskie Centrum",
-      "be": "Porozumienie Obywatelskie Centrum"
+      "pl": "Porozumienie Obywatelskie Centrum"
      },
      "seats": 44,
      "bloc": "centre-right",
@@ -285,8 +258,7 @@
      "id": "liberal-democratic-congress",
      "name": {
       "en": "Liberal Democratic Congress",
-      "pl": "Kongres Liberalno-Demokratyczny",
-      "be": "Kongres Liberalno-Demokratyczny"
+      "pl": "Kongres Liberalno-Demokratyczny"
      },
      "seats": 37,
      "bloc": "centre-right",
@@ -296,8 +268,7 @@
      "id": "peasants-agreement",
      "name": {
       "en": "Peasants' Agreement",
-      "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe",
-      "be": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
+      "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -307,8 +278,7 @@
      "id": "solidarity-citizens-committee",
      "name": {
       "en": "Solidarity Citizens' Committee",
-      "pl": "Komitet Obywatelski \"Solidarność\"",
-      "be": "Грамадзянскі камітэт \"Салідарнасць\""
+      "pl": "Komitet Obywatelski \"Solidarność\""
      },
      "seats": 27,
      "bloc": "centre-right",
@@ -318,8 +288,7 @@
      "id": "polish-beer-lovers-party",
      "name": {
       "en": "Polish Beer-Lovers' Party",
-      "pl": "Polska Partia Przyjaciół Piwa",
-      "be": "Polska Partia Przyjaciół Piwa"
+      "pl": "Polska Partia Przyjaciół Piwa"
      },
      "seats": 16,
      "bloc": "right",
@@ -329,8 +298,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 7,
      "bloc": "other",
@@ -340,8 +308,7 @@
      "id": "christian-democracy",
      "name": {
       "en": "Christian Democracy",
-      "pl": "Chrześcijańska Demokracja (koalicja)",
-      "be": "Chrześcijańska Demokracja"
+      "pl": "Chrześcijańska Demokracja (koalicja)"
      },
      "seats": 5,
      "bloc": "centre-right",
@@ -351,8 +318,7 @@
      "id": "labour-solidarity",
      "name": {
       "en": "Labour Solidarity",
-      "pl": "Solidarność Pracy",
-      "be": "Solidarność Pracy"
+      "pl": "Solidarność Pracy"
      },
      "seats": 4,
      "bloc": "left",
@@ -362,8 +328,7 @@
      "id": "party-of-christian-democrats",
      "name": {
       "en": "Party of Christian Democrats",
-      "pl": "Partia Chrześcijańskich Demokratów",
-      "be": "Partia Chrześcijańskich Demokratów"
+      "pl": "Partia Chrześcijańskich Demokratów"
      },
      "seats": 4,
      "bloc": "centre-right",
@@ -381,8 +346,7 @@
      "id": "real-politics-union",
      "name": {
       "en": "Real Politics Union",
-      "pl": "Unia Polityki Realnej",
-      "be": "Unia Polityki Realnej"
+      "pl": "Unia Polityki Realnej"
      },
      "seats": 3,
      "bloc": "right",
@@ -392,8 +356,7 @@
      "id": "party-x",
      "name": {
       "en": "Party X",
-      "pl": "Partia X",
-      "be": "Partia X"
+      "pl": "Partia X"
      },
      "seats": 3,
      "bloc": "right",
@@ -403,8 +366,7 @@
      "id": "silesian-autonomy-movement",
      "name": {
       "en": "Silesian Autonomy Movement",
-      "pl": "Ruch Autonomii Śląska",
-      "be": "Ruch Autonomii Śląska"
+      "pl": "Ruch Autonomii Śląska"
      },
      "seats": 2,
      "bloc": "centre",
@@ -414,8 +376,7 @@
      "id": "alliance-of-democrats",
      "name": {
       "en": "Alliance of Democrats",
-      "pl": "Stronnictwo Demokratyczne",
-      "be": "Дэмакратычная партыя"
+      "pl": "Stronnictwo Demokratyczne"
      },
      "seats": 1,
      "bloc": "centre",
@@ -425,8 +386,7 @@
      "id": "democratic-social-movement",
      "name": {
       "en": "Democratic-Social Movement",
-      "pl": "Ruch Demokratyczno-Społeczny",
-      "be": "Ruch Demokratyczno-Społeczny"
+      "pl": "Ruch Demokratyczno-Społeczny"
      },
      "seats": 1,
      "bloc": "other",
@@ -460,8 +420,7 @@
      "id": "eugeniusz-czykwin",
      "name": {
       "en": "Eugeniusz Czykwin",
-      "pl": "Eugeniusz Czykwin",
-      "be": "Яўген Чыквін"
+      "pl": "Eugeniusz Czykwin"
      },
      "seats": 1,
      "bloc": "other"
@@ -494,8 +453,7 @@
      "id": "democratic-union",
      "name": {
       "en": "Democratic Union",
-      "pl": "Unia Demokratyczna",
-      "be": "Дэмакратычная унія"
+      "pl": "Unia Demokratyczna"
      },
      "seats": 62,
      "bloc": "centre",
@@ -505,8 +463,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 60,
      "bloc": "centre-left",
@@ -516,8 +473,7 @@
      "id": "catholic-electoral-action",
      "name": {
       "en": "Catholic Electoral Action",
-      "pl": "Wyborcza Akcja Katolicka",
-      "be": "Wyborcza Akcja Katolicka"
+      "pl": "Wyborcza Akcja Katolicka"
      },
      "seats": 50,
      "bloc": "right",
@@ -527,8 +483,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 49,
      "bloc": "centre-right",
@@ -538,8 +493,7 @@
      "id": "confederation-of-independent-poland",
      "name": {
       "en": "Confederation of Independent Poland",
-      "pl": "Konfederacja Polski Niepodległej",
-      "be": "Канфедэрацыя незалежнай Польшчы"
+      "pl": "Konfederacja Polski Niepodległej"
      },
      "seats": 47,
      "bloc": "centre-right",
@@ -549,8 +503,7 @@
      "id": "centre-civic-alliance",
      "name": {
       "en": "Centre Civic Alliance",
-      "pl": "Porozumienie Obywatelskie Centrum",
-      "be": "Porozumienie Obywatelskie Centrum"
+      "pl": "Porozumienie Obywatelskie Centrum"
      },
      "seats": 44,
      "bloc": "centre-right",
@@ -560,8 +513,7 @@
      "id": "liberal-democratic-congress",
      "name": {
       "en": "Liberal Democratic Congress",
-      "pl": "Kongres Liberalno-Demokratyczny",
-      "be": "Kongres Liberalno-Demokratyczny"
+      "pl": "Kongres Liberalno-Demokratyczny"
      },
      "seats": 37,
      "bloc": "centre-right",
@@ -571,8 +523,7 @@
      "id": "peasants-agreement",
      "name": {
       "en": "Peasants' Agreement",
-      "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe",
-      "be": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
+      "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -582,8 +533,7 @@
      "id": "solidarity-citizens-committee",
      "name": {
       "en": "Solidarity Citizens' Committee",
-      "pl": "Komitet Obywatelski \"Solidarność\"",
-      "be": "Грамадзянскі камітэт \"Салідарнасць\""
+      "pl": "Komitet Obywatelski \"Solidarność\""
      },
      "seats": 27,
      "bloc": "centre-right",
@@ -593,8 +543,7 @@
      "id": "polish-beer-lovers-party",
      "name": {
       "en": "Polish Beer-Lovers' Party",
-      "pl": "Polska Partia Przyjaciół Piwa",
-      "be": "Polska Partia Przyjaciół Piwa"
+      "pl": "Polska Partia Przyjaciół Piwa"
      },
      "seats": 16,
      "bloc": "right",
@@ -604,8 +553,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 7,
      "bloc": "other",
@@ -615,8 +563,7 @@
      "id": "christian-democracy",
      "name": {
       "en": "Christian Democracy",
-      "pl": "Chrześcijańska Demokracja (koalicja)",
-      "be": "Chrześcijańska Demokracja"
+      "pl": "Chrześcijańska Demokracja (koalicja)"
      },
      "seats": 5,
      "bloc": "centre-right",
@@ -626,8 +573,7 @@
      "id": "labour-solidarity",
      "name": {
       "en": "Labour Solidarity",
-      "pl": "Solidarność Pracy",
-      "be": "Solidarność Pracy"
+      "pl": "Solidarność Pracy"
      },
      "seats": 4,
      "bloc": "left",
@@ -637,8 +583,7 @@
      "id": "party-of-christian-democrats",
      "name": {
       "en": "Party of Christian Democrats",
-      "pl": "Partia Chrześcijańskich Demokratów",
-      "be": "Partia Chrześcijańskich Demokratów"
+      "pl": "Partia Chrześcijańskich Demokratów"
      },
      "seats": 4,
      "bloc": "centre-right",
@@ -656,8 +601,7 @@
      "id": "real-politics-union",
      "name": {
       "en": "Real Politics Union",
-      "pl": "Unia Polityki Realnej",
-      "be": "Unia Polityki Realnej"
+      "pl": "Unia Polityki Realnej"
      },
      "seats": 3,
      "bloc": "right",
@@ -667,8 +611,7 @@
      "id": "party-x",
      "name": {
       "en": "Party X",
-      "pl": "Partia X",
-      "be": "Partia X"
+      "pl": "Partia X"
      },
      "seats": 3,
      "bloc": "right",
@@ -678,8 +621,7 @@
      "id": "silesian-autonomy-movement",
      "name": {
       "en": "Silesian Autonomy Movement",
-      "pl": "Ruch Autonomii Śląska",
-      "be": "Ruch Autonomii Śląska"
+      "pl": "Ruch Autonomii Śląska"
      },
      "seats": 2,
      "bloc": "centre",
@@ -689,8 +631,7 @@
      "id": "alliance-of-democrats",
      "name": {
       "en": "Alliance of Democrats",
-      "pl": "Stronnictwo Demokratyczne",
-      "be": "Дэмакратычная партыя"
+      "pl": "Stronnictwo Demokratyczne"
      },
      "seats": 1,
      "bloc": "centre",
@@ -700,8 +641,7 @@
      "id": "democratic-social-movement",
      "name": {
       "en": "Democratic-Social Movement",
-      "pl": "Ruch Demokratyczno-Społeczny",
-      "be": "Ruch Demokratyczno-Społeczny"
+      "pl": "Ruch Demokratyczno-Społeczny"
      },
      "seats": 1,
      "bloc": "other",
@@ -735,8 +675,7 @@
      "id": "eugeniusz-czykwin",
      "name": {
       "en": "Eugeniusz Czykwin",
-      "pl": "Eugeniusz Czykwin",
-      "be": "Яўген Чыквін"
+      "pl": "Eugeniusz Czykwin"
      },
      "seats": 1,
      "bloc": "other"
@@ -769,8 +708,7 @@
      "id": "democratic-union",
      "name": {
       "en": "Democratic Union",
-      "pl": "Unia Demokratyczna",
-      "be": "Дэмакратычная унія"
+      "pl": "Unia Demokratyczna"
      },
      "seats": 62,
      "bloc": "centre",
@@ -780,8 +718,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 60,
      "bloc": "centre-left",
@@ -791,8 +728,7 @@
      "id": "catholic-electoral-action",
      "name": {
       "en": "Catholic Electoral Action",
-      "pl": "Wyborcza Akcja Katolicka",
-      "be": "Wyborcza Akcja Katolicka"
+      "pl": "Wyborcza Akcja Katolicka"
      },
      "seats": 50,
      "bloc": "right",
@@ -802,8 +738,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 49,
      "bloc": "centre-right",
@@ -813,8 +748,7 @@
      "id": "confederation-of-independent-poland",
      "name": {
       "en": "Confederation of Independent Poland",
-      "pl": "Konfederacja Polski Niepodległej",
-      "be": "Канфедэрацыя незалежнай Польшчы"
+      "pl": "Konfederacja Polski Niepodległej"
      },
      "seats": 47,
      "bloc": "centre-right",
@@ -824,8 +758,7 @@
      "id": "centre-civic-alliance",
      "name": {
       "en": "Centre Civic Alliance",
-      "pl": "Porozumienie Obywatelskie Centrum",
-      "be": "Porozumienie Obywatelskie Centrum"
+      "pl": "Porozumienie Obywatelskie Centrum"
      },
      "seats": 44,
      "bloc": "centre-right",
@@ -835,8 +768,7 @@
      "id": "liberal-democratic-congress",
      "name": {
       "en": "Liberal Democratic Congress",
-      "pl": "Kongres Liberalno-Demokratyczny",
-      "be": "Kongres Liberalno-Demokratyczny"
+      "pl": "Kongres Liberalno-Demokratyczny"
      },
      "seats": 37,
      "bloc": "centre-right",
@@ -846,8 +778,7 @@
      "id": "peasants-agreement",
      "name": {
       "en": "Peasants' Agreement",
-      "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe",
-      "be": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
+      "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -857,8 +788,7 @@
      "id": "solidarity-citizens-committee",
      "name": {
       "en": "Solidarity Citizens' Committee",
-      "pl": "Komitet Obywatelski \"Solidarność\"",
-      "be": "Грамадзянскі камітэт \"Салідарнасць\""
+      "pl": "Komitet Obywatelski \"Solidarność\""
      },
      "seats": 27,
      "bloc": "centre-right",
@@ -868,8 +798,7 @@
      "id": "polish-beer-lovers-party",
      "name": {
       "en": "Polish Beer-Lovers' Party",
-      "pl": "Polska Partia Przyjaciół Piwa",
-      "be": "Polska Partia Przyjaciół Piwa"
+      "pl": "Polska Partia Przyjaciół Piwa"
      },
      "seats": 16,
      "bloc": "right",
@@ -879,8 +808,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 7,
      "bloc": "other",
@@ -890,8 +818,7 @@
      "id": "christian-democracy",
      "name": {
       "en": "Christian Democracy",
-      "pl": "Chrześcijańska Demokracja (koalicja)",
-      "be": "Chrześcijańska Demokracja"
+      "pl": "Chrześcijańska Demokracja (koalicja)"
      },
      "seats": 5,
      "bloc": "centre-right",
@@ -901,8 +828,7 @@
      "id": "labour-solidarity",
      "name": {
       "en": "Labour Solidarity",
-      "pl": "Solidarność Pracy",
-      "be": "Solidarność Pracy"
+      "pl": "Solidarność Pracy"
      },
      "seats": 4,
      "bloc": "left",
@@ -912,8 +838,7 @@
      "id": "party-of-christian-democrats",
      "name": {
       "en": "Party of Christian Democrats",
-      "pl": "Partia Chrześcijańskich Demokratów",
-      "be": "Partia Chrześcijańskich Demokratów"
+      "pl": "Partia Chrześcijańskich Demokratów"
      },
      "seats": 4,
      "bloc": "centre-right",
@@ -931,8 +856,7 @@
      "id": "real-politics-union",
      "name": {
       "en": "Real Politics Union",
-      "pl": "Unia Polityki Realnej",
-      "be": "Unia Polityki Realnej"
+      "pl": "Unia Polityki Realnej"
      },
      "seats": 3,
      "bloc": "right",
@@ -942,8 +866,7 @@
      "id": "party-x",
      "name": {
       "en": "Party X",
-      "pl": "Partia X",
-      "be": "Partia X"
+      "pl": "Partia X"
      },
      "seats": 3,
      "bloc": "right",
@@ -953,8 +876,7 @@
      "id": "silesian-autonomy-movement",
      "name": {
       "en": "Silesian Autonomy Movement",
-      "pl": "Ruch Autonomii Śląska",
-      "be": "Ruch Autonomii Śląska"
+      "pl": "Ruch Autonomii Śląska"
      },
      "seats": 2,
      "bloc": "centre",
@@ -964,8 +886,7 @@
      "id": "alliance-of-democrats",
      "name": {
       "en": "Alliance of Democrats",
-      "pl": "Stronnictwo Demokratyczne",
-      "be": "Дэмакратычная партыя"
+      "pl": "Stronnictwo Demokratyczne"
      },
      "seats": 1,
      "bloc": "centre",
@@ -975,8 +896,7 @@
      "id": "democratic-social-movement",
      "name": {
       "en": "Democratic-Social Movement",
-      "pl": "Ruch Demokratyczno-Społeczny",
-      "be": "Ruch Demokratyczno-Społeczny"
+      "pl": "Ruch Demokratyczno-Społeczny"
      },
      "seats": 1,
      "bloc": "other",
@@ -1010,8 +930,7 @@
      "id": "eugeniusz-czykwin",
      "name": {
       "en": "Eugeniusz Czykwin",
-      "pl": "Eugeniusz Czykwin",
-      "be": "Яўген Чыквін"
+      "pl": "Eugeniusz Czykwin"
      },
      "seats": 1,
      "bloc": "other"
@@ -1044,8 +963,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 132,
      "bloc": "centre-right",
@@ -1055,8 +973,7 @@
      "id": "social-democracy-of-the-republic-of-poland",
      "name": {
       "en": "Social Democracy of the Republic of Poland",
-      "pl": "Socjaldemokracja Rzeczypospolitej Polskiej",
-      "be": "Сацыял-дэмакратычная партыя Рэспублікі Польшча"
+      "pl": "Socjaldemokracja Rzeczypospolitej Polskiej"
      },
      "seats": 77,
      "bloc": "centre-left",
@@ -1066,8 +983,7 @@
      "id": "democratic-union",
      "name": {
       "en": "Democratic Union",
-      "pl": "Unia Demokratyczna",
-      "be": "Дэмакратычная унія"
+      "pl": "Unia Demokratyczna"
      },
      "seats": 74,
      "bloc": "centre",
@@ -1085,8 +1001,7 @@
      "id": "labour-union",
      "name": {
       "en": "Labour Union",
-      "pl": "Unia Pracy",
-      "be": "Unia Pracy"
+      "pl": "Unia Pracy"
      },
      "seats": 41,
      "bloc": "centre-left",
@@ -1096,8 +1011,7 @@
      "id": "all-poland-alliance-of-trade-unions",
      "name": {
       "en": "All-Poland Alliance of Trade Unions",
-      "pl": "Ogólnopolskie Porozumienie Związków Zawodowych",
-      "be": "Агульнапольскі альянс прафсаюзаў"
+      "pl": "Ogólnopolskie Porozumienie Związków Zawodowych"
      },
      "seats": 25,
      "bloc": "centre-left"
@@ -1106,8 +1020,7 @@
      "id": "nonpartisan-bloc-for-support-of-reforms",
      "name": {
       "en": "Nonpartisan Bloc for Support of Reforms",
-      "pl": "Bezpartyjny Blok Wspierania Reform",
-      "be": "Bezpartyjny Blok Wspierania Reform"
+      "pl": "Bezpartyjny Blok Wspierania Reform"
      },
      "seats": 16,
      "bloc": "centre-right",
@@ -1117,8 +1030,7 @@
      "id": "confederation-of-independent-poland",
      "name": {
       "en": "Confederation of Independent Poland",
-      "pl": "Konfederacja Polski Niepodległej",
-      "be": "Канфедэрацыя незалежнай Польшчы"
+      "pl": "Konfederacja Polski Niepodległej"
      },
      "seats": 11,
      "bloc": "centre-right",
@@ -1128,8 +1040,7 @@
      "id": "polish-socialist-party",
      "name": {
       "en": "Polish Socialist Party",
-      "pl": "Polska Partia Socjalistyczna",
-      "be": "Польская сацыялістычная партыя"
+      "pl": "Polska Partia Socjalistyczna"
      },
      "seats": 4,
      "bloc": "left",
@@ -1139,8 +1050,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 3,
      "bloc": "other",
@@ -1158,8 +1068,7 @@
      "id": "polish-socialist-youth-union",
      "name": {
       "en": "Polish Socialist Youth Union",
-      "pl": "Związek Socjalistycznej Młodzieży Polskiej",
-      "be": "Związek Socjalistycznej Młodzieży Polskiej"
+      "pl": "Związek Socjalistycznej Młodzieży Polskiej"
      },
      "seats": 1,
      "bloc": "other"
@@ -1184,8 +1093,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 132,
      "bloc": "centre-right",
@@ -1195,8 +1103,7 @@
      "id": "social-democracy-of-the-republic-of-poland",
      "name": {
       "en": "Social Democracy of the Republic of Poland",
-      "pl": "Socjaldemokracja Rzeczypospolitej Polskiej",
-      "be": "Сацыял-дэмакратычная партыя Рэспублікі Польшча"
+      "pl": "Socjaldemokracja Rzeczypospolitej Polskiej"
      },
      "seats": 77,
      "bloc": "centre-left",
@@ -1206,8 +1113,7 @@
      "id": "democratic-union",
      "name": {
       "en": "Democratic Union",
-      "pl": "Unia Demokratyczna",
-      "be": "Дэмакратычная унія"
+      "pl": "Unia Demokratyczna"
      },
      "seats": 74,
      "bloc": "centre",
@@ -1225,8 +1131,7 @@
      "id": "labour-union",
      "name": {
       "en": "Labour Union",
-      "pl": "Unia Pracy",
-      "be": "Unia Pracy"
+      "pl": "Unia Pracy"
      },
      "seats": 41,
      "bloc": "centre-left",
@@ -1236,8 +1141,7 @@
      "id": "all-poland-alliance-of-trade-unions",
      "name": {
       "en": "All-Poland Alliance of Trade Unions",
-      "pl": "Ogólnopolskie Porozumienie Związków Zawodowych",
-      "be": "Агульнапольскі альянс прафсаюзаў"
+      "pl": "Ogólnopolskie Porozumienie Związków Zawodowych"
      },
      "seats": 25,
      "bloc": "centre-left"
@@ -1246,8 +1150,7 @@
      "id": "nonpartisan-bloc-for-support-of-reforms",
      "name": {
       "en": "Nonpartisan Bloc for Support of Reforms",
-      "pl": "Bezpartyjny Blok Wspierania Reform",
-      "be": "Bezpartyjny Blok Wspierania Reform"
+      "pl": "Bezpartyjny Blok Wspierania Reform"
      },
      "seats": 16,
      "bloc": "centre-right",
@@ -1257,8 +1160,7 @@
      "id": "confederation-of-independent-poland",
      "name": {
       "en": "Confederation of Independent Poland",
-      "pl": "Konfederacja Polski Niepodległej",
-      "be": "Канфедэрацыя незалежнай Польшчы"
+      "pl": "Konfederacja Polski Niepodległej"
      },
      "seats": 11,
      "bloc": "centre-right",
@@ -1268,8 +1170,7 @@
      "id": "polish-socialist-party",
      "name": {
       "en": "Polish Socialist Party",
-      "pl": "Polska Partia Socjalistyczna",
-      "be": "Польская сацыялістычная партыя"
+      "pl": "Polska Partia Socjalistyczna"
      },
      "seats": 4,
      "bloc": "left",
@@ -1279,8 +1180,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 3,
      "bloc": "other",
@@ -1298,8 +1198,7 @@
      "id": "polish-socialist-youth-union",
      "name": {
       "en": "Polish Socialist Youth Union",
-      "pl": "Związek Socjalistycznej Młodzieży Polskiej",
-      "be": "Związek Socjalistycznej Młodzieży Polskiej"
+      "pl": "Związek Socjalistycznej Młodzieży Polskiej"
      },
      "seats": 1,
      "bloc": "other"
@@ -1324,8 +1223,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 132,
      "bloc": "centre-right",
@@ -1335,8 +1233,7 @@
      "id": "social-democracy-of-the-republic-of-poland",
      "name": {
       "en": "Social Democracy of the Republic of Poland",
-      "pl": "Socjaldemokracja Rzeczypospolitej Polskiej",
-      "be": "Сацыял-дэмакратычная партыя Рэспублікі Польшча"
+      "pl": "Socjaldemokracja Rzeczypospolitej Polskiej"
      },
      "seats": 77,
      "bloc": "centre-left",
@@ -1346,8 +1243,7 @@
      "id": "democratic-union",
      "name": {
       "en": "Democratic Union",
-      "pl": "Unia Demokratyczna",
-      "be": "Дэмакратычная унія"
+      "pl": "Unia Demokratyczna"
      },
      "seats": 74,
      "bloc": "centre",
@@ -1365,8 +1261,7 @@
      "id": "labour-union",
      "name": {
       "en": "Labour Union",
-      "pl": "Unia Pracy",
-      "be": "Unia Pracy"
+      "pl": "Unia Pracy"
      },
      "seats": 41,
      "bloc": "centre-left",
@@ -1376,8 +1271,7 @@
      "id": "all-poland-alliance-of-trade-unions",
      "name": {
       "en": "All-Poland Alliance of Trade Unions",
-      "pl": "Ogólnopolskie Porozumienie Związków Zawodowych",
-      "be": "Агульнапольскі альянс прафсаюзаў"
+      "pl": "Ogólnopolskie Porozumienie Związków Zawodowych"
      },
      "seats": 25,
      "bloc": "centre-left"
@@ -1386,8 +1280,7 @@
      "id": "nonpartisan-bloc-for-support-of-reforms",
      "name": {
       "en": "Nonpartisan Bloc for Support of Reforms",
-      "pl": "Bezpartyjny Blok Wspierania Reform",
-      "be": "Bezpartyjny Blok Wspierania Reform"
+      "pl": "Bezpartyjny Blok Wspierania Reform"
      },
      "seats": 16,
      "bloc": "centre-right",
@@ -1397,8 +1290,7 @@
      "id": "confederation-of-independent-poland",
      "name": {
       "en": "Confederation of Independent Poland",
-      "pl": "Konfederacja Polski Niepodległej",
-      "be": "Канфедэрацыя незалежнай Польшчы"
+      "pl": "Konfederacja Polski Niepodległej"
      },
      "seats": 11,
      "bloc": "centre-right",
@@ -1408,8 +1300,7 @@
      "id": "polish-socialist-party",
      "name": {
       "en": "Polish Socialist Party",
-      "pl": "Polska Partia Socjalistyczna",
-      "be": "Польская сацыялістычная партыя"
+      "pl": "Polska Partia Socjalistyczna"
      },
      "seats": 4,
      "bloc": "left",
@@ -1419,8 +1310,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 3,
      "bloc": "other",
@@ -1438,8 +1328,7 @@
      "id": "polish-socialist-youth-union",
      "name": {
       "en": "Polish Socialist Youth Union",
-      "pl": "Związek Socjalistycznej Młodzieży Polskiej",
-      "be": "Związek Socjalistycznej Młodzieży Polskiej"
+      "pl": "Związek Socjalistycznej Młodzieży Polskiej"
      },
      "seats": 1,
      "bloc": "other"
@@ -1464,8 +1353,7 @@
      "id": "solidarity-electoral-action",
      "name": {
       "en": "Solidarity Electoral Action",
-      "pl": "Akcja Wyborcza Solidarność",
-      "be": "Выбарчая акцыя \"Салідарнасць\""
+      "pl": "Akcja Wyborcza Solidarność"
      },
      "seats": 201,
      "bloc": "centre-right",
@@ -1475,8 +1363,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 164,
      "bloc": "centre-left",
@@ -1486,8 +1373,7 @@
      "id": "freedom-union",
      "name": {
       "en": "Freedom Union",
-      "pl": "Unia Wolności",
-      "be": "Унія Свабоды"
+      "pl": "Unia Wolności"
      },
      "seats": 60,
      "bloc": "centre-right",
@@ -1497,8 +1383,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 27,
      "bloc": "centre-right",
@@ -1508,8 +1393,7 @@
      "id": "movement-for-reconstruction-of-poland",
      "name": {
       "en": "Movement for Reconstruction of Poland",
-      "pl": "Ruch Odbudowy Polski",
-      "be": "Рух польскай рэканструкцыі"
+      "pl": "Ruch Odbudowy Polski"
      },
      "seats": 6,
      "bloc": "other",
@@ -1519,8 +1403,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 2,
      "bloc": "other",
@@ -1538,8 +1421,7 @@
      "id": "democratic-left-alliance-labour-union",
      "name": {
       "en": "Democratic Left Alliance – Labour Union",
-      "pl": "Sojusz Lewicy Demokratycznej – Unia Pracy",
-      "be": "Sojusz Lewicy Demokratycznej – Unia Pracy"
+      "pl": "Sojusz Lewicy Demokratycznej – Unia Pracy"
      },
      "seats": 216,
      "bloc": "centre-left",
@@ -1549,8 +1431,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 65,
      "bloc": "centre-right",
@@ -1560,8 +1441,7 @@
      "id": "self-defence-of-the-republic-of-poland",
      "name": {
       "en": "Self-Defence of the Republic of Poland",
-      "pl": "Samoobrona Rzeczpospolitej Polskiej",
-      "be": "Samoobrona Rzeczpospolitej Polskiej"
+      "pl": "Samoobrona Rzeczpospolitej Polskiej"
      },
      "seats": 53,
      "bloc": "other",
@@ -1571,8 +1451,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 44,
      "bloc": "right",
@@ -1582,8 +1461,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 42,
      "bloc": "centre-right",
@@ -1593,8 +1471,7 @@
      "id": "league-of-polish-families",
      "name": {
       "en": "League of Polish Families",
-      "pl": "Liga Polskich Rodzin",
-      "be": "Liga Polskich Rodzin"
+      "pl": "Liga Polskich Rodzin"
      },
      "seats": 38,
      "bloc": "far-right",
@@ -1604,8 +1481,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 2,
      "bloc": "other",
@@ -1623,8 +1499,7 @@
      "id": "democratic-left-alliance-labour-union",
      "name": {
       "en": "Democratic Left Alliance – Labour Union",
-      "pl": "Sojusz Lewicy Demokratycznej – Unia Pracy",
-      "be": "Sojusz Lewicy Demokratycznej – Unia Pracy"
+      "pl": "Sojusz Lewicy Demokratycznej – Unia Pracy"
      },
      "seats": 216,
      "bloc": "centre-left",
@@ -1634,8 +1509,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 65,
      "bloc": "centre-right",
@@ -1645,8 +1519,7 @@
      "id": "self-defence-of-the-republic-of-poland",
      "name": {
       "en": "Self-Defence of the Republic of Poland",
-      "pl": "Samoobrona Rzeczpospolitej Polskiej",
-      "be": "Samoobrona Rzeczpospolitej Polskiej"
+      "pl": "Samoobrona Rzeczpospolitej Polskiej"
      },
      "seats": 53,
      "bloc": "other",
@@ -1656,8 +1529,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 44,
      "bloc": "right",
@@ -1667,8 +1539,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 42,
      "bloc": "centre-right",
@@ -1678,8 +1549,7 @@
      "id": "league-of-polish-families",
      "name": {
       "en": "League of Polish Families",
-      "pl": "Liga Polskich Rodzin",
-      "be": "Liga Polskich Rodzin"
+      "pl": "Liga Polskich Rodzin"
      },
      "seats": 38,
      "bloc": "far-right",
@@ -1689,8 +1559,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 2,
      "bloc": "other",
@@ -1708,8 +1577,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 155,
      "bloc": "right",
@@ -1719,8 +1587,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 133,
      "bloc": "centre-right",
@@ -1730,8 +1597,7 @@
      "id": "self-defence-of-the-republic-of-poland",
      "name": {
       "en": "Self-Defence of the Republic of Poland",
-      "pl": "Samoobrona Rzeczpospolitej Polskiej",
-      "be": "Samoobrona Rzeczpospolitej Polskiej"
+      "pl": "Samoobrona Rzeczpospolitej Polskiej"
      },
      "seats": 56,
      "bloc": "other",
@@ -1741,8 +1607,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 55,
      "bloc": "centre-left",
@@ -1752,8 +1617,7 @@
      "id": "league-of-polish-families",
      "name": {
       "en": "League of Polish Families",
-      "pl": "Liga Polskich Rodzin",
-      "be": "Liga Polskich Rodzin"
+      "pl": "Liga Polskich Rodzin"
      },
      "seats": 34,
      "bloc": "far-right",
@@ -1763,8 +1627,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 25,
      "bloc": "centre-right",
@@ -1774,8 +1637,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 2,
      "bloc": "other",
@@ -1793,8 +1655,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 155,
      "bloc": "right",
@@ -1804,8 +1665,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 133,
      "bloc": "centre-right",
@@ -1815,8 +1675,7 @@
      "id": "self-defence-of-the-republic-of-poland",
      "name": {
       "en": "Self-Defence of the Republic of Poland",
-      "pl": "Samoobrona Rzeczpospolitej Polskiej",
-      "be": "Samoobrona Rzeczpospolitej Polskiej"
+      "pl": "Samoobrona Rzeczpospolitej Polskiej"
      },
      "seats": 56,
      "bloc": "other",
@@ -1826,8 +1685,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 55,
      "bloc": "centre-left",
@@ -1837,8 +1695,7 @@
      "id": "league-of-polish-families",
      "name": {
       "en": "League of Polish Families",
-      "pl": "Liga Polskich Rodzin",
-      "be": "Liga Polskich Rodzin"
+      "pl": "Liga Polskich Rodzin"
      },
      "seats": 34,
      "bloc": "far-right",
@@ -1848,8 +1705,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 25,
      "bloc": "centre-right",
@@ -1859,8 +1715,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 2,
      "bloc": "other",
@@ -1878,8 +1733,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 209,
      "bloc": "centre-right",
@@ -1889,8 +1743,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 166,
      "bloc": "right",
@@ -1900,8 +1753,7 @@
      "id": "left-and-democrats",
      "name": {
       "en": "Left and Democrats",
-      "pl": "Lewica i Demokraci",
-      "be": "Lewica i Demokraci"
+      "pl": "Lewica i Demokraci"
      },
      "seats": 53,
      "bloc": "centre-left",
@@ -1911,8 +1763,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 31,
      "bloc": "centre-right",
@@ -1922,8 +1773,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 1,
      "bloc": "other",
@@ -1941,8 +1791,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 207,
      "bloc": "centre-right",
@@ -1952,8 +1801,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 157,
      "bloc": "right",
@@ -1963,8 +1811,7 @@
      "id": "your-movement",
      "name": {
       "en": "Your Movement",
-      "pl": "Twój Ruch",
-      "be": "Twój Ruch"
+      "pl": "Twój Ruch"
      },
      "seats": 40,
      "bloc": "centre",
@@ -1974,8 +1821,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -1985,8 +1831,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 27,
      "bloc": "centre-left",
@@ -1996,8 +1841,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 1,
      "bloc": "other",
@@ -2015,8 +1859,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 207,
      "bloc": "centre-right",
@@ -2026,8 +1869,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 157,
      "bloc": "right",
@@ -2037,8 +1879,7 @@
      "id": "your-movement",
      "name": {
       "en": "Your Movement",
-      "pl": "Twój Ruch",
-      "be": "Twój Ruch"
+      "pl": "Twój Ruch"
      },
      "seats": 40,
      "bloc": "centre",
@@ -2048,8 +1889,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -2059,8 +1899,7 @@
      "id": "democratic-left-alliance",
      "name": {
       "en": "Democratic Left Alliance",
-      "pl": "Sojusz Lewicy Demokratycznej",
-      "be": "Саюз дэмакратычных левых сіл"
+      "pl": "Sojusz Lewicy Demokratycznej"
      },
      "seats": 27,
      "bloc": "centre-left",
@@ -2070,8 +1909,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 1,
      "bloc": "other",
@@ -2089,8 +1927,7 @@
      "id": "united-right",
      "name": {
       "en": "United Right",
-      "pl": "Zjednoczona Prawica",
-      "be": "Zjednoczona Prawica"
+      "pl": "Zjednoczona Prawica"
      },
      "seats": 235,
      "bloc": "right",
@@ -2100,8 +1937,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 138,
      "bloc": "centre-right",
@@ -2111,8 +1947,7 @@
      "id": "kukiz-15",
      "name": {
       "en": "Kukiz'15",
-      "pl": "Kukiz’15",
-      "be": "Kukiz’15"
+      "pl": "Kukiz’15"
      },
      "seats": 42,
      "bloc": "right",
@@ -2122,8 +1957,7 @@
      "id": "modern",
      "name": {
       "en": "Modern",
-      "pl": ".Nowoczesna",
-      "be": "Nowoczesna"
+      "pl": ".Nowoczesna"
      },
      "seats": 28,
      "bloc": "centre",
@@ -2133,8 +1967,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 16,
      "bloc": "centre-right",
@@ -2144,8 +1977,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 1,
      "bloc": "other",
@@ -2163,8 +1995,7 @@
      "id": "united-right",
      "name": {
       "en": "United Right",
-      "pl": "Zjednoczona Prawica",
-      "be": "Zjednoczona Prawica"
+      "pl": "Zjednoczona Prawica"
      },
      "seats": 235,
      "bloc": "right",
@@ -2174,8 +2005,7 @@
      "id": "civic-platform",
      "name": {
       "en": "Civic Platform",
-      "pl": "Platforma Obywatelska",
-      "be": "Грамадзянская платформа"
+      "pl": "Platforma Obywatelska"
      },
      "seats": 138,
      "bloc": "centre-right",
@@ -2185,8 +2015,7 @@
      "id": "kukiz-15",
      "name": {
       "en": "Kukiz'15",
-      "pl": "Kukiz’15",
-      "be": "Kukiz’15"
+      "pl": "Kukiz’15"
      },
      "seats": 42,
      "bloc": "right",
@@ -2196,8 +2025,7 @@
      "id": "modern",
      "name": {
       "en": "Modern",
-      "pl": ".Nowoczesna",
-      "be": "Nowoczesna"
+      "pl": ".Nowoczesna"
      },
      "seats": 28,
      "bloc": "centre",
@@ -2207,8 +2035,7 @@
      "id": "polish-people-s-party",
      "name": {
       "en": "Polish People's Party",
-      "pl": "Polskie Stronnictwo Ludowe",
-      "be": "Польская сялянская партыя"
+      "pl": "Polskie Stronnictwo Ludowe"
      },
      "seats": 16,
      "bloc": "centre-right",
@@ -2218,8 +2045,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 1,
      "bloc": "other",
@@ -2237,8 +2063,7 @@
      "id": "law-and-justice",
      "name": {
       "en": "Law and Justice",
-      "pl": "Prawo i Sprawiedliwość",
-      "be": "Права і справядлівасць"
+      "pl": "Prawo i Sprawiedliwość"
      },
      "seats": 235,
      "bloc": "right",
@@ -2248,8 +2073,7 @@
      "id": "civic-coalition",
      "name": {
       "en": "Civic Coalition",
-      "pl": "Koalicja Obywatelska",
-      "be": "Грамадзянская кааліцыя"
+      "pl": "Koalicja Obywatelska"
      },
      "seats": 134,
      "bloc": "centre-right",
@@ -2259,8 +2083,7 @@
      "id": "the-left",
      "name": {
       "en": "The Left",
-      "pl": "Lewica (2019)",
-      "be": "Lewica"
+      "pl": "Lewica (2019)"
      },
      "seats": 49,
      "bloc": "left",
@@ -2270,8 +2093,7 @@
      "id": "polish-coalition",
      "name": {
       "en": "Polish Coalition",
-      "pl": "Koalicja Polska",
-      "be": "Koalicja Polska"
+      "pl": "Koalicja Polska"
      },
      "seats": 30,
      "bloc": "centre-right",
@@ -2281,8 +2103,7 @@
      "id": "confederation-liberty-and-independence",
      "name": {
       "en": "Confederation Liberty and Independence",
-      "pl": "Konfederacja Wolność i Niepodległość",
-      "be": "Konfederacja Wolność i Niepodległość"
+      "pl": "Konfederacja Wolność i Niepodległość"
      },
      "seats": 11,
      "bloc": "far-right",
@@ -2292,8 +2113,7 @@
      "id": "german-minority-electoral-committee",
      "name": {
       "en": "German Minority Electoral Committee",
-      "pl": "KWW Mniejszość Niemiecka",
-      "be": "Нямецкая меншасць"
+      "pl": "KWW Mniejszość Niemiecka"
      },
      "seats": 1,
      "bloc": "other",
@@ -2311,8 +2131,7 @@
      "id": "united-right",
      "name": {
       "en": "United Right",
-      "pl": "Zjednoczona Prawica",
-      "be": "Zjednoczona Prawica"
+      "pl": "Zjednoczona Prawica"
      },
      "seats": 194,
      "bloc": "right",
@@ -2322,8 +2141,7 @@
      "id": "civic-coalition",
      "name": {
       "en": "Civic Coalition",
-      "pl": "Koalicja Obywatelska",
-      "be": "Грамадзянская кааліцыя"
+      "pl": "Koalicja Obywatelska"
      },
      "seats": 157,
      "bloc": "centre-right",
@@ -2333,8 +2151,7 @@
      "id": "third-way",
      "name": {
       "en": "Third Way",
-      "pl": "Trzecia Droga",
-      "be": "Trzecia Droga"
+      "pl": "Trzecia Droga"
      },
      "seats": 65,
      "bloc": "centre",
@@ -2344,8 +2161,7 @@
      "id": "the-left",
      "name": {
       "en": "The Left",
-      "pl": "Lewica (2019)",
-      "be": "Lewica"
+      "pl": "Lewica (2019)"
      },
      "seats": 26,
      "bloc": "left",
@@ -2355,8 +2171,7 @@
      "id": "confederation-liberty-and-independence",
      "name": {
       "en": "Confederation Liberty and Independence",
-      "pl": "Konfederacja Wolność i Niepodległość",
-      "be": "Konfederacja Wolność i Niepodległość"
+      "pl": "Konfederacja Wolność i Niepodległość"
      },
      "seats": 18,
      "bloc": "far-right",

@@ -1,0 +1,1450 @@
+{
+ "meta": {
+  "code": "md",
+  "slug": "moldova",
+  "name": {
+   "en": "Moldova",
+   "ro": "Republica Moldova"
+  },
+  "languages": [
+   "en",
+   "ro"
+  ],
+  "emblem": "/countries/md/emblem.png",
+  "flag": "/countries/md/flag.png"
+ },
+ "chamber": {
+  "en": "Parliament",
+  "ro": "Parlamentul Republicii Moldova"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "ro": "prim-ministru al Moldovei"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "ro": "stânga"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "ro": "centru-stânga"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "ro": "centrism"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "ro": "centru-dreapta"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "ro": "dreapta"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "andrei-sangheli": {
+   "name": {
+    "en": "Andrei Sangheli",
+    "ro": "Andrei Sangheli"
+   }
+  },
+  "ion-ciubuc": {
+   "name": {
+    "en": "Ion Ciubuc",
+    "ro": "Ion Ciubuc"
+   },
+   "photo": "/countries/md/pm/ion-ciubuc.jpg"
+  },
+  "ion-sturza": {
+   "name": {
+    "en": "Ion Sturza",
+    "ro": "Ion Sturza"
+   },
+   "photo": "/countries/md/pm/ion-sturza.png"
+  },
+  "dumitru-braghis": {
+   "name": {
+    "en": "Dumitru Braghiș",
+    "ro": "Dumitru Braghiș"
+   },
+   "photo": "/countries/md/pm/dumitru-braghis.jpg"
+  },
+  "vasile-tarlev": {
+   "name": {
+    "en": "Vasile Tarlev",
+    "ro": "Vasile Tarlev"
+   },
+   "photo": "/countries/md/pm/vasile-tarlev.jpg"
+  },
+  "zinaida-greceanii": {
+   "name": {
+    "en": "Zinaida Greceanîi",
+    "ro": "Zinaida Greceanîi"
+   },
+   "photo": "/countries/md/pm/zinaida-greceanii.jpg"
+  },
+  "vlad-filat": {
+   "name": {
+    "en": "Vlad Filat",
+    "ro": "Vlad Filat"
+   },
+   "photo": "/countries/md/pm/vlad-filat.jpg"
+  },
+  "iurie-leanca": {
+   "name": {
+    "en": "Iurie Leancă",
+    "ro": "Iurie Leancă"
+   },
+   "photo": "/countries/md/pm/iurie-leanca.jpg"
+  },
+  "chiril-gaburici": {
+   "name": {
+    "en": "Chiril Gaburici",
+    "ro": "Chiril Gaburici"
+   },
+   "photo": "/countries/md/pm/chiril-gaburici.jpg"
+  },
+  "natalia-gherman": {
+   "name": {
+    "en": "Natalia Gherman",
+    "ro": "Natalia Gherman"
+   },
+   "photo": "/countries/md/pm/natalia-gherman.jpg"
+  },
+  "valeriu-strelet": {
+   "name": {
+    "en": "Valeriu Streleț",
+    "ro": "Valeriu Streleț"
+   },
+   "photo": "/countries/md/pm/valeriu-strelet.jpg"
+  },
+  "gheorghe-brega": {
+   "name": {
+    "en": "Gheorghe Brega",
+    "ro": "Gheorghe Brega"
+   },
+   "photo": "/countries/md/pm/gheorghe-brega.png"
+  },
+  "pavel-filip": {
+   "name": {
+    "en": "Pavel Filip",
+    "ro": "Pavel Filip"
+   },
+   "photo": "/countries/md/pm/pavel-filip.jpg"
+  },
+  "maia-sandu": {
+   "name": {
+    "en": "Maia Sandu",
+    "ro": "Maia Sandu"
+   },
+   "photo": "/countries/md/pm/maia-sandu.jpg"
+  },
+  "ion-chicu": {
+   "name": {
+    "en": "Ion Chicu",
+    "ro": "Ion Chicu"
+   },
+   "photo": "/countries/md/pm/ion-chicu.jpg"
+  },
+  "aureliu-ciocoi": {
+   "name": {
+    "en": "Aureliu Ciocoi",
+    "ro": "Aureliu Ciocoi"
+   },
+   "photo": "/countries/md/pm/aureliu-ciocoi.jpg"
+  },
+  "natalia-gavrilita": {
+   "name": {
+    "en": "Natalia Gavrilița",
+    "ro": "Natalia Gavrilița"
+   },
+   "photo": "/countries/md/pm/natalia-gavrilita.jpg"
+  },
+  "dorin-recean": {
+   "name": {
+    "en": "Dorin Recean",
+    "ro": "Dorin Recean"
+   },
+   "photo": "/countries/md/pm/dorin-recean.jpg"
+  },
+  "alexandru-munteanu": {
+   "name": {
+    "en": "Alexandru Munteanu",
+    "ro": "Alexandru Munteanu"
+   },
+   "photo": "/countries/md/pm/alexandru-munteanu.jpg"
+  },
+  "vasile-tofan": {
+   "name": {
+    "en": "Vasile Tofan",
+    "ro": "Vasile Tofan"
+   },
+   "photo": "/countries/md/pm/vasile-tofan.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1994–1998",
+   "year": 1994,
+   "pm": "andrei-sangheli",
+   "seats": 104,
+   "results": [
+    {
+     "id": "agrarian-party-of-moldova",
+     "name": {
+      "en": "Agrarian Party of Moldova",
+      "ro": "Partidul Agrar din Moldova"
+     },
+     "seats": 56,
+     "bloc": "centre",
+     "color": "#16924C"
+    },
+    {
+     "id": "socialist-party-unity-movement",
+     "name": {
+      "en": "Socialist Party–Unity Movement"
+     },
+     "seats": 28,
+     "bloc": "left"
+    },
+    {
+     "id": "bloc-of-peasants-and-intellectuals",
+     "name": {
+      "en": "Bloc of Peasants and Intellectuals",
+      "ro": "Blocul Țăranilor și Intelectualilor"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#1184D4"
+    },
+    {
+     "id": "alliance-of-the-christian-democratic-popular-front",
+     "name": {
+      "en": "Alliance of the Christian Democratic Popular Front",
+      "ro": "Alianța Frontului Popular Creștin Democrat"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#C1500C"
+    }
+   ]
+  },
+  {
+   "term": "1994–1998",
+   "year": 1997,
+   "pm": "ion-ciubuc",
+   "seats": 104,
+   "results": [
+    {
+     "id": "agrarian-party-of-moldova",
+     "name": {
+      "en": "Agrarian Party of Moldova",
+      "ro": "Partidul Agrar din Moldova"
+     },
+     "seats": 56,
+     "bloc": "centre",
+     "color": "#16924C"
+    },
+    {
+     "id": "socialist-party-unity-movement",
+     "name": {
+      "en": "Socialist Party–Unity Movement"
+     },
+     "seats": 28,
+     "bloc": "left"
+    },
+    {
+     "id": "bloc-of-peasants-and-intellectuals",
+     "name": {
+      "en": "Bloc of Peasants and Intellectuals",
+      "ro": "Blocul Țăranilor și Intelectualilor"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#1184D4"
+    },
+    {
+     "id": "alliance-of-the-christian-democratic-popular-front",
+     "name": {
+      "en": "Alliance of the Christian Democratic Popular Front",
+      "ro": "Alianța Frontului Popular Creștin Democrat"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#C1500C"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 1998,
+   "pm": "ion-ciubuc",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 40,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-convention-of-moldova",
+     "name": {
+      "en": "Democratic Convention of Moldova"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#0061D4"
+    },
+    {
+     "id": "for-a-democratic-and-prosperous-moldova",
+     "name": {
+      "en": "For a Democratic and Prosperous Moldova",
+      "ro": "Blocul electoral „Pentru o Moldovă Democratică și Prosperă”"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#333399"
+    },
+    {
+     "id": "party-of-democratic-forces",
+     "name": {
+      "en": "Party of Democratic Forces",
+      "ro": "Partidul Forțelor Democratice"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#1184D4"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 1999,
+   "pm": "ion-sturza",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 40,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-convention-of-moldova",
+     "name": {
+      "en": "Democratic Convention of Moldova"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#0061D4"
+    },
+    {
+     "id": "for-a-democratic-and-prosperous-moldova",
+     "name": {
+      "en": "For a Democratic and Prosperous Moldova",
+      "ro": "Blocul electoral „Pentru o Moldovă Democratică și Prosperă”"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#333399"
+    },
+    {
+     "id": "party-of-democratic-forces",
+     "name": {
+      "en": "Party of Democratic Forces",
+      "ro": "Partidul Forțelor Democratice"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#1184D4"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 1999,
+   "pm": "dumitru-braghis",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 40,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-convention-of-moldova",
+     "name": {
+      "en": "Democratic Convention of Moldova"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#0061D4"
+    },
+    {
+     "id": "for-a-democratic-and-prosperous-moldova",
+     "name": {
+      "en": "For a Democratic and Prosperous Moldova",
+      "ro": "Blocul electoral „Pentru o Moldovă Democratică și Prosperă”"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#333399"
+    },
+    {
+     "id": "party-of-democratic-forces",
+     "name": {
+      "en": "Party of Democratic Forces",
+      "ro": "Partidul Forțelor Democratice"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#1184D4"
+    }
+   ]
+  },
+  {
+   "term": "2001–2005",
+   "year": 2001,
+   "pm": "vasile-tarlev",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 71,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "braghis-alliance",
+     "name": {
+      "en": "Braghiș Alliance",
+      "ro": "Blocul electoral „Alianța Braghiș”"
+     },
+     "seats": 19,
+     "bloc": "centre",
+     "color": "#00AD4A"
+    },
+    {
+     "id": "christian-democratic-people-s-party",
+     "name": {
+      "en": "Christian-Democratic People's Party",
+      "ro": "Partidul Popular Creștin Democrat"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#8D8E56"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2005,
+   "pm": "vasile-tarlev",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 56,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "electoral-bloc-democratic-moldova",
+     "name": {
+      "en": "Electoral Bloc Democratic Moldova",
+      "ro": "Blocul „Moldova Democrată”"
+     },
+     "seats": 34,
+     "bloc": "centre",
+     "color": "#F8DF00"
+    },
+    {
+     "id": "christian-democratic-people-s-party",
+     "name": {
+      "en": "Christian-Democratic People's Party",
+      "ro": "Partidul Popular Creștin Democrat"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#8D8E56"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2008,
+   "pm": "zinaida-greceanii",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 56,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "electoral-bloc-democratic-moldova",
+     "name": {
+      "en": "Electoral Bloc Democratic Moldova",
+      "ro": "Blocul „Moldova Democrată”"
+     },
+     "seats": 34,
+     "bloc": "centre",
+     "color": "#F8DF00"
+    },
+    {
+     "id": "christian-democratic-people-s-party",
+     "name": {
+      "en": "Christian-Democratic People's Party",
+      "ro": "Partidul Popular Creștin Democrat"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#8D8E56"
+    }
+   ]
+  },
+  {
+   "term": "2009–2009",
+   "year": 2009,
+   "pm": "zinaida-greceanii",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 60,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "our-moldova-alliance",
+     "name": {
+      "en": "Our Moldova Alliance",
+      "ro": "Alianța Moldova Noastră"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#FFE400"
+    }
+   ]
+  },
+  {
+   "term": "2009–2010",
+   "year": 2009,
+   "pm": "vlad-filat",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 48,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "our-moldova-alliance",
+     "name": {
+      "en": "Our Moldova Alliance",
+      "ro": "Alianța Moldova Noastră"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#FFE400"
+    }
+   ]
+  },
+  {
+   "term": "2010–2014",
+   "year": 2010,
+   "pm": "vlad-filat",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 42,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 32,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2010–2014",
+   "year": 2013,
+   "pm": "iurie-leanca",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 42,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 32,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2015,
+   "pm": "chiril-gaburici",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2015,
+   "pm": "natalia-gherman",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2015,
+   "pm": "valeriu-strelet",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2015,
+   "pm": "gheorghe-brega",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2016,
+   "pm": "pavel-filip",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "liberal-democratic-party-of-moldova",
+     "name": {
+      "en": "Liberal Democratic Party of Moldova",
+      "ro": "Partidul Liberal Democrat din Moldova"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#0E8A4A"
+    },
+    {
+     "id": "party-of-communists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Communists of the Republic of Moldova",
+      "ro": "Partidul Comuniștilor din Republica Moldova"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#C00302"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ro": "Partidul Liberal"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#73C2FB"
+    }
+   ]
+  },
+  {
+   "term": "2019–2021",
+   "year": 2019,
+   "pm": "maia-sandu",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "acum-electoral-bloc",
+     "name": {
+      "en": "ACUM Electoral Bloc"
+     },
+     "seats": 26,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "sor-party",
+     "name": {
+      "en": "Șor Party",
+      "ro": "Partidul Șor"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#5CBB72"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ro": "Independent"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2019–2021",
+   "year": 2019,
+   "pm": "ion-chicu",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "acum-electoral-bloc",
+     "name": {
+      "en": "ACUM Electoral Bloc"
+     },
+     "seats": 26,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "sor-party",
+     "name": {
+      "en": "Șor Party",
+      "ro": "Partidul Șor"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#5CBB72"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ro": "Independent"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2019–2021",
+   "year": 2020,
+   "pm": "aureliu-ciocoi",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-socialists-of-the-republic-of-moldova",
+     "name": {
+      "en": "Party of Socialists of the Republic of Moldova",
+      "ro": "Partidul Socialiștilor din Republica Moldova"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#9C162E"
+    },
+    {
+     "id": "democratic-party-of-moldova",
+     "name": {
+      "en": "Democratic Party of Moldova",
+      "ro": "Partidul Social Democrat European"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#264B9D"
+    },
+    {
+     "id": "acum-electoral-bloc",
+     "name": {
+      "en": "ACUM Electoral Bloc"
+     },
+     "seats": 26,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "sor-party",
+     "name": {
+      "en": "Șor Party",
+      "ro": "Partidul Șor"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#5CBB72"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ro": "Independent"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2021–2025",
+   "year": 2021,
+   "pm": "natalia-gavrilita",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-action-and-solidarity",
+     "name": {
+      "en": "Party of Action and Solidarity",
+      "ro": "Partidul Acțiune și Solidaritate"
+     },
+     "seats": 63,
+     "bloc": "centre-right",
+     "color": "#FFDD00"
+    },
+    {
+     "id": "bloc-of-communists-and-socialists",
+     "name": {
+      "en": "Bloc of Communists and Socialists",
+      "ro": "Blocul Comuniștilor și Socialiștilor"
+     },
+     "seats": 32,
+     "bloc": "left",
+     "color": "#CE2A1E"
+    },
+    {
+     "id": "sor-party",
+     "name": {
+      "en": "Șor Party",
+      "ro": "Partidul Șor"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#5CBB72"
+    }
+   ]
+  },
+  {
+   "term": "2021–2025",
+   "year": 2023,
+   "pm": "dorin-recean",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-action-and-solidarity",
+     "name": {
+      "en": "Party of Action and Solidarity",
+      "ro": "Partidul Acțiune și Solidaritate"
+     },
+     "seats": 63,
+     "bloc": "centre-right",
+     "color": "#FFDD00"
+    },
+    {
+     "id": "bloc-of-communists-and-socialists",
+     "name": {
+      "en": "Bloc of Communists and Socialists",
+      "ro": "Blocul Comuniștilor și Socialiștilor"
+     },
+     "seats": 32,
+     "bloc": "left",
+     "color": "#CE2A1E"
+    },
+    {
+     "id": "sor-party",
+     "name": {
+      "en": "Șor Party",
+      "ro": "Partidul Șor"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#5CBB72"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2025,
+   "pm": "alexandru-munteanu",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-action-and-solidarity",
+     "name": {
+      "en": "Party of Action and Solidarity",
+      "ro": "Partidul Acțiune și Solidaritate"
+     },
+     "seats": 55,
+     "bloc": "centre-right",
+     "color": "#FFDD00"
+    },
+    {
+     "id": "patriotic-electoral-bloc",
+     "name": {
+      "en": "Patriotic Electoral Bloc",
+      "ro": "Blocul Electoral Patriotic"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#BA1906"
+    },
+    {
+     "id": "alternative",
+     "name": {
+      "en": "Alternative",
+      "ro": "Blocul Alternativa"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#026D59"
+    },
+    {
+     "id": "our-party",
+     "name": {
+      "en": "Our Party",
+      "ro": "Partidul Nostru"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#2680FA"
+    },
+    {
+     "id": "democracy-at-home-party",
+     "name": {
+      "en": "Democracy at Home Party",
+      "ro": "Partidul Democrația Acasă"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#24247A"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2026,
+   "pm": "vasile-tofan",
+   "seats": 101,
+   "results": [
+    {
+     "id": "party-of-action-and-solidarity",
+     "name": {
+      "en": "Party of Action and Solidarity",
+      "ro": "Partidul Acțiune și Solidaritate"
+     },
+     "seats": 55,
+     "bloc": "centre-right",
+     "color": "#FFDD00"
+    },
+    {
+     "id": "patriotic-electoral-bloc",
+     "name": {
+      "en": "Patriotic Electoral Bloc",
+      "ro": "Blocul Electoral Patriotic"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#BA1906"
+    },
+    {
+     "id": "alternative",
+     "name": {
+      "en": "Alternative",
+      "ro": "Blocul Alternativa"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#026D59"
+    },
+    {
+     "id": "our-party",
+     "name": {
+      "en": "Our Party",
+      "ro": "Partidul Nostru"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#2680FA"
+    },
+    {
+     "id": "democracy-at-home-party",
+     "name": {
+      "en": "Democracy at Home Party",
+      "ro": "Partidul Democrația Acasă"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#24247A"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Ion Sturza: Accent TV 2015, CC BY 3.0, via Wikimedia Commons",
+  "Ion Ciubuc: Ion Chibzii from Chisinau. , Moldova., CC BY-SA 2.0, via Wikimedia Commons",
+  "Dumitru Braghiș: Voland77, CC BY 4.0, via Wikimedia Commons",
+  "Vasile Tarlev: Parlamentul Republicii Moldova | Pagina oficială, CC0, via Wikimedia Commons",
+  "Zinaida Greceanîi: Parlamentul Republicii Moldova | Pagina oficială, CC0, via Wikimedia Commons",
+  "Chiril Gaburici: Etienne Ansotte / European Union, CC BY 4.0, via Wikimedia Commons",
+  "Vlad Filat: Mido at ro.wp, member of Vlad Filat's staff, Public domain, via Wikimedia Commons",
+  "Iurie Leancă: Longin Wawrynkiewicz, CC BY-SA 3.0 pl, via Wikimedia Commons",
+  "Natalia Gherman: Das österreichische Außenministerium, CC BY 2.0, via Wikimedia Commons",
+  "Valeriu Streleț: Etienne Ansotte / European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Gheorghe Brega: Accent TV, CC BY 3.0, via Wikimedia Commons",
+  "Pavel Filip: Cabinet of Ministers of Ukraine, CC BY 4.0, via Wikimedia Commons",
+  "Ion Chicu: Parlamentul Republicii Moldova | Pagina oficială, CC0, via Wikimedia Commons",
+  "Maia Sandu: European Parliament, CC BY 4.0, via Wikimedia Commons",
+  "Aureliu Ciocoi: Privesc.Eu Moldova, CC BY 3.0, via Wikimedia Commons",
+  "Natalia Gavrilița: European Commission (Dati Bendo), CC BY 4.0, via Wikimedia Commons",
+  "Alexandru Munteanu: Government of Moldova, CC BY-SA 4.0, via Wikimedia Commons",
+  "Dorin Recean: Parlamentul Republicii Moldova | Pagina oficială, CC0, via Wikimedia Commons",
+  "Vasile Tofan: Government of Moldova, CC BY-SA 4.0, via Wikimedia Commons"
+ ]
+}

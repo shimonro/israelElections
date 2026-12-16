@@ -1,0 +1,376 @@
+{
+ "results": {
+  "1967": {
+   "wiki": "1967 Bahamian general election",
+   "date": "1967-01-10",
+   "seats": 38,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "United Bahamian Party",
+     "link": "United Bahamian Party",
+     "seats": 18
+    },
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 18
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Bahamas)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "1968": {
+   "wiki": "1968 Bahamian general election",
+   "date": "1968-04-10",
+   "seats": 38,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 29
+    },
+    {
+     "name": "United Bahamian Party",
+     "link": "United Bahamian Party",
+     "seats": 7
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Bahamas)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "1972": {
+   "wiki": "1972 Bahamian general election",
+   "date": "1972-09-19",
+   "seats": 38,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 29
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "1977": {
+   "wiki": "1977 Bahamian general election",
+   "date": null,
+   "seats": 38,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 30
+    },
+    {
+     "name": "Bahamian Democratic Party",
+     "link": "Bahamian Democratic Party",
+     "seats": 6
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 2
+    }
+   ],
+   "chamber": null
+  },
+  "1982": {
+   "wiki": "1982 Bahamian general election",
+   "date": "1982-06-10",
+   "seats": 43,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 32
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "1987": {
+   "wiki": "1987 Bahamian general election",
+   "date": "1987-06-19",
+   "seats": 49,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 31
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 16
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "1992": {
+   "wiki": "1992 Bahamian general election",
+   "date": "1992-08-19",
+   "seats": 49,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 33
+    },
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 16
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "1997": {
+   "wiki": "1997 Bahamian general election",
+   "date": "1997-03-14",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 34
+    },
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "2002": {
+   "wiki": "2002 Bahamian general election",
+   "date": "2002-05-02",
+   "seats": 40,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 29
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 7
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Bahamian general election",
+   "date": "2007-05-02",
+   "seats": 41,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 23
+    },
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 18
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Bahamian general election",
+   "date": "2012-05-07",
+   "seats": 38,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 29
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Bahamian general election",
+   "date": "2017-05-10",
+   "seats": 39,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 35
+    },
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Bahamian general election",
+   "date": "2021-09-16",
+   "seats": 39,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 32
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Bahamas",
+    "text": "House of Assembly"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Bahamian general election",
+   "date": "2026-05-12",
+   "seats": 41,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Liberal Party",
+     "link": "Progressive Liberal Party",
+     "seats": 33
+    },
+    {
+     "name": "Free National Movement",
+     "link": "Free National Movement",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of The Bahamas",
+    "text": "House of Assembly"
+   }
+  }
+ },
+ "credits": {
+  "hubert-ingraham": {
+   "file": "Hubert Ingraham.jpg",
+   "author": "Ricardo Stuckert/PR",
+   "license": "CC BY 3.0 br"
+  },
+  "roland-theodore-symonette": {
+   "file": "Sir. Roland Symonette Park Sign.jpg",
+   "author": "User:Aldred A. Albury",
+   "license": "CC0"
+  },
+  "perry-christie": {
+   "file": "Perry Christie January 2015.jpg",
+   "author": "U.S. Department of State",
+   "license": "Public domain"
+  },
+  "lynden-pindling": {
+   "file": "Lynden Pindling headshot 1971.jpg",
+   "author": "AP Newsfeatures",
+   "license": "Public domain"
+  },
+  "hubert-minnis": {
+   "file": "Hubert Minnis 2016.jpg",
+   "author": "keen i media (https://www.youtube.com/channel/UCGrT3yC41N7dlKUna0XR3CQ)",
+   "license": "CC BY 3.0"
+  },
+  "philip-brave-davis": {
+   "file": "Prime Minister Philip Davis in 2022.jpg",
+   "author": "Palácio do Planalto from Brasilia, Brasil",
+   "license": "CC BY 2.0"
+  }
+ }
+}

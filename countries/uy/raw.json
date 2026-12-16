@@ -1,0 +1,313 @@
+{
+ "results": {
+  "1989": {
+   "wiki": "1989 Uruguayan general election",
+   "date": null,
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 56
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 54
+    },
+    {
+     "name": "Broad Front",
+     "link": "Broad Front (Uruguay)",
+     "seats": 29
+    },
+    {
+     "name": "Party for the Government of the People",
+     "link": "Party for the Government of the People",
+     "seats": 11
+    }
+   ],
+   "chamber": null
+  },
+  "1994": {
+   "wiki": "1994 Uruguayan general election",
+   "date": null,
+   "seats": 161,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 47
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 51
+    },
+    {
+     "name": "Broad Front–Progressive Encounter",
+     "link": "Broad Front (Uruguay)",
+     "seats": 52
+    },
+    {
+     "name": "New Space",
+     "link": "New Space (Uruguay)",
+     "seats": 11
+    }
+   ],
+   "chamber": null
+  },
+  "1999": {
+   "wiki": "1999 Uruguayan general election",
+   "date": "1999-11-29",
+   "seats": 156,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Broad Front–Progressive Encounter",
+     "link": "Broad Front (Uruguay)",
+     "seats": 64
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 45
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 41
+    },
+    {
+     "name": "New Space",
+     "link": "New Space (Uruguay)",
+     "seats": 6
+    }
+   ],
+   "chamber": null
+  },
+  "2004": {
+   "wiki": "2004 Uruguayan general election",
+   "date": "2004-10-31",
+   "seats": 193,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Broad Front–Progressive Encounter",
+     "link": "Broad Front (Uruguay)",
+     "seats": 84
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 65
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 43
+    },
+    {
+     "name": "Independent Party",
+     "link": "Independent Party (Uruguay)",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2009": {
+   "wiki": "2009 Uruguayan general election",
+   "date": "2009-11-29",
+   "seats": 149,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Broad Front",
+     "link": "Broad Front (Uruguay)",
+     "seats": 68
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 47
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 31
+    },
+    {
+     "name": "Independent Party",
+     "link": "Independent Party (Uruguay)",
+     "seats": 3
+    }
+   ],
+   "chamber": null
+  },
+  "2014": {
+   "wiki": "2014 Uruguayan general election",
+   "date": "2014-11-30",
+   "seats": 141,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Broad Front",
+     "link": "Broad Front (Uruguay)",
+     "seats": 66
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 45
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 22
+    },
+    {
+     "name": "Independent Party",
+     "link": "Independent Party (Uruguay)",
+     "seats": 6
+    },
+    {
+     "name": "Popular Unity",
+     "link": "Popular Unity (Uruguay)",
+     "seats": 2
+    }
+   ],
+   "chamber": null
+  },
+  "2019": {
+   "wiki": "2019 Uruguayan general election",
+   "date": "2019-11-24",
+   "seats": 147,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Broad Front",
+     "link": "Broad Front (Uruguay)",
+     "seats": 65
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 42
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 17
+    },
+    {
+     "name": "Open Cabildo",
+     "link": "Open Cabildo (Uruguay)",
+     "seats": 14
+    },
+    {
+     "name": "Partido Ecologista Radical Intransigente",
+     "link": "Partido Ecologista Radical Intransigente",
+     "seats": 2
+    },
+    {
+     "name": "Partido de la Gente",
+     "link": "Partido de la Gente",
+     "seats": 2
+    },
+    {
+     "name": "Independent Party",
+     "link": "Independent Party (Uruguay)",
+     "seats": 4
+    },
+    {
+     "name": "Popular Unity",
+     "link": "Popular Unity (Uruguay)",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2024": {
+   "wiki": "2024 Uruguayan general election",
+   "date": "2024-11-24",
+   "seats": 158,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Broad Front",
+     "link": "Broad Front (Uruguay)",
+     "seats": 73
+    },
+    {
+     "name": "National Party",
+     "link": "National Party (Uruguay)",
+     "seats": 40
+    },
+    {
+     "name": "Colorado Party",
+     "link": "Colorado Party (Uruguay)",
+     "seats": 27
+    },
+    {
+     "name": "Sovereign Identity",
+     "link": "Sovereign Identity",
+     "seats": 2
+    },
+    {
+     "name": "Open Cabildo",
+     "link": "Open Cabildo (Uruguay)",
+     "seats": 14
+    },
+    {
+     "name": "Independent Party",
+     "link": "Independent Party (Uruguay)",
+     "seats": 1
+    },
+    {
+     "name": "Partido Ecologista Radical Intransigente",
+     "link": "Partido Ecologista Radical Intransigente",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  }
+ },
+ "credits": {
+  "tabare-vazquez": {
+   "file": "Tabaré26022007.jpg",
+   "author": "Fabio Pozzebom/ABr",
+   "license": "CC BY 3.0 br"
+  },
+  "jorge-batlle-ibanez": {
+   "file": "Jorge Batlle.jpg",
+   "author": "Roosewelt Pinheiro/ABr",
+   "license": "CC BY 3.0 br"
+  },
+  "luis-alberto-lacalle": {
+   "file": "Luisalbertolacalle2.jpg",
+   "author": "Unknown",
+   "license": "Public domain"
+  },
+  "julio-maria-sanguinetti": {
+   "file": "PresidenteSanguinetti.jpg",
+   "author": "Agmontesdeoca",
+   "license": "CC BY-SA 3.0"
+  },
+  "jose-mujica": {
+   "file": "13.07.2023 - 59º Congresso da União Nacional dos Estudantes – UNE (53044654694) (cropped2).jpg",
+   "author": "Palácio do Planalto from Brasilia, Brasil",
+   "license": "CC BY 2.0"
+  },
+  "luis-lacalle-pou": {
+   "file": "Foto Oficial Presidente Luis Lacalle Pou (cropped).jpg",
+   "author": "Gastón Britos (agencia FocoUy) para Presidencia de la República Oriental del Uruguay; fotografía oficial",
+   "license": "CC BY-SA 4.0"
+  },
+  "yamandu-orsi": {
+   "file": "Yamandú Orsi.jpg",
+   "author": "Marcelo Cúneo",
+   "license": "CC BY-SA 4.0"
+  }
+ }
+}

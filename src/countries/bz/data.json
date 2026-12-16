@@ -1,0 +1,347 @@
+{
+ "meta": {
+  "code": "bz",
+  "slug": "belize",
+  "name": {
+   "en": "Belize"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/bz/emblem.png",
+  "flag": "/countries/bz/flag.png"
+ },
+ "chamber": {
+  "en": "House of Representatives"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  }
+ ],
+ "pms": {
+  "manuel-esquivel": {
+   "name": {
+    "en": "Manuel Esquivel"
+   },
+   "photo": "/countries/bz/pm/manuel-esquivel.jpg"
+  },
+  "george-cadle-price": {
+   "name": {
+    "en": "George Cadle Price"
+   },
+   "photo": "/countries/bz/pm/george-cadle-price.jpg"
+  },
+  "said-musa": {
+   "name": {
+    "en": "Said Musa"
+   },
+   "photo": "/countries/bz/pm/said-musa.jpg"
+  },
+  "dean-barrow": {
+   "name": {
+    "en": "Dean Barrow"
+   },
+   "photo": "/countries/bz/pm/dean-barrow.jpg"
+  },
+  "johnny-briceno": {
+   "name": {
+    "en": "Johnny Briceño"
+   },
+   "photo": "/countries/bz/pm/johnny-briceno.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1984–1989",
+   "year": 1984,
+   "pm": "manuel-esquivel",
+   "seats": 28,
+   "results": [
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    },
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    }
+   ]
+  },
+  {
+   "term": "1989–1993",
+   "year": 1989,
+   "pm": "george-cadle-price",
+   "seats": 28,
+   "results": [
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    },
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    }
+   ]
+  },
+  {
+   "term": "1993–1998",
+   "year": 1993,
+   "pm": "manuel-esquivel",
+   "seats": 29,
+   "results": [
+    {
+     "id": "udp-nabr",
+     "name": {
+      "en": "UDP–NABR"
+     },
+     "seats": 16,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    }
+   ]
+  },
+  {
+   "term": "1998–2003",
+   "year": 1998,
+   "pm": "said-musa",
+   "seats": 29,
+   "results": [
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    },
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    }
+   ]
+  },
+  {
+   "term": "2003–2008",
+   "year": 2003,
+   "pm": "said-musa",
+   "seats": 29,
+   "results": [
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    },
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "dean-barrow",
+   "seats": 31,
+   "results": [
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    },
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    }
+   ]
+  },
+  {
+   "term": "2012–2015",
+   "year": 2012,
+   "pm": "dean-barrow",
+   "seats": 31,
+   "results": [
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    },
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    }
+   ]
+  },
+  {
+   "term": "2015–2020",
+   "year": 2015,
+   "pm": "dean-barrow",
+   "seats": 31,
+   "results": [
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    },
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    }
+   ]
+  },
+  {
+   "term": "2020–2025",
+   "year": 2020,
+   "pm": "johnny-briceno",
+   "seats": 31,
+   "results": [
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    },
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2025,
+   "pm": "johnny-briceno",
+   "seats": 31,
+   "results": [
+    {
+     "id": "people-s-united-party",
+     "name": {
+      "en": "People's United Party"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#003F87"
+    },
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#CE1126"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Belizean_general_election"
+  }
+ ],
+ "credits": [
+  "Dean Barrow: Foreign and Commonwealth Office, OGL v1.0, via Wikimedia Commons",
+  "George Cadle Price: Unknown authorUnknown author, No restrictions, via Wikimedia Commons",
+  "Said Musa: Debra Gulbas, White House photographer, Public domain, via Wikimedia Commons",
+  "Manuel Esquivel: White House Photo, Public domain, via Wikimedia Commons",
+  "Johnny Briceño: Palácio do Planalto from Brasilia, Brasil, CC BY 2.0, via Wikimedia Commons"
+ ]
+}

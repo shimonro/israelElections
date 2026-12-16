@@ -1,0 +1,683 @@
+{
+  "code": "me",
+  "slug": "montenegro",
+  "name": {
+    "en": "Montenegro",
+    "sr": "Црна Гора"
+  },
+  "languages": [
+    "en",
+    "cnr",
+    "sr"
+  ],
+  "from": 1990,
+  "wikidata": "Q236",
+  "office": "Q2353252",
+  "chamber": {
+    "en": "Parliament"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "sr": "предсједник Владе Црне Горе"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "sr": "левоцентризм"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "sr": "центар"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "sr": "десни центар"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "sr": "десница"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1992,
+      "wiki": "1992–93 Montenegrin general election",
+      "date": null,
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Montenegrin parliamentary election",
+      "date": "1996-11-03",
+      "key": "1996"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Montenegrin parliamentary election",
+      "date": "1998-05-31",
+      "key": "1998"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Montenegrin parliamentary election",
+      "date": "2001-04-22",
+      "key": "2001"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Montenegrin parliamentary election",
+      "date": "2002-10-20",
+      "key": "2002"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Montenegrin parliamentary election",
+      "date": "2006-09-10",
+      "key": "2006"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Montenegrin parliamentary election",
+      "date": "2009-03-29",
+      "key": "2009"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Montenegrin parliamentary election",
+      "date": "2012-10-14",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Montenegrin parliamentary election",
+      "date": "2016-10-16",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Montenegrin parliamentary election",
+      "date": "2020-08-30",
+      "key": "2020"
+    },
+    {
+      "year": 2023,
+      "wiki": "2023 Montenegrin parliamentary election",
+      "date": "2023-06-11",
+      "key": "2023"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1992,
+      "date": "1992-01-01",
+      "election": "1992",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 1996,
+      "date": "1996-11-03",
+      "election": "1996",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 1998,
+      "date": "1998-05-31",
+      "election": "1998",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 2001,
+      "date": "2001-04-22",
+      "election": "2001",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 2002,
+      "date": "2002-10-20",
+      "election": "2002",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 2006,
+      "date": "2006-11-10",
+      "election": "2006",
+      "pm": "zeljko-sturanovic"
+    },
+    {
+      "year": 2008,
+      "date": "2008-02-29",
+      "election": "2006",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 2009,
+      "date": "2009-03-29",
+      "election": "2009",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 2010,
+      "date": "2010-12-29",
+      "election": "2009",
+      "pm": "igor-luksic"
+    },
+    {
+      "year": 2012,
+      "date": "2012-12-04",
+      "election": "2012",
+      "pm": "milo-ukanovic"
+    },
+    {
+      "year": 2016,
+      "date": "2016-11-28",
+      "election": "2016",
+      "pm": "dusko-markovic"
+    },
+    {
+      "year": 2020,
+      "date": "2020-12-04",
+      "election": "2020",
+      "pm": "zdravko-krivokapic"
+    },
+    {
+      "year": 2022,
+      "date": "2022-04-28",
+      "election": "2020",
+      "pm": "dritan-abazovic"
+    },
+    {
+      "year": 2023,
+      "date": "2023-10-31",
+      "election": "2023",
+      "pm": "milojko-spajic"
+    }
+  ],
+  "pms": {
+    "milo-ukanovic": {
+      "wiki": "Milo Đukanović",
+      "wikidata": "Q200305",
+      "image": "Milo Đukanović EP 2018 (cropped).jpg",
+      "name": {
+        "en": "Milo Đukanović",
+        "cnr": "Milo Đukanović",
+        "sr": "Мило Ђукановић"
+      }
+    },
+    "zeljko-sturanovic": {
+      "wiki": "Željko Šturanović",
+      "wikidata": "Q356556",
+      "image": "Желько Штуранович (cropped).jpg",
+      "name": {
+        "en": "Željko Šturanović",
+        "sr": "Жељко Штурановић"
+      }
+    },
+    "igor-luksic": {
+      "wiki": "Igor Lukšić",
+      "wikidata": "Q57746",
+      "image": "Luksic portrait.jpg",
+      "name": {
+        "en": "Igor Lukšić",
+        "sr": "Игор Лукшић"
+      }
+    },
+    "dusko-markovic": {
+      "wiki": "Duško Marković",
+      "wikidata": "Q27941657",
+      "image": "Душко Маркович (13-07-2020) (cropped).jpg",
+      "name": {
+        "en": "Duško Marković",
+        "sr": "Душко Марковић"
+      }
+    },
+    "zdravko-krivokapic": {
+      "wiki": "Zdravko Krivokapić",
+      "wikidata": "Q97999161",
+      "image": "Zdravko Krivokapić (cropped).jpg",
+      "name": {
+        "en": "Zdravko Krivokapić",
+        "cnr": "Zdravko Krivokapić",
+        "sr": "Здравко Кривокапић"
+      }
+    },
+    "dritan-abazovic": {
+      "wiki": "Dritan Abazović",
+      "wikidata": "Q16353146",
+      "image": "Dritan Abazovic (cropped).jpg",
+      "name": {
+        "en": "Dritan Abazović",
+        "sr": "Dritan Abazović"
+      }
+    },
+    "milojko-spajic": {
+      "wiki": "Milojko Spajić",
+      "wikidata": "Q101225458",
+      "image": "Milojko Spajić at EU-Montenegro Intergovernmental Conference European Council on 26 June 2024 (cropped).jpg",
+      "name": {
+        "en": "Milojko Spajić",
+        "cnr": "Milojko Spajić",
+        "sr": "Милојко Спајић"
+      }
+    }
+  },
+  "parties": {
+    "Democratic Party of Socialists of Montenegro": {
+      "key": "democratic-party-of-socialists-of-montenegro",
+      "wikidata": "Q648211",
+      "name": {
+        "en": "Democratic Party of Socialists of Montenegro",
+        "sr": "Демократска партија социјалиста Црне Горе"
+      },
+      "bloc": "centre",
+      "color": "#F58634"
+    },
+    "People's Party (Montenegro, 1990)": {
+      "key": "people-s-party",
+      "wikidata": "Q1264535",
+      "name": {
+        "en": "People's Party",
+        "sr": "Народна странка"
+      },
+      "bloc": "centre-right",
+      "color": "#2A1C5A"
+    },
+    "Liberal Alliance of Montenegro": {
+      "key": "liberal-alliance-of-montenegro",
+      "wikidata": "Q1279026",
+      "name": {
+        "en": "Liberal Alliance of Montenegro",
+        "sr": "Либерални савез Црне Горе"
+      },
+      "bloc": "centre",
+      "color": "#007F00"
+    },
+    "Party of Serb Radicals": {
+      "key": "party-of-serb-radicals",
+      "wikidata": "Q7141113",
+      "name": {
+        "en": "Party of Serb Radicals",
+        "sr": "Странка српских радикала"
+      },
+      "bloc": "far-right",
+      "color": "#002366"
+    },
+    "Social Democratic Party of Montenegro": {
+      "key": "social-democratic-party-of-montenegro",
+      "wikidata": "Q2713129",
+      "name": {
+        "en": "Social Democratic Party of Montenegro",
+        "sr": "Социјалдемократска партија Црне Горе"
+      },
+      "bloc": "centre-left",
+      "color": "#FF1A1A"
+    },
+    "Popular Unity (NS–LSCG)": {
+      "key": "popular-unity",
+      "name": {
+        "en": "Popular Unity"
+      },
+      "bloc": "centre-right"
+    },
+    "Party of Democratic Action of Montenegro": {
+      "key": "party-of-democratic-action-of-montenegro",
+      "name": {
+        "en": "Party of Democratic Action of Montenegro"
+      },
+      "bloc": "other",
+      "color": "#00A859"
+    },
+    "Democratic League in Montenegro": {
+      "key": "democratic-league-in-montenegro",
+      "wikidata": "Q5255636",
+      "name": {
+        "en": "Democratic League in Montenegro"
+      },
+      "bloc": "other"
+    },
+    "Democratic Union of Albanians": {
+      "key": "democratic-union-of-albanians",
+      "wikidata": "Q5255844",
+      "name": {
+        "en": "Democratic Union of Albanians"
+      },
+      "bloc": "other",
+      "color": "#E65532"
+    },
+    "European Montenegro": {
+      "key": "european-montenegro",
+      "wikidata": "Q3323223",
+      "name": {
+        "en": "European Montenegro",
+        "sr": "Европска Црна Гора"
+      },
+      "bloc": "centre"
+    },
+    "Socialist People's Party of Montenegro": {
+      "key": "socialist-people-s-party-of-montenegro",
+      "wikidata": "Q2711827",
+      "name": {
+        "en": "Socialist People's Party of Montenegro",
+        "sr": "Социјалистичка народна партија Црне Горе"
+      },
+      "bloc": "centre-left",
+      "color": "#00A2E4"
+    },
+    "Together for Change": {
+      "key": "together-for-change",
+      "wikidata": "Q7813136",
+      "name": {
+        "en": "Together for Change"
+      },
+      "bloc": "centre"
+    },
+    "Albanians Together": {
+      "key": "albanians-together",
+      "wikidata": "Q28230071",
+      "name": {
+        "en": "Albanians Together"
+      },
+      "bloc": "other"
+    },
+    "Serb List (2006)": {
+      "key": "serb-list",
+      "wikidata": "Q22080557",
+      "name": {
+        "en": "Serb List",
+        "sr": "Српска листа (2006)"
+      },
+      "bloc": "right"
+    },
+    "SNP–NS–DSS": {
+      "key": "snp-ns-dss",
+      "name": {
+        "en": "SNP–NS–DSS"
+      },
+      "bloc": "centre-right"
+    },
+    "Movement for Changes": {
+      "key": "movement-for-changes",
+      "wikidata": "Q2007833",
+      "name": {
+        "en": "Movement for Changes",
+        "sr": "Покрет за промјене"
+      },
+      "bloc": "centre-left",
+      "color": "#0D70B1"
+    },
+    "Liberals and Bosniak Party": {
+      "key": "liberals-and-bosniak-party",
+      "name": {
+        "en": "Liberals and Bosniak Party"
+      },
+      "bloc": "other"
+    },
+    "DSCG–PDP Coalition": {
+      "key": "dscg-pdp-coalition",
+      "name": {
+        "en": "DSCG–PDP Coalition"
+      },
+      "bloc": "other"
+    },
+    "Albanian Alternative": {
+      "key": "albanian-alternative",
+      "wikidata": "Q4709066",
+      "name": {
+        "en": "Albanian Alternative",
+        "sr": "Албанска Алтернатива"
+      },
+      "bloc": "other"
+    },
+    "New Serb Democracy": {
+      "key": "new-serb-democracy",
+      "wikidata": "Q1984843",
+      "name": {
+        "en": "New Serb Democracy",
+        "sr": "Нова српска демократија"
+      },
+      "bloc": "right",
+      "color": "#163868"
+    },
+    "New Democratic Force (Montenegro)": {
+      "key": "new-democratic-force",
+      "wikidata": "Q4800",
+      "name": {
+        "en": "New Democratic Force",
+        "sr": "Нова демократска снага (Црна Гора)"
+      },
+      "bloc": "other",
+      "color": "#06437A"
+    },
+    "Albanian List (DSCG–AA)": {
+      "key": "albanian-list",
+      "name": {
+        "en": "Albanian List"
+      },
+      "bloc": "other"
+    },
+    "Albanian Coalition \"Perspective\"": {
+      "key": "albanian-coalition-perspective",
+      "wikidata": "Q4709229",
+      "name": {
+        "en": "Albanian Coalition \"Perspective\""
+      },
+      "bloc": "other"
+    },
+    "Democratic Front (Montenegro)": {
+      "key": "democratic-front",
+      "wikidata": "Q347411",
+      "name": {
+        "en": "Democratic Front",
+        "sr": "Демократски фронт"
+      },
+      "bloc": "right",
+      "color": "#00008B"
+    },
+    "Positive Montenegro": {
+      "key": "positive-montenegro",
+      "wikidata": "Q3862307",
+      "name": {
+        "en": "Positive Montenegro",
+        "sr": "Позитивна Црна Гора"
+      },
+      "bloc": "centre",
+      "color": "#F39C12"
+    },
+    "Bosniak Party": {
+      "key": "bosniak-party",
+      "wikidata": "Q4947380",
+      "name": {
+        "en": "Bosniak Party",
+        "sr": "Бошњачка странка"
+      },
+      "bloc": "other",
+      "color": "#0B9444"
+    },
+    "For Unity": {
+      "key": "for-unity",
+      "wikidata": "Q25313457",
+      "name": {
+        "en": "For Unity"
+      },
+      "bloc": "other"
+    },
+    "Albanian Coalition": {
+      "key": "albanian-coalition",
+      "wikidata": "Q25048079",
+      "name": {
+        "en": "Albanian Coalition"
+      },
+      "bloc": "other",
+      "color": "#800000"
+    },
+    "Croatian Civic Initiative": {
+      "key": "croatian-civic-initiative",
+      "wikidata": "Q5187103",
+      "name": {
+        "en": "Croatian Civic Initiative",
+        "sr": "Хрватска грађанска иницијатива"
+      },
+      "bloc": "other",
+      "color": "#f08080"
+    },
+    "Key Coalition": {
+      "key": "key-coalition",
+      "wikidata": "Q28129639",
+      "name": {
+        "en": "Key Coalition"
+      },
+      "bloc": "centre"
+    },
+    "Democratic Montenegro": {
+      "key": "democratic-montenegro",
+      "wikidata": "Q23641777",
+      "name": {
+        "en": "Democratic Montenegro",
+        "sr": "Демократска Црна Гора"
+      },
+      "bloc": "centre",
+      "color": "#F5911D"
+    },
+    "Social Democrats of Montenegro": {
+      "key": "social-democrats-of-montenegro",
+      "wikidata": "Q24908528",
+      "name": {
+        "en": "Social Democrats of Montenegro",
+        "sr": "Socijaldemokrate Crne Gore"
+      },
+      "bloc": "centre-left",
+      "color": "#F04949"
+    },
+    "Albanians Decisively": {
+      "key": "albanians-decisively",
+      "wikidata": "Q27949962",
+      "name": {
+        "en": "Albanians Decisively"
+      },
+      "bloc": "other",
+      "color": "#00aae5"
+    },
+    "For the Future of Montenegro": {
+      "key": "for-the-future-of-montenegro",
+      "wikidata": "Q98078617",
+      "name": {
+        "en": "For the Future of Montenegro",
+        "sr": "За будућност Црне Горе"
+      },
+      "bloc": "right",
+      "color": "#4682B4"
+    },
+    "Peace is Our Nation": {
+      "key": "peace-is-our-nation",
+      "wikidata": "Q97332534",
+      "name": {
+        "en": "Peace is Our Nation",
+        "sr": "Мир је наша нација"
+      },
+      "bloc": "centre",
+      "color": "#F4AA09"
+    },
+    "In Black and White (Montenegro)": {
+      "key": "in-black-and-white",
+      "wikidata": "Q107750884",
+      "name": {
+        "en": "In Black and White"
+      },
+      "bloc": "right",
+      "color": "#812991"
+    },
+    "Albanian List (Montenegro)": {
+      "key": "albanian-list-montenegro",
+      "wikidata": "Q98078607",
+      "name": {
+        "en": "Albanian List"
+      },
+      "bloc": "other",
+      "color": "#E62927"
+    },
+    "Europe Now!–Civis–UCG": {
+      "key": "europe-now-civis-ucg",
+      "name": {
+        "en": "Europe Now!–Civis–UCG"
+      },
+      "bloc": "centre-right"
+    },
+    "Together! (DPS–SD–LP–UDSh)": {
+      "key": "together",
+      "name": {
+        "en": "Together!"
+      },
+      "bloc": "centre"
+    },
+    "For the Future of Montenegro (NSD–DNP–RP)": {
+      "key": "for-the-future-of-montenegro-nsd-dnp-rp",
+      "name": {
+        "en": "For the Future of Montenegro"
+      },
+      "bloc": "right"
+    },
+    "Aleksa and Dritan – Count Bravely! (Democrats–URA)": {
+      "key": "aleksa-and-dritan-count-bravely",
+      "name": {
+        "en": "Aleksa and Dritan – Count Bravely!"
+      },
+      "bloc": "centre"
+    },
+    "SNP–DEMOS": {
+      "key": "snp-demos",
+      "name": {
+        "en": "SNP–DEMOS"
+      },
+      "bloc": "centre"
+    },
+    "Albanian Forum (ASh–LDSh–UNSh)": {
+      "key": "albanian-forum",
+      "name": {
+        "en": "Albanian Forum"
+      },
+      "bloc": "other"
+    },
+    "Albanian Alliance (FORCA–PD–LSMZ)": {
+      "key": "albanian-alliance",
+      "name": {
+        "en": "Albanian Alliance"
+      },
+      "bloc": "other"
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "code": "bb",
+  "slug": "barbados",
+  "name": {
+    "en": "Barbados"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1951,
+  "wikidata": "Q244",
+  "office": "Q15921525",
+  "chamber": {
+    "en": "House of Assembly"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1951,
+      "wiki": "1951 Barbadian general election",
+      "date": "1951-12-13",
+      "key": "1951"
+    },
+    {
+      "year": 1956,
+      "wiki": "1956 Barbadian general election",
+      "date": "1956-12-07",
+      "key": "1956"
+    },
+    {
+      "year": 1961,
+      "wiki": "1961 Barbadian general election",
+      "date": "1961-12-04",
+      "key": "1961"
+    },
+    {
+      "year": 1966,
+      "wiki": "1966 Barbadian general election",
+      "date": "1966-11-03",
+      "key": "1966"
+    },
+    {
+      "year": 1971,
+      "wiki": "1971 Barbadian general election",
+      "date": "1971-09-09",
+      "key": "1971"
+    },
+    {
+      "year": 1976,
+      "wiki": "1976 Barbadian general election",
+      "date": "1976-09-02",
+      "key": "1976"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 Barbadian general election",
+      "date": "1981-06-18",
+      "key": "1981"
+    },
+    {
+      "year": 1986,
+      "wiki": "1986 Barbadian general election",
+      "date": "1986-05-28",
+      "key": "1986"
+    },
+    {
+      "year": 1991,
+      "wiki": "1991 Barbadian general election",
+      "date": "1991-01-22",
+      "key": "1991"
+    },
+    {
+      "year": 1994,
+      "wiki": "1994 Barbadian general election",
+      "date": "1994-09-06",
+      "key": "1994"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Barbadian general election",
+      "date": "1999-01-20",
+      "key": "1999"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Barbadian general election",
+      "date": "2003-05-21",
+      "key": "2003"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Barbadian general election",
+      "date": "2008-01-15",
+      "key": "2008"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Barbadian general election",
+      "date": "2013-02-21",
+      "key": "2013"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Barbadian general election",
+      "date": "2018-05-24",
+      "key": "2018"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Barbadian general election",
+      "date": "2022-01-19",
+      "key": "2022"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Barbadian general election",
+      "date": "2026-02-11",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1953,
+      "date": "1953-02-01",
+      "election": "1951",
+      "pm": "grantley-herbert-adams"
+    },
+    {
+      "year": 1956,
+      "date": "1956-12-07",
+      "election": "1956",
+      "pm": "grantley-herbert-adams"
+    },
+    {
+      "year": 1961,
+      "date": "1961-12-04",
+      "election": "1961",
+      "pm": "grantley-herbert-adams"
+    },
+    {
+      "year": 1966,
+      "date": "1966-11-18",
+      "election": "1966",
+      "pm": "errol-barrow"
+    },
+    {
+      "year": 1971,
+      "date": "1971-09-09",
+      "election": "1971",
+      "pm": "errol-barrow"
+    },
+    {
+      "year": 1976,
+      "date": "1976-09-08",
+      "election": "1976",
+      "pm": "tom-adams"
+    },
+    {
+      "year": 1981,
+      "date": "1981-06-18",
+      "election": "1981",
+      "pm": "tom-adams"
+    },
+    {
+      "year": 1986,
+      "date": "1986-05-29",
+      "election": "1986",
+      "pm": "errol-barrow"
+    },
+    {
+      "year": 1987,
+      "date": "1987-06-01",
+      "election": "1986",
+      "pm": "lloyd-erskine-sandiford"
+    },
+    {
+      "year": 1991,
+      "date": "1991-01-22",
+      "election": "1991",
+      "pm": "lloyd-erskine-sandiford"
+    },
+    {
+      "year": 1994,
+      "date": "1994-09-06",
+      "election": "1994",
+      "pm": "owen-arthur"
+    },
+    {
+      "year": 1999,
+      "date": "1999-01-20",
+      "election": "1999",
+      "pm": "owen-arthur"
+    },
+    {
+      "year": 2003,
+      "date": "2003-05-21",
+      "election": "2003",
+      "pm": "owen-arthur"
+    },
+    {
+      "year": 2008,
+      "date": "2008-01-16",
+      "election": "2008",
+      "pm": "david-thompson"
+    },
+    {
+      "year": 2010,
+      "date": "2010-10-23",
+      "election": "2008",
+      "pm": "freundel-stuart"
+    },
+    {
+      "year": 2013,
+      "date": "2013-02-21",
+      "election": "2013",
+      "pm": "freundel-stuart"
+    },
+    {
+      "year": 2018,
+      "date": "2018-05-25",
+      "election": "2018",
+      "pm": "mia-mottley"
+    },
+    {
+      "year": 2022,
+      "date": "2022-01-19",
+      "election": "2022",
+      "pm": "mia-mottley"
+    },
+    {
+      "year": 2026,
+      "date": "2026-02-11",
+      "election": "2026",
+      "pm": "mia-mottley"
+    }
+  ],
+  "pms": {
+    "grantley-herbert-adams": {
+      "wiki": "Grantley Herbert Adams",
+      "wikidata": "Q707548",
+      "image": "Grantley Adams 1955.jpg",
+      "name": {
+        "en": "Grantley Herbert Adams"
+      }
+    },
+    "errol-barrow": {
+      "wiki": "Errol Barrow",
+      "wikidata": "Q1361644",
+      "image": "Errol Barrow 1976.jpg",
+      "name": {
+        "en": "Errol Barrow"
+      }
+    },
+    "tom-adams": {
+      "wiki": "Tom Adams (politician)",
+      "wikidata": "Q259189",
+      "image": "Tom Adams 1976.jpg",
+      "name": {
+        "en": "Tom Adams"
+      }
+    },
+    "lloyd-erskine-sandiford": {
+      "wiki": "Lloyd Erskine Sandiford",
+      "wikidata": "Q114622",
+      "image": "Sandiford in US (cropped).jpg",
+      "name": {
+        "en": "Lloyd Erskine Sandiford"
+      }
+    },
+    "owen-arthur": {
+      "wiki": "Owen Arthur",
+      "wikidata": "Q356389",
+      "image": "Owen Arthur-2.jpg",
+      "name": {
+        "en": "Owen Arthur"
+      }
+    },
+    "david-thompson": {
+      "wiki": "David Thompson (Barbadian politician)",
+      "wikidata": "Q310082",
+      "image": "David John Howard Thompson - World Economic Forum on Latin America 2010 (cropped).jpg",
+      "name": {
+        "en": "David Thompson"
+      }
+    },
+    "freundel-stuart": {
+      "wiki": "Freundel Stuart",
+      "wikidata": "Q57709",
+      "image": "Freundel Stuart.jpg",
+      "name": {
+        "en": "Freundel Stuart"
+      }
+    },
+    "mia-mottley": {
+      "wiki": "Mia Mottley",
+      "wikidata": "Q6827147",
+      "image": "06.11.2025 – Recepção Oficial dos Chefes de Delegação da Cúpula do Clima (54906293485) (Mia Mottley).jpg",
+      "name": {
+        "en": "Mia Mottley"
+      }
+    }
+  },
+  "parties": {
+    "Barbados Labour Party": {
+      "key": "barbados-labour-party",
+      "wikidata": "Q740420",
+      "name": {
+        "en": "Barbados Labour Party"
+      },
+      "bloc": "centre-left",
+      "color": "#EC2227"
+    },
+    "Barbados National Party": {
+      "key": "barbados-national-party",
+      "wikidata": "Q4858611",
+      "name": {
+        "en": "Barbados National Party"
+      },
+      "bloc": "centre-right",
+      "color": "#AA00D4"
+    },
+    "West Indian National Congress Party": {
+      "key": "west-indian-national-congress-party",
+      "wikidata": "Q5160814",
+      "name": {
+        "en": "West Indian National Congress Party"
+      },
+      "bloc": "other",
+      "color": "#31859C"
+    },
+    "Independent politician": {
+      "key": "independent-politician",
+      "wikidata": "Q327591",
+      "name": {
+        "en": "Independent politician"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Democratic Labour Party (Barbados)": {
+      "key": "democratic-labour-party",
+      "wikidata": "Q956182",
+      "name": {
+        "en": "Democratic Labour Party"
+      },
+      "bloc": "left",
+      "color": "#FFD700"
+    },
+    "National Democratic Party (Barbados)": {
+      "key": "national-democratic-party",
+      "wikidata": "Q2676206",
+      "name": {
+        "en": "National Democratic Party"
+      },
+      "bloc": "centre",
+      "color": "#4F81BD"
+    }
+  }
+}

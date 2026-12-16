@@ -1,0 +1,229 @@
+{
+  "code": "sc",
+  "slug": "seychelles",
+  "name": {
+    "en": "Seychelles",
+    "fr": "Seychelles"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1993,
+  "wikidata": "Q1042",
+  "office": "Q18463915",
+  "chamber": {
+    "en": "National Assembly",
+    "fr": "Assemblée nationale",
+    "crs": "Assemblée nationale"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "President",
+    "fr": "président"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "fr": "centre gauche"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "fr": "centrisme"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2016_Seychellois_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 2002,
+      "wiki": "2002 Seychellois parliamentary election",
+      "date": null,
+      "key": "2002"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Seychellois parliamentary election",
+      "date": null,
+      "key": "2007"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Seychellois parliamentary election",
+      "date": "2011-10-01",
+      "key": "2011"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Seychellois parliamentary election",
+      "date": "2016-09-08",
+      "key": "2016"
+    }
+  ],
+  "governments": [
+    {
+      "year": 2002,
+      "date": "2002-01-01",
+      "election": "2002",
+      "pm": "france-albert-rene"
+    },
+    {
+      "year": 2004,
+      "date": "2004-04-16",
+      "election": "2002",
+      "pm": "james-michel"
+    },
+    {
+      "year": 2007,
+      "date": "2007-01-01",
+      "election": "2007",
+      "pm": "james-michel"
+    },
+    {
+      "year": 2011,
+      "date": "2011-10-01",
+      "election": "2011",
+      "pm": "james-michel"
+    },
+    {
+      "year": 2016,
+      "date": "2016-10-16",
+      "election": "2016",
+      "pm": "danny-faure"
+    },
+    {
+      "year": 2020,
+      "date": "2020-10-26",
+      "election": "2016",
+      "pm": "wavel-ramkalawan"
+    },
+    {
+      "year": 2025,
+      "date": "2025-10-26",
+      "election": "2016",
+      "pm": "patrick-herminie"
+    }
+  ],
+  "pms": {
+    "france-albert-rene": {
+      "wiki": "France-Albert René",
+      "wikidata": "Q224986",
+      "image": "France Albert-René.png",
+      "name": {
+        "en": "France-Albert René",
+        "fr": "France-Albert René",
+        "crs": "France-Albert René"
+      }
+    },
+    "james-michel": {
+      "wiki": "James Michel",
+      "wikidata": "Q57476",
+      "image": "James Michel 2014.png",
+      "name": {
+        "en": "James Michel",
+        "fr": "James Michel"
+      }
+    },
+    "danny-faure": {
+      "wiki": "Danny Faure",
+      "wikidata": "Q5220343",
+      "image": "Danny Faure 2010 Moscow Unesco.jpg",
+      "name": {
+        "en": "Danny Faure",
+        "fr": "Danny Faure",
+        "crs": "Danny Faure"
+      }
+    },
+    "wavel-ramkalawan": {
+      "wiki": "Wavel Ramkalawan",
+      "wikidata": "Q1568174",
+      "image": "Wavel Ramkalawan - president of Seychelles (cropped).jpg",
+      "name": {
+        "en": "Wavel Ramkalawan",
+        "fr": "Wavel Ramkalawan",
+        "crs": "Wavel Ramkalawan"
+      }
+    },
+    "patrick-herminie": {
+      "wiki": "Patrick Herminie",
+      "wikidata": "Q16190544",
+      "image": "Patrick Herminie - President of Seychelles (cropped).jpg",
+      "name": {
+        "en": "Patrick Herminie",
+        "fr": "Patrick Herminie",
+        "crs": "Patrick Herminie"
+      }
+    }
+  },
+  "parties": {
+    "United Seychelles": {
+      "key": "united-seychelles",
+      "wikidata": "Q206395",
+      "name": {
+        "en": "United Seychelles",
+        "fr": "Seychelles unies",
+        "crs": "Seychelles unies"
+      },
+      "bloc": "centre-left",
+      "color": "#ba2833"
+    },
+    "Seychelles National Party": {
+      "key": "seychelles-national-party",
+      "wikidata": "Q1253973",
+      "name": {
+        "en": "Seychelles National Party",
+        "fr": "Parti national des Seychelles",
+        "crs": "Parti national des Seychelles"
+      },
+      "bloc": "centre",
+      "color": "#059649"
+    },
+    "SNP–SDP": {
+      "key": "snp-sdp",
+      "name": {
+        "en": "SNP–SDP"
+      },
+      "bloc": "centre"
+    },
+    "Popular Democratic Movement (Seychelles)": {
+      "key": "popular-democratic-movement",
+      "name": {
+        "en": "Popular Democratic Movement"
+      },
+      "bloc": "other"
+    },
+    "Linyon Demokratik Seselwa": {
+      "key": "linyon-demokratik-seselwa",
+      "wikidata": "Q48797479",
+      "name": {
+        "en": "Linyon Demokratik Seselwa",
+        "fr": "Linyon Demokratik Seselwa",
+        "crs": "Union démocratique seychelloise"
+      },
+      "bloc": "centre-right",
+      "color": "#2C50A4"
+    }
+  }
+}

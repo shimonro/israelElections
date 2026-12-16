@@ -1,0 +1,443 @@
+{
+ "results": {
+  "1995": {
+   "wiki": "1995 Armenian parliamentary election",
+   "date": "1995-07-05",
+   "seats": 190,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Republic Bloc",
+     "link": "Republic Bloc",
+     "seats": 88
+    },
+    {
+     "name": "Shamiram &#91;ru&#93;",
+     "link": "Shamiram (political party)",
+     "seats": 8
+    },
+    {
+     "name": "Armenian Communist Party",
+     "link": "Armenian Communist Party",
+     "seats": 10
+    },
+    {
+     "name": "National Democratic Union",
+     "link": "National Democratic Union (Armenia)",
+     "seats": 5
+    },
+    {
+     "name": "Union for National Self-Determination",
+     "link": "Union for National Self-Determination",
+     "seats": 3
+    },
+    {
+     "name": "Ramgavar",
+     "link": "Ramgavar",
+     "seats": 1
+    },
+    {
+     "name": "Armenian Revolutionary Federation",
+     "link": "Armenian Revolutionary Federation",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 72
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "1999": {
+   "wiki": "1999 Armenian parliamentary election",
+   "date": "1999-05-30",
+   "seats": 131,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Unity Bloc (HZK–HHK)",
+     "link": "Unity Bloc (HZK–HHK)",
+     "seats": 62,
+     "parts": [
+      "People's Party of Armenia",
+      "Republican Party of Armenia"
+     ]
+    },
+    {
+     "name": "Armenian Communist Party",
+     "link": "Armenian Communist Party",
+     "seats": 10
+    },
+    {
+     "name": "Law and Unity Bloc",
+     "link": "Law and Unity Bloc",
+     "seats": 7
+    },
+    {
+     "name": "Armenian Revolutionary Federation",
+     "link": "Armenian Revolutionary Federation",
+     "seats": 8
+    },
+    {
+     "name": "Orinats Yerkir",
+     "link": "Orinats Yerkir",
+     "seats": 6
+    },
+    {
+     "name": "National Democratic Union",
+     "link": "National Democratic Union (Armenia)",
+     "seats": 6
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 32
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Armenian parliamentary election",
+   "date": "2003-05-25",
+   "seats": 131,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Republican Party of Armenia",
+     "link": "Republican Party of Armenia",
+     "seats": 33
+    },
+    {
+     "name": "Justice Alliance",
+     "link": "Justice (Armenia)",
+     "seats": 14
+    },
+    {
+     "name": "Orinats Yerkir",
+     "link": "Orinats Yerkir",
+     "seats": 19
+    },
+    {
+     "name": "Armenian Revolutionary Federation",
+     "link": "Armenian Revolutionary Federation",
+     "seats": 11
+    },
+    {
+     "name": "National Unity",
+     "link": "National Unity (Armenia)",
+     "seats": 9
+    },
+    {
+     "name": "United Labour Party",
+     "link": "United Labour Party (Armenia)",
+     "seats": 6
+    },
+    {
+     "name": "Hanrapetutyun Party",
+     "link": "Hanrapetutyun Party",
+     "seats": 1
+    },
+    {
+     "name": "All Armenian Labour Party",
+     "link": "All Armenian Labour Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 37
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Armenian parliamentary election",
+   "date": "2007-05-12",
+   "seats": 131,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Republican Party of Armenia",
+     "link": "Republican Party of Armenia",
+     "seats": 59
+    },
+    {
+     "name": "Prosperous Armenia",
+     "link": "Prosperous Armenia",
+     "seats": 25
+    },
+    {
+     "name": "Armenian Revolutionary Federation",
+     "link": "Armenian Revolutionary Federation",
+     "seats": 16
+    },
+    {
+     "name": "Orinats Yerkir",
+     "link": "Orinats Yerkir",
+     "seats": 10
+    },
+    {
+     "name": "Heritage",
+     "link": "Heritage (Armenia)",
+     "seats": 7
+    },
+    {
+     "name": "Dashink Party",
+     "link": "Dashink Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Armenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Armenian parliamentary election",
+   "date": "2012-05-06",
+   "seats": 131,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Republican Party of Armenia",
+     "link": "Republican Party of Armenia",
+     "seats": 62
+    },
+    {
+     "name": "Prosperous Armenia",
+     "link": "Prosperous Armenia",
+     "seats": 35
+    },
+    {
+     "name": "Armenian National Congress",
+     "link": "Armenian National Congress",
+     "seats": 7
+    },
+    {
+     "name": "Heritage",
+     "link": "Heritage (Armenia)",
+     "seats": 5
+    },
+    {
+     "name": "Armenian Revolutionary Federation",
+     "link": "Armenian Revolutionary Federation",
+     "seats": 5
+    },
+    {
+     "name": "Orinats Yerkir",
+     "link": "Orinats Yerkir",
+     "seats": 6
+    },
+    {
+     "name": "Hanrapetutyun Party",
+     "link": "Hanrapetutyun Party",
+     "seats": 2
+    },
+    {
+     "name": "Pan-Armenian National Movement",
+     "link": "Pan-Armenian National Movement",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Armenian parliamentary election",
+   "date": "2017-04-02",
+   "seats": 105,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Republican Party",
+     "link": "Republican Party of Armenia",
+     "seats": 58
+    },
+    {
+     "name": "Tsarukyan Alliance",
+     "link": "Tsarukyan Alliance",
+     "seats": 31
+    },
+    {
+     "name": "Way Out Alliance",
+     "link": "Way Out Alliance",
+     "seats": 9
+    },
+    {
+     "name": "Armenian Revolutionary Federation",
+     "link": "Armenian Revolutionary Federation",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "2018": {
+   "wiki": "2018 Armenian parliamentary election",
+   "date": "2018-12-09",
+   "seats": 132,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "My Step Alliance",
+     "link": "My Step Alliance",
+     "seats": 88
+    },
+    {
+     "name": "Prosperous Armenia",
+     "link": "Prosperous Armenia",
+     "seats": 26
+    },
+    {
+     "name": "Bright Armenia",
+     "link": "Bright Armenia",
+     "seats": 18
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Armenian parliamentary election",
+   "date": "2021-06-20",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civil Contract",
+     "link": "Civil Contract (Armenia)",
+     "seats": 71
+    },
+    {
+     "name": "Armenia Alliance",
+     "link": "Armenia Alliance",
+     "seats": 29
+    },
+    {
+     "name": "I Have Honor Alliance",
+     "link": "I Have Honor Alliance",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Armenian parliamentary election",
+   "date": "2026-06-07",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civil Contract",
+     "link": "Civil Contract (Armenia)",
+     "seats": 64
+    },
+    {
+     "name": "Strong Armenia",
+     "link": "Strong Armenia",
+     "seats": 29
+    },
+    {
+     "name": "Armenia Alliance",
+     "link": "Armenia Alliance",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Armenia",
+    "text": "National Assembly"
+   }
+  }
+ },
+ "credits": {
+  "armen-sarkissian": {
+   "file": "President of the Republic of Armenia Armen Sarkissian (cropped).jpg",
+   "author": "Press Service of the President of the Republic of Armenia",
+   "license": "CC BY-SA 3.0"
+  },
+  "robert-kocharyan": {
+   "file": "Robert Kocharyan official portrait.jpg",
+   "author": "Press Service of the President of the Republic of Armenia",
+   "license": "CC BY-SA 3.0"
+  },
+  "hrant-bagratyan": {
+   "file": "Hrant Bagratyan 1.jpg",
+   "author": "infomartuni",
+   "license": "CC BY 3.0"
+  },
+  "armen-darbinyan": {
+   "file": "Armen Darbinyan.jpeg",
+   "author": "Presidential Press and Information Office",
+   "license": "CC BY 4.0"
+  },
+  "vazgen-sargsyan": {
+   "file": "Վազգեն Սարգսյան.jpg",
+   "author": "Hovhannes Armenakyan",
+   "license": "CC BY-SA 3.0"
+  },
+  "aram-sargsyan": {
+   "file": "Aram Sargsyan 2010.jpg",
+   "author": "Voice of America: Armenian",
+   "license": "Public domain"
+  },
+  "andranik-margaryan": {
+   "file": "AndranikMargaryan (cropped2).jpg",
+   "author": "Ashot Arzumanyan",
+   "license": "CC BY-SA 3.0"
+  },
+  "serzh-sargsyan": {
+   "file": "Serzh Sargsyan official portrait.jpg",
+   "author": "Пресс-служба Президента Армении",
+   "license": "CC BY-SA 3.0"
+  },
+  "hovik-abrahamyan": {
+   "file": "President of the National Assembly.jpg",
+   "author": "Muchacha 208",
+   "license": "CC BY-SA 3.0"
+  },
+  "karen-karapetyan": {
+   "file": "Karen Karapetyan (2017-01-24).jpg",
+   "author": "Government.ru",
+   "license": "CC BY 4.0"
+  },
+  "tigran-sargsyan": {
+   "file": "Tigran Sargsyan.jpg",
+   "author": "Вени Марковски",
+   "license": "CC BY 3.0"
+  },
+  "nikol-pashinyan": {
+   "file": "Nikol Pashinyan 2026-04-01.png",
+   "author": "kremlin.ru",
+   "license": "CC BY 4.0"
+  }
+ }
+}

@@ -1,0 +1,1398 @@
+{
+ "meta": {
+  "code": "ge",
+  "slug": "georgia",
+  "name": {
+   "en": "Georgia",
+   "ka": "საქართველო"
+  },
+  "languages": [
+   "en",
+   "ka"
+  ],
+  "emblem": "/countries/ge/emblem.png",
+  "flag": "/countries/ge/flag.png"
+ },
+ "chamber": {
+  "en": "Parliament",
+  "ka": "საქართველოს პარლამენტი"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "ka": "საქართველოს პრემიერ-მინისტრი"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "ka": "მემარჯვენეობა"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "otar-patsatsia": {
+   "name": {
+    "en": "Otar Patsatsia",
+    "ka": "ოთარ ფაცაცია"
+   }
+  },
+  "zurab-zhvania": {
+   "name": {
+    "en": "Zurab Zhvania",
+    "ka": "ზურაბ ჟვანია"
+   },
+   "photo": "/countries/ge/pm/zurab-zhvania.jpg"
+  },
+  "zurab-noghaideli": {
+   "name": {
+    "en": "Zurab Noghaideli",
+    "ka": "ზურაბ ნოღაიდელი"
+   },
+   "photo": "/countries/ge/pm/zurab-noghaideli.jpg"
+  },
+  "lado-gurgenidze": {
+   "name": {
+    "en": "Lado Gurgenidze",
+    "ka": "ვლადიმერ გურგენიძე"
+   },
+   "photo": "/countries/ge/pm/lado-gurgenidze.jpg"
+  },
+  "grigol-mgaloblishvili": {
+   "name": {
+    "en": "Grigol Mgaloblishvili",
+    "ka": "გრიგოლ მგალობლიშვილი"
+   },
+   "photo": "/countries/ge/pm/grigol-mgaloblishvili.jpg"
+  },
+  "nika-gilauri": {
+   "name": {
+    "en": "Nika Gilauri",
+    "ka": "ნიკოლოზ გილაური"
+   },
+   "photo": "/countries/ge/pm/nika-gilauri.jpg"
+  },
+  "vano-merabishvili": {
+   "name": {
+    "en": "Vano Merabishvili",
+    "ka": "ივანე მერაბიშვილი"
+   },
+   "photo": "/countries/ge/pm/vano-merabishvili.jpg"
+  },
+  "bidzina-ivanishvili": {
+   "name": {
+    "en": "Bidzina Ivanishvili",
+    "ka": "ბიძინა ივანიშვილი"
+   },
+   "photo": "/countries/ge/pm/bidzina-ivanishvili.jpg"
+  },
+  "irakli-garibashvili": {
+   "name": {
+    "en": "Irakli Garibashvili",
+    "ka": "ირაკლი ღარიბაშვილი"
+   },
+   "photo": "/countries/ge/pm/irakli-garibashvili.jpg"
+  },
+  "giorgi-kvirikashvili": {
+   "name": {
+    "en": "Giorgi Kvirikashvili",
+    "ka": "გიორგი კვირიკაშვილი"
+   },
+   "photo": "/countries/ge/pm/giorgi-kvirikashvili.jpg"
+  },
+  "mamuka-bakhtadze": {
+   "name": {
+    "en": "Mamuka Bakhtadze",
+    "ka": "მამუკა ბახტაძე"
+   },
+   "photo": "/countries/ge/pm/mamuka-bakhtadze.jpg"
+  },
+  "giorgi-gakharia": {
+   "name": {
+    "en": "Giorgi Gakharia",
+    "ka": "გიორგი გახარია"
+   },
+   "photo": "/countries/ge/pm/giorgi-gakharia.jpg"
+  },
+  "irakli-kobakhidze": {
+   "name": {
+    "en": "Irakli Kobakhidze",
+    "ka": "ირაკლი კობახიძე"
+   },
+   "photo": "/countries/ge/pm/irakli-kobakhidze.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1995–1999",
+   "year": 1995,
+   "pm": "otar-patsatsia",
+   "seats": 235,
+   "results": [
+    {
+     "id": "union-of-citizens-of-georgia",
+     "name": {
+      "en": "Union of Citizens of Georgia",
+      "ka": "საქართველოს მოქალაქეთა კავშირი"
+     },
+     "seats": 108,
+     "bloc": "centre-left",
+     "color": "#231577"
+    },
+    {
+     "id": "national-democratic-party",
+     "name": {
+      "en": "National Democratic Party",
+      "ka": "ეროვნულ-დემოკრატიული პარტია"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#B5011E"
+    },
+    {
+     "id": "democratic-union-for-revival",
+     "name": {
+      "en": "Democratic Union for Revival",
+      "ka": "დემოკრატიული აღორძინების კავშირი"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#1F2563"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 29,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 14,
+     "bloc": "other"
+    },
+    {
+     "id": "socialist-party-of-georgia",
+     "name": {
+      "en": "Socialist Party of Georgia"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "progress-bloc",
+     "name": {
+      "en": "Progress Bloc"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "union-of-georgian-traditionalists",
+     "name": {
+      "en": "Union of Georgian Traditionalists",
+      "ka": "ქართველ ტრადიციონალისტთა კავშირი"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#740144"
+    },
+    {
+     "id": "political-union-support",
+     "name": {
+      "en": "Political Union Support"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "georgian-union-of-reformers-national-consent-bloc",
+     "name": {
+      "en": "Georgian Union of Reformers–National Consent Bloc"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "republican-party-of-georgia",
+     "name": {
+      "en": "Republican Party of Georgia",
+      "ka": "საქართველოს რესპუბლიკური პარტია"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#f6741e"
+    },
+    {
+     "id": "union-for-law-governed-state",
+     "name": {
+      "en": "Union for Law-Governed State"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "all-georgian-political-organisation-lemi",
+     "name": {
+      "en": "All-Georgian Political Organisation Lemi"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 1999,
+   "pm": "otar-patsatsia",
+   "seats": 235,
+   "results": [
+    {
+     "id": "union-of-citizens-of-georgia",
+     "name": {
+      "en": "Union of Citizens of Georgia",
+      "ka": "საქართველოს მოქალაქეთა კავშირი"
+     },
+     "seats": 131,
+     "bloc": "centre-left",
+     "color": "#231577"
+    },
+    {
+     "id": "revival-bloc",
+     "name": {
+      "en": "Revival Bloc"
+     },
+     "seats": 58,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 17,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "industry-will-save-georgia",
+     "name": {
+      "en": "Industry Will Save Georgia",
+      "ka": "მრეწველობა გადაარჩენს საქართველოს"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#5E1317"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 12,
+     "bloc": "other"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    }
+   ]
+  },
+  {
+   "term": "2003–2004",
+   "year": 2004,
+   "pm": "zurab-zhvania",
+   "seats": 225,
+   "results": [
+    {
+     "id": "union-of-citizens-of-georgia",
+     "name": {
+      "en": "Union of Citizens of Georgia",
+      "ka": "საქართველოს მოქალაქეთა კავშირი"
+     },
+     "seats": 57,
+     "bloc": "centre-left",
+     "color": "#231577"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "democratic-union-for-revival",
+     "name": {
+      "en": "Democratic Union for Revival",
+      "ka": "დემოკრატიული აღორძინების კავშირი"
+     },
+     "seats": 39,
+     "bloc": "centre-left",
+     "color": "#1F2563"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "burjanadze-democrats",
+     "name": {
+      "en": "Burjanadze-Democrats"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#2442B4"
+    },
+    {
+     "id": "new-rights-party",
+     "name": {
+      "en": "New Rights Party",
+      "ka": "ახალი მემარჯვენეები"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#8CD309"
+    },
+    {
+     "id": "industry-will-save-georgia",
+     "name": {
+      "en": "Industry Will Save Georgia",
+      "ka": "მრეწველობა გადაარჩენს საქართველოს"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#5E1317"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "national-movement-democrats",
+     "name": {
+      "en": "National Movement Democrats"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2004,
+   "pm": "zurab-zhvania",
+   "seats": 225,
+   "results": [
+    {
+     "id": "national-movement-democrats-2",
+     "name": {
+      "en": "National Movement–Democrats"
+     },
+     "seats": 153,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "rightist-opposition",
+     "name": {
+      "en": "Rightist Opposition"
+     },
+     "seats": 23,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 20,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "union-of-citizens-of-georgia",
+     "name": {
+      "en": "Union of Citizens of Georgia",
+      "ka": "საქართველოს მოქალაქეთა კავშირი"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#231577"
+    },
+    {
+     "id": "democratic-union-for-revival",
+     "name": {
+      "en": "Democratic Union for Revival",
+      "ka": "დემოკრატიული აღორძინების კავშირი"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#1F2563"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2005,
+   "pm": "zurab-noghaideli",
+   "seats": 225,
+   "results": [
+    {
+     "id": "national-movement-democrats-2",
+     "name": {
+      "en": "National Movement–Democrats"
+     },
+     "seats": 153,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "rightist-opposition",
+     "name": {
+      "en": "Rightist Opposition"
+     },
+     "seats": 23,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 20,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "union-of-citizens-of-georgia",
+     "name": {
+      "en": "Union of Citizens of Georgia",
+      "ka": "საქართველოს მოქალაქეთა კავშირი"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#231577"
+    },
+    {
+     "id": "democratic-union-for-revival",
+     "name": {
+      "en": "Democratic Union for Revival",
+      "ka": "დემოკრატიული აღორძინების კავშირი"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#1F2563"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2007,
+   "pm": "lado-gurgenidze",
+   "seats": 225,
+   "results": [
+    {
+     "id": "national-movement-democrats-2",
+     "name": {
+      "en": "National Movement–Democrats"
+     },
+     "seats": 153,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "rightist-opposition",
+     "name": {
+      "en": "Rightist Opposition"
+     },
+     "seats": 23,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 20,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "union-of-citizens-of-georgia",
+     "name": {
+      "en": "Union of Citizens of Georgia",
+      "ka": "საქართველოს მოქალაქეთა კავშირი"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#231577"
+    },
+    {
+     "id": "democratic-union-for-revival",
+     "name": {
+      "en": "Democratic Union for Revival",
+      "ka": "დემოკრატიული აღორძინების კავშირი"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#1F2563"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "lado-gurgenidze",
+   "seats": 150,
+   "results": [
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 119,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "united-national-council",
+     "name": {
+      "en": "United National Council",
+      "ka": "ერთიანი სახალხო მოძრაობის ეროვნული საბჭო"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#225BA8"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian-Democratic Movement",
+      "ka": "ქრისტიან-დემოკრატიული მოძრაობა"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#881532"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    },
+    {
+     "id": "republican-party-of-georgia",
+     "name": {
+      "en": "Republican Party of Georgia",
+      "ka": "საქართველოს რესპუბლიკური პარტია"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#f6741e"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "grigol-mgaloblishvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 119,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "united-national-council",
+     "name": {
+      "en": "United National Council",
+      "ka": "ერთიანი სახალხო მოძრაობის ეროვნული საბჭო"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#225BA8"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian-Democratic Movement",
+      "ka": "ქრისტიან-დემოკრატიული მოძრაობა"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#881532"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    },
+    {
+     "id": "republican-party-of-georgia",
+     "name": {
+      "en": "Republican Party of Georgia",
+      "ka": "საქართველოს რესპუბლიკური პარტია"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#f6741e"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2009,
+   "pm": "nika-gilauri",
+   "seats": 150,
+   "results": [
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 119,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "united-national-council",
+     "name": {
+      "en": "United National Council",
+      "ka": "ერთიანი სახალხო მოძრაობის ეროვნული საბჭო"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#225BA8"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian-Democratic Movement",
+      "ka": "ქრისტიან-დემოკრატიული მოძრაობა"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#881532"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    },
+    {
+     "id": "republican-party-of-georgia",
+     "name": {
+      "en": "Republican Party of Georgia",
+      "ka": "საქართველოს რესპუბლიკური პარტია"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#f6741e"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2012,
+   "pm": "vano-merabishvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 119,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "united-national-council",
+     "name": {
+      "en": "United National Council",
+      "ka": "ერთიანი სახალხო მოძრაობის ეროვნული საბჭო"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#225BA8"
+    },
+    {
+     "id": "christian-democratic-movement",
+     "name": {
+      "en": "Christian-Democratic Movement",
+      "ka": "ქრისტიან-დემოკრატიული მოძრაობა"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#881532"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    },
+    {
+     "id": "republican-party-of-georgia",
+     "name": {
+      "en": "Republican Party of Georgia",
+      "ka": "საქართველოს რესპუბლიკური პარტია"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#f6741e"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "bidzina-ivanishvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 85,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 65,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2013,
+   "pm": "irakli-garibashvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 85,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 65,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2015,
+   "pm": "giorgi-kvirikashvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 85,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 65,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "giorgi-kvirikashvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 115,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "alliance-of-patriots-of-georgia-united-opposition",
+     "name": {
+      "en": "Alliance of Patriots of Georgia, United Opposition",
+      "ka": "საქართველოს პატრიოტთა ალიანსი"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#BBAF00"
+    },
+    {
+     "id": "industry-will-save-georgia",
+     "name": {
+      "en": "Industry Will Save Georgia",
+      "ka": "მრეწველობა გადაარჩენს საქართველოს"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#5E1317"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2018,
+   "pm": "mamuka-bakhtadze",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 115,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "alliance-of-patriots-of-georgia-united-opposition",
+     "name": {
+      "en": "Alliance of Patriots of Georgia, United Opposition",
+      "ka": "საქართველოს პატრიოტთა ალიანსი"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#BBAF00"
+    },
+    {
+     "id": "industry-will-save-georgia",
+     "name": {
+      "en": "Industry Will Save Georgia",
+      "ka": "მრეწველობა გადაარჩენს საქართველოს"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#5E1317"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2019,
+   "pm": "giorgi-gakharia",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 115,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "united-national-movement",
+     "name": {
+      "en": "United National Movement",
+      "ka": "ერთიანი ნაციონალური მოძრაობა"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#BC0000"
+    },
+    {
+     "id": "alliance-of-patriots-of-georgia-united-opposition",
+     "name": {
+      "en": "Alliance of Patriots of Georgia, United Opposition",
+      "ka": "საქართველოს პატრიოტთა ალიანსი"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#BBAF00"
+    },
+    {
+     "id": "industry-will-save-georgia",
+     "name": {
+      "en": "Industry Will Save Georgia",
+      "ka": "მრეწველობა გადაარჩენს საქართველოს"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#5E1317"
+    },
+    {
+     "id": "independent",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2021,
+   "pm": "irakli-garibashvili",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 90,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "strength-is-in-unity",
+     "name": {
+      "en": "Strength is in Unity",
+      "ka": "ძალა ერთობაშია"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#6000A5"
+    },
+    {
+     "id": "european-georgia-movement-for-liberty",
+     "name": {
+      "en": "European Georgia — Movement for Liberty",
+      "ka": "ევროპული საქართველო"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#073451"
+    },
+    {
+     "id": "lelo-for-georgia",
+     "name": {
+      "en": "Lelo for Georgia",
+      "ka": "ლელო საქართველოსთვის"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#F0CE0D"
+    },
+    {
+     "id": "strategy-aghmashenebeli",
+     "name": {
+      "en": "Strategy Aghmashenebeli",
+      "ka": "სტრატეგია აღმაშენებელი"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "alliance-of-patriots-of-georgia-united-opposition",
+     "name": {
+      "en": "Alliance of Patriots of Georgia",
+      "ka": "საქართველოს პატრიოტთა ალიანსი"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#DB9F00"
+    },
+    {
+     "id": "girchi",
+     "name": {
+      "en": "Girchi",
+      "ka": "თავისუფალი ხალხის პარტია"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#327F37"
+    },
+    {
+     "id": "citizens",
+     "name": {
+      "en": "Citizens",
+      "ka": "მოქალაქეები"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#8BC43F"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2024,
+   "pm": "irakli-kobakhidze",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 90,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "strength-is-in-unity",
+     "name": {
+      "en": "Strength is in Unity",
+      "ka": "ძალა ერთობაშია"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#6000A5"
+    },
+    {
+     "id": "european-georgia-movement-for-liberty",
+     "name": {
+      "en": "European Georgia — Movement for Liberty",
+      "ka": "ევროპული საქართველო"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#073451"
+    },
+    {
+     "id": "lelo-for-georgia",
+     "name": {
+      "en": "Lelo for Georgia",
+      "ka": "ლელო საქართველოსთვის"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#F0CE0D"
+    },
+    {
+     "id": "strategy-aghmashenebeli",
+     "name": {
+      "en": "Strategy Aghmashenebeli",
+      "ka": "სტრატეგია აღმაშენებელი"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "alliance-of-patriots-of-georgia-united-opposition",
+     "name": {
+      "en": "Alliance of Patriots of Georgia",
+      "ka": "საქართველოს პატრიოტთა ალიანსი"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#DB9F00"
+    },
+    {
+     "id": "girchi",
+     "name": {
+      "en": "Girchi",
+      "ka": "თავისუფალი ხალხის პარტია"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#327F37"
+    },
+    {
+     "id": "citizens",
+     "name": {
+      "en": "Citizens",
+      "ka": "მოქალაქეები"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#8BC43F"
+    },
+    {
+     "id": "georgian-labour-party",
+     "name": {
+      "en": "Georgian Labour Party",
+      "ka": "საქართველოს ლეიბორისტული პარტია"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#E1073B"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "irakli-kobakhidze",
+   "seats": 150,
+   "results": [
+    {
+     "id": "georgian-dream",
+     "name": {
+      "en": "Georgian Dream",
+      "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+     },
+     "seats": 89,
+     "bloc": "centre",
+     "color": "#27509C"
+    },
+    {
+     "id": "coalition-for-change",
+     "name": {
+      "en": "Coalition for Change"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#0d5e48"
+    },
+    {
+     "id": "unity-national-movement",
+     "name": {
+      "en": "Unity – National Movement"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#e0150f"
+    },
+    {
+     "id": "strong-georgia",
+     "name": {
+      "en": "Strong Georgia"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#fbaf12"
+    },
+    {
+     "id": "for-georgia",
+     "name": {
+      "en": "For Georgia",
+      "ka": "საქართველოსთვის"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#4B2A75"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Georgian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Zurab Noghaideli: Evstafiev, CC BY 3.0, via Wikimedia Commons",
+  "Zurab Zhvania: Andy Dunaway, U.S. Air Force, Public domain, via Wikimedia Commons",
+  "Lado Gurgenidze: Ia Okhanashvili (U.S. Embassy Tbilisi), Public domain, via Wikimedia Commons",
+  "Grigol Mgaloblishvili: Millennium Challenge Georgia (MCG), Public domain, via Wikimedia Commons",
+  "Nika Gilauri: Photo by พีรพัฒน์ วิมลรังครัตน์ (Government of Thailand), CC BY 2.0, via Wikimedia Commons",
+  "Bidzina Ivanishvili: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Vano Merabishvili: საქართველოს მთავრობა, Public domain, via Wikimedia Commons",
+  "Irakli Garibashvili: Giorgi Kakulia kakuliagiorgi@yahoo.com, CC BY-SA 4.0, via Wikimedia Commons",
+  "Giorgi Kvirikashvili: Mohammad Hassanzadeh, CC BY 4.0, via Wikimedia Commons",
+  "Mamuka Bakhtadze: Preiss/ MSC, CC BY 3.0 de, via Wikimedia Commons",
+  "Giorgi Gakharia: Davit Teteloshvili, CC BY-SA 4.0, via Wikimedia Commons",
+  "Irakli Kobakhidze: Jennifer Jacquemart / European Union, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

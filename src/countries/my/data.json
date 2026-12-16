@@ -1,0 +1,3537 @@
+{
+ "meta": {
+  "code": "my",
+  "slug": "malaysia",
+  "name": {
+   "en": "Malaysia",
+   "ms": "Malaysia"
+  },
+  "languages": [
+   "en",
+   "ms"
+  ],
+  "emblem": "/countries/my/emblem.png",
+  "flag": "/countries/my/flag.png"
+ },
+ "chamber": {
+  "en": "Dewan Rakyat",
+  "ms": "Dewan Rakyat"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "ms": "Perdana Menteri Malaysia"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "ms": "sayap kiri"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "ms": "politik kiri tengah"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "ms": "sentrisme"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "ms": "sayap kanan"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "tunku-abdul-rahman": {
+   "name": {
+    "en": "Tunku Abdul Rahman",
+    "ms": "Tunku Abdul Rahman"
+   },
+   "photo": "/countries/my/pm/tunku-abdul-rahman.jpg"
+  },
+  "abdul-razak-hussein": {
+   "name": {
+    "en": "Abdul Razak Hussein",
+    "ms": "Abdul Razak Hussein"
+   },
+   "photo": "/countries/my/pm/abdul-razak-hussein.jpg"
+  },
+  "hussein-onn": {
+   "name": {
+    "en": "Hussein Onn",
+    "ms": "Hussein Onn"
+   },
+   "photo": "/countries/my/pm/hussein-onn.png"
+  },
+  "mahathir-mohamad": {
+   "name": {
+    "en": "Mahathir Mohamad",
+    "ms": "Mahathir Mohamad"
+   },
+   "photo": "/countries/my/pm/mahathir-mohamad.jpg"
+  },
+  "abdullah-ahmad-badawi": {
+   "name": {
+    "en": "Abdullah Ahmad Badawi",
+    "ms": "Abdullah Ahmad Badawi"
+   },
+   "photo": "/countries/my/pm/abdullah-ahmad-badawi.jpg"
+  },
+  "najib-razak": {
+   "name": {
+    "en": "Najib Razak",
+    "ms": "Mohd Najib bin Abdul Razak"
+   },
+   "photo": "/countries/my/pm/najib-razak.jpg"
+  },
+  "muhyiddin-yassin": {
+   "name": {
+    "en": "Muhyiddin Yassin",
+    "ms": "Muhyiddin Yassin"
+   },
+   "photo": "/countries/my/pm/muhyiddin-yassin.jpg"
+  },
+  "ismail-sabri-yaakob": {
+   "name": {
+    "en": "Ismail Sabri Yaakob",
+    "ms": "Ismail Sabri Yaakob"
+   },
+   "photo": "/countries/my/pm/ismail-sabri-yaakob.jpg"
+  },
+  "anwar-ibrahim": {
+   "name": {
+    "en": "Anwar Ibrahim",
+    "ms": "Anwar Ibrahim"
+   },
+   "photo": "/countries/my/pm/anwar-ibrahim.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1959–1964",
+   "year": 1959,
+   "pm": "tunku-abdul-rahman",
+   "seats": 104,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 52,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "labour-party-of-malaya",
+     "name": {
+      "en": "Labour Party of Malaya",
+      "ms": "Parti Buruh Malaya"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#FAAFBA"
+    },
+    {
+     "id": "people-s-progressive-party",
+     "name": {
+      "en": "People's Progressive Party",
+      "ms": "Parti Progresif Penduduk"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#DAA520"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "parti-rakyat-malaysia",
+     "name": {
+      "en": "Parti Rakyat Malaysia",
+      "ms": "Parti Rakyat Malaysia"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#D00000"
+    },
+    {
+     "id": "parti-negara",
+     "name": {
+      "en": "Parti Negara",
+      "ms": "Parti Negara"
+     },
+     "seats": 1,
+     "bloc": "right"
+    },
+    {
+     "id": "malayan-party",
+     "name": {
+      "en": "Malayan Party",
+      "ms": "Parti Malaya"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1964–1969",
+   "year": 1964,
+   "pm": "tunku-abdul-rahman",
+   "seats": 159,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 59,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "people-s-action-party",
+     "name": {
+      "en": "People's Action Party",
+      "ms": "Parti Tindakan Rakyat"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#2C59AC"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malayan Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#009000"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "united-pasokmomogun-kadazan-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazan Organisation",
+      "ms": "Pertubuhan Pasok-Momogun Kadazan Bersatu"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "sabah-chinese-association",
+     "name": {
+      "en": "Sabah Chinese Association",
+      "ms": "Persatuan Cina Sabah"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#FF0000"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "sarawak-chinese-association",
+     "name": {
+      "en": "Sarawak Chinese Association",
+      "ms": "Persatuan Cina Sarawak"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#0000FF"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "barisan-sosialis",
+     "name": {
+      "en": "Barisan Sosialis",
+      "ms": "Barisan Sosialis"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "labour-party-of-malaya",
+     "name": {
+      "en": "Labour Party of Malaya",
+      "ms": "Parti Buruh Malaya"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#FAAFBA"
+    },
+    {
+     "id": "people-s-progressive-party",
+     "name": {
+      "en": "People's Progressive Party",
+      "ms": "Parti Progresif Penduduk"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#DAA520"
+    },
+    {
+     "id": "united-democratic-party",
+     "name": {
+      "en": "United Democratic Party",
+      "ms": "Parti Demokratik Bersatu"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FF0000"
+    },
+    {
+     "id": "united-pasok-momogun-organisation",
+     "name": {
+      "en": "United Pasok Momogun Organisation",
+      "ms": "Pertubuhan Pasok Momogun Bersatu"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1969–1974",
+   "year": 1970,
+   "pm": "abdul-razak-hussein",
+   "seats": 144,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 52,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 12,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "people-s-progressive-party",
+     "name": {
+      "en": "People's Progressive Party",
+      "ms": "Parti Progresif Penduduk"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#DAA520"
+    },
+    {
+     "id": "sabah-chinese-association",
+     "name": {
+      "en": "Sabah Chinese Association",
+      "ms": "Persatuan Cina Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "sarawak-chinese-association",
+     "name": {
+      "en": "Sarawak Chinese Association",
+      "ms": "Persatuan Cina Sarawak"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#0000FF"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1974–1978",
+   "year": 1974,
+   "pm": "abdul-razak-hussein",
+   "seats": 154,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 62,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "sabah-chinese-association",
+     "name": {
+      "en": "Sabah Chinese Association",
+      "ms": "Persatuan Cina Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF0000"
+    },
+    {
+     "id": "people-s-progressive-party",
+     "name": {
+      "en": "People's Progressive Party",
+      "ms": "Parti Progresif Penduduk"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#DAA520"
+    },
+    {
+     "id": "malaysian-social-justice-party",
+     "name": {
+      "en": "Malaysian Social Justice Party",
+      "ms": "Parti Keadilan Masyarakat Malaysia"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#C00000"
+    }
+   ]
+  },
+  {
+   "term": "1974–1978",
+   "year": 1976,
+   "pm": "hussein-onn",
+   "seats": 154,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 62,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "sabah-chinese-association",
+     "name": {
+      "en": "Sabah Chinese Association",
+      "ms": "Persatuan Cina Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#FF0000"
+    },
+    {
+     "id": "people-s-progressive-party",
+     "name": {
+      "en": "People's Progressive Party",
+      "ms": "Parti Progresif Penduduk"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#DAA520"
+    },
+    {
+     "id": "malaysian-social-justice-party",
+     "name": {
+      "en": "Malaysian Social Justice Party",
+      "ms": "Parti Keadilan Masyarakat Malaysia"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#C00000"
+    }
+   ]
+  },
+  {
+   "term": "1978–1982",
+   "year": 1978,
+   "pm": "hussein-onn",
+   "seats": 154,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 69,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "sabah-people-s-united-front",
+     "name": {
+      "en": "Sabah People's United Front",
+      "ms": "Parti Bersatu Rakyat Jelata Sabah"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "direct-candidate",
+     "name": {
+      "en": "Direct Candidate"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "sarawak-people-s-organisation",
+     "name": {
+      "en": "Sarawak People's Organisation"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#A600A6"
+    }
+   ]
+  },
+  {
+   "term": "1978–1982",
+   "year": 1981,
+   "pm": "mahathir-mohamad",
+   "seats": 154,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 69,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "sabah-people-s-united-front",
+     "name": {
+      "en": "Sabah People's United Front",
+      "ms": "Parti Bersatu Rakyat Jelata Sabah"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "direct-candidate",
+     "name": {
+      "en": "Direct Candidate"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "sarawak-people-s-organisation",
+     "name": {
+      "en": "Sarawak People's Organisation"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#A600A6"
+    }
+   ]
+  },
+  {
+   "term": "1982–1986",
+   "year": 1982,
+   "pm": "mahathir-mohamad",
+   "seats": 154,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 70,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 24,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "sabah-people-s-united-front",
+     "name": {
+      "en": "Sabah People's United Front",
+      "ms": "Parti Bersatu Rakyat Jelata Sabah"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00A988"
+    }
+   ]
+  },
+  {
+   "term": "1986–1990",
+   "year": 1986,
+   "pm": "mahathir-mohamad",
+   "seats": 177,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 83,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "parti-bansa-dayak-sarawak",
+     "name": {
+      "en": "Parti Bansa Dayak Sarawak",
+      "ms": "Parti Bansa Dayak Sarawak"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#E0F810"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "parti-hizbul-muslimin-malaysia",
+     "name": {
+      "en": "Parti Hizbul Muslimin Malaysia",
+      "ms": "Parti Hizbul Muslimin Malaysia"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#009000"
+    }
+   ]
+  },
+  {
+   "term": "1990–1995",
+   "year": 1990,
+   "pm": "mahathir-mohamad",
+   "seats": 180,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 71,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "parti-melayu-semangat-46",
+     "name": {
+      "en": "Parti Melayu Semangat 46",
+      "ms": "Parti Melayu Semangat 46"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "united-sabah-national-organisation",
+     "name": {
+      "en": "United Sabah National Organisation",
+      "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "parti-bansa-dayak-sarawak",
+     "name": {
+      "en": "Parti Bansa Dayak Sarawak",
+      "ms": "Parti Bansa Dayak Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#E0F810"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#717190"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1995,
+   "pm": "mahathir-mohamad",
+   "seats": 192,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 89,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "parti-melayu-semangat-46",
+     "name": {
+      "en": "Parti Melayu Semangat 46",
+      "ms": "Parti Melayu Semangat 46"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-bansa-dayak-sarawak",
+     "name": {
+      "en": "Parti Bansa Dayak Sarawak",
+      "ms": "Parti Bansa Dayak Sarawak"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#E0F810"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "sabah-progressive-party",
+     "name": {
+      "en": "Sabah Progressive Party",
+      "ms": "Parti Maju Sabah"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8F6BC"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ms": "Parti Liberal Demokratik"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF7F00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independent"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1999–2004",
+   "year": 1999,
+   "pm": "mahathir-mohamad",
+   "seats": 193,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 72,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 27,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "parti-bansa-dayak-sarawak",
+     "name": {
+      "en": "Parti Bansa Dayak Sarawak",
+      "ms": "Parti Bansa Dayak Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#E0F810"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "sabah-progressive-party",
+     "name": {
+      "en": "Sabah Progressive Party",
+      "ms": "Parti Maju Sabah"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8F6BC"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ms": "Parti Liberal Demokratik"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF7F00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independent"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1999–2004",
+   "year": 2003,
+   "pm": "abdullah-ahmad-badawi",
+   "seats": 193,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 72,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 27,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "parti-bansa-dayak-sarawak",
+     "name": {
+      "en": "Parti Bansa Dayak Sarawak",
+      "ms": "Parti Bansa Dayak Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#E0F810"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "sarawak-national-party",
+     "name": {
+      "en": "Sarawak National Party",
+      "ms": "Parti Kebangsaan Sarawak"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#717190"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "sabah-progressive-party",
+     "name": {
+      "en": "Sabah Progressive Party",
+      "ms": "Parti Maju Sabah"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8F6BC"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ms": "Parti Liberal Demokratik"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF7F00"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independent"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2004,
+   "pm": "abdullah-ahmad-badawi",
+   "seats": 219,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 109,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 9,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-bansa-dayak-sarawak",
+     "name": {
+      "en": "Parti Bansa Dayak Sarawak",
+      "ms": "Parti Bansa Dayak Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#E0F810"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "sabah-progressive-party",
+     "name": {
+      "en": "Sabah Progressive Party",
+      "ms": "Parti Maju Sabah"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8F6BC"
+    },
+    {
+     "id": "people-s-progressive-party",
+     "name": {
+      "en": "People's Progressive Party",
+      "ms": "Parti Progresif Penduduk"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#DAA520"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2008–2013",
+   "year": 2008,
+   "pm": "abdullah-ahmad-badawi",
+   "seats": 222,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 79,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 30,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 23,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Sarawak Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "sabah-progressive-party",
+     "name": {
+      "en": "Sabah Progressive Party",
+      "ms": "Parti Maju Sabah"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8F6BC"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ms": "Parti Liberal Demokratik"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF7F00"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "socialist-party-of-malaysia",
+     "name": {
+      "en": "Socialist Party of Malaysia",
+      "ms": "Parti Sosialis Malaysia"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#800000"
+    }
+   ]
+  },
+  {
+   "term": "2008–2013",
+   "year": 2009,
+   "pm": "najib-razak",
+   "seats": 222,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 79,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 30,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 23,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Sarawak Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "sabah-progressive-party",
+     "name": {
+      "en": "Sabah Progressive Party",
+      "ms": "Parti Maju Sabah"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#F8F6BC"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ms": "Parti Liberal Demokratik"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FF7F00"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "socialist-party-of-malaysia",
+     "name": {
+      "en": "Socialist Party of Malaysia",
+      "ms": "Parti Sosialis Malaysia"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#800000"
+    }
+   ]
+  },
+  {
+   "term": "2013–2018",
+   "year": 2013,
+   "pm": "najib-razak",
+   "seats": 222,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 88,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 38,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 21,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "socialist-party-of-malaysia",
+     "name": {
+      "en": "Socialist Party of Malaysia",
+      "ms": "Parti Sosialis Malaysia"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#800000"
+    },
+    {
+     "id": "parti-gerakan-rakyat-malaysia",
+     "name": {
+      "en": "Parti Gerakan Rakyat Malaysia",
+      "ms": "Parti Gerakan Rakyat Malaysia"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FF0000"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2018,
+   "pm": "mahathir-mohamad",
+   "seats": 222,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 54,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 42,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-united-indigenous-party",
+     "name": {
+      "en": "Malaysian United Indigenous Party",
+      "ms": "Parti Pribumi Bersatu Malaysia"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#E62020"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "national-trust-party",
+     "name": {
+      "en": "National Trust Party",
+      "ms": "Parti Amanah Negara"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#FFA009"
+    },
+    {
+     "id": "sabah-heritage-party",
+     "name": {
+      "en": "Sabah Heritage Party",
+      "ms": "Parti Warisan"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#A4E5FC"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "homeland-solidarity-party",
+     "name": {
+      "en": "Homeland Solidarity Party",
+      "ms": "Parti Solidariti Tanah Airku"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#78D7F5"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2020,
+   "pm": "muhyiddin-yassin",
+   "seats": 222,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 54,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 42,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-united-indigenous-party",
+     "name": {
+      "en": "Malaysian United Indigenous Party",
+      "ms": "Parti Pribumi Bersatu Malaysia"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#E62020"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "national-trust-party",
+     "name": {
+      "en": "National Trust Party",
+      "ms": "Parti Amanah Negara"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#FFA009"
+    },
+    {
+     "id": "sabah-heritage-party",
+     "name": {
+      "en": "Sabah Heritage Party",
+      "ms": "Parti Warisan"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#A4E5FC"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "homeland-solidarity-party",
+     "name": {
+      "en": "Homeland Solidarity Party",
+      "ms": "Parti Solidariti Tanah Airku"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#78D7F5"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2021,
+   "pm": "ismail-sabri-yaakob",
+   "seats": 222,
+   "results": [
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 54,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 42,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "malaysian-united-indigenous-party",
+     "name": {
+      "en": "Malaysian United Indigenous Party",
+      "ms": "Parti Pribumi Bersatu Malaysia"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#E62020"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "national-trust-party",
+     "name": {
+      "en": "National Trust Party",
+      "ms": "Parti Amanah Negara"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#FFA009"
+    },
+    {
+     "id": "sabah-heritage-party",
+     "name": {
+      "en": "Sabah Heritage Party",
+      "ms": "Parti Warisan"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#A4E5FC"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "homeland-solidarity-party",
+     "name": {
+      "en": "Homeland Solidarity Party",
+      "ms": "Parti Solidariti Tanah Airku"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#78D7F5"
+    }
+   ]
+  },
+  {
+   "term": "2022–",
+   "year": 2022,
+   "pm": "anwar-ibrahim",
+   "seats": 222,
+   "results": [
+    {
+     "id": "malaysian-islamic-party",
+     "name": {
+      "en": "Pan-Malaysian Islamic Party",
+      "ms": "Parti Islam Se-Malaysia"
+     },
+     "seats": 43,
+     "bloc": "right",
+     "color": "#009000"
+    },
+    {
+     "id": "democratic-action-party",
+     "name": {
+      "en": "Democratic Action Party",
+      "ms": "Parti Tindakan Demokratik"
+     },
+     "seats": 40,
+     "bloc": "centre-left",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "people-s-justice-party",
+     "name": {
+      "en": "People's Justice Party",
+      "ms": "Parti Keadilan Rakyat"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "malaysian-united-indigenous-party",
+     "name": {
+      "en": "Malaysian United Indigenous Party",
+      "ms": "Parti Pribumi Bersatu Malaysia"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#E62020"
+    },
+    {
+     "id": "united-malays-national-organisation",
+     "name": {
+      "en": "United Malays National Organisation",
+      "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+     },
+     "seats": 26,
+     "bloc": "right",
+     "color": "#C00000"
+    },
+    {
+     "id": "parti-pesaka-bumiputera-bersatu",
+     "name": {
+      "en": "Parti Pesaka Bumiputera Bersatu",
+      "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FDEF8B"
+    },
+    {
+     "id": "national-trust-party",
+     "name": {
+      "en": "National Trust Party",
+      "ms": "Parti Amanah Negara"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#FFA009"
+    },
+    {
+     "id": "parti-rakyat-sarawak",
+     "name": {
+      "en": "Parti Rakyat Sarawak",
+      "ms": "Parti Rakyat Sarawak"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#186d43"
+    },
+    {
+     "id": "gabungan-rakyat-sabah",
+     "name": {
+      "en": "Gabungan Rakyat Sabah",
+      "ms": "Gabungan Rakyat Sabah"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#4682B4"
+    },
+    {
+     "id": "sabah-heritage-party",
+     "name": {
+      "en": "Heritage Party",
+      "ms": "Parti Warisan"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#A4E5FC"
+    },
+    {
+     "id": "united-pasokmomogun-kadazandusun-murut-organisation",
+     "name": {
+      "en": "United Progressive Kinabalu Organisation",
+      "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#ABCDFF"
+    },
+    {
+     "id": "malaysian-chinese-association",
+     "name": {
+      "en": "Malaysian Chinese Association",
+      "ms": "Persatuan Cina Malaysia"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#102a7e"
+    },
+    {
+     "id": "sarawak-united-peoples-party",
+     "name": {
+      "en": "Sarawak United Peoples' Party",
+      "ms": "Parti Rakyat Bersatu Sarawak"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "progressive-democratic-party",
+     "name": {
+      "en": "Progressive Democratic Party",
+      "ms": "Parti Demokratik Progresif"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#6ABFE6"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "malaysian-united-democratic-alliance",
+     "name": {
+      "en": "Malaysian United Democratic Alliance",
+      "ms": "Ikatan Demokratik Malaysia"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "malaysian-indian-congress",
+     "name": {
+      "en": "Malaysian Indian Congress",
+      "ms": "Kongres India Malaysia"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#00A988"
+    },
+    {
+     "id": "parti-bersatu-rakyat-sabah",
+     "name": {
+      "en": "Parti Bersatu Rakyat Sabah",
+      "ms": "Parti Bersatu Rakyat Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#FEDF00"
+    },
+    {
+     "id": "united-sabah-party",
+     "name": {
+      "en": "United Sabah Party",
+      "ms": "Parti Bersatu Sabah"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ADD8E6"
+    },
+    {
+     "id": "homeland-solidarity-party",
+     "name": {
+      "en": "Homeland Solidarity Party",
+      "ms": "Parti Solidariti Tanah Airku"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#78D7F5"
+    },
+    {
+     "id": "social-democratic-harmony-party",
+     "name": {
+      "en": "Social Democratic Harmony Party",
+      "ms": "Parti Kesejahteraan Demokratik Masyarakat"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#F6787F"
+    },
+    {
+     "id": "parti-bangsa-malaysia",
+     "name": {
+      "en": "Parti Bangsa Malaysia",
+      "ms": "Parti Bangsa Malaysia"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#622CA8"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2022_Malaysian_general_election"
+  }
+ ],
+ "credits": [
+  "Hussein Onn: Unknown, Public domain, via Wikimedia Commons",
+  "Mahathir Mohamad: kremlin.ru, CC BY 4.0, via Wikimedia Commons",
+  "Tunku Abdul Rahman: Unknown, Public domain, via Wikimedia Commons",
+  "Abdul Razak Hussein: Ron Kroon / Anefo, CC0, via Wikimedia Commons",
+  "Najib Razak: Government of Malaysia, CC BY-SA 3.0, via Wikimedia Commons",
+  "Muhyiddin Yassin: Universiti Malaysia Sarawak Malaysia from Kuching, Malaysia, CC BY 2.0, via Wikimedia Commons",
+  "Ismail Sabri Yaakob: BPMI Setpres/Laily Rachev, Public domain, via Wikimedia Commons",
+  "Abdullah Ahmad Badawi: Prime Minister's Office, GODL-India, via Wikimedia Commons",
+  "Anwar Ibrahim: Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

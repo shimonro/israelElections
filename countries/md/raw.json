@@ -1,0 +1,467 @@
+{
+ "results": {
+  "1994": {
+   "wiki": "1994 Moldovan parliamentary election",
+   "date": "1994-02-27",
+   "seats": 104,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Agrarian Party",
+     "link": "Agrarian Party of Moldova",
+     "seats": 56
+    },
+    {
+     "name": "Socialist Party–Unity Movement",
+     "link": "Socialist Party–Unity Movement",
+     "seats": 28,
+     "parts": [
+      "Socialist Party of Moldova",
+      "Unity Movement for Equality in Rights"
+     ]
+    },
+    {
+     "name": "Bloc of Peasants and Intellectuals",
+     "link": "Bloc of Peasants and Intellectuals",
+     "seats": 11
+    },
+    {
+     "name": "Alliance of the Christian Democratic Popular Front",
+     "link": "Alliance of the Christian Democratic Popular Front",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "1998": {
+   "wiki": "1998 Moldovan parliamentary election",
+   "date": "1998-03-22",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Communists of the Republic of Moldova",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 40
+    },
+    {
+     "name": "Democratic Convention of Moldova",
+     "link": "Democratic Convention of Moldova",
+     "seats": 26
+    },
+    {
+     "name": "For a Democratic and Prosperous Moldova",
+     "link": "For a Democratic and Prosperous Moldova",
+     "seats": 24
+    },
+    {
+     "name": "Party of Democratic Forces",
+     "link": "Party of Democratic Forces",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2001": {
+   "wiki": "2001 Moldovan parliamentary election",
+   "date": "2001-02-25",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Communists",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 71
+    },
+    {
+     "name": "Braghiș Alliance",
+     "link": "Braghiș Alliance",
+     "seats": 19
+    },
+    {
+     "name": "Christian-Democratic People's Party",
+     "link": "Christian-Democratic People's Party (Moldova)",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2005": {
+   "wiki": "2005 Moldovan parliamentary election",
+   "date": "2005-03-06",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Communists",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 56
+    },
+    {
+     "name": "Electoral Bloc Democratic Moldova",
+     "link": "Electoral Bloc Democratic Moldova",
+     "seats": 34
+    },
+    {
+     "name": "Christian-Democratic People's Party",
+     "link": "Christian-Democratic People's Party (Moldova)",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2009": {
+   "wiki": "April 2009 Moldovan parliamentary election",
+   "date": "2009-04-05",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Communists",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 60
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Moldova)",
+     "seats": 15
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party of Moldova",
+     "seats": 15
+    },
+    {
+     "name": "Our Moldova Alliance",
+     "link": "Our Moldova Alliance",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2010": {
+   "wiki": "2010 Moldovan parliamentary election",
+   "date": "2010-11-28",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Communists",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 42
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party of Moldova",
+     "seats": 32
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party of Moldova",
+     "seats": 15
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Moldova)",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2014": {
+   "wiki": "2014 Moldovan parliamentary election",
+   "date": "2014-11-30",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Socialists",
+     "link": "Party of Socialists of the Republic of Moldova",
+     "seats": 25
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party of Moldova",
+     "seats": 23
+    },
+    {
+     "name": "Party of Communists",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 21
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party of Moldova",
+     "seats": 19
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Moldova)",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2019": {
+   "wiki": "2019 Moldovan parliamentary election",
+   "date": "2019-02-24",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Socialists",
+     "link": "Party of Socialists of the Republic of Moldova",
+     "seats": 35
+    },
+    {
+     "name": "ACUM Electoral Bloc (DA and PAS)",
+     "link": "ACUM Electoral Bloc (DA and PAS)",
+     "seats": 26,
+     "parts": [
+      "NOW Platform DA and PAS",
+      "Dignity and Truth Platform Party",
+      "Party of Action and Solidarity"
+     ]
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party of Moldova",
+     "seats": 30
+    },
+    {
+     "name": "Șor Party",
+     "link": "Șor Party",
+     "seats": 7
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Moldovan parliamentary election",
+   "date": "2021-07-11",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Action and Solidarity",
+     "link": "Party of Action and Solidarity",
+     "seats": 63
+    },
+    {
+     "name": "Bloc of Communists and Socialists",
+     "link": "Bloc of Communists and Socialists",
+     "seats": 32
+    },
+    {
+     "name": "Șor Party",
+     "link": "Șor Party",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2025": {
+   "wiki": "2025 Moldovan parliamentary election",
+   "date": "2025-09-28",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Action and Solidarity",
+     "link": "Party of Action and Solidarity",
+     "seats": 55
+    },
+    {
+     "name": "Patriotic Electoral Bloc",
+     "link": "Patriotic Electoral Bloc",
+     "seats": 26
+    },
+    {
+     "name": "Alternative Bloc",
+     "link": "Alternative (political bloc)",
+     "seats": 8
+    },
+    {
+     "name": "Our Party",
+     "link": "Our Party (Moldova)",
+     "seats": 6
+    },
+    {
+     "name": "Democracy at Home Party",
+     "link": "Democracy at Home Party",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Moldova",
+    "text": "Parliament"
+   }
+  },
+  "2009-2": {
+   "wiki": "July 2009 Moldovan parliamentary election",
+   "date": "2009-07-29",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Communists",
+     "link": "Party of Communists of the Republic of Moldova",
+     "seats": 48
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party of Moldova",
+     "seats": 18
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Moldova)",
+     "seats": 15
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party of Moldova",
+     "seats": 13
+    },
+    {
+     "name": "Our Moldova Alliance",
+     "link": "Our Moldova Alliance",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of the Republic of Moldova",
+    "text": "Parliament"
+   }
+  }
+ },
+ "credits": {
+  "ion-sturza": {
+   "file": "Ion Sturza (December 2015).png",
+   "author": "Accent TV 2015",
+   "license": "CC BY 3.0"
+  },
+  "ion-ciubuc": {
+   "file": "Flickr - Ion Chibzii - Ion Ciubuc.jpg",
+   "author": "Ion Chibzii from Chisinau. , Moldova.",
+   "license": "CC BY-SA 2.0"
+  },
+  "dumitru-braghis": {
+   "file": "Braghis.jpg",
+   "author": "Voland77",
+   "license": "CC BY 4.0"
+  },
+  "vasile-tarlev": {
+   "file": "Vasile TARLEV, deputat neafiliat.jpg",
+   "author": "Parlamentul Republicii Moldova | Pagina oficială",
+   "license": "CC0"
+  },
+  "zinaida-greceanii": {
+   "file": "Zinaida GRECEANÎI, Fracțiunea parlamentară a Partidului Socialiștilor din Republica Moldova.jpg",
+   "author": "Parlamentul Republicii Moldova | Pagina oficială",
+   "license": "CC0"
+  },
+  "chiril-gaburici": {
+   "file": "Кирилл Габурич (27-02-2015).jpg",
+   "author": "Etienne Ansotte / European Union",
+   "license": "CC BY 4.0"
+  },
+  "vlad-filat": {
+   "file": "Vladimir Filat.jpg",
+   "author": "Mido at ro.wp, member of Vlad Filat's staff",
+   "license": "Public domain"
+  },
+  "iurie-leanca": {
+   "file": "Iurie Leancă Senate of Poland.JPG",
+   "author": "Longin Wawrynkiewicz",
+   "license": "CC BY-SA 3.0 pl"
+  },
+  "natalia-gherman": {
+   "file": "NataliaGherman̠Wien.jpg",
+   "author": "Das österreichische Außenministerium",
+   "license": "CC BY 2.0"
+  },
+  "valeriu-strelet": {
+   "file": "Валерий Стрелец (10-12-2015).jpg",
+   "author": "Etienne Ansotte / European Commission",
+   "license": "CC BY 4.0"
+  },
+  "gheorghe-brega": {
+   "file": "Gheorghe Brega (01).png",
+   "author": "Accent TV",
+   "license": "CC BY 3.0"
+  },
+  "pavel-filip": {
+   "file": "Volodymyr Groysman met with Moldovan PM Pavel Filip 2018 (8) (cropped).jpg",
+   "author": "Cabinet of Ministers of Ukraine",
+   "license": "CC BY 4.0"
+  },
+  "ion-chicu": {
+   "file": "Ion CHICU, Fracțiunea parlamentară „Alternativa”.jpg",
+   "author": "Parlamentul Republicii Moldova | Pagina oficială",
+   "license": "CC0"
+  },
+  "maia-sandu": {
+   "file": "Maia Sandu, September 2025.jpg",
+   "author": "European Parliament",
+   "license": "CC BY 4.0"
+  },
+  "aureliu-ciocoi": {
+   "file": "Aureliu Ciocoi (13-04-2021).jpg",
+   "author": "Privesc.Eu Moldova",
+   "license": "CC BY 3.0"
+  },
+  "natalia-gavrilita": {
+   "file": "Natalia Gavrilița Feb 2023 (cropped).jpg",
+   "author": "European Commission (Dati Bendo)",
+   "license": "CC BY 4.0"
+  },
+  "alexandru-munteanu": {
+   "file": "Alexandru Munteanu official portrait.jpg",
+   "author": "Government of Moldova",
+   "license": "CC BY-SA 4.0"
+  },
+  "dorin-recean": {
+   "file": "Dorin RECEAN, Fracțiunea parlamentară „Partidul Acțiune și Solidaritate”.jpg",
+   "author": "Parlamentul Republicii Moldova | Pagina oficială",
+   "license": "CC0"
+  },
+  "vasile-tofan": {
+   "file": "Vasile Tofan official portrait (cropped).jpg",
+   "author": "Government of Moldova",
+   "license": "CC BY-SA 4.0"
+  }
+ }
+}

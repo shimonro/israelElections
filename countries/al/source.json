@@ -1,0 +1,621 @@
+{
+  "code": "al",
+  "slug": "albania",
+  "name": {
+    "en": "Albania",
+    "sq": "Shqipëria"
+  },
+  "languages": [
+    "en",
+    "sq"
+  ],
+  "from": 1991,
+  "wikidata": "Q222",
+  "office": "Q16009376",
+  "chamber": {
+    "en": "Kuvendi",
+    "sq": "Kuvendi i Shqipërisë"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "sq": "Kryeministri"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "sq": "Politika e ekstremit të majtë"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "sq": "Politika e majtë"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "sq": "Politika e qendrës së majtë"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "sq": "Centrizmi"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "sq": "Politika e qendrës së djathtë"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "sq": "Politika e djathtë"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "sq": "Politika e ekstremit të djathtë"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1991,
+      "wiki": "1991 Albanian parliamentary election",
+      "date": "1991-04-14",
+      "key": "1991"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 Albanian parliamentary election",
+      "date": "1992-03-22",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Albanian parliamentary election",
+      "date": "1996-05-26",
+      "key": "1996"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Albanian parliamentary election",
+      "date": "1997-06-29",
+      "key": "1997"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Albanian parliamentary election",
+      "date": "2001-07-08",
+      "key": "2001"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Albanian parliamentary election",
+      "date": "2005-07-03",
+      "key": "2005"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Albanian parliamentary election",
+      "date": "2009-06-28",
+      "key": "2009"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Albanian parliamentary election",
+      "date": "2013-06-23",
+      "key": "2013"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Albanian parliamentary election",
+      "date": "2017-06-25",
+      "key": "2017"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Albanian parliamentary election",
+      "date": "2021-04-25",
+      "key": "2021"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Albanian parliamentary election",
+      "date": "2025-05-11",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1991,
+      "date": "1991-06-05",
+      "election": "1991",
+      "pm": "ylli-bufi"
+    },
+    {
+      "year": 1992,
+      "date": "1992-04-13",
+      "election": "1992",
+      "pm": "aleksander-meksi"
+    },
+    {
+      "year": 1996,
+      "date": "1996-05-26",
+      "election": "1996",
+      "pm": "aleksander-meksi"
+    },
+    {
+      "year": 1997,
+      "date": "1997-03-11",
+      "election": "1996",
+      "pm": "bashkim-fino"
+    },
+    {
+      "year": 1997,
+      "date": "1997-07-25",
+      "election": "1997",
+      "pm": "fatos-nano"
+    },
+    {
+      "year": 1998,
+      "date": "1998-10-02",
+      "election": "1997",
+      "pm": "pandeli-majko"
+    },
+    {
+      "year": 1999,
+      "date": "1999-10-29",
+      "election": "1997",
+      "pm": "ilir-meta"
+    },
+    {
+      "year": 2001,
+      "date": "2001-07-08",
+      "election": "2001",
+      "pm": "ilir-meta"
+    },
+    {
+      "year": 2002,
+      "date": "2002-02-22",
+      "election": "2001",
+      "pm": "pandeli-majko"
+    },
+    {
+      "year": 2002,
+      "date": "2002-07-31",
+      "election": "2001",
+      "pm": "fatos-nano"
+    },
+    {
+      "year": 2005,
+      "date": "2005-09-11",
+      "election": "2005",
+      "pm": "sali-berisha"
+    },
+    {
+      "year": 2009,
+      "date": "2009-06-28",
+      "election": "2009",
+      "pm": "sali-berisha"
+    },
+    {
+      "year": 2013,
+      "date": "2013-09-15",
+      "election": "2013",
+      "pm": "edi-rama"
+    },
+    {
+      "year": 2017,
+      "date": "2017-06-25",
+      "election": "2017",
+      "pm": "edi-rama"
+    },
+    {
+      "year": 2021,
+      "date": "2021-04-25",
+      "election": "2021",
+      "pm": "edi-rama"
+    },
+    {
+      "year": 2025,
+      "date": "2025-05-11",
+      "election": "2025",
+      "pm": "edi-rama"
+    }
+  ],
+  "pms": {
+    "fatos-nano": {
+      "wiki": "Fatos Nano",
+      "wikidata": "Q311596",
+      "image": "Фатос Нано (20-01-2004).jpg",
+      "name": {
+        "en": "Fatos Nano",
+        "sq": "Fatos Nano"
+      }
+    },
+    "ylli-bufi": {
+      "wiki": "Ylli Bufi",
+      "wikidata": "Q779674",
+      "image": "Ylli Bufi (nënshkrim).svg",
+      "name": {
+        "en": "Ylli Bufi",
+        "sq": "Ylli Bufi"
+      }
+    },
+    "aleksander-meksi": {
+      "wiki": "Aleksandër Meksi",
+      "wikidata": "Q1441888",
+      "image": "Aleksandër Meksi.jpg",
+      "name": {
+        "en": "Aleksandër Meksi",
+        "sq": "Aleksandër Meksi"
+      }
+    },
+    "bashkim-fino": {
+      "wiki": "Bashkim Fino",
+      "wikidata": "Q809978",
+      "image": "Bashkim Fino 2014.jpg",
+      "name": {
+        "en": "Bashkim Fino",
+        "sq": "Bashkim Fino"
+      }
+    },
+    "pandeli-majko": {
+      "wiki": "Pandeli Majko",
+      "wikidata": "Q381214",
+      "image": "Pandeli Majko.jpg",
+      "name": {
+        "en": "Pandeli Majko",
+        "sq": "Pandeli Majko"
+      }
+    },
+    "ilir-meta": {
+      "wiki": "Ilir Meta",
+      "wikidata": "Q727132",
+      "image": "President of Albania Ilir Meta.jpg",
+      "name": {
+        "en": "Ilir Meta",
+        "sq": "Ilir Meta"
+      }
+    },
+    "sali-berisha": {
+      "wiki": "Sali Berisha",
+      "wikidata": "Q57625",
+      "image": "Sali Berisha 2025.jpg",
+      "name": {
+        "en": "Sali Berisha",
+        "sq": "Sali Berisha"
+      }
+    },
+    "edi-rama": {
+      "wiki": "Edi Rama",
+      "wikidata": "Q316901",
+      "image": "Edi Rama 2026 (cropped).jpg",
+      "name": {
+        "en": "Edi Rama",
+        "sq": "Edi Rama"
+      }
+    }
+  },
+  "parties": {
+    "Party of Labour of Albania": {
+      "key": "party-of-labour-of-albania",
+      "wikidata": "Q161395",
+      "name": {
+        "en": "Party of Labour of Albania",
+        "sq": "Partia e Punës e Shqipërisë"
+      },
+      "bloc": "far-left",
+      "color": "#EF4A2E"
+    },
+    "Democratic Party of Albania": {
+      "key": "democratic-party-of-albania",
+      "wikidata": "Q845743",
+      "name": {
+        "en": "Democratic Party of Albania",
+        "sq": "Partia Demokratike e Shqipërisë"
+      },
+      "bloc": "centre-right",
+      "color": "#00529C"
+    },
+    "Omonoia (organization)": {
+      "key": "omonoia",
+      "wikidata": "Q2083762",
+      "name": {
+        "en": "Omonoia",
+        "sq": "Omonoia"
+      },
+      "bloc": "other",
+      "color": "#9FCBF0"
+    },
+    "National Veteran's Committee": {
+      "key": "national-veteran-s-committee",
+      "wikidata": "Q6979301",
+      "name": {
+        "en": "National Veteran's Committee"
+      },
+      "bloc": "other",
+      "color": "#A7221D"
+    },
+    "Socialist Party of Albania": {
+      "key": "socialist-party-of-albania",
+      "wikidata": "Q642882",
+      "name": {
+        "en": "Socialist Party of Albania",
+        "sq": "Partia Socialiste e Qeretit"
+      },
+      "bloc": "centre-left",
+      "color": "#5E3894"
+    },
+    "Social Democratic Party of Albania": {
+      "key": "social-democratic-party-of-albania",
+      "wikidata": "Q1533055",
+      "name": {
+        "en": "Social Democratic Party of Albania",
+        "sq": "Partia Social Demokrate e Shqipërisë"
+      },
+      "bloc": "centre-left",
+      "color": "#EA131C"
+    },
+    "Republican Party of Albania": {
+      "key": "republican-party-of-albania",
+      "wikidata": "Q1838820",
+      "name": {
+        "en": "Republican Party of Albania",
+        "sq": "Partia Republikane Shqiptare"
+      },
+      "bloc": "right",
+      "color": "#20267A"
+    },
+    "Unity for Human Rights Party": {
+      "key": "unity-for-human-rights-party",
+      "wikidata": "Q1788029",
+      "name": {
+        "en": "Unity for Human Rights Party",
+        "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+      },
+      "bloc": "centre",
+      "color": "#1D70B8"
+    },
+    "Albanian National Front Party": {
+      "key": "albanian-national-front-party",
+      "wikidata": "Q3088514",
+      "name": {
+        "en": "Albanian National Front Party",
+        "sq": "Partia Balli Kombetar Shqiptar"
+      },
+      "bloc": "far-right"
+    },
+    "Legality Movement Party": {
+      "key": "legality-movement-party",
+      "wikidata": "Q719839",
+      "name": {
+        "en": "Legality Movement Party",
+        "sq": "Partia Lëvizja e Legalitetit"
+      },
+      "bloc": "right",
+      "color": "#FFFF05"
+    },
+    "Democratic Alliance Party (Albania)": {
+      "key": "democratic-alliance-party",
+      "wikidata": "Q1186135",
+      "name": {
+        "en": "Democratic Alliance Party",
+        "sq": "Aleanca Demokratike"
+      },
+      "bloc": "centre",
+      "color": "#1369B2"
+    },
+    "Demochristian Party of Albania": {
+      "key": "demochristian-party-of-albania",
+      "wikidata": "Q1078268",
+      "name": {
+        "en": "Demochristian Party of Albania",
+        "sq": "Partia Demokristiane (Shqipëri)"
+      },
+      "bloc": "centre-right",
+      "color": "#FFA500"
+    },
+    "Environmentalist Agrarian Party": {
+      "key": "environmentalist-agrarian-party",
+      "wikidata": "Q396033",
+      "name": {
+        "en": "Environmentalist Agrarian Party",
+        "sq": "Partia Agrare e Shqipërisë"
+      },
+      "bloc": "centre",
+      "color": "#21B330"
+    },
+    "National Unity Party (Albania)": {
+      "key": "national-unity-party",
+      "wikidata": "Q6979203",
+      "name": {
+        "en": "National Unity Party",
+        "sq": "Partia e Unitetit Kombëtar"
+      },
+      "bloc": "other"
+    },
+    "Albanian United Right": {
+      "key": "albanian-united-right",
+      "name": {
+        "en": "Albanian United Right"
+      },
+      "bloc": "right"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Union for Victory Coalition": {
+      "key": "union-for-victory-coalition",
+      "wikidata": "Q133578286",
+      "name": {
+        "en": "Union for Victory Coalition",
+        "sq": "Aleanca për Shqipërinë Madhështore"
+      },
+      "bloc": "centre-right",
+      "color": "#1F40DD"
+    },
+    "New Democratic Party (Albania)": {
+      "key": "new-democratic-party",
+      "wikidata": "Q3181716",
+      "name": {
+        "en": "New Democratic Party",
+        "sq": "Partia Demokrate e Re"
+      },
+      "bloc": "centre-right",
+      "color": "#000099"
+    },
+    "Liberal Democratic Union (Albania)": {
+      "key": "liberal-democratic-union",
+      "wikidata": "Q3025840",
+      "name": {
+        "en": "Liberal Democratic Union"
+      },
+      "bloc": "centre",
+      "color": "#2EA5E9"
+    },
+    "Socialist Movement for Integration": {
+      "key": "socialist-movement-for-integration",
+      "wikidata": "Q1123814",
+      "name": {
+        "en": "Socialist Movement for Integration",
+        "sq": "Lëvizja Socialiste për Integrim"
+      },
+      "bloc": "centre-left",
+      "color": "#FF7070"
+    },
+    "Social Democracy Party of Albania": {
+      "key": "social-democracy-party-of-albania",
+      "wikidata": "Q1530178",
+      "name": {
+        "en": "Social Democracy Party of Albania",
+        "sq": "Partia Demokracia Sociale"
+      },
+      "bloc": "centre-left",
+      "color": "#DA251C"
+    },
+    "Party for Justice and Integration": {
+      "key": "party-for-justice-and-integration",
+      "wikidata": "Q3118788",
+      "name": {
+        "en": "Party for Justice and Integration",
+        "sq": "Partia për Drejtësi dhe Integrim"
+      },
+      "bloc": "other",
+      "color": "#0193BD"
+    },
+    "Christian Democratic Party of Albania": {
+      "key": "christian-democratic-party-of-albania",
+      "wikidata": "Q16830869",
+      "name": {
+        "en": "Christian Democratic Party of Albania"
+      },
+      "bloc": "centre-right",
+      "color": "#0080FF"
+    },
+    "Party for Justice, Integration and Unity": {
+      "key": "party-for-justice-integration-and-unity",
+      "wikidata": "Q3301730",
+      "name": {
+        "en": "Party for Justice, Integration and Unity",
+        "sq": "Partia për Drejtësi, Integrim dhe Unitet"
+      },
+      "bloc": "right",
+      "color": "#009EE2"
+    },
+    "Freedom Party of Albania": {
+      "key": "socialist-movement-for-integration",
+      "wikidata": "Q1123814",
+      "name": {
+        "en": "Freedom Party of Albania",
+        "sq": "Lëvizja Socialiste për Integrim"
+      },
+      "bloc": "centre-left",
+      "color": "#D51920"
+    },
+    "Democratic Party – Alliance for a Magnificent Albania": {
+      "key": "democratic-party-alliance-for-a-magnificent-albania",
+      "name": {
+        "en": "Democratic Party – Alliance for a Magnificent Albania"
+      },
+      "bloc": "centre-right"
+    },
+    "Albania Becomes Initiative (LSHB–NTH–LDPSH)": {
+      "key": "albania-becomes-initiative",
+      "name": {
+        "en": "Albania Becomes Initiative"
+      },
+      "bloc": "centre-right"
+    },
+    "Opportunity Party (Albania)": {
+      "key": "opportunity-party",
+      "wikidata": "Q126915964",
+      "name": {
+        "en": "Opportunity Party",
+        "sq": "Partia Mundësia"
+      },
+      "bloc": "centre-right",
+      "color": "#FF9F00"
+    },
+    "Lëvizja Bashkë": {
+      "key": "levizja-bashke",
+      "wikidata": "Q122926639",
+      "name": {
+        "en": "Lëvizja Bashkë",
+        "sq": "Lëvizja Bashkë"
+      },
+      "bloc": "left",
+      "color": "#E82D36"
+    }
+  }
+}

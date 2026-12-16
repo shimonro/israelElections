@@ -3,8 +3,7 @@
   "code": "nz",
   "slug": "new-zealand",
   "name": {
-   "en": "New Zealand",
-   "mi": "Aotearoa"
+   "en": "New Zealand"
   },
   "languages": [
    "en"
@@ -19,8 +18,7 @@
   "en": "Term"
  },
  "leaderTitle": {
-  "en": "Prime Minister",
-  "mi": "Te Pirimia o Aotearoa"
+  "en": "Prime Minister"
  },
  "blocs": [
   {
@@ -74,8 +72,7 @@
  "pms": {
   "peter-fraser": {
    "name": {
-    "en": "Peter Fraser",
-    "mi": "Pereiha"
+    "en": "Peter Fraser"
    },
    "photo": "/countries/nz/pm/peter-fraser.jpg"
   },
@@ -93,22 +90,19 @@
   },
   "walter-nash": {
    "name": {
-    "en": "Walter Nash",
-    "mi": "Walter Nash"
+    "en": "Walter Nash"
    },
    "photo": "/countries/nz/pm/walter-nash.jpg"
   },
   "jack-marshall": {
    "name": {
-    "en": "Jack Marshall",
-    "mi": "Jack Marshall"
+    "en": "Jack Marshall"
    },
    "photo": "/countries/nz/pm/jack-marshall.jpg"
   },
   "norman-kirk": {
    "name": {
-    "en": "Norman Kirk",
-    "mi": "Norman Kirk"
+    "en": "Norman Kirk"
    },
    "photo": "/countries/nz/pm/norman-kirk.jpg"
   },
@@ -120,85 +114,73 @@
   },
   "robert-muldoon": {
    "name": {
-    "en": "Robert Muldoon",
-    "mi": "Robert Muldoon"
+    "en": "Robert Muldoon"
    },
    "photo": "/countries/nz/pm/robert-muldoon.jpg"
   },
   "david-lange": {
    "name": {
-    "en": "David Lange",
-    "mi": "David Lange"
+    "en": "David Lange"
    },
    "photo": "/countries/nz/pm/david-lange.jpg"
   },
   "geoffrey-palmer": {
    "name": {
-    "en": "Geoffrey Palmer",
-    "mi": "Geoffrey Palmer"
+    "en": "Geoffrey Palmer"
    },
    "photo": "/countries/nz/pm/geoffrey-palmer.jpg"
   },
   "mike-moore": {
    "name": {
-    "en": "Mike Moore",
-    "mi": "Mike Moore"
+    "en": "Mike Moore"
    },
    "photo": "/countries/nz/pm/mike-moore.jpg"
   },
   "jim-bolger": {
    "name": {
-    "en": "Jim Bolger",
-    "mi": "Jim Bolger"
+    "en": "Jim Bolger"
    },
    "photo": "/countries/nz/pm/jim-bolger.jpg"
   },
   "jenny-shipley": {
    "name": {
-    "en": "Jenny Shipley",
-    "mi": "Jenny Shipley"
+    "en": "Jenny Shipley"
    },
    "photo": "/countries/nz/pm/jenny-shipley.jpg"
   },
   "helen-clark": {
    "name": {
-    "en": "Helen Clark",
-    "mi": "Helen Clark"
+    "en": "Helen Clark"
    },
    "photo": "/countries/nz/pm/helen-clark.jpg"
   },
   "john-key": {
    "name": {
-    "en": "John Key",
-    "mi": "John Key"
+    "en": "John Key"
    },
    "photo": "/countries/nz/pm/john-key.jpg"
   },
   "bill-english": {
    "name": {
-    "en": "Bill English",
-    "mi": "Bill English"
+    "en": "Bill English"
    },
    "photo": "/countries/nz/pm/bill-english.jpg"
   },
   "jacinda-ardern": {
    "name": {
-    "en": "Jacinda Ardern",
-    "mi": "Jacinda Ardern"
+    "en": "Jacinda Ardern"
    },
    "photo": "/countries/nz/pm/jacinda-ardern.jpg"
   },
   "chris-hipkins": {
    "name": {
-    "en": "Chris Hipkins",
-    "mi": "Chris Hipkins"
+    "en": "Chris Hipkins"
    },
    "photo": "/countries/nz/pm/chris-hipkins.jpg"
   },
   "christopher-luxon": {
    "name": {
-    "en": "Christopher Luxon",
-    "mi": "Christopher Luxon"
+    "en": "Christopher Luxon"
    },
    "photo": "/countries/nz/pm/christopher-luxon.jpg"
   }
@@ -213,8 +195,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 42,
      "bloc": "centre-left",
@@ -223,8 +204,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 38,
      "bloc": "centre-right",
@@ -241,8 +221,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 46,
      "bloc": "centre-right",
@@ -251,8 +230,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 34,
      "bloc": "centre-left",
@@ -269,8 +247,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 46,
      "bloc": "centre-right",
@@ -279,8 +256,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 34,
      "bloc": "centre-left",
@@ -297,8 +273,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 50,
      "bloc": "centre-right",
@@ -307,8 +282,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 30,
      "bloc": "centre-left",
@@ -325,8 +299,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 45,
      "bloc": "centre-right",
@@ -335,8 +308,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 35,
      "bloc": "centre-left",
@@ -353,8 +325,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 45,
      "bloc": "centre-right",
@@ -363,8 +334,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 35,
      "bloc": "centre-left",
@@ -381,8 +351,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 41,
      "bloc": "centre-left",
@@ -391,8 +360,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 39,
      "bloc": "centre-right",
@@ -409,8 +377,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 46,
      "bloc": "centre-right",
@@ -419,8 +386,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 34,
      "bloc": "centre-left",
@@ -437,8 +403,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 45,
      "bloc": "centre-right",
@@ -447,8 +412,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 35,
      "bloc": "centre-left",
@@ -465,8 +429,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 44,
      "bloc": "centre-right",
@@ -475,8 +438,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 35,
      "bloc": "centre-left",
@@ -502,8 +464,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 45,
      "bloc": "centre-right",
@@ -512,8 +473,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 39,
      "bloc": "centre-left",
@@ -530,8 +490,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 45,
      "bloc": "centre-right",
@@ -540,8 +499,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 39,
      "bloc": "centre-left",
@@ -558,8 +516,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 55,
      "bloc": "centre-left",
@@ -568,8 +525,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 32,
      "bloc": "centre-right",
@@ -586,8 +542,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 55,
      "bloc": "centre-left",
@@ -596,8 +551,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 32,
      "bloc": "centre-right",
@@ -614,8 +568,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 55,
      "bloc": "centre-right",
@@ -624,8 +577,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 32,
      "bloc": "centre-left",
@@ -642,8 +594,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 51,
      "bloc": "centre-right",
@@ -652,8 +603,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 40,
      "bloc": "centre-left",
@@ -679,8 +629,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 47,
      "bloc": "centre-right",
@@ -689,8 +638,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 43,
      "bloc": "centre-left",
@@ -716,8 +664,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 56,
      "bloc": "centre-left",
@@ -726,8 +673,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 37,
      "bloc": "centre-right",
@@ -753,8 +699,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 57,
      "bloc": "centre-left",
@@ -763,8 +708,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 40,
      "bloc": "centre-right",
@@ -781,8 +725,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 57,
      "bloc": "centre-left",
@@ -791,8 +734,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 40,
      "bloc": "centre-right",
@@ -809,8 +751,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 57,
      "bloc": "centre-left",
@@ -819,8 +760,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 40,
      "bloc": "centre-right",
@@ -837,8 +777,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 67,
      "bloc": "centre-right",
@@ -847,8 +786,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 29,
      "bloc": "centre-left",
@@ -874,8 +812,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 50,
      "bloc": "centre-right",
@@ -884,8 +821,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 45,
      "bloc": "centre-left",
@@ -903,8 +839,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 2,
      "bloc": "right",
@@ -921,8 +856,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 44,
      "bloc": "centre-right",
@@ -931,8 +865,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 37,
      "bloc": "centre-left",
@@ -941,8 +874,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 17,
      "bloc": "right",
@@ -986,8 +918,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 44,
      "bloc": "centre-right",
@@ -996,8 +927,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 37,
      "bloc": "centre-left",
@@ -1006,8 +936,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 17,
      "bloc": "right",
@@ -1051,8 +980,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 49,
      "bloc": "centre-left",
@@ -1061,8 +989,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 39,
      "bloc": "centre-right",
@@ -1089,8 +1016,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 7,
      "bloc": "centre-left",
@@ -1099,8 +1025,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 5,
      "bloc": "right",
@@ -1126,8 +1051,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 52,
      "bloc": "centre-left",
@@ -1136,8 +1060,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 27,
      "bloc": "centre-right",
@@ -1146,8 +1069,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 13,
      "bloc": "right",
@@ -1165,8 +1087,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 9,
      "bloc": "centre-left",
@@ -1201,8 +1122,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 50,
      "bloc": "centre-left",
@@ -1211,8 +1131,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 48,
      "bloc": "centre-right",
@@ -1221,8 +1140,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 7,
      "bloc": "right",
@@ -1231,8 +1149,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 6,
      "bloc": "centre-left",
@@ -1241,8 +1158,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 4,
      "bloc": "centre-left",
@@ -1286,8 +1202,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 58,
      "bloc": "centre-right",
@@ -1296,8 +1211,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 43,
      "bloc": "centre-left",
@@ -1306,8 +1220,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 9,
      "bloc": "centre-left",
@@ -1325,8 +1238,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 5,
      "bloc": "centre-left",
@@ -1361,8 +1273,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 59,
      "bloc": "centre-right",
@@ -1371,8 +1282,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 34,
      "bloc": "centre-left",
@@ -1381,8 +1291,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 14,
      "bloc": "centre-left",
@@ -1391,8 +1300,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 8,
      "bloc": "right",
@@ -1401,8 +1309,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 3,
      "bloc": "centre-left",
@@ -1446,8 +1353,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 60,
      "bloc": "centre-right",
@@ -1456,8 +1362,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 32,
      "bloc": "centre-left",
@@ -1466,8 +1371,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 14,
      "bloc": "centre-left",
@@ -1476,8 +1380,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 11,
      "bloc": "right",
@@ -1486,8 +1389,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1522,8 +1424,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 60,
      "bloc": "centre-right",
@@ -1532,8 +1433,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 32,
      "bloc": "centre-left",
@@ -1542,8 +1442,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 14,
      "bloc": "centre-left",
@@ -1552,8 +1451,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 11,
      "bloc": "right",
@@ -1562,8 +1460,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1598,8 +1495,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 56,
      "bloc": "centre-right",
@@ -1608,8 +1504,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 46,
      "bloc": "centre-left",
@@ -1618,8 +1513,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 9,
      "bloc": "right",
@@ -1628,8 +1522,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 8,
      "bloc": "centre-left",
@@ -1655,8 +1548,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 65,
      "bloc": "centre-left",
@@ -1665,8 +1557,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 33,
      "bloc": "centre-right",
@@ -1675,8 +1566,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 10,
      "bloc": "centre-left",
@@ -1694,8 +1584,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1712,8 +1601,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 65,
      "bloc": "centre-left",
@@ -1722,8 +1610,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 33,
      "bloc": "centre-right",
@@ -1732,8 +1619,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 10,
      "bloc": "centre-left",
@@ -1751,8 +1637,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Māori Party",
-      "mi": "Tōrangapū Māori"
+      "en": "Māori Party"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1769,8 +1654,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 48,
      "bloc": "centre-right",
@@ -1779,8 +1663,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 34,
      "bloc": "centre-left",
@@ -1789,8 +1672,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 15,
      "bloc": "centre-left",
@@ -1808,8 +1690,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 8,
      "bloc": "right",
@@ -1818,8 +1699,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Te Pāti Māori",
-      "mi": "Tōrangapū Māori"
+      "en": "Te Pāti Māori"
      },
      "seats": 6,
      "bloc": "centre-left",
@@ -1844,8 +1724,7 @@
     {
      "id": "new-zealand-national-party",
      "name": {
-      "en": "New Zealand National Party",
-      "mi": "Rōpū Nāhinara o Aotearoa"
+      "en": "New Zealand National Party"
      },
      "seats": 40,
      "bloc": "centre-right",
@@ -1854,8 +1733,7 @@
     {
      "id": "new-zealand-labour-party",
      "name": {
-      "en": "New Zealand Labour Party",
-      "mi": "Rōpū Reipa o Aotearoa"
+      "en": "New Zealand Labour Party"
      },
      "seats": 36,
      "bloc": "centre-left",
@@ -1864,8 +1742,7 @@
     {
      "id": "green-party-of-aotearoa-new-zealand",
      "name": {
-      "en": "Green Party of Aotearoa New Zealand",
-      "mi": "Rōpū Kākāriki o Aotearoa"
+      "en": "Green Party of Aotearoa New Zealand"
      },
      "seats": 17,
      "bloc": "centre-left",
@@ -1883,8 +1760,7 @@
     {
      "id": "new-zealand-first",
      "name": {
-      "en": "New Zealand First",
-      "mi": "Aotearoa Tuatahi"
+      "en": "New Zealand First"
      },
      "seats": 12,
      "bloc": "right",
@@ -1902,8 +1778,7 @@
     {
      "id": "maori-party",
      "name": {
-      "en": "Te Pāti Māori",
-      "mi": "Tōrangapū Māori"
+      "en": "Te Pāti Māori"
      },
      "seats": 5,
      "bloc": "centre-left",

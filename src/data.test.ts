@@ -23,6 +23,10 @@ describe.each(codes)('%s', (code) => {
     }
   })
 
+  test('every parliament has seats', () => {
+    for (const t of data.terms) expect(t.seats, `${t.year}`).toBeGreaterThan(0)
+  })
+
   test('terms are in chronological order', () => {
     const years = data.terms.map((t) => t.year)
     expect(years).toEqual([...years].sort((a, b) => a - b))

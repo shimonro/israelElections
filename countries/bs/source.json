@@ -1,0 +1,343 @@
+{
+  "code": "bs",
+  "slug": "the-bahamas",
+  "name": {
+    "en": "The Bahamas"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1967,
+  "wikidata": "Q778",
+  "office": "Q565424",
+  "chamber": {
+    "en": "House of Assembly"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Bahamian_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1967,
+      "wiki": "1967 Bahamian general election",
+      "date": "1967-01-10",
+      "key": "1967"
+    },
+    {
+      "year": 1968,
+      "wiki": "1968 Bahamian general election",
+      "date": "1968-04-10",
+      "key": "1968"
+    },
+    {
+      "year": 1972,
+      "wiki": "1972 Bahamian general election",
+      "date": "1972-09-19",
+      "key": "1972"
+    },
+    {
+      "year": 1977,
+      "wiki": "1977 Bahamian general election",
+      "date": null,
+      "key": "1977"
+    },
+    {
+      "year": 1982,
+      "wiki": "1982 Bahamian general election",
+      "date": "1982-06-10",
+      "key": "1982"
+    },
+    {
+      "year": 1987,
+      "wiki": "1987 Bahamian general election",
+      "date": "1987-06-19",
+      "key": "1987"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 Bahamian general election",
+      "date": "1992-08-19",
+      "key": "1992"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Bahamian general election",
+      "date": "1997-03-14",
+      "key": "1997"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Bahamian general election",
+      "date": "2002-05-02",
+      "key": "2002"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Bahamian general election",
+      "date": "2007-05-02",
+      "key": "2007"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Bahamian general election",
+      "date": "2012-05-07",
+      "key": "2012"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Bahamian general election",
+      "date": "2017-05-10",
+      "key": "2017"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Bahamian general election",
+      "date": "2021-09-16",
+      "key": "2021"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Bahamian general election",
+      "date": "2026-05-12",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1967,
+      "date": "1967-01-10",
+      "election": "1967",
+      "pm": "roland-theodore-symonette"
+    },
+    {
+      "year": 1968,
+      "date": "1968-04-10",
+      "election": "1968",
+      "pm": "roland-theodore-symonette"
+    },
+    {
+      "year": 1972,
+      "date": "1972-09-19",
+      "election": "1972",
+      "pm": "roland-theodore-symonette"
+    },
+    {
+      "year": 1973,
+      "date": "1973-07-10",
+      "election": "1972",
+      "pm": "lynden-pindling"
+    },
+    {
+      "year": 1977,
+      "date": "1977-01-01",
+      "election": "1977",
+      "pm": "lynden-pindling"
+    },
+    {
+      "year": 1982,
+      "date": "1982-06-10",
+      "election": "1982",
+      "pm": "lynden-pindling"
+    },
+    {
+      "year": 1987,
+      "date": "1987-06-19",
+      "election": "1987",
+      "pm": "lynden-pindling"
+    },
+    {
+      "year": 1992,
+      "date": "1992-08-21",
+      "election": "1992",
+      "pm": "hubert-ingraham"
+    },
+    {
+      "year": 1997,
+      "date": "1997-03-14",
+      "election": "1997",
+      "pm": "hubert-ingraham"
+    },
+    {
+      "year": 2002,
+      "date": "2002-05-03",
+      "election": "2002",
+      "pm": "perry-christie"
+    },
+    {
+      "year": 2007,
+      "date": "2007-05-04",
+      "election": "2007",
+      "pm": "hubert-ingraham"
+    },
+    {
+      "year": 2012,
+      "date": "2012-05-08",
+      "election": "2012",
+      "pm": "perry-christie"
+    },
+    {
+      "year": 2017,
+      "date": "2017-05-11",
+      "election": "2017",
+      "pm": "hubert-minnis"
+    },
+    {
+      "year": 2021,
+      "date": "2021-09-17",
+      "election": "2021",
+      "pm": "philip-brave-davis"
+    },
+    {
+      "year": 2026,
+      "date": "2026-05-12",
+      "election": "2026",
+      "pm": "philip-brave-davis"
+    }
+  ],
+  "pms": {
+    "roland-theodore-symonette": {
+      "wiki": "Roland Theodore Symonette",
+      "wikidata": "Q2064259",
+      "image": "Sir. Roland Symonette Park Sign.jpg",
+      "name": {
+        "en": "Roland Theodore Symonette"
+      }
+    },
+    "lynden-pindling": {
+      "wiki": "Lynden Pindling",
+      "wikidata": "Q920953",
+      "image": "Lynden Pindling headshot 1971.jpg",
+      "name": {
+        "en": "Lynden Pindling"
+      }
+    },
+    "hubert-ingraham": {
+      "wiki": "Hubert Ingraham",
+      "wikidata": "Q317664",
+      "image": "Hubert Ingraham.jpg",
+      "name": {
+        "en": "Hubert Ingraham"
+      }
+    },
+    "perry-christie": {
+      "wiki": "Perry Christie",
+      "wikidata": "Q57705",
+      "image": "Perry Christie January 2015.jpg",
+      "name": {
+        "en": "Perry Christie"
+      }
+    },
+    "hubert-minnis": {
+      "wiki": "Hubert Minnis",
+      "wikidata": "Q16732648",
+      "image": "Hubert Minnis 2016.jpg",
+      "name": {
+        "en": "Hubert Minnis"
+      }
+    },
+    "philip-brave-davis": {
+      "wiki": "Philip Davis (Bahamian politician)",
+      "wikidata": "Q7183082",
+      "image": "Prime Minister Philip Davis in 2022.jpg",
+      "name": {
+        "en": "Philip \"Brave\" Davis"
+      }
+    }
+  },
+  "parties": {
+    "United Bahamian Party": {
+      "key": "united-bahamian-party",
+      "wikidata": "Q7887497",
+      "name": {
+        "en": "United Bahamian Party"
+      },
+      "bloc": "centre-right",
+      "color": "#02006c"
+    },
+    "Progressive Liberal Party": {
+      "key": "progressive-liberal-party",
+      "wikidata": "Q2566823",
+      "name": {
+        "en": "Progressive Liberal Party"
+      },
+      "bloc": "centre-left",
+      "color": "#FFD700"
+    },
+    "Labour Party (Bahamas)": {
+      "key": "labour-party",
+      "wikidata": "Q6467444",
+      "name": {
+        "en": "Labour Party"
+      },
+      "bloc": "other"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Free National Movement": {
+      "key": "free-national-movement",
+      "wikidata": "Q2566343",
+      "name": {
+        "en": "Free National Movement"
+      },
+      "bloc": "centre",
+      "color": "#d2232a"
+    },
+    "Bahamian Democratic Party": {
+      "key": "bahamian-democratic-party",
+      "wikidata": "Q4842383",
+      "name": {
+        "en": "Bahamian Democratic Party"
+      },
+      "bloc": "centre-right"
+    }
+  }
+}

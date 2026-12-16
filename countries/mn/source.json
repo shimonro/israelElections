@@ -1,0 +1,631 @@
+{
+  "code": "mn",
+  "slug": "mongolia",
+  "name": {
+    "en": "Mongolia",
+    "mn": "Монгол Улс"
+  },
+  "languages": [
+    "en",
+    "mn"
+  ],
+  "from": 1992,
+  "wikidata": "Q711",
+  "office": "Q903751",
+  "chamber": {
+    "en": "State Great Khural",
+    "mn": "Улсын Их Хурал"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "mn": "Монгол Улсын Ерөнхий Сайд"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "mn": "Зүүний улс төр"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1992,
+      "wiki": "1992 Mongolian parliamentary election",
+      "date": "1992-06-28",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Mongolian parliamentary election",
+      "date": "1996-06-30",
+      "key": "1996"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Mongolian parliamentary election",
+      "date": "2000-07-02",
+      "key": "2000"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Mongolian parliamentary election",
+      "date": "2004-06-27",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Mongolian parliamentary election",
+      "date": "2008-06-29",
+      "key": "2008"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Mongolian parliamentary election",
+      "date": "2012-06-28",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Mongolian parliamentary election",
+      "date": "2016-06-29",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Mongolian parliamentary election",
+      "date": "2020-06-24",
+      "key": "2020"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Mongolian parliamentary election",
+      "date": "2024-06-28",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1992,
+      "date": "1992-07-21",
+      "election": "1992",
+      "pm": "puntsagiin-jasrai"
+    },
+    {
+      "year": 1996,
+      "date": "1996-07-19",
+      "election": "1996",
+      "pm": "mendsaikhany-enkhsaikhan"
+    },
+    {
+      "year": 1998,
+      "date": "1998-04-23",
+      "election": "1996",
+      "pm": "tsakhiagiin-elbegdorj"
+    },
+    {
+      "year": 1998,
+      "date": "1998-12-09",
+      "election": "1996",
+      "pm": "janlavyn-narantsatsralt"
+    },
+    {
+      "year": 1999,
+      "date": "1999-07-30",
+      "election": "1996",
+      "pm": "rinchinnyamyn-amarjargal"
+    },
+    {
+      "year": 2000,
+      "date": "2000-07-26",
+      "election": "2000",
+      "pm": "nambaryn-enkhbayar"
+    },
+    {
+      "year": 2004,
+      "date": "2004-08-20",
+      "election": "2004",
+      "pm": "tsakhiagiin-elbegdorj"
+    },
+    {
+      "year": 2006,
+      "date": "2006-01-25",
+      "election": "2004",
+      "pm": "miyeegombyn-enkhbold"
+    },
+    {
+      "year": 2008,
+      "date": "2008-06-29",
+      "election": "2008",
+      "pm": "miyeegombyn-enkhbold"
+    },
+    {
+      "year": 2009,
+      "date": "2009-10-29",
+      "election": "2008",
+      "pm": "sanjaagiin-bayar"
+    },
+    {
+      "year": 2009,
+      "date": "2009-10-29",
+      "election": "2008",
+      "pm": "sukhbaataryn-batbold"
+    },
+    {
+      "year": 2012,
+      "date": "2012-08-10",
+      "election": "2012",
+      "pm": "norovyn-altankhuyag"
+    },
+    {
+      "year": 2014,
+      "date": "2014-10-05",
+      "election": "2012",
+      "pm": "dendev-terbishdagva"
+    },
+    {
+      "year": 2014,
+      "date": "2014-11-21",
+      "election": "2012",
+      "pm": "chimediin-saikhanbileg"
+    },
+    {
+      "year": 2016,
+      "date": "2016-06-08",
+      "election": "2012",
+      "pm": "jargaltulga-erdenebat"
+    },
+    {
+      "year": 2016,
+      "date": "2016-06-29",
+      "election": "2016",
+      "pm": "jargaltulga-erdenebat"
+    },
+    {
+      "year": 2017,
+      "date": "2017-10-04",
+      "election": "2016",
+      "pm": "khurelsukh-ukhnaa"
+    },
+    {
+      "year": 2020,
+      "date": "2020-06-24",
+      "election": "2020",
+      "pm": "khurelsukh-ukhnaa"
+    },
+    {
+      "year": 2021,
+      "date": "2021-01-27",
+      "election": "2020",
+      "pm": "luvsannamsrain-oyun-erdene"
+    },
+    {
+      "year": 2024,
+      "date": "2024-06-28",
+      "election": "2024",
+      "pm": "luvsannamsrain-oyun-erdene"
+    },
+    {
+      "year": 2025,
+      "date": "2025-06-13",
+      "election": "2024",
+      "pm": "gombojavyn-zandanshatar"
+    },
+    {
+      "year": 2026,
+      "date": "2026-03-30",
+      "election": "2024",
+      "pm": "uchral-nyam-osor"
+    }
+  ],
+  "pms": {
+    "dashiin-byambasuren": {
+      "wiki": "Dashiin Byambasüren",
+      "wikidata": "Q1171817",
+      "image": "Dashiin Byambasüren.png",
+      "name": {
+        "en": "Dashiin Byambasüren",
+        "mn": "Дашийн Бямбасүрэн"
+      }
+    },
+    "puntsagiin-jasrai": {
+      "wiki": "Puntsagiin Jasrai",
+      "wikidata": "Q1975273",
+      "image": "Пунцагийн Жасрай.jpg",
+      "name": {
+        "en": "Puntsagiin Jasrai",
+        "mn": "Пунцагийн Жасрай"
+      }
+    },
+    "mendsaikhany-enkhsaikhan": {
+      "wiki": "Mendsaikhany Enkhsaikhan",
+      "wikidata": "Q1393621",
+      "image": "Mendsaikhany Enkhsaikhan.jpg",
+      "name": {
+        "en": "Mendsaikhany Enkhsaikhan",
+        "mn": "Мэндсайханы Энхсайхан"
+      }
+    },
+    "tsakhiagiin-elbegdorj": {
+      "wiki": "Tsakhiagiin Elbegdorj",
+      "wikidata": "Q57421",
+      "image": "Цахиагийн Элбэгдорж.jpg",
+      "name": {
+        "en": "Tsakhiagiin Elbegdorj",
+        "mn": "Цахиагийн Элбэгдорж"
+      }
+    },
+    "janlavyn-narantsatsralt": {
+      "wiki": "Janlavyn Narantsatsralt",
+      "wikidata": "Q1262021",
+      "image": "Janlavyn Narantsatsralt.jpg",
+      "name": {
+        "en": "Janlavyn Narantsatsralt",
+        "mn": "Жанлавын Наранцацралт"
+      }
+    },
+    "rinchinnyamyn-amarjargal": {
+      "wiki": "Rinchinnyamyn Amarjargal",
+      "wikidata": "Q1393569",
+      "image": "Монгол улсын 21 дэх ерөнхий сайд, Бэлтгэл ахмад Р.Амаржаргал.jpg",
+      "name": {
+        "en": "Rinchinnyamyn Amarjargal",
+        "mn": "Ринчиннямын Амаржаргал"
+      }
+    },
+    "nambaryn-enkhbayar": {
+      "wiki": "Nambaryn Enkhbayar",
+      "wikidata": "Q54820",
+      "image": "Enkbayar.jpg",
+      "name": {
+        "en": "Nambaryn Enkhbayar",
+        "mn": "Намбарын Энхбаяр"
+      }
+    },
+    "miyeegombyn-enkhbold": {
+      "wiki": "Miyeegombyn Enkhbold",
+      "wikidata": "Q558683",
+      "image": "Miyeegombyn Enkbold in 2017 (cropped).png",
+      "name": {
+        "en": "Miyeegombyn Enkhbold",
+        "mn": "Миеэгомбын Энхболд"
+      }
+    },
+    "sanjaagiin-bayar": {
+      "wiki": "Sanjiin Bayar",
+      "wikidata": "Q372131",
+      "image": "Sanjaagiin Bayar, March 2009.jpeg",
+      "name": {
+        "en": "Sanjaagiin Bayar",
+        "mn": "Санжаагийн Баяр"
+      }
+    },
+    "sukhbaataryn-batbold": {
+      "wiki": "Sükhbaataryn Batbold",
+      "wikidata": "Q372202",
+      "image": "Sükhbaataryn Batbold (cropped).jpg",
+      "name": {
+        "en": "Sükhbaataryn Batbold",
+        "mn": "Сүхбаатарын Батболд"
+      }
+    },
+    "norovyn-altankhuyag": {
+      "wiki": "Norovyn Altankhuyag",
+      "wikidata": "Q57888",
+      "image": "Norovyn Altankhuyag, 2014 (cropped).jpg",
+      "name": {
+        "en": "Norovyn Altankhuyag",
+        "mn": "Норовын Алтанхуяг"
+      }
+    },
+    "dendev-terbishdagva": {
+      "wiki": "Dendeviin Terbishdagva",
+      "wikidata": "Q9318440",
+      "image": "Dendeviin Terbishdagva (cropped).jpg",
+      "name": {
+        "en": "Dendev Terbishdagva",
+        "mn": "Дэндэвийн Тэрбишдагва"
+      }
+    },
+    "chimediin-saikhanbileg": {
+      "wiki": "Chimediin Saikhanbileg",
+      "wikidata": "Q15934317",
+      "image": "Chimediin Saikhanbileg 2015.jpg",
+      "name": {
+        "en": "Chimediin Saikhanbileg",
+        "mn": "Чимэдийн Сайханбилэг"
+      }
+    },
+    "jargaltulga-erdenebat": {
+      "wiki": "Jargaltulgyn Erdenebat",
+      "wikidata": "Q25848773",
+      "image": "JErdenebat.jpg",
+      "name": {
+        "en": "Jargaltulga Erdenebat",
+        "mn": "Жаргалтулгын Эрдэнэбат"
+      }
+    },
+    "khurelsukh-ukhnaa": {
+      "wiki": "Ukhnaagiin Khürelsükh",
+      "wikidata": "Q27058418",
+      "image": "Ukhnaagiin Khürelsükh (Khürelsükh Ukhnaa) (Ухнаагийн Хүрэлсүх), President of Mongolia on 26 April 2024 (cropped).jpg",
+      "name": {
+        "en": "Khurelsukh Ukhnaa",
+        "mn": "Ухнаагийн Хүрэлсүх"
+      }
+    },
+    "luvsannamsrain-oyun-erdene": {
+      "wiki": "Luvsannamsrain Oyun-Erdene",
+      "wikidata": "Q24248226",
+      "image": "Prime Minister Oyun-Erdene Luvsannamsrai of Mongolia discussed space cooperation with NASA at a meeting on 4 August 2023 at the NASA Headquarters in Washington, D.C. (cropped).jpg",
+      "name": {
+        "en": "Luvsannamsrain Oyun-Erdene",
+        "mn": "Лувсаннамсрайн Оюун-Эрдэнэ"
+      }
+    },
+    "gombojavyn-zandanshatar": {
+      "wiki": "Gombojavyn Zandanshatar",
+      "wikidata": "Q4142905",
+      "image": "Gombojavyn Zandanshatar (2019).jpg",
+      "name": {
+        "en": "Gombojavyn Zandanshatar",
+        "mn": "Гомбожавын Занданшатар"
+      }
+    },
+    "uchral-nyam-osor": {
+      "wiki": "Nyam-Osoryn Uchral",
+      "wikidata": "Q110962738",
+      "image": "Prime Minister Nyam-Osoryn Uchral, Official Portrait 2026 (cropped).png",
+      "name": {
+        "en": "Uchral Nyam-Osor",
+        "mn": "Ням-Осорын Учрал"
+      }
+    }
+  },
+  "parties": {
+    "Mongolian People's Party": {
+      "key": "mongolian-people-s-party",
+      "wikidata": "Q1127178",
+      "name": {
+        "en": "Mongolian People's Party",
+        "mn": "Монгол Ардын Нам"
+      },
+      "bloc": "centre-left",
+      "color": "#ED1B34"
+    },
+    "MDP–MNPP–MUP Alliance": {
+      "key": "mdp-mnpp-mup-alliance",
+      "name": {
+        "en": "MDP–MNPP–MUP Alliance"
+      },
+      "bloc": "other"
+    },
+    "Mongolian Social Democratic Party": {
+      "key": "mongolian-social-democratic-party",
+      "wikidata": "Q6899665",
+      "name": {
+        "en": "Mongolian Social Democratic Party",
+        "mn": "Монголын Социал Демократ Нам"
+      },
+      "bloc": "centre-left",
+      "color": "#1C5CAC"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Mongolian National Democratic Party (1992–2000)": {
+      "key": "mongolian-national-democratic-party",
+      "wikidata": "Q17000184",
+      "name": {
+        "en": "Mongolian National Democratic Party"
+      },
+      "bloc": "centre-right"
+    },
+    "Non-party": {
+      "key": "non-party",
+      "wikidata": "Q327591",
+      "name": {
+        "en": "Non-party",
+        "mn": "Бие даагч"
+      },
+      "bloc": "other",
+      "color": "#DDDDDD"
+    },
+    "Mongolian Traditional United Party": {
+      "key": "mongolian-traditional-united-party",
+      "wikidata": "Q25632520",
+      "name": {
+        "en": "Mongolian Traditional United Party",
+        "mn": "Монголын Уламжлалын Нэгдсэн Нам"
+      },
+      "bloc": "right",
+      "color": "#085CB6"
+    },
+    "Democratic Union Coalition (1996–2000)": {
+      "key": "democratic-union-coalition",
+      "wikidata": "Q1022128",
+      "name": {
+        "en": "Democratic Union Coalition",
+        "mn": "Монголын Ардчилсан Холбоо"
+      },
+      "bloc": "other",
+      "color": "#074DA9"
+    },
+    "Motherland Party (Mongolia)": {
+      "key": "motherland-party",
+      "wikidata": "Q6917539",
+      "name": {
+        "en": "Motherland Party",
+        "mn": "Эх орон нам"
+      },
+      "bloc": "other",
+      "color": "#FFFF00"
+    },
+    "Civil Will Party–Green Party": {
+      "key": "civil-will-party-green-party",
+      "name": {
+        "en": "Civil Will Party–Green Party"
+      },
+      "bloc": "other"
+    },
+    "Democratic Party (Mongolia)": {
+      "key": "democratic-party",
+      "wikidata": "Q1186234",
+      "name": {
+        "en": "Democratic Party",
+        "mn": "Монголын Ардчилсан Нам"
+      },
+      "bloc": "centre-right",
+      "color": "#11479E"
+    },
+    "Civic Will - Republican Party": {
+      "key": "civic-will-republican-party",
+      "wikidata": "Q5124346",
+      "name": {
+        "en": "Civic Will - Republican Party"
+      },
+      "bloc": "other"
+    },
+    "Civic Coalition": {
+      "key": "civic-coalition",
+      "wikidata": "Q74422949",
+      "name": {
+        "en": "Civic Coalition"
+      },
+      "bloc": "other"
+    },
+    "Civil Will Party": {
+      "key": "civil-will-party",
+      "wikidata": "Q139960574",
+      "name": {
+        "en": "Civil Will Party"
+      },
+      "bloc": "other",
+      "color": "#1968e5"
+    },
+    "Justice Coalition (MPRP–MNDP)": {
+      "key": "justice-coalition",
+      "name": {
+        "en": "Justice Coalition"
+      },
+      "bloc": "centre-left"
+    },
+    "Civil Will–Green Party": {
+      "key": "civil-will-green-party",
+      "wikidata": "Q945843",
+      "name": {
+        "en": "Civil Will–Green Party",
+        "mn": "Иргэний Зориг Ногоон Нам"
+      },
+      "bloc": "centre",
+      "color": "#027E40"
+    },
+    "Mongolian People's Revolutionary Party (2010)": {
+      "key": "mongolian-people-s-revolutionary-party",
+      "wikidata": "Q6899651",
+      "name": {
+        "en": "Mongolian People's Revolutionary Party",
+        "mn": "Монгол Ардын Хувьсгалт Нам"
+      },
+      "bloc": "centre-left",
+      "color": "#FE001A"
+    },
+    "Our Coalition": {
+      "key": "our-coalition",
+      "wikidata": "Q123477878",
+      "name": {
+        "en": "Our Coalition",
+        "mn": "Та бидний эвсэл"
+      },
+      "bloc": "other",
+      "color": "#F35C5C"
+    },
+    "Right Person Electorate Coalition": {
+      "key": "right-person-electorate-coalition",
+      "wikidata": "Q97262303",
+      "name": {
+        "en": "Right Person Electorate Coalition",
+        "mn": "Зөв Хүн Электорат Эвсэл"
+      },
+      "bloc": "centre-left",
+      "color": "#6D3290"
+    },
+    "HUN Party": {
+      "key": "hun-party",
+      "wikidata": "Q17028413",
+      "name": {
+        "en": "HUN Party",
+        "mn": "Хүн Нам"
+      },
+      "bloc": "centre-right",
+      "color": "#6D3290"
+    },
+    "National Coalition (Mongolia)": {
+      "key": "national-coalition",
+      "wikidata": "Q130305710",
+      "name": {
+        "en": "National Coalition",
+        "mn": "Үндэсний Эвсэл (Монгол)"
+      },
+      "bloc": "centre-right",
+      "color": "#2E6956"
+    }
+  }
+}

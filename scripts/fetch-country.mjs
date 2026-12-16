@@ -2,7 +2,7 @@
 // Fetches a country's elections from Wikipedia and its heads of government, party alignments,
 // names and images from Wikidata, into countries/<code>/source.json and raw.json.
 //
-//   node scripts/fetch-country.mjs <code> "<any election article>" [--from <year>] [--lang <code>]
+//   node scripts/fetch-country.mjs <code> "<any election article, or a phrase such as \"Albanian parliamentary election\">" [--from <year>] [--lang <code>]
 //     (the infobox's "next election" links are followed to the latest election that has results)
 //   node scripts/fetch-country.mjs <code>      (refresh: re-reads the elections listed in source.json)
 //
@@ -10,7 +10,7 @@
 // filled in. Delete a field (such as "governments") to have it generated again. Then run
 // build-country.mjs. See docs/adding-a-country.md.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { api, clean, commonsCredit, commonsUrl, downloadImage, electionChain, electionResults, langTitles, latestElection, mapLimit, previousByTitle, wikitext } from './lib/wiki.mjs'
+import { api, clean, commonsCredit, commonsUrl, downloadImage, electionChain, electionResults, findElection, langTitles, latestElection, mapLimit, previousByTitle, wikitext } from './lib/wiki.mjs'
 import { STANDARD_BLOCS } from './lib/blocs.mjs'
 import { ALIGNMENTS, alignmentBloc, claimIds, ideologyBloc, entities, label, officeHolders, qidsOf } from './lib/wikidata.mjs'
 
@@ -21,10 +21,20 @@ const flag = (name) => {
 }
 const fromArg = flag('from')
 const langArg = flag('lang')
-const [code, latest] = args
+const [code, given] = args
 if (!code) {
   console.error('Usage: node scripts/fetch-country.mjs <code> ["<latest election article>"] [--from <year>] [--lang <code>]')
   process.exit(1)
+}
+// A phrase such as "Albanian parliamentary election" stands for the latest article with that wording.
+let latest = given
+if (given && !/^\d{4} /.test(given)) {
+  latest = await findElection(given)
+  if (!latest) {
+    console.error(`No Wikipedia article found for "${given}"; give an article title such as "2025 Albanian parliamentary election"`)
+    process.exit(1)
+  }
+  console.log(`Found article: ${latest}`)
 }
 const dir = `countries/${code}`
 const sourcePath = `${dir}/source.json`
@@ -50,7 +60,9 @@ if (!elections || latest) {
   if (newest !== latest) console.log(`Newer election found: ${newest}`)
   for (let title = newest; title && !seen.has(title); ) {
     seen.add(title)
-    const page = await wikitext(title)
+    // A link to an election with no article yet (a red link) ends the chain.
+    const page = await wikitext(title).catch((e) => (found.length ? null : Promise.reject(e)))
+    if (!page) break
     const year = Number(page.title.match(/\d{4}/)?.[0])
     if (year < from) break
     found.unshift({ year, wiki: page.title })
@@ -155,6 +167,7 @@ let governments = source.governments
   let election = null
   for (const ev of events) {
     if (ev.election) election = ev.election
+    /* v8 ignore next -- unreachable: the first election always sorts before any holder event (holders are filtered to start on or after it) */
     if (!election) continue
     const holder = ev.holder ?? holderAt(ev.date)
     if (!holder) continue
@@ -297,6 +310,7 @@ const next = {
     STANDARD_BLOCS.filter((b) => used.has(b.key)).map((b) => ({ ...b, name: { ...blocNames[b.key], en: b.name.en } })),
   sources: source.sources ?? [{ label: 'Wikipedia', url: `https://en.wikipedia.org/wiki/${encodeURIComponent(elections.at(-1).wiki.replaceAll(' ', '_'))}` }],
   ...source,
+  from, // the flag, or what source.json already said
   elections,
   governments,
   pms,

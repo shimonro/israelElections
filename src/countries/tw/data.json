@@ -4,8 +4,7 @@
   "slug": "taiwan",
   "name": {
    "en": "Taiwan",
-   "zh-tw": "中華民國",
-   "ami": "Taywan"
+   "zh-tw": "中華民國"
   },
   "languages": [
    "en",
@@ -22,8 +21,7 @@
  },
  "leaderTitle": {
   "en": "Premier",
-  "zh-tw": "行政院院長",
-  "ami": "行政院院長"
+  "zh-tw": "行政院院長"
  },
  "blocs": [
   {
@@ -150,8 +148,7 @@
   "jiang-yi-huah": {
    "name": {
     "en": "Jiang Yi-huah",
-    "zh-tw": "江宜樺",
-    "ami": "Jiang Yi-huah"
+    "zh-tw": "江宜樺"
    },
    "photo": "/countries/tw/pm/jiang-yi-huah.jpg"
   },
@@ -179,8 +176,7 @@
   "lai-ching-te": {
    "name": {
     "en": "Lai Ching-te",
-    "zh-tw": "賴清德",
-    "ami": "Lay Cingte"
+    "zh-tw": "賴清德"
    },
    "photo": "/countries/tw/pm/lai-ching-te.jpg"
   },
@@ -210,8 +206,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 95,
      "bloc": "centre-right",
@@ -265,8 +260,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 85,
      "bloc": "centre-right",
@@ -313,8 +307,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 85,
      "bloc": "centre-right",
@@ -361,8 +354,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 123,
      "bloc": "centre-right",
@@ -445,8 +437,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 123,
      "bloc": "centre-right",
@@ -529,8 +520,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 123,
      "bloc": "centre-right",
@@ -623,8 +613,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 68,
      "bloc": "centre-right",
@@ -700,8 +689,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 79,
      "bloc": "centre-right",
@@ -778,8 +766,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 79,
      "bloc": "centre-right",
@@ -856,8 +843,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 79,
      "bloc": "centre-right",
@@ -924,8 +910,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 81,
      "bloc": "centre-right",
@@ -983,8 +968,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 81,
      "bloc": "centre-right",
@@ -1042,8 +1026,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 64,
      "bloc": "centre-right",
@@ -1110,8 +1093,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 64,
      "bloc": "centre-right",
@@ -1178,8 +1160,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 64,
      "bloc": "centre-right",
@@ -1256,8 +1237,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 35,
      "bloc": "centre-right",
@@ -1324,8 +1304,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 35,
      "bloc": "centre-right",
@@ -1392,8 +1371,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 35,
      "bloc": "centre-right",
@@ -1460,8 +1438,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 35,
      "bloc": "centre-right",
@@ -1528,8 +1505,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 38,
      "bloc": "centre-right",
@@ -1596,8 +1572,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 38,
      "bloc": "centre-right",
@@ -1654,8 +1629,7 @@
      "id": "kuomintang",
      "name": {
       "en": "Kuomintang",
-      "zh-tw": "中國國民黨",
-      "ami": "Kuomintang"
+      "zh-tw": "中國國民黨"
      },
      "seats": 52,
      "bloc": "centre-right",

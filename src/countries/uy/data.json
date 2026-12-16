@@ -1,0 +1,643 @@
+{
+ "meta": {
+  "code": "uy",
+  "slug": "uruguay",
+  "name": {
+   "en": "Uruguay"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/uy/emblem.png",
+  "flag": "/countries/uy/flag.png"
+ },
+ "chamber": {
+  "en": "Chamber of Representatives"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "President"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "julio-maria-sanguinetti": {
+   "name": {
+    "en": "Julio María Sanguinetti"
+   },
+   "photo": "/countries/uy/pm/julio-maria-sanguinetti.jpg"
+  },
+  "luis-alberto-lacalle": {
+   "name": {
+    "en": "Luis Alberto Lacalle"
+   },
+   "photo": "/countries/uy/pm/luis-alberto-lacalle.jpg"
+  },
+  "jorge-batlle-ibanez": {
+   "name": {
+    "en": "Jorge Batlle Ibáñez"
+   },
+   "photo": "/countries/uy/pm/jorge-batlle-ibanez.jpg"
+  },
+  "tabare-vazquez": {
+   "name": {
+    "en": "Tabaré Vázquez"
+   },
+   "photo": "/countries/uy/pm/tabare-vazquez.jpg"
+  },
+  "jose-mujica": {
+   "name": {
+    "en": "José Mujica"
+   },
+   "photo": "/countries/uy/pm/jose-mujica.jpg"
+  },
+  "luis-lacalle-pou": {
+   "name": {
+    "en": "Luis Lacalle Pou"
+   },
+   "photo": "/countries/uy/pm/luis-lacalle-pou.jpg"
+  },
+  "yamandu-orsi": {
+   "name": {
+    "en": "Yamandú Orsi"
+   },
+   "photo": "/countries/uy/pm/yamandu-orsi.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1989–1994",
+   "year": 1989,
+   "pm": "julio-maria-sanguinetti",
+   "seats": 150,
+   "results": [
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 56,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 54,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "party-for-the-government-of-the-people",
+     "name": {
+      "en": "Party for the Government of the People"
+     },
+     "seats": 11,
+     "bloc": "centre-right"
+    }
+   ]
+  },
+  {
+   "term": "1989–1994",
+   "year": 1990,
+   "pm": "luis-alberto-lacalle",
+   "seats": 150,
+   "results": [
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 56,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 54,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "party-for-the-government-of-the-people",
+     "name": {
+      "en": "Party for the Government of the People"
+     },
+     "seats": 11,
+     "bloc": "centre-right"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1994,
+   "pm": "luis-alberto-lacalle",
+   "seats": 161,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 51,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "new-space",
+     "name": {
+      "en": "New Space"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#F34723"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1995,
+   "pm": "julio-maria-sanguinetti",
+   "seats": 161,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 51,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "new-space",
+     "name": {
+      "en": "New Space"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#F34723"
+    }
+   ]
+  },
+  {
+   "term": "1999–2004",
+   "year": 2000,
+   "pm": "jorge-batlle-ibanez",
+   "seats": 156,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 64,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 45,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 41,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "new-space",
+     "name": {
+      "en": "New Space"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#F34723"
+    }
+   ]
+  },
+  {
+   "term": "2004–2009",
+   "year": 2005,
+   "pm": "tabare-vazquez",
+   "seats": 193,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 84,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 65,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 43,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#500778"
+    }
+   ]
+  },
+  {
+   "term": "2009–2014",
+   "year": 2010,
+   "pm": "jose-mujica",
+   "seats": 149,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 47,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#500778"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2015,
+   "pm": "tabare-vazquez",
+   "seats": 141,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 66,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 22,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#500778"
+    },
+    {
+     "id": "popular-unity",
+     "name": {
+      "en": "Popular Unity"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#000000"
+    }
+   ]
+  },
+  {
+   "term": "2019–2024",
+   "year": 2020,
+   "pm": "luis-lacalle-pou",
+   "seats": 147,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "open-cabildo",
+     "name": {
+      "en": "Open Cabildo"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FCBD33"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#500778"
+    },
+    {
+     "id": "partido-ecologista-radical-intransigente",
+     "name": {
+      "en": "Partido Ecologista Radical Intransigente"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#009000"
+    },
+    {
+     "id": "partido-de-la-gente",
+     "name": {
+      "en": "Partido de la Gente"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#92D050"
+    },
+    {
+     "id": "popular-unity",
+     "name": {
+      "en": "Popular Unity"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#000000"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2025,
+   "pm": "yamandu-orsi",
+   "seats": 158,
+   "results": [
+    {
+     "id": "broad-front",
+     "name": {
+      "en": "Broad Front"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#003f7f"
+    },
+    {
+     "id": "national-party",
+     "name": {
+      "en": "National Party"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#80BFFF"
+    },
+    {
+     "id": "colorado-party",
+     "name": {
+      "en": "Colorado Party"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#E30511"
+    },
+    {
+     "id": "open-cabildo",
+     "name": {
+      "en": "Open Cabildo"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FCBD33"
+    },
+    {
+     "id": "sovereign-identity",
+     "name": {
+      "en": "Sovereign Identity"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#0030fe"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#500778"
+    },
+    {
+     "id": "partido-ecologista-radical-intransigente",
+     "name": {
+      "en": "Partido Ecologista Radical Intransigente"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#009000"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+  }
+ ],
+ "credits": [
+  "Tabaré Vázquez: Fabio Pozzebom/ABr, CC BY 3.0 br, via Wikimedia Commons",
+  "Jorge Batlle Ibáñez: Roosewelt Pinheiro/ABr, CC BY 3.0 br, via Wikimedia Commons",
+  "Luis Alberto Lacalle: Unknown, Public domain, via Wikimedia Commons",
+  "Julio María Sanguinetti: Agmontesdeoca, CC BY-SA 3.0, via Wikimedia Commons",
+  "José Mujica: Palácio do Planalto from Brasilia, Brasil, CC BY 2.0, via Wikimedia Commons",
+  "Luis Lacalle Pou: Gastón Britos (agencia FocoUy) para Presidencia de la República Oriental del Uruguay; fotografía oficial, CC BY-SA 4.0, via Wikimedia Commons",
+  "Yamandú Orsi: Marcelo Cúneo, CC BY-SA 4.0, via Wikimedia Commons"
+ ]
+}

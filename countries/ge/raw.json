@@ -1,0 +1,500 @@
+{
+ "results": {
+  "1992": {
+   "wiki": "1992 Georgian general election",
+   "date": "1992-10-11",
+   "seats": 0,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Independent",
+     "link": "Independent",
+     "seats": 0
+    }
+   ],
+   "chamber": null
+  },
+  "1995": {
+   "wiki": "1995 Georgian parliamentary election",
+   "date": "1995-11-19",
+   "seats": 235,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Union of Citizens of Georgia",
+     "link": "Union of Citizens of Georgia",
+     "seats": 108
+    },
+    {
+     "name": "National Democratic Party",
+     "link": "National Democratic Party (Georgia)",
+     "seats": 34
+    },
+    {
+     "name": "All-Georgian Union for Revival",
+     "link": "Democratic Union for Revival",
+     "seats": 31
+    },
+    {
+     "name": "Union of Georgian Traditionalists",
+     "link": "Union of Georgian Traditionalists",
+     "seats": 3
+    },
+    {
+     "name": "Socialist Party of Georgia",
+     "link": "Socialist Party of Georgia",
+     "seats": 4
+    },
+    {
+     "name": "Georgian Union of Reformers–National Consent Bloc",
+     "link": "Georgian Union of Reformers–National Consent Bloc",
+     "seats": 2
+    },
+    {
+     "name": "Political Union Support",
+     "link": "Political Union Support",
+     "seats": 3
+    },
+    {
+     "name": "Republican Party of Georgia",
+     "link": "Republican Party of Georgia",
+     "seats": 1
+    },
+    {
+     "name": "Progress Bloc",
+     "link": "Progress Bloc",
+     "seats": 4
+    },
+    {
+     "name": "Union for Law-Governed State",
+     "link": "Union for Law-Governed State",
+     "seats": 1
+    },
+    {
+     "name": "All-Georgian Political Organisation Lemi",
+     "link": "All-Georgian Political Organisation Lemi",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 29
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "1999": {
+   "wiki": "1999 Georgian parliamentary election",
+   "date": "1999-10-31",
+   "seats": 235,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Union of Citizens of Georgia",
+     "link": "Union of Citizens of Georgia",
+     "seats": 131
+    },
+    {
+     "name": "Revival Bloc (UDR–SPG–UGT–KGS–GFUM–MGSVN)",
+     "link": "Revival Bloc (UDR–SPG–UGT–KGS–GFUM–MGSVN)",
+     "seats": 58,
+     "parts": [
+      "Democratic Union for Revival",
+      "Socialist Party of Georgia",
+      "Union of Georgian Traditionalists",
+      "Konstantine Gamsakhurdia Society",
+      "Georgian Freedom and Unity Movement",
+      "Movement of Georgia Save Voice of the Nation"
+     ]
+    },
+    {
+     "name": "Industry Will Save Georgia Bloc",
+     "link": "Industry Will Save Georgia",
+     "seats": 15
+    },
+    {
+     "name": "Georgian Labour Party",
+     "link": "Georgian Labour Party",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 17
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Georgian parliamentary election",
+   "date": "2003-11-02",
+   "seats": 225,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "For a New Georgia (SMK)",
+     "link": "Union of Citizens of Georgia",
+     "seats": 57
+    },
+    {
+     "name": "Democratic Union for Revival",
+     "link": "Democratic Union for Revival",
+     "seats": 39
+    },
+    {
+     "name": "United National Movement",
+     "link": "United National Movement (Georgia)",
+     "seats": 42
+    },
+    {
+     "name": "Georgian Labour Party",
+     "link": "Georgian Labour Party",
+     "seats": 23
+    },
+    {
+     "name": "Burjanadze-Democrats",
+     "link": "Burjanadze-Democrats",
+     "seats": 19
+    },
+    {
+     "name": "New Rights Party",
+     "link": "New Rights Party",
+     "seats": 16
+    },
+    {
+     "name": "Industry Will Save Georgia",
+     "link": "Industry Will Save Georgia",
+     "seats": 4
+    },
+    {
+     "name": "National Movement Democrats",
+     "link": "National Movement Democrats",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 21
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2004": {
+   "wiki": "2004 Georgian parliamentary election",
+   "date": "2004-03-28",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "National Movement–Democrats",
+     "link": "National Movement–Democrats",
+     "seats": 153,
+     "parts": [
+      "United National Movement (Georgia)",
+      "Burjanadze-Democrats"
+     ]
+    },
+    {
+     "name": "Rightist Opposition (Rightists–Industrialists)",
+     "link": "Rightist Opposition (Rightists–Industrialists)",
+     "seats": 23,
+     "parts": [
+      "Rightist Opposition",
+      "New Rights Party",
+      "Industry will save Georgia"
+     ]
+    },
+    {
+     "name": "Georgian Labour Party",
+     "link": "Georgian Labour Party",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Union for Revival",
+     "link": "Democratic Union for Revival",
+     "seats": 6
+    },
+    {
+     "name": "For a New Georgia (SMK)",
+     "link": "Union of Citizens of Georgia",
+     "seats": 19
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 20
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2008": {
+   "wiki": "2008 Georgian parliamentary election",
+   "date": "2008-05-21",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "United National Movement",
+     "link": "United National Movement (Georgia)",
+     "seats": 119
+    },
+    {
+     "name": "United National Council",
+     "link": "United National Council",
+     "seats": 17
+    },
+    {
+     "name": "Christian-Democrats",
+     "link": "Christian-Democratic Movement (Georgia)",
+     "seats": 6
+    },
+    {
+     "name": "Georgian Labour Party",
+     "link": "Georgian Labour Party",
+     "seats": 6
+    },
+    {
+     "name": "Republican Party of Georgia",
+     "link": "Republican Party of Georgia",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Georgian parliamentary election",
+   "date": "2012-10-01",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Georgian Dream",
+     "link": "Georgian Dream",
+     "seats": 85
+    },
+    {
+     "name": "United National Movement",
+     "link": "United National Movement (Georgia)",
+     "seats": 65
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Georgian parliamentary election",
+   "date": "2016-10-30",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Georgian Dream",
+     "link": "Georgian Dream",
+     "seats": 115
+    },
+    {
+     "name": "United National Movement",
+     "link": "United National Movement (Georgia)",
+     "seats": 27
+    },
+    {
+     "name": "Alliance of Patriots of Georgia, United Opposition",
+     "link": "Alliance of Patriots of Georgia, United Opposition",
+     "seats": 6
+    },
+    {
+     "name": "Industrialists–Our Fatherland",
+     "link": "Industry Will Save Georgia",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2020": {
+   "wiki": "2020 Georgian parliamentary election",
+   "date": "2020-11-21",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Georgian Dream",
+     "link": "Georgian Dream",
+     "seats": 90
+    },
+    {
+     "name": "Strength is in Unity",
+     "link": "Strength is in Unity",
+     "seats": 36
+    },
+    {
+     "name": "European Georgia — Movement for Liberty",
+     "link": "European Georgia — Movement for Liberty",
+     "seats": 5
+    },
+    {
+     "name": "Lelo",
+     "link": "Lelo for Georgia",
+     "seats": 4
+    },
+    {
+     "name": "Strategy Aghmashenebeli",
+     "link": "Strategy Aghmashenebeli",
+     "seats": 4
+    },
+    {
+     "name": "Alliance of Patriots of Georgia",
+     "link": "Alliance of Patriots of Georgia",
+     "seats": 4
+    },
+    {
+     "name": "Girchi",
+     "link": "Girchi",
+     "seats": 4
+    },
+    {
+     "name": "Citizens",
+     "link": "Citizens (Georgia)",
+     "seats": 2
+    },
+    {
+     "name": "Georgian Labour Party",
+     "link": "Georgian Labour Party",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Georgian parliamentary election",
+   "date": "2024-10-26",
+   "seats": 150,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Georgian Dream",
+     "link": "Georgian Dream",
+     "seats": 89
+    },
+    {
+     "name": "Coalition for Change",
+     "link": "Coalition for Change (Georgia)",
+     "seats": 19
+    },
+    {
+     "name": "Unity – National Movement",
+     "link": "Unity – National Movement",
+     "seats": 16
+    },
+    {
+     "name": "Strong Georgia",
+     "link": "Strong Georgia",
+     "seats": 14
+    },
+    {
+     "name": "Gakharia For Georgia",
+     "link": "For Georgia",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Georgia",
+    "text": "Parliament"
+   }
+  }
+ },
+ "credits": {
+  "zurab-noghaideli": {
+   "file": "Zurab Nogaideli.jpg",
+   "author": "Evstafiev",
+   "license": "CC BY 3.0"
+  },
+  "zurab-zhvania": {
+   "file": "Surab Schwania.jpg",
+   "author": "Andy Dunaway, U.S. Air Force",
+   "license": "Public domain"
+  },
+  "lado-gurgenidze": {
+   "file": "Lado Gurgenidze (August 25, 2008).jpg",
+   "author": "Ia Okhanashvili (U.S. Embassy Tbilisi)",
+   "license": "Public domain"
+  },
+  "tengiz-sigua": {
+   "file": "Tengiz Sigua.png",
+   "author": "alexsandre",
+   "license": "CC BY-SA 4.0"
+  },
+  "grigol-mgaloblishvili": {
+   "file": "Grigol Mgaloblishvili (November 20, 2008) (A).jpg",
+   "author": "Millennium Challenge Georgia (MCG)",
+   "license": "Public domain"
+  },
+  "nika-gilauri": {
+   "file": "Nika Gilauri (Thailand, 21 April 2010).jpg",
+   "author": "Photo by พีรพัฒน์ วิมลรังครัตน์ (Government of Thailand)",
+   "license": "CC BY 2.0"
+  },
+  "bidzina-ivanishvili": {
+   "file": "Solvita Āboltiņa tiekas ar Gruzijas premjerministru (cropped).jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "vano-merabishvili": {
+   "file": "Ivane Merabishvili.jpg",
+   "author": "საქართველოს მთავრობა",
+   "license": "Public domain"
+  },
+  "irakli-garibashvili": {
+   "file": "Irakli Garibashvili Government Meeting (cropped).jpg",
+   "author": "Giorgi Kakulia kakuliagiorgi@yahoo.com",
+   "license": "CC BY-SA 4.0"
+  },
+  "giorgi-kvirikashvili": {
+   "file": "Giorgi Kvirikashvili in meeting with Iranian FM Javad Zarif.jpg",
+   "author": "Mohammad Hassanzadeh",
+   "license": "CC BY 4.0"
+  },
+  "mamuka-bakhtadze": {
+   "file": "Mamuka Bakhtadze MSC 2019.jpg",
+   "author": "Preiss/ MSC",
+   "license": "CC BY 3.0 de"
+  },
+  "giorgi-gakharia": {
+   "file": "Giorgi Gakharia (cropped).jpg",
+   "author": "Davit Teteloshvili",
+   "license": "CC BY-SA 4.0"
+  },
+  "irakli-kobakhidze": {
+   "file": "Irakli Kobakhidze, Georgian Prime Minister, at the European Commission.jpg",
+   "author": "Jennifer Jacquemart / European Union",
+   "license": "CC BY 4.0"
+  }
+ }
+}

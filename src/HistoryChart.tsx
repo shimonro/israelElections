@@ -41,6 +41,7 @@ export default function HistoryChart({
 
   useEffect(() => {
     const el = box.current
+    /* v8 ignore next -- the ref is always set once the effect runs; the guard only satisfies the types */
     if (!el) return
     const ro = new ResizeObserver(([e]) => setWidth(e.contentRect.width))
     ro.observe(el)

@@ -1,0 +1,676 @@
+{
+ "results": {
+  "1994": {
+   "wiki": "1994 Ukrainian parliamentary election",
+   "date": "1994-03-27",
+   "seats": 450,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Communist Party of Ukraine",
+     "link": "Communist Party of Ukraine",
+     "seats": 86
+    },
+    {
+     "name": "People's Movement of Ukraine",
+     "link": "People's Movement of Ukraine",
+     "seats": 20
+    },
+    {
+     "name": "Socialist Party of Ukraine",
+     "link": "Socialist Party of Ukraine",
+     "seats": 14
+    },
+    {
+     "name": "Peasant Party of Ukraine",
+     "link": "Peasant Party of Ukraine",
+     "seats": 19
+    },
+    {
+     "name": "Ukrainian Republican Party",
+     "link": "Ukrainian Republican Party",
+     "seats": 8
+    },
+    {
+     "name": "Congress of Ukrainian Nationalists",
+     "link": "Congress of Ukrainian Nationalists",
+     "seats": 5
+    },
+    {
+     "name": "Democratic Party of Ukraine",
+     "link": "Democratic Party of Ukraine",
+     "seats": 2
+    },
+    {
+     "name": "Party of Democratic Revival of Ukraine",
+     "link": "Party of Democratic Revival of Ukraine",
+     "seats": 4
+    },
+    {
+     "name": "Ukrainian National Assembly",
+     "link": "Ukrainian National Assembly – Ukrainian People's Self-Defence",
+     "seats": 1
+    },
+    {
+     "name": "Party of Labor",
+     "link": "Party of Labor (Ukraine)",
+     "seats": 4
+    },
+    {
+     "name": "Social Democratic Party of Ukraine",
+     "link": "Social Democratic Party of Ukraine",
+     "seats": 2
+    },
+    {
+     "name": "Christian Democratic Party of Ukraine",
+     "link": "All-Ukrainian Union \"Cherkashchany\"",
+     "seats": 1
+    },
+    {
+     "name": "Ukrainian Conservative Republican Party",
+     "link": "Ukrainian Conservative Republican Party",
+     "seats": 2
+    },
+    {
+     "name": "Civil Congress of Ukraine",
+     "link": "Slavic Party (Ukraine)",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 168
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "1998": {
+   "wiki": "1998 Ukrainian parliamentary election",
+   "date": "1998-03-29",
+   "seats": 450,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Communist Party of Ukraine",
+     "link": "Communist Party of Ukraine",
+     "seats": 121
+    },
+    {
+     "name": "People's Movement of Ukraine",
+     "link": "People's Movement of Ukraine",
+     "seats": 46
+    },
+    {
+     "name": "Socialist Party – Peasant Party",
+     "link": "Socialist Party – Peasant Party",
+     "seats": 34
+    },
+    {
+     "name": "Party of Greens of Ukraine",
+     "link": "Party of Greens of Ukraine",
+     "seats": 19
+    },
+    {
+     "name": "People's Democratic Party",
+     "link": "People's Democratic Party (Ukraine)",
+     "seats": 28
+    },
+    {
+     "name": "Hromada",
+     "link": "Hromada (political party)",
+     "seats": 24
+    },
+    {
+     "name": "Progressive Socialist Party of Ukraine",
+     "link": "Progressive Socialist Party of Ukraine",
+     "seats": 16
+    },
+    {
+     "name": "Social Democratic Party of Ukraine (united)",
+     "link": "Social Democratic Party of Ukraine (united)",
+     "seats": 17
+    },
+    {
+     "name": "Agrarian Party of Ukraine",
+     "link": "People's Party (Ukraine)",
+     "seats": 9
+    },
+    {
+     "name": "Reforms and Order Party",
+     "link": "Reforms and Order Party",
+     "seats": 3
+    },
+    {
+     "name": "Laborious Ukraine (GKU–UPS)",
+     "link": "Laborious Ukraine (GKU–UPS)",
+     "seats": 1,
+     "parts": [
+      "Laborious Ukraine Electoral Bloc",
+      "Slavic Party (Ukraine)",
+      "Party of Veterans of Afghanistan"
+     ]
+    },
+    {
+     "name": "National Front (KUN–UKRP–URP)",
+     "link": "National Front (KUN–UKRP–URP)",
+     "seats": 5,
+     "parts": [
+      "Congress of Ukrainian Nationalists",
+      "Ukrainian Conservative Republican Party",
+      "Ukrainian Republican Party"
+     ]
+    },
+    {
+     "name": "Razom (LPU–PP)",
+     "link": "Razom (LPU–PP)",
+     "seats": 1,
+     "parts": [
+      "Liberal Party of Ukraine",
+      "Party of Labor (Ukraine)"
+     ]
+    },
+    {
+     "name": "Forward Ukraine! (KDS–UKDP)",
+     "link": "Forward Ukraine! (KDS–UKDP)",
+     "seats": 2,
+     "parts": [
+      "Christian Democratic Union (Ukraine)",
+      "Ukrainian Christian Democratic Party"
+     ]
+    },
+    {
+     "name": "Christian Democratic Party of Ukraine",
+     "link": "Christian Democratic Party of Ukraine",
+     "seats": 2
+    },
+    {
+     "name": "Bloc of Democratic Parties – NEP (DPU–PEV)",
+     "link": "Bloc of Democratic Parties – NEP (DPU–PEV)",
+     "seats": 1,
+     "parts": [
+      "Democratic Party of Ukraine",
+      "Party of Economic Revival"
+     ]
+    },
+    {
+     "name": "SLON – Social Liberal Association (Viche–MBR)",
+     "link": "SLON – Social Liberal Association (Viche–MBR)",
+     "seats": 1,
+     "parts": [
+      "Aktsent",
+      ":uk:Міжрегіональний блок реформ"
+     ]
+    },
+    {
+     "name": "Party of Regional Revival of Ukraine",
+     "link": "Party of Regions",
+     "seats": 2
+    },
+    {
+     "name": "Soyuz",
+     "link": "Soyuz (political party)",
+     "seats": 1
+    },
+    {
+     "name": "Fewer Words (SNPU–DSU)",
+     "link": "Fewer Words (SNPU–DSU)",
+     "seats": 1,
+     "parts": [
+      "Social-National Party of Ukraine",
+      "All-Ukrainian Political Movement \"State Independence of Ukraine\""
+     ]
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 111
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "2002": {
+   "wiki": "2002 Ukrainian parliamentary election",
+   "date": "2002-03-31",
+   "seats": 450,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Bloc of Viktor Yushchenko \"Our Ukraine\"",
+     "link": "Our Ukraine – People's Self-Defense Bloc",
+     "seats": 113
+    },
+    {
+     "name": "Communist Party of Ukraine",
+     "link": "Communist Party of Ukraine",
+     "seats": 64
+    },
+    {
+     "name": "For United Ukraine!",
+     "link": "For United Ukraine!",
+     "seats": 101
+    },
+    {
+     "name": "Yulia Tymoshenko Bloc",
+     "link": "Yulia Tymoshenko Bloc",
+     "seats": 22
+    },
+    {
+     "name": "Socialist Party of Ukraine",
+     "link": "Socialist Party of Ukraine",
+     "seats": 23
+    },
+    {
+     "name": "Social Democratic Party of Ukraine (united)",
+     "link": "Social Democratic Party of Ukraine (united)",
+     "seats": 24
+    },
+    {
+     "name": "Unity (Ye–SDS–UPS)",
+     "link": "Unity (Ye–SDS–UPS)",
+     "seats": 3,
+     "parts": [
+      "Unity of Oleksandr Omelchenko",
+      "Social Democratic Union (Ukraine)",
+      "Party of Veterans of Afghanistan"
+     ]
+    },
+    {
+     "name": "Democratic Party of Ukraine–Democratic Union",
+     "link": "Democratic Party of Ukraine–Democratic Union",
+     "seats": 4,
+     "parts": [
+      "Democratic Party of Ukraine",
+      "Democratic Union (Ukraine)"
+     ]
+    },
+    {
+     "name": "Ukrainian Marine Party",
+     "link": "Ukrainian Marine Party",
+     "seats": 1
+    },
+    {
+     "name": "Party of National Economic Development of Ukraine",
+     "link": "Party of National Economic Development of Ukraine",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 94
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "2006": {
+   "wiki": "2006 Ukrainian parliamentary election",
+   "date": "2006-03-26",
+   "seats": 450,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Regions",
+     "link": "Party of Regions",
+     "seats": 186
+    },
+    {
+     "name": "Yulia Tymoshenko Bloc",
+     "link": "Yulia Tymoshenko Bloc",
+     "seats": 129
+    },
+    {
+     "name": "Our Ukraine",
+     "link": "Our Ukraine – People's Self-Defense Bloc",
+     "seats": 81
+    },
+    {
+     "name": "Socialist Party of Ukraine",
+     "link": "Socialist Party of Ukraine",
+     "seats": 33
+    },
+    {
+     "name": "Communist Party of Ukraine",
+     "link": "Communist Party of Ukraine",
+     "seats": 21
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Ukrainian parliamentary election",
+   "date": "2007-09-30",
+   "seats": 450,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Regions",
+     "link": "Party of Regions",
+     "seats": 175
+    },
+    {
+     "name": "Yulia Tymoshenko Bloc",
+     "link": "Yulia Tymoshenko Bloc",
+     "seats": 156
+    },
+    {
+     "name": "Our Ukraine — People's Self-Defense",
+     "link": "Our Ukraine – People's Self-Defense Bloc",
+     "seats": 72
+    },
+    {
+     "name": "Communist Party of Ukraine",
+     "link": "Communist Party of Ukraine",
+     "seats": 27
+    },
+    {
+     "name": "Lytvyn Bloc",
+     "link": "Lytvyn Bloc",
+     "seats": 20
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Ukrainian parliamentary election",
+   "date": "2012-10-28",
+   "seats": 450,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Regions",
+     "link": "Party of Regions",
+     "seats": 185
+    },
+    {
+     "name": "Batkivshchyna",
+     "link": "Batkivshchyna",
+     "seats": 101
+    },
+    {
+     "name": "Ukrainian Democratic Alliance for Reform",
+     "link": "Ukrainian Democratic Alliance for Reform",
+     "seats": 40
+    },
+    {
+     "name": "Communist Party of Ukraine",
+     "link": "Communist Party of Ukraine",
+     "seats": 32
+    },
+    {
+     "name": "Svoboda",
+     "link": "Svoboda (political party)",
+     "seats": 37
+    },
+    {
+     "name": "Radical Party of Oleh Liashko",
+     "link": "Radical Party of Oleh Liashko",
+     "seats": 1
+    },
+    {
+     "name": "People's Party",
+     "link": "People's Party (Ukraine)",
+     "seats": 2
+    },
+    {
+     "name": "United Centre",
+     "link": "Andriy Baloha's Team",
+     "seats": 3
+    },
+    {
+     "name": "Soyuz",
+     "link": "Soyuz (political party)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 43
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "2014": {
+   "wiki": "2014 Ukrainian parliamentary election",
+   "date": "2014-10-26",
+   "seats": 423,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Front",
+     "link": "People's Front (Ukraine)",
+     "seats": 82
+    },
+    {
+     "name": "Petro Poroshenko Bloc",
+     "link": "European Solidarity",
+     "seats": 131
+    },
+    {
+     "name": "Self Reliance",
+     "link": "Self Reliance (political party)",
+     "seats": 33
+    },
+    {
+     "name": "Opposition Bloc",
+     "link": "Opposition Bloc",
+     "seats": 29
+    },
+    {
+     "name": "Radical Party of Oleh Liashko",
+     "link": "Radical Party of Oleh Liashko",
+     "seats": 22
+    },
+    {
+     "name": "Batkivshchyna",
+     "link": "Batkivshchyna",
+     "seats": 20
+    },
+    {
+     "name": "Svoboda",
+     "link": "Svoboda (political party)",
+     "seats": 6
+    },
+    {
+     "name": "Strong Ukraine",
+     "link": "Strong Ukraine",
+     "seats": 1
+    },
+    {
+     "name": "Spade",
+     "link": "Spade (political party)",
+     "seats": 1
+    },
+    {
+     "name": "Right Sector",
+     "link": "Right Sector",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 97
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada of Ukraine",
+    "text": "Verkhovna Rada"
+   }
+  },
+  "2019": {
+   "wiki": "2019 Ukrainian parliamentary election",
+   "date": "2019-07-21",
+   "seats": 424,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Servant of the People",
+     "link": "Servant of the People",
+     "seats": 254
+    },
+    {
+     "name": "Opposition Platform — For Life",
+     "link": "Opposition Platform — For Life",
+     "seats": 43
+    },
+    {
+     "name": "Batkivshchyna",
+     "link": "Batkivshchyna",
+     "seats": 26
+    },
+    {
+     "name": "European Solidarity",
+     "link": "European Solidarity",
+     "seats": 25
+    },
+    {
+     "name": "Holos",
+     "link": "Holos (political party)",
+     "seats": 20
+    },
+    {
+     "name": "Opposition Bloc — Party for Peace and Development",
+     "link": "Opposition Bloc (2019)",
+     "seats": 6
+    },
+    {
+     "name": "Svoboda",
+     "link": "Svoboda (political party)",
+     "seats": 1
+    },
+    {
+     "name": "Self Reliance",
+     "link": "Self Reliance (political party)",
+     "seats": 1
+    },
+    {
+     "name": "United Centre",
+     "link": "Andriy Baloha's Team",
+     "seats": 1
+    },
+    {
+     "name": "Bila Tserkva Together",
+     "link": "Bila Tserkva Together",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 46
+    }
+   ],
+   "chamber": {
+    "link": "Verkhovna Rada of Ukraine",
+    "text": "Verkhovna Rada"
+   }
+  }
+ },
+ "credits": {
+  "pavlo-lazarenko": {
+   "file": "Pavlo Lazarenko.jpg",
+   "author": "Справедливість. Анна БезуликГол. режисер Андрій Дончик, режисер Темур Гоголадзе, гол. оператор Ігор Іванов, оператори Андрій Онопрієнко, Микола Терехов, Роман Чумак, Олексій Іллічевський, Володимир Якименко, Мохаммад Нарузі Валуджаї, Артем Терещенко, Сергій Єлізар'єв",
+   "license": "CC BY 3.0"
+  },
+  "vitalii-masol": {
+   "file": "Masol.jpg",
+   "author": "Arhivarius at Russian Wikipedia",
+   "license": "CC BY-SA 3.0"
+  },
+  "yukhym-zvyahilskyi": {
+   "file": "Yukhym Zvyahilsky 2013.jpg",
+   "author": "Andrey Butko",
+   "license": "CC BY-SA 3.0"
+  },
+  "yevhen-marchuk": {
+   "file": "Yevhen Marchuk.jpg",
+   "author": "Sgt. James M. Bowman",
+   "license": "Public domain"
+  },
+  "vasyl-durdynets": {
+   "file": "Василь Дурдинець.jpg",
+   "author": "Володимир Проценко",
+   "license": "CC BY-SA 3.0"
+  },
+  "valerii-pustovoitenko": {
+   "file": "Valerii Pustovoitenko cr.jpg",
+   "author": "Vics77",
+   "license": "CC BY-SA 4.0"
+  },
+  "viktor-yushchenko": {
+   "file": "Портрет 3-го президента України Віктора Ющенка.jpeg",
+   "author": "Secretariat of the President of Ukraine",
+   "license": "CC BY 4.0"
+  },
+  "anatolii-kinakh": {
+   "file": "Anatoliy Kinakh.jpg",
+   "author": "Телеканал САТ-ПлюсЄ. Бондаренко, О. Нечепуренко",
+   "license": "CC BY 3.0"
+  },
+  "viktor-yanukovych": {
+   "file": "Viktor Yanukovych official portrait.jpg",
+   "author": "Administration of the President of Ukraine",
+   "license": "CC BY 4.0"
+  },
+  "mykola-azarov": {
+   "file": "Mykola Azarov 2012.jpg",
+   "author": "Saeima",
+   "license": "CC BY-SA 2.0"
+  },
+  "yurii-yekhanurov": {
+   "file": "Yuriy Yekhanurov 2013.jpg",
+   "author": "Nickispeaki",
+   "license": "CC BY-SA 3.0"
+  },
+  "yulia-tymoshenko": {
+   "file": "Yulia Tymoshenko at EPP Political Assembly, 13 & 14 January 2025 (54265908219).jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  },
+  "arsenii-yatseniuk": {
+   "file": "Арсеній Петрович Яценюк.jpg",
+   "author": "Andrew Kravchenko",
+   "license": "CC BY-SA 3.0"
+  },
+  "volodymyr-hroisman": {
+   "file": "Володимир Гройсман у Верховній Раді.jpg",
+   "author": "Владислав Мусієнко",
+   "license": "CC BY 4.0"
+  },
+  "olexii-honcharuk": {
+   "file": "Oleksiy Honcharuk 3 crop.jpg",
+   "author": "www.kmu.gov.ua",
+   "license": "CC BY 4.0"
+  },
+  "denys-shmyhal": {
+   "file": "Министр обороны Украины Денис Шмыгаль (cropped).jpg",
+   "author": "Сергей Харченко / Пресс-служба Правительства Украины",
+   "license": "CC BY 4.0"
+  },
+  "yulia-svyrydenko": {
+   "file": "Ukraina peaminister Julija Svõrõdenko, 02.06.2026 (55309582751) (cropped 1).jpg",
+   "author": "Stenbocki maja",
+   "license": "CC BY 4.0"
+  },
+  "serhii-koretskyi": {
+   "file": "Корецький Сергій.webp",
+   "author": "НАК «Нафтогаз України»",
+   "license": "CC BY 4.0"
+  }
+ }
+}

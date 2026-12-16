@@ -1,0 +1,1505 @@
+{
+ "meta": {
+  "code": "al",
+  "slug": "albania",
+  "name": {
+   "en": "Albania",
+   "sq": "Shqipëria"
+  },
+  "languages": [
+   "en",
+   "sq"
+  ],
+  "emblem": "/countries/al/emblem.png",
+  "flag": "/countries/al/flag.png"
+ },
+ "chamber": {
+  "en": "Kuvendi",
+  "sq": "Kuvendi i Shqipërisë"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "sq": "Kryeministri"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "sq": "Politika e ekstremit të majtë"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "sq": "Politika e majtë"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "sq": "Politika e qendrës së majtë"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "sq": "Centrizmi"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "sq": "Politika e qendrës së djathtë"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "sq": "Politika e djathtë"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "sq": "Politika e ekstremit të djathtë"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "ylli-bufi": {
+   "name": {
+    "en": "Ylli Bufi",
+    "sq": "Ylli Bufi"
+   },
+   "photo": "/countries/al/pm/ylli-bufi.png"
+  },
+  "aleksander-meksi": {
+   "name": {
+    "en": "Aleksandër Meksi",
+    "sq": "Aleksandër Meksi"
+   },
+   "photo": "/countries/al/pm/aleksander-meksi.jpg"
+  },
+  "bashkim-fino": {
+   "name": {
+    "en": "Bashkim Fino",
+    "sq": "Bashkim Fino"
+   },
+   "photo": "/countries/al/pm/bashkim-fino.jpg"
+  },
+  "fatos-nano": {
+   "name": {
+    "en": "Fatos Nano",
+    "sq": "Fatos Nano"
+   },
+   "photo": "/countries/al/pm/fatos-nano.jpg"
+  },
+  "pandeli-majko": {
+   "name": {
+    "en": "Pandeli Majko",
+    "sq": "Pandeli Majko"
+   },
+   "photo": "/countries/al/pm/pandeli-majko.jpg"
+  },
+  "ilir-meta": {
+   "name": {
+    "en": "Ilir Meta",
+    "sq": "Ilir Meta"
+   },
+   "photo": "/countries/al/pm/ilir-meta.jpg"
+  },
+  "sali-berisha": {
+   "name": {
+    "en": "Sali Berisha",
+    "sq": "Sali Berisha"
+   },
+   "photo": "/countries/al/pm/sali-berisha.jpg"
+  },
+  "edi-rama": {
+   "name": {
+    "en": "Edi Rama",
+    "sq": "Edi Rama"
+   },
+   "photo": "/countries/al/pm/edi-rama.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1991–1992",
+   "year": 1991,
+   "pm": "ylli-bufi",
+   "seats": 250,
+   "results": [
+    {
+     "id": "party-of-labour-of-albania",
+     "name": {
+      "en": "Party of Labour of Albania",
+      "sq": "Partia e Punës e Shqipërisë"
+     },
+     "seats": 169,
+     "bloc": "far-left",
+     "color": "#EF4A2E"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 75,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "omonoia",
+     "name": {
+      "en": "Omonoia",
+      "sq": "Omonoia"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#9FCBF0"
+    },
+    {
+     "id": "national-veteran-s-committee",
+     "name": {
+      "en": "National Veteran's Committee"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#A7221D"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "aleksander-meksi",
+   "seats": 140,
+   "results": [
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 92,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 38,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#20267A"
+    }
+   ]
+  },
+  {
+   "term": "1996–1997",
+   "year": 1996,
+   "pm": "aleksander-meksi",
+   "seats": 140,
+   "results": [
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 122,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "albanian-national-front-party",
+     "name": {
+      "en": "Albanian National Front Party",
+      "sq": "Partia Balli Kombetar Shqiptar"
+     },
+     "seats": 2,
+     "bloc": "far-right"
+    }
+   ]
+  },
+  {
+   "term": "1996–1997",
+   "year": 1997,
+   "pm": "bashkim-fino",
+   "seats": 140,
+   "results": [
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 122,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "albanian-national-front-party",
+     "name": {
+      "en": "Albanian National Front Party",
+      "sq": "Partia Balli Kombetar Shqiptar"
+     },
+     "seats": 2,
+     "bloc": "far-right"
+    }
+   ]
+  },
+  {
+   "term": "1997–2001",
+   "year": 1997,
+   "pm": "fatos-nano",
+   "seats": 155,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 100,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "albanian-united-right",
+     "name": {
+      "en": "Albanian United Right"
+     },
+     "seats": 3,
+     "bloc": "right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "legality-movement-party",
+     "name": {
+      "en": "Legality Movement Party",
+      "sq": "Partia Lëvizja e Legalitetit"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#FFFF05"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "albanian-national-front-party",
+     "name": {
+      "en": "Albanian National Front Party",
+      "sq": "Partia Balli Kombetar Shqiptar"
+     },
+     "seats": 1,
+     "bloc": "far-right"
+    },
+    {
+     "id": "demochristian-party-of-albania",
+     "name": {
+      "en": "Demochristian Party of Albania",
+      "sq": "Partia Demokristiane (Shqipëri)"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FFA500"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "national-unity-party",
+     "name": {
+      "en": "National Unity Party",
+      "sq": "Partia e Unitetit Kombëtar"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1997–2001",
+   "year": 1998,
+   "pm": "pandeli-majko",
+   "seats": 155,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 100,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "albanian-united-right",
+     "name": {
+      "en": "Albanian United Right"
+     },
+     "seats": 3,
+     "bloc": "right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "legality-movement-party",
+     "name": {
+      "en": "Legality Movement Party",
+      "sq": "Partia Lëvizja e Legalitetit"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#FFFF05"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "albanian-national-front-party",
+     "name": {
+      "en": "Albanian National Front Party",
+      "sq": "Partia Balli Kombetar Shqiptar"
+     },
+     "seats": 1,
+     "bloc": "far-right"
+    },
+    {
+     "id": "demochristian-party-of-albania",
+     "name": {
+      "en": "Demochristian Party of Albania",
+      "sq": "Partia Demokristiane (Shqipëri)"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FFA500"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "national-unity-party",
+     "name": {
+      "en": "National Unity Party",
+      "sq": "Partia e Unitetit Kombëtar"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1997–2001",
+   "year": 1999,
+   "pm": "ilir-meta",
+   "seats": 155,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 100,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "albanian-united-right",
+     "name": {
+      "en": "Albanian United Right"
+     },
+     "seats": 3,
+     "bloc": "right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "legality-movement-party",
+     "name": {
+      "en": "Legality Movement Party",
+      "sq": "Partia Lëvizja e Legalitetit"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#FFFF05"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "albanian-national-front-party",
+     "name": {
+      "en": "Albanian National Front Party",
+      "sq": "Partia Balli Kombetar Shqiptar"
+     },
+     "seats": 1,
+     "bloc": "far-right"
+    },
+    {
+     "id": "demochristian-party-of-albania",
+     "name": {
+      "en": "Demochristian Party of Albania",
+      "sq": "Partia Demokristiane (Shqipëri)"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FFA500"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "national-unity-party",
+     "name": {
+      "en": "National Unity Party",
+      "sq": "Partia e Unitetit Kombëtar"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2001–2005",
+   "year": 2001,
+   "pm": "ilir-meta",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "union-for-victory-coalition",
+     "name": {
+      "en": "Union for Victory Coalition",
+      "sq": "Aleanca për Shqipërinë Madhështore"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#1F40DD"
+    },
+    {
+     "id": "new-democratic-party",
+     "name": {
+      "en": "New Democratic Party",
+      "sq": "Partia Demokrate e Re"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2001–2005",
+   "year": 2002,
+   "pm": "pandeli-majko",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "union-for-victory-coalition",
+     "name": {
+      "en": "Union for Victory Coalition",
+      "sq": "Aleanca për Shqipërinë Madhështore"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#1F40DD"
+    },
+    {
+     "id": "new-democratic-party",
+     "name": {
+      "en": "New Democratic Party",
+      "sq": "Partia Demokrate e Re"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2001–2005",
+   "year": 2002,
+   "pm": "fatos-nano",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 73,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "union-for-victory-coalition",
+     "name": {
+      "en": "Union for Victory Coalition",
+      "sq": "Aleanca për Shqipërinë Madhështore"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#1F40DD"
+    },
+    {
+     "id": "new-democratic-party",
+     "name": {
+      "en": "New Democratic Party",
+      "sq": "Partia Demokrate e Re"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2005,
+   "pm": "sali-berisha",
+   "seats": 140,
+   "results": [
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 56,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 42,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "socialist-movement-for-integration",
+     "name": {
+      "en": "Socialist Movement for Integration",
+      "sq": "Lëvizja Socialiste për Integrim"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FF7070"
+    },
+    {
+     "id": "new-democratic-party",
+     "name": {
+      "en": "New Democratic Party",
+      "sq": "Partia Demokrate e Re"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#000099"
+    },
+    {
+     "id": "environmentalist-agrarian-party",
+     "name": {
+      "en": "Environmentalist Agrarian Party",
+      "sq": "Partia Agrare e Shqipërisë"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#21B330"
+    },
+    {
+     "id": "democratic-alliance-party",
+     "name": {
+      "en": "Democratic Alliance Party",
+      "sq": "Aleanca Demokratike"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#1369B2"
+    },
+    {
+     "id": "demochristian-party-of-albania",
+     "name": {
+      "en": "Demochristian Party of Albania",
+      "sq": "Partia Demokristiane (Shqipëri)"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#FFA500"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "social-democracy-party-of-albania",
+     "name": {
+      "en": "Social Democracy Party of Albania",
+      "sq": "Partia Demokracia Sociale"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#DA251C"
+    },
+    {
+     "id": "liberal-democratic-union",
+     "name": {
+      "en": "Liberal Democratic Union"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#2EA5E9"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2009–2013",
+   "year": 2009,
+   "pm": "sali-berisha",
+   "seats": 140,
+   "results": [
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 68,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "socialist-movement-for-integration",
+     "name": {
+      "en": "Socialist Movement for Integration",
+      "sq": "Lëvizja Socialiste për Integrim"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF7070"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "party-for-justice-and-integration",
+     "name": {
+      "en": "Party for Justice and Integration",
+      "sq": "Partia për Drejtësi dhe Integrim"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#0193BD"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    }
+   ]
+  },
+  {
+   "term": "2013–2017",
+   "year": 2013,
+   "pm": "edi-rama",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-movement-for-integration",
+     "name": {
+      "en": "Socialist Movement for Integration",
+      "sq": "Lëvizja Socialiste për Integrim"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#FF7070"
+    },
+    {
+     "id": "party-for-justice-integration-and-unity",
+     "name": {
+      "en": "Party for Justice, Integration and Unity",
+      "sq": "Partia për Drejtësi, Integrim dhe Unitet"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#009EE2"
+    },
+    {
+     "id": "republican-party-of-albania",
+     "name": {
+      "en": "Republican Party of Albania",
+      "sq": "Partia Republikane Shqiptare"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#20267A"
+    },
+    {
+     "id": "unity-for-human-rights-party",
+     "name": {
+      "en": "Unity for Human Rights Party",
+      "sq": "Partia Bashkimi i të Drejtave të Njeriut"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#1D70B8"
+    },
+    {
+     "id": "christian-democratic-party-of-albania",
+     "name": {
+      "en": "Christian Democratic Party of Albania"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#0080FF"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2017,
+   "pm": "edi-rama",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 43,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-movement-for-integration",
+     "name": {
+      "en": "Socialist Movement for Integration",
+      "sq": "Lëvizja Socialiste për Integrim"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#FF7070"
+    },
+    {
+     "id": "party-for-justice-integration-and-unity",
+     "name": {
+      "en": "Party for Justice, Integration and Unity",
+      "sq": "Partia për Drejtësi, Integrim dhe Unitet"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#009EE2"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    }
+   ]
+  },
+  {
+   "term": "2021–2025",
+   "year": 2021,
+   "pm": "edi-rama",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-of-albania",
+     "name": {
+      "en": "Democratic Party of Albania",
+      "sq": "Partia Demokratike e Shqipërisë"
+     },
+     "seats": 59,
+     "bloc": "centre-right",
+     "color": "#00529C"
+    },
+    {
+     "id": "socialist-movement-for-integration",
+     "name": {
+      "en": "Freedom Party of Albania",
+      "sq": "Lëvizja Socialiste për Integrim"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#D51920"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2025,
+   "pm": "edi-rama",
+   "seats": 140,
+   "results": [
+    {
+     "id": "socialist-party-of-albania",
+     "name": {
+      "en": "Socialist Party of Albania",
+      "sq": "Partia Socialiste e Qeretit"
+     },
+     "seats": 83,
+     "bloc": "centre-left",
+     "color": "#5E3894"
+    },
+    {
+     "id": "democratic-party-alliance-for-a-magnificent-albania",
+     "name": {
+      "en": "Democratic Party – Alliance for a Magnificent Albania"
+     },
+     "seats": 50,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "social-democratic-party-of-albania",
+     "name": {
+      "en": "Social Democratic Party of Albania",
+      "sq": "Partia Social Demokrate e Shqipërisë"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#EA131C"
+    },
+    {
+     "id": "opportunity-party",
+     "name": {
+      "en": "Opportunity Party",
+      "sq": "Partia Mundësia"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#FF9F00"
+    },
+    {
+     "id": "albania-becomes-initiative",
+     "name": {
+      "en": "Albania Becomes Initiative"
+     },
+     "seats": 1,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "levizja-bashke",
+     "name": {
+      "en": "Lëvizja Bashkë",
+      "sq": "Lëvizja Bashkë"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#E82D36"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Aleksandër Meksi: AndiChrisP, CC BY-SA 4.0, via Wikimedia Commons",
+  "Fatos Nano: Jock Fistick / European Communities, CC BY 4.0, via Wikimedia Commons",
+  "Ylli Bufi: Vectorized by Kj1595, Public domain, via Wikimedia Commons",
+  "Bashkim Fino: VOA, Public domain, via Wikimedia Commons",
+  "Pandeli Majko: Prime Minister of Kosovo Office Press, Public domain, via Wikimedia Commons",
+  "Ilir Meta: Malton Dibra / European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Edi Rama: © European Union 2026, Attribution, via Wikimedia Commons",
+  "Sali Berisha: European People's Party, CC BY 2.0, via Wikimedia Commons"
+ ]
+}

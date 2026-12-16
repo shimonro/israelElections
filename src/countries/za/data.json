@@ -3,9 +3,7 @@
   "code": "za",
   "slug": "south-africa",
   "name": {
-   "en": "South Africa",
-   "af": "Suid-Afrika",
-   "nr": "Isewula Afrika"
+   "en": "South Africa"
   },
   "languages": [
    "en"
@@ -14,16 +12,13 @@
   "flag": "/countries/za/flag.png"
  },
  "chamber": {
-  "en": "National Assembly",
-  "af": "Nasionale Vergadering van Suid-Afrika",
-  "nr": "Nasionale Vergadering van Suid-Afrika"
+  "en": "National Assembly"
  },
  "termLabel": {
   "en": "Term"
  },
  "leaderTitle": {
-  "en": "President",
-  "af": "President"
+  "en": "President"
  },
  "blocs": [
   {
@@ -37,8 +32,7 @@
   {
    "key": "left",
    "name": {
-    "en": "Left",
-    "af": "Links (politiek)"
+    "en": "Left"
    },
    "hue": 0,
    "color": "#dc2626"
@@ -54,8 +48,7 @@
   {
    "key": "centre",
    "name": {
-    "en": "Centre",
-    "af": "sentrisme"
+    "en": "Centre"
    },
    "hue": 48,
    "color": "#eab308"
@@ -71,8 +64,7 @@
   {
    "key": "right",
    "name": {
-    "en": "Right",
-    "af": "regs"
+    "en": "Right"
    },
    "hue": 222,
    "color": "#2563eb"
@@ -96,41 +88,31 @@
  "pms": {
   "nelson-mandela": {
    "name": {
-    "en": "Nelson Mandela",
-    "af": "Nelson Mandela",
-    "nr": "Nelson Mandela"
+    "en": "Nelson Mandela"
    },
    "photo": "/countries/za/pm/nelson-mandela.jpg"
   },
   "thabo-mbeki": {
    "name": {
-    "en": "Thabo Mbeki",
-    "af": "Thabo Mbeki",
-    "nr": "Thabo Mbeki"
+    "en": "Thabo Mbeki"
    },
    "photo": "/countries/za/pm/thabo-mbeki.jpg"
   },
   "kgalema-motlanthe": {
    "name": {
-    "en": "Kgalema Motlanthe",
-    "af": "Kgalema Motlanthe",
-    "nr": "Kgalema Motlante"
+    "en": "Kgalema Motlanthe"
    },
    "photo": "/countries/za/pm/kgalema-motlanthe.jpg"
   },
   "jacob-zuma": {
    "name": {
-    "en": "Jacob Zuma",
-    "af": "Jacob Zuma",
-    "nr": "Jacob Zuma"
+    "en": "Jacob Zuma"
    },
    "photo": "/countries/za/pm/jacob-zuma.jpg"
   },
   "cyril-ramaphosa": {
    "name": {
-    "en": "Cyril Ramaphosa",
-    "af": "Cyril Ramaphosa",
-    "nr": "Cyril Ramaphosa"
+    "en": "Cyril Ramaphosa"
    },
    "photo": "/countries/za/pm/cyril-ramaphosa.jpg"
   }
@@ -145,9 +127,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 252,
      "bloc": "centre-left",
@@ -156,9 +136,7 @@
     {
      "id": "national-party",
      "name": {
-      "en": "National Party",
-      "af": "Nasionale Party",
-      "nr": "Nasionale Party"
+      "en": "National Party"
      },
      "seats": 82,
      "bloc": "centre-right",
@@ -167,9 +145,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 43,
      "bloc": "centre-right",
@@ -178,9 +154,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 9,
      "bloc": "right",
@@ -189,9 +163,7 @@
     {
      "id": "democratic-party",
      "name": {
-      "en": "Democratic Party",
-      "af": "Demokratiese Party",
-      "nr": "Demokratiese Party"
+      "en": "Democratic Party"
      },
      "seats": 7,
      "bloc": "centre",
@@ -200,9 +172,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 5,
      "bloc": "left",
@@ -211,9 +181,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 2,
      "bloc": "right",
@@ -230,9 +198,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 266,
      "bloc": "centre-left",
@@ -241,9 +207,7 @@
     {
      "id": "democratic-party",
      "name": {
-      "en": "Democratic Party",
-      "af": "Demokratiese Party",
-      "nr": "Demokratiese Party"
+      "en": "Democratic Party"
      },
      "seats": 38,
      "bloc": "centre",
@@ -252,9 +216,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 34,
      "bloc": "centre-right",
@@ -263,9 +225,7 @@
     {
      "id": "new-national-party",
      "name": {
-      "en": "New National Party",
-      "af": "Nuwe Nasionale Party",
-      "nr": "Nuwe Nasionale Party"
+      "en": "New National Party"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -274,9 +234,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 14,
      "bloc": "centre-left",
@@ -285,9 +243,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 6,
      "bloc": "right",
@@ -296,9 +252,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 3,
      "bloc": "right",
@@ -307,9 +261,7 @@
     {
      "id": "united-christian-democratic-party",
      "name": {
-      "en": "United Christian Democratic Party",
-      "af": "United Christian Democratic Party",
-      "nr": "United Christian Democratic Party"
+      "en": "United Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "centre-right",
@@ -318,9 +270,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 3,
      "bloc": "left",
@@ -329,9 +279,7 @@
     {
      "id": "federal-alliance",
      "name": {
-      "en": "Federal Alliance",
-      "af": "Federale Alliansie",
-      "nr": "Federale Alliansie"
+      "en": "Federal Alliance"
      },
      "seats": 2,
      "bloc": "right",
@@ -340,9 +288,7 @@
     {
      "id": "minority-front",
      "name": {
-      "en": "Minority Front",
-      "af": "Minority Front",
-      "nr": "Minority Front"
+      "en": "Minority Front"
      },
      "seats": 1,
      "bloc": "other",
@@ -351,9 +297,7 @@
     {
      "id": "afrikaner-eenheidsbeweging",
      "name": {
-      "en": "Afrikaner Eenheidsbeweging",
-      "af": "Afrikaner Eenheidsbeweging",
-      "nr": "Afrikaner Eenheidsbeweging"
+      "en": "Afrikaner Eenheidsbeweging"
      },
      "seats": 1,
      "bloc": "far-right",
@@ -362,9 +306,7 @@
     {
      "id": "azanian-people-s-organisation",
      "name": {
-      "en": "Azanian People's Organisation",
-      "af": "Azanian People's Organisation",
-      "nr": "Azanian People's Organisation"
+      "en": "Azanian People's Organisation"
      },
      "seats": 1,
      "bloc": "left",
@@ -381,9 +323,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 279,
      "bloc": "centre-left",
@@ -392,9 +332,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 50,
      "bloc": "centre-right",
@@ -403,9 +341,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -414,9 +350,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 9,
      "bloc": "centre-left",
@@ -425,9 +359,7 @@
     {
      "id": "independent-democrats",
      "name": {
-      "en": "Independent Democrats",
-      "af": "Onafhanklike Demokrate",
-      "nr": "Onafhanklike Demokrate"
+      "en": "Independent Democrats"
      },
      "seats": 7,
      "bloc": "centre",
@@ -436,9 +368,7 @@
     {
      "id": "new-national-party",
      "name": {
-      "en": "New National Party",
-      "af": "Nuwe Nasionale Party",
-      "nr": "Nuwe Nasionale Party"
+      "en": "New National Party"
      },
      "seats": 7,
      "bloc": "centre-right",
@@ -447,9 +377,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 7,
      "bloc": "right",
@@ -458,9 +386,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 4,
      "bloc": "right",
@@ -469,9 +395,7 @@
     {
      "id": "united-christian-democratic-party",
      "name": {
-      "en": "United Christian Democratic Party",
-      "af": "United Christian Democratic Party",
-      "nr": "United Christian Democratic Party"
+      "en": "United Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "centre-right",
@@ -480,9 +404,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 3,
      "bloc": "left",
@@ -491,9 +413,7 @@
     {
      "id": "minority-front",
      "name": {
-      "en": "Minority Front",
-      "af": "Minority Front",
-      "nr": "Minority Front"
+      "en": "Minority Front"
      },
      "seats": 2,
      "bloc": "other",
@@ -502,9 +422,7 @@
     {
      "id": "azanian-people-s-organisation",
      "name": {
-      "en": "Azanian People's Organisation",
-      "af": "Azanian People's Organisation",
-      "nr": "Azanian People's Organisation"
+      "en": "Azanian People's Organisation"
      },
      "seats": 1,
      "bloc": "left",
@@ -521,9 +439,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 279,
      "bloc": "centre-left",
@@ -532,9 +448,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 50,
      "bloc": "centre-right",
@@ -543,9 +457,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 28,
      "bloc": "centre-right",
@@ -554,9 +466,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 9,
      "bloc": "centre-left",
@@ -565,9 +475,7 @@
     {
      "id": "independent-democrats",
      "name": {
-      "en": "Independent Democrats",
-      "af": "Onafhanklike Demokrate",
-      "nr": "Onafhanklike Demokrate"
+      "en": "Independent Democrats"
      },
      "seats": 7,
      "bloc": "centre",
@@ -576,9 +484,7 @@
     {
      "id": "new-national-party",
      "name": {
-      "en": "New National Party",
-      "af": "Nuwe Nasionale Party",
-      "nr": "Nuwe Nasionale Party"
+      "en": "New National Party"
      },
      "seats": 7,
      "bloc": "centre-right",
@@ -587,9 +493,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 7,
      "bloc": "right",
@@ -598,9 +502,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 4,
      "bloc": "right",
@@ -609,9 +511,7 @@
     {
      "id": "united-christian-democratic-party",
      "name": {
-      "en": "United Christian Democratic Party",
-      "af": "United Christian Democratic Party",
-      "nr": "United Christian Democratic Party"
+      "en": "United Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "centre-right",
@@ -620,9 +520,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 3,
      "bloc": "left",
@@ -631,9 +529,7 @@
     {
      "id": "minority-front",
      "name": {
-      "en": "Minority Front",
-      "af": "Minority Front",
-      "nr": "Minority Front"
+      "en": "Minority Front"
      },
      "seats": 2,
      "bloc": "other",
@@ -642,9 +538,7 @@
     {
      "id": "azanian-people-s-organisation",
      "name": {
-      "en": "Azanian People's Organisation",
-      "af": "Azanian People's Organisation",
-      "nr": "Azanian People's Organisation"
+      "en": "Azanian People's Organisation"
      },
      "seats": 1,
      "bloc": "left",
@@ -661,9 +555,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 264,
      "bloc": "centre-left",
@@ -672,9 +564,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 67,
      "bloc": "centre-right",
@@ -683,9 +573,7 @@
     {
      "id": "congress-of-the-people",
      "name": {
-      "en": "Congress of the People",
-      "af": "Congress of the People",
-      "nr": "Congress of the People"
+      "en": "Congress of the People"
      },
      "seats": 30,
      "bloc": "centre-left",
@@ -694,9 +582,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 18,
      "bloc": "centre-right",
@@ -705,9 +591,7 @@
     {
      "id": "independent-democrats",
      "name": {
-      "en": "Independent Democrats",
-      "af": "Onafhanklike Demokrate",
-      "nr": "Onafhanklike Demokrate"
+      "en": "Independent Democrats"
      },
      "seats": 4,
      "bloc": "centre",
@@ -716,9 +600,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 4,
      "bloc": "centre-left",
@@ -727,9 +609,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 4,
      "bloc": "right",
@@ -738,9 +618,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "right",
@@ -749,9 +627,7 @@
     {
      "id": "united-christian-democratic-party",
      "name": {
-      "en": "United Christian Democratic Party",
-      "af": "United Christian Democratic Party",
-      "nr": "United Christian Democratic Party"
+      "en": "United Christian Democratic Party"
      },
      "seats": 2,
      "bloc": "centre-right",
@@ -760,9 +636,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 1,
      "bloc": "left",
@@ -771,9 +645,7 @@
     {
      "id": "minority-front",
      "name": {
-      "en": "Minority Front",
-      "af": "Minority Front",
-      "nr": "Minority Front"
+      "en": "Minority Front"
      },
      "seats": 1,
      "bloc": "other",
@@ -782,9 +654,7 @@
     {
      "id": "azanian-people-s-organisation",
      "name": {
-      "en": "Azanian People's Organisation",
-      "af": "Azanian People's Organisation",
-      "nr": "Azanian People's Organisation"
+      "en": "Azanian People's Organisation"
      },
      "seats": 1,
      "bloc": "left",
@@ -793,9 +663,7 @@
     {
      "id": "african-people-s-convention",
      "name": {
-      "en": "African People's Convention",
-      "af": "African People's Convention",
-      "nr": "African People's Convention"
+      "en": "African People's Convention"
      },
      "seats": 1,
      "bloc": "left",
@@ -812,9 +680,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 249,
      "bloc": "centre-left",
@@ -823,9 +689,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 89,
      "bloc": "centre-right",
@@ -834,9 +698,7 @@
     {
      "id": "economic-freedom-fighters",
      "name": {
-      "en": "Economic Freedom Fighters",
-      "af": "Ekonomiese Vryheidsvegters",
-      "nr": "Economic Freedom Fighters"
+      "en": "Economic Freedom Fighters"
      },
      "seats": 25,
      "bloc": "far-left",
@@ -845,9 +707,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 10,
      "bloc": "centre-right",
@@ -856,9 +716,7 @@
     {
      "id": "national-freedom-party",
      "name": {
-      "en": "National Freedom Party",
-      "af": "Nasionale Vryheidsparty",
-      "nr": "National Freedom Party"
+      "en": "National Freedom Party"
      },
      "seats": 6,
      "bloc": "centre-right",
@@ -867,9 +725,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 4,
      "bloc": "centre-left",
@@ -878,9 +734,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 4,
      "bloc": "right",
@@ -889,9 +743,7 @@
     {
      "id": "congress-of-the-people",
      "name": {
-      "en": "Congress of the People",
-      "af": "Congress of the People",
-      "nr": "Congress of the People"
+      "en": "Congress of the People"
      },
      "seats": 3,
      "bloc": "centre-left",
@@ -900,9 +752,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "right",
@@ -911,9 +761,7 @@
     {
      "id": "african-independent-congress",
      "name": {
-      "en": "African Independent Congress",
-      "af": "African Independent Congress",
-      "nr": "African Independent Congress"
+      "en": "African Independent Congress"
      },
      "seats": 3,
      "bloc": "centre-left",
@@ -922,9 +770,7 @@
     {
      "id": "agang-south-africa",
      "name": {
-      "en": "Agang South Africa",
-      "af": "Agang",
-      "nr": "Agang"
+      "en": "Agang South Africa"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -933,9 +779,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 1,
      "bloc": "left",
@@ -944,9 +788,7 @@
     {
      "id": "african-people-s-convention",
      "name": {
-      "en": "African People's Convention",
-      "af": "African People's Convention",
-      "nr": "African People's Convention"
+      "en": "African People's Convention"
      },
      "seats": 1,
      "bloc": "left",
@@ -963,9 +805,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 249,
      "bloc": "centre-left",
@@ -974,9 +814,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 89,
      "bloc": "centre-right",
@@ -985,9 +823,7 @@
     {
      "id": "economic-freedom-fighters",
      "name": {
-      "en": "Economic Freedom Fighters",
-      "af": "Ekonomiese Vryheidsvegters",
-      "nr": "Economic Freedom Fighters"
+      "en": "Economic Freedom Fighters"
      },
      "seats": 25,
      "bloc": "far-left",
@@ -996,9 +832,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 10,
      "bloc": "centre-right",
@@ -1007,9 +841,7 @@
     {
      "id": "national-freedom-party",
      "name": {
-      "en": "National Freedom Party",
-      "af": "Nasionale Vryheidsparty",
-      "nr": "National Freedom Party"
+      "en": "National Freedom Party"
      },
      "seats": 6,
      "bloc": "centre-right",
@@ -1018,9 +850,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 4,
      "bloc": "centre-left",
@@ -1029,9 +859,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 4,
      "bloc": "right",
@@ -1040,9 +868,7 @@
     {
      "id": "congress-of-the-people",
      "name": {
-      "en": "Congress of the People",
-      "af": "Congress of the People",
-      "nr": "Congress of the People"
+      "en": "Congress of the People"
      },
      "seats": 3,
      "bloc": "centre-left",
@@ -1051,9 +877,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "right",
@@ -1062,9 +886,7 @@
     {
      "id": "african-independent-congress",
      "name": {
-      "en": "African Independent Congress",
-      "af": "African Independent Congress",
-      "nr": "African Independent Congress"
+      "en": "African Independent Congress"
      },
      "seats": 3,
      "bloc": "centre-left",
@@ -1073,9 +895,7 @@
     {
      "id": "agang-south-africa",
      "name": {
-      "en": "Agang South Africa",
-      "af": "Agang",
-      "nr": "Agang"
+      "en": "Agang South Africa"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1084,9 +904,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 1,
      "bloc": "left",
@@ -1095,9 +913,7 @@
     {
      "id": "african-people-s-convention",
      "name": {
-      "en": "African People's Convention",
-      "af": "African People's Convention",
-      "nr": "African People's Convention"
+      "en": "African People's Convention"
      },
      "seats": 1,
      "bloc": "left",
@@ -1114,9 +930,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 230,
      "bloc": "centre-left",
@@ -1125,9 +939,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 84,
      "bloc": "centre-right",
@@ -1136,9 +948,7 @@
     {
      "id": "economic-freedom-fighters",
      "name": {
-      "en": "Economic Freedom Fighters",
-      "af": "Ekonomiese Vryheidsvegters",
-      "nr": "Economic Freedom Fighters"
+      "en": "Economic Freedom Fighters"
      },
      "seats": 44,
      "bloc": "far-left",
@@ -1147,9 +957,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 14,
      "bloc": "centre-right",
@@ -1158,9 +966,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 10,
      "bloc": "right",
@@ -1169,9 +975,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 4,
      "bloc": "right",
@@ -1180,9 +984,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1191,9 +993,7 @@
     {
      "id": "african-transformation-movement",
      "name": {
-      "en": "African Transformation Movement",
-      "af": "African Transformation Movement",
-      "nr": "African Transformation Movement"
+      "en": "African Transformation Movement"
      },
      "seats": 2,
      "bloc": "right",
@@ -1202,9 +1002,7 @@
     {
      "id": "good",
      "name": {
-      "en": "Good",
-      "af": "GOOD",
-      "nr": "GOOD"
+      "en": "Good"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1213,9 +1011,7 @@
     {
      "id": "national-freedom-party",
      "name": {
-      "en": "National Freedom Party",
-      "af": "Nasionale Vryheidsparty",
-      "nr": "National Freedom Party"
+      "en": "National Freedom Party"
      },
      "seats": 2,
      "bloc": "centre-right",
@@ -1224,9 +1020,7 @@
     {
      "id": "african-independent-congress",
      "name": {
-      "en": "African Independent Congress",
-      "af": "African Independent Congress",
-      "nr": "African Independent Congress"
+      "en": "African Independent Congress"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1235,9 +1029,7 @@
     {
      "id": "congress-of-the-people",
      "name": {
-      "en": "Congress of the People",
-      "af": "Congress of the People",
-      "nr": "Congress of the People"
+      "en": "Congress of the People"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1246,9 +1038,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 1,
      "bloc": "left",
@@ -1257,9 +1047,7 @@
     {
      "id": "al-jama-ah",
      "name": {
-      "en": "Al Jama-ah",
-      "af": "Al Jama-ah",
-      "nr": "Al Jama-ah"
+      "en": "Al Jama-ah"
      },
      "seats": 1,
      "bloc": "other",
@@ -1276,9 +1064,7 @@
     {
      "id": "african-national-congress",
      "name": {
-      "en": "African National Congress",
-      "af": "African National Congress",
-      "nr": "African National Congress"
+      "en": "African National Congress"
      },
      "seats": 159,
      "bloc": "centre-left",
@@ -1287,9 +1073,7 @@
     {
      "id": "democratic-alliance",
      "name": {
-      "en": "Democratic Alliance",
-      "af": "Demokratiese Alliansie",
-      "nr": "Demokratiese Alliansie"
+      "en": "Democratic Alliance"
      },
      "seats": 87,
      "bloc": "centre-right",
@@ -1298,9 +1082,7 @@
     {
      "id": "umkhonto-wesizwe",
      "name": {
-      "en": "uMkhonto weSizwe",
-      "af": "Umkhonto we Sizwe",
-      "nr": "Umkhonto we Sizwe"
+      "en": "uMkhonto weSizwe"
      },
      "seats": 58,
      "bloc": "left",
@@ -1309,9 +1091,7 @@
     {
      "id": "economic-freedom-fighters",
      "name": {
-      "en": "Economic Freedom Fighters",
-      "af": "Ekonomiese Vryheidsvegters",
-      "nr": "Economic Freedom Fighters"
+      "en": "Economic Freedom Fighters"
      },
      "seats": 39,
      "bloc": "far-left",
@@ -1320,9 +1100,7 @@
     {
      "id": "inkatha-freedom-party",
      "name": {
-      "en": "Inkatha Freedom Party",
-      "af": "Inkatha-Vryheidsparty",
-      "nr": "Inkatha-Vryheidsparty"
+      "en": "Inkatha Freedom Party"
      },
      "seats": 17,
      "bloc": "centre-right",
@@ -1331,9 +1109,7 @@
     {
      "id": "patriotic-alliance",
      "name": {
-      "en": "Patriotic Alliance",
-      "af": "Patriotic Alliance",
-      "nr": "Patriotic Alliance"
+      "en": "Patriotic Alliance"
      },
      "seats": 9,
      "bloc": "centre-left",
@@ -1342,9 +1118,7 @@
     {
      "id": "freedom-front-plus",
      "name": {
-      "en": "Freedom Front Plus",
-      "af": "Vryheidsfront Plus",
-      "nr": "Vryheidsfront Plus"
+      "en": "Freedom Front Plus"
      },
      "seats": 6,
      "bloc": "right",
@@ -1353,9 +1127,7 @@
     {
      "id": "actionsa",
      "name": {
-      "en": "ActionSA",
-      "af": "ActionSA",
-      "nr": "ActionSA"
+      "en": "ActionSA"
      },
      "seats": 6,
      "bloc": "centre-right",
@@ -1364,9 +1136,7 @@
     {
      "id": "african-christian-democratic-party",
      "name": {
-      "en": "African Christian Democratic Party",
-      "af": "Afrika Christen Demokratiese Party",
-      "nr": "Afrika Christen Demokratiese Party"
+      "en": "African Christian Democratic Party"
      },
      "seats": 3,
      "bloc": "right",
@@ -1375,9 +1145,7 @@
     {
      "id": "united-democratic-movement",
      "name": {
-      "en": "United Democratic Movement",
-      "af": "United Democratic Movement",
-      "nr": "United Democratic Movement"
+      "en": "United Democratic Movement"
      },
      "seats": 3,
      "bloc": "centre-left",
@@ -1386,9 +1154,7 @@
     {
      "id": "rise-mzansi",
      "name": {
-      "en": "Rise Mzansi",
-      "af": "RISE Mzansi",
-      "nr": "RISE Mzansi"
+      "en": "Rise Mzansi"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1397,9 +1163,7 @@
     {
      "id": "build-one-south-africa",
      "name": {
-      "en": "Build One South Africa",
-      "af": "Build One South Africa",
-      "nr": "Build One South Africa"
+      "en": "Build One South Africa"
      },
      "seats": 2,
      "bloc": "centre-right",
@@ -1408,9 +1172,7 @@
     {
      "id": "african-transformation-movement",
      "name": {
-      "en": "African Transformation Movement",
-      "af": "African Transformation Movement",
-      "nr": "African Transformation Movement"
+      "en": "African Transformation Movement"
      },
      "seats": 2,
      "bloc": "right",
@@ -1419,9 +1181,7 @@
     {
      "id": "al-jama-ah",
      "name": {
-      "en": "Al Jama-ah",
-      "af": "Al Jama-ah",
-      "nr": "Al Jama-ah"
+      "en": "Al Jama-ah"
      },
      "seats": 2,
      "bloc": "other",
@@ -1430,9 +1190,7 @@
     {
      "id": "national-coloured-congress",
      "name": {
-      "en": "National Coloured Congress",
-      "af": "National Coloured Congress",
-      "nr": "National Coloured Congress"
+      "en": "National Coloured Congress"
      },
      "seats": 2,
      "bloc": "centre-left",
@@ -1441,9 +1199,7 @@
     {
      "id": "pan-africanist-congress-of-azania",
      "name": {
-      "en": "Pan Africanist Congress of Azania",
-      "af": "Pan Africanist Congress of Azania",
-      "nr": "Pan Africanist Congress of Azania"
+      "en": "Pan Africanist Congress of Azania"
      },
      "seats": 1,
      "bloc": "left",
@@ -1452,9 +1208,7 @@
     {
      "id": "united-africans-transformation",
      "name": {
-      "en": "United Africans Transformation",
-      "af": "United Africans Transformation",
-      "nr": "United Africans Transformation"
+      "en": "United Africans Transformation"
      },
      "seats": 1,
      "bloc": "other",
@@ -1463,9 +1217,7 @@
     {
      "id": "good",
      "name": {
-      "en": "Good",
-      "af": "GOOD",
-      "nr": "GOOD"
+      "en": "Good"
      },
      "seats": 1,
      "bloc": "centre-left",

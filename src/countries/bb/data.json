@@ -1,0 +1,671 @@
+{
+ "meta": {
+  "code": "bb",
+  "slug": "barbados",
+  "name": {
+   "en": "Barbados"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/bb/emblem.png",
+  "flag": "/countries/bb/flag.png"
+ },
+ "chamber": {
+  "en": "House of Assembly"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "grantley-herbert-adams": {
+   "name": {
+    "en": "Grantley Herbert Adams"
+   },
+   "photo": "/countries/bb/pm/grantley-herbert-adams.jpg"
+  },
+  "errol-barrow": {
+   "name": {
+    "en": "Errol Barrow"
+   },
+   "photo": "/countries/bb/pm/errol-barrow.jpg"
+  },
+  "tom-adams": {
+   "name": {
+    "en": "Tom Adams"
+   },
+   "photo": "/countries/bb/pm/tom-adams.jpg"
+  },
+  "lloyd-erskine-sandiford": {
+   "name": {
+    "en": "Lloyd Erskine Sandiford"
+   },
+   "photo": "/countries/bb/pm/lloyd-erskine-sandiford.jpg"
+  },
+  "owen-arthur": {
+   "name": {
+    "en": "Owen Arthur"
+   },
+   "photo": "/countries/bb/pm/owen-arthur.jpg"
+  },
+  "david-thompson": {
+   "name": {
+    "en": "David Thompson"
+   },
+   "photo": "/countries/bb/pm/david-thompson.jpg"
+  },
+  "freundel-stuart": {
+   "name": {
+    "en": "Freundel Stuart"
+   },
+   "photo": "/countries/bb/pm/freundel-stuart.jpg"
+  },
+  "mia-mottley": {
+   "name": {
+    "en": "Mia Mottley"
+   },
+   "photo": "/countries/bb/pm/mia-mottley.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1951–1956",
+   "year": 1953,
+   "pm": "grantley-herbert-adams",
+   "seats": 24,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "barbados-national-party",
+     "name": {
+      "en": "Barbados National Party"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#AA00D4"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "west-indian-national-congress-party",
+     "name": {
+      "en": "West Indian National Congress Party"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#31859C"
+    }
+   ]
+  },
+  {
+   "term": "1956–1961",
+   "year": 1956,
+   "pm": "grantley-herbert-adams",
+   "seats": 24,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-national-party",
+     "name": {
+      "en": "Barbados National Party"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#AA00D4"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1961–1966",
+   "year": 1961,
+   "pm": "grantley-herbert-adams",
+   "seats": 24,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "barbados-national-party",
+     "name": {
+      "en": "Barbados National Party"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#AA00D4"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1966–1971",
+   "year": 1966,
+   "pm": "errol-barrow",
+   "seats": 24,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "barbados-national-party",
+     "name": {
+      "en": "Barbados National Party"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#AA00D4"
+    }
+   ]
+  },
+  {
+   "term": "1971–1976",
+   "year": 1971,
+   "pm": "errol-barrow",
+   "seats": 24,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 18,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "1976–1981",
+   "year": 1976,
+   "pm": "tom-adams",
+   "seats": 24,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "1981–1986",
+   "year": 1981,
+   "pm": "tom-adams",
+   "seats": 27,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "1986–1991",
+   "year": 1986,
+   "pm": "errol-barrow",
+   "seats": 27,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 24,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "1986–1991",
+   "year": 1987,
+   "pm": "lloyd-erskine-sandiford",
+   "seats": 27,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 24,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "1991–1994",
+   "year": 1991,
+   "pm": "lloyd-erskine-sandiford",
+   "seats": 28,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 18,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1994,
+   "pm": "owen-arthur",
+   "seats": 28,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "national-democratic-party",
+     "name": {
+      "en": "National Democratic Party"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#4F81BD"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 1999,
+   "pm": "owen-arthur",
+   "seats": 28,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "2003–2008",
+   "year": 2003,
+   "pm": "owen-arthur",
+   "seats": 30,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    },
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#FFD700"
+    }
+   ]
+  },
+  {
+   "term": "2008–2013",
+   "year": 2008,
+   "pm": "david-thompson",
+   "seats": 30,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 20,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "2008–2013",
+   "year": 2010,
+   "pm": "freundel-stuart",
+   "seats": 30,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 20,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "2013–2018",
+   "year": 2013,
+   "pm": "freundel-stuart",
+   "seats": 30,
+   "results": [
+    {
+     "id": "democratic-labour-party",
+     "name": {
+      "en": "Democratic Labour Party"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#FFD700"
+    },
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2018,
+   "pm": "mia-mottley",
+   "seats": 30,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2022,
+   "pm": "mia-mottley",
+   "seats": 30,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "mia-mottley",
+   "seats": 30,
+   "results": [
+    {
+     "id": "barbados-labour-party",
+     "name": {
+      "en": "Barbados Labour Party"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#EC2227"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Barbadian_general_election"
+  }
+ ],
+ "credits": [
+  "Grantley Herbert Adams: The National Archives UK, No restrictions, via Wikimedia Commons",
+  "Lloyd Erskine Sandiford: White House Communications Agency, Public domain, via Wikimedia Commons",
+  "Errol Barrow: Democratic Labour Party, Public domain, via Wikimedia Commons",
+  "Tom Adams: Barbados Labour Party, Public domain, via Wikimedia Commons",
+  "David Thompson: Copyright by World Economic Forum . Photo by Edgar Alberto Domínguez Cataño (editorgeneral@fotoeditores.com), CC BY-SA 2.0, via Wikimedia Commons",
+  "Mia Mottley: Lula Oficial, CC BY-SA 4.0, via Wikimedia Commons",
+  "Freundel Stuart: International Telecommunication Union, CC BY 2.0, via Wikimedia Commons",
+  "Owen Arthur: Unknown, Public domain, via Wikimedia Commons"
+ ]
+}

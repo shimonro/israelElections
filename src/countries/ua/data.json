@@ -1,0 +1,2387 @@
+{
+ "meta": {
+  "code": "ua",
+  "slug": "ukraine",
+  "name": {
+   "en": "Ukraine",
+   "uk": "Україна"
+  },
+  "languages": [
+   "en",
+   "uk"
+  ],
+  "emblem": "/countries/ua/emblem.png",
+  "flag": "/countries/ua/flag.png"
+ },
+ "chamber": {
+  "en": "Verkhovna Rada",
+  "uk": "Верховна Рада України"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "uk": "Прем'єр-міністр України"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "uk": "ліві"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "uk": "лівоцентризм"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "uk": "центризм"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "uk": "правоцентризм"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "uk": "права політика"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "uk": "ультраправі"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "valerii-pustovoitenko": {
+   "name": {
+    "en": "Valerii Pustovoitenko",
+    "uk": "Валерій Пустовойтенко"
+   },
+   "photo": "/countries/ua/pm/valerii-pustovoitenko.jpg"
+  },
+  "viktor-yushchenko": {
+   "name": {
+    "en": "Viktor Yushchenko",
+    "uk": "Віктор Ющенко"
+   },
+   "photo": "/countries/ua/pm/viktor-yushchenko.jpg"
+  },
+  "anatolii-kinakh": {
+   "name": {
+    "en": "Anatolii Kinakh",
+    "uk": "Анатолій Кінах"
+   },
+   "photo": "/countries/ua/pm/anatolii-kinakh.jpg"
+  },
+  "viktor-yanukovych": {
+   "name": {
+    "en": "Viktor Yanukovych",
+    "uk": "Віктор Янукович"
+   },
+   "photo": "/countries/ua/pm/viktor-yanukovych.jpg"
+  },
+  "yulia-tymoshenko": {
+   "name": {
+    "en": "Yulia Tymoshenko",
+    "uk": "Юлія Тимошенко"
+   },
+   "photo": "/countries/ua/pm/yulia-tymoshenko.jpg"
+  },
+  "yurii-yekhanurov": {
+   "name": {
+    "en": "Yurii Yekhanurov",
+    "uk": "Юрій Єхануров"
+   },
+   "photo": "/countries/ua/pm/yurii-yekhanurov.jpg"
+  },
+  "mykola-azarov": {
+   "name": {
+    "en": "Mykola Azarov",
+    "uk": "Микола Азаров"
+   },
+   "photo": "/countries/ua/pm/mykola-azarov.jpg"
+  },
+  "arsenii-yatseniuk": {
+   "name": {
+    "en": "Arsenii Yatseniuk",
+    "uk": "Арсеній Петрович Яценюк"
+   },
+   "photo": "/countries/ua/pm/arsenii-yatseniuk.jpg"
+  },
+  "volodymyr-hroisman": {
+   "name": {
+    "en": "Volodymyr Hroisman",
+    "uk": "Володимир Борисович Гройсман"
+   },
+   "photo": "/countries/ua/pm/volodymyr-hroisman.jpg"
+  },
+  "olexii-honcharuk": {
+   "name": {
+    "en": "Olexii Honcharuk",
+    "uk": "Олексій Валерійович Гончарук"
+   },
+   "photo": "/countries/ua/pm/olexii-honcharuk.jpg"
+  },
+  "denys-shmyhal": {
+   "name": {
+    "en": "Denys Shmyhal",
+    "uk": "Денис Анатолійович Шмигаль"
+   },
+   "photo": "/countries/ua/pm/denys-shmyhal.jpg"
+  },
+  "yulia-svyrydenko": {
+   "name": {
+    "en": "Yulia Svyrydenko",
+    "uk": "Юлія Анатоліївна Свириденко"
+   },
+   "photo": "/countries/ua/pm/yulia-svyrydenko.jpg"
+  },
+  "serhii-koretskyi": {
+   "name": {
+    "en": "Serhii Koretskyi",
+    "uk": "Сергій Федорович Корецький"
+   },
+   "photo": "/countries/ua/pm/serhii-koretskyi.webp"
+  }
+ },
+ "terms": [
+  {
+   "term": "1998–2002",
+   "year": 1998,
+   "pm": "valerii-pustovoitenko",
+   "seats": 450,
+   "results": [
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 121,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 111,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-s-movement-of-ukraine",
+     "name": {
+      "en": "People's Movement of Ukraine",
+      "uk": "Народний рух України"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#0091D5"
+    },
+    {
+     "id": "socialist-party-peasant-party",
+     "name": {
+      "en": "Socialist Party – Peasant Party",
+      "uk": "Виборчий блок Соціалістичної партії України та Селянської партії України «За правду, за народ, за Україну!» (1998)"
+     },
+     "seats": 34,
+     "bloc": "left",
+     "color": "#F6584D"
+    },
+    {
+     "id": "people-s-democratic-party",
+     "name": {
+      "en": "People's Democratic Party",
+      "uk": "Народно-демократична партія"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#87C86E"
+    },
+    {
+     "id": "hromada",
+     "name": {
+      "en": "Hromada",
+      "uk": "Всеукраїнське об'єднання «Громада»"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#FD8401"
+    },
+    {
+     "id": "party-of-greens-of-ukraine",
+     "name": {
+      "en": "Party of Greens of Ukraine",
+      "uk": "Партія зелених України"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#02A24E"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "progressive-socialist-party-of-ukraine",
+     "name": {
+      "en": "Progressive Socialist Party of Ukraine",
+      "uk": "Прогресивна соціалістична партія України"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#EF1635"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "uk": "Народна партія"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#009CE0"
+    },
+    {
+     "id": "national-front",
+     "name": {
+      "en": "National Front"
+     },
+     "seats": 5,
+     "bloc": "right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "reforms-and-order-party",
+     "name": {
+      "en": "Reforms and Order Party",
+      "uk": "Реформи і порядок"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#2581CC"
+    },
+    {
+     "id": "forward-ukraine",
+     "name": {
+      "en": "Forward Ukraine!"
+     },
+     "seats": 2,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "all-ukrainian-union-cherkashchany",
+     "name": {
+      "en": "Christian Democratic Party of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Черкащани»"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#222629"
+    },
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "laborious-ukraine",
+     "name": {
+      "en": "Laborious Ukraine"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "razom",
+     "name": {
+      "en": "Razom"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bloc-of-democratic-parties-nep",
+     "name": {
+      "en": "Bloc of Democratic Parties – NEP"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "slon-social-liberal-association",
+     "name": {
+      "en": "SLON – Social Liberal Association"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "soyuz",
+     "name": {
+      "en": "Soyuz",
+      "uk": "Союз"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#302686"
+    },
+    {
+     "id": "fewer-words",
+     "name": {
+      "en": "Fewer Words"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 1999,
+   "pm": "viktor-yushchenko",
+   "seats": 450,
+   "results": [
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 121,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 111,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-s-movement-of-ukraine",
+     "name": {
+      "en": "People's Movement of Ukraine",
+      "uk": "Народний рух України"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#0091D5"
+    },
+    {
+     "id": "socialist-party-peasant-party",
+     "name": {
+      "en": "Socialist Party – Peasant Party",
+      "uk": "Виборчий блок Соціалістичної партії України та Селянської партії України «За правду, за народ, за Україну!» (1998)"
+     },
+     "seats": 34,
+     "bloc": "left",
+     "color": "#F6584D"
+    },
+    {
+     "id": "people-s-democratic-party",
+     "name": {
+      "en": "People's Democratic Party",
+      "uk": "Народно-демократична партія"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#87C86E"
+    },
+    {
+     "id": "hromada",
+     "name": {
+      "en": "Hromada",
+      "uk": "Всеукраїнське об'єднання «Громада»"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#FD8401"
+    },
+    {
+     "id": "party-of-greens-of-ukraine",
+     "name": {
+      "en": "Party of Greens of Ukraine",
+      "uk": "Партія зелених України"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#02A24E"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "progressive-socialist-party-of-ukraine",
+     "name": {
+      "en": "Progressive Socialist Party of Ukraine",
+      "uk": "Прогресивна соціалістична партія України"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#EF1635"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "uk": "Народна партія"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#009CE0"
+    },
+    {
+     "id": "national-front",
+     "name": {
+      "en": "National Front"
+     },
+     "seats": 5,
+     "bloc": "right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "reforms-and-order-party",
+     "name": {
+      "en": "Reforms and Order Party",
+      "uk": "Реформи і порядок"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#2581CC"
+    },
+    {
+     "id": "forward-ukraine",
+     "name": {
+      "en": "Forward Ukraine!"
+     },
+     "seats": 2,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "all-ukrainian-union-cherkashchany",
+     "name": {
+      "en": "Christian Democratic Party of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Черкащани»"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#222629"
+    },
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "laborious-ukraine",
+     "name": {
+      "en": "Laborious Ukraine"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "razom",
+     "name": {
+      "en": "Razom"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bloc-of-democratic-parties-nep",
+     "name": {
+      "en": "Bloc of Democratic Parties – NEP"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "slon-social-liberal-association",
+     "name": {
+      "en": "SLON – Social Liberal Association"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "soyuz",
+     "name": {
+      "en": "Soyuz",
+      "uk": "Союз"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#302686"
+    },
+    {
+     "id": "fewer-words",
+     "name": {
+      "en": "Fewer Words"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 2001,
+   "pm": "anatolii-kinakh",
+   "seats": 450,
+   "results": [
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 121,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 111,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-s-movement-of-ukraine",
+     "name": {
+      "en": "People's Movement of Ukraine",
+      "uk": "Народний рух України"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#0091D5"
+    },
+    {
+     "id": "socialist-party-peasant-party",
+     "name": {
+      "en": "Socialist Party – Peasant Party",
+      "uk": "Виборчий блок Соціалістичної партії України та Селянської партії України «За правду, за народ, за Україну!» (1998)"
+     },
+     "seats": 34,
+     "bloc": "left",
+     "color": "#F6584D"
+    },
+    {
+     "id": "people-s-democratic-party",
+     "name": {
+      "en": "People's Democratic Party",
+      "uk": "Народно-демократична партія"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#87C86E"
+    },
+    {
+     "id": "hromada",
+     "name": {
+      "en": "Hromada",
+      "uk": "Всеукраїнське об'єднання «Громада»"
+     },
+     "seats": 24,
+     "bloc": "centre-left",
+     "color": "#FD8401"
+    },
+    {
+     "id": "party-of-greens-of-ukraine",
+     "name": {
+      "en": "Party of Greens of Ukraine",
+      "uk": "Партія зелених України"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#02A24E"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "progressive-socialist-party-of-ukraine",
+     "name": {
+      "en": "Progressive Socialist Party of Ukraine",
+      "uk": "Прогресивна соціалістична партія України"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#EF1635"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "uk": "Народна партія"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#009CE0"
+    },
+    {
+     "id": "national-front",
+     "name": {
+      "en": "National Front"
+     },
+     "seats": 5,
+     "bloc": "right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "reforms-and-order-party",
+     "name": {
+      "en": "Reforms and Order Party",
+      "uk": "Реформи і порядок"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#2581CC"
+    },
+    {
+     "id": "forward-ukraine",
+     "name": {
+      "en": "Forward Ukraine!"
+     },
+     "seats": 2,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "all-ukrainian-union-cherkashchany",
+     "name": {
+      "en": "Christian Democratic Party of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Черкащани»"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#222629"
+    },
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "laborious-ukraine",
+     "name": {
+      "en": "Laborious Ukraine"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "razom",
+     "name": {
+      "en": "Razom"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bloc-of-democratic-parties-nep",
+     "name": {
+      "en": "Bloc of Democratic Parties – NEP"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "slon-social-liberal-association",
+     "name": {
+      "en": "SLON – Social Liberal Association"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "soyuz",
+     "name": {
+      "en": "Soyuz",
+      "uk": "Союз"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#302686"
+    },
+    {
+     "id": "fewer-words",
+     "name": {
+      "en": "Fewer Words"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2002,
+   "pm": "anatolii-kinakh",
+   "seats": 450,
+   "results": [
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 113,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "for-united-ukraine",
+     "name": {
+      "en": "For United Ukraine!",
+      "uk": "За єдину Україну!"
+     },
+     "seats": 101,
+     "bloc": "centre",
+     "color": "#026CAA"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 94,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 64,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "socialist-party-of-ukraine",
+     "name": {
+      "en": "Socialist Party of Ukraine",
+      "uk": "Соціалістична партія України"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#640000"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "democratic-party-of-ukraine-democratic-union",
+     "name": {
+      "en": "Democratic Party of Ukraine–Democratic Union"
+     },
+     "seats": 4,
+     "bloc": "centre"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "ukrainian-marine-party",
+     "name": {
+      "en": "Ukrainian Marine Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#3249B3"
+    },
+    {
+     "id": "party-of-national-economic-development-of-ukraine",
+     "name": {
+      "en": "Party of National Economic Development of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Демократи»"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#EA38AF"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2002,
+   "pm": "viktor-yanukovych",
+   "seats": 450,
+   "results": [
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 113,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "for-united-ukraine",
+     "name": {
+      "en": "For United Ukraine!",
+      "uk": "За єдину Україну!"
+     },
+     "seats": 101,
+     "bloc": "centre",
+     "color": "#026CAA"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 94,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 64,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "socialist-party-of-ukraine",
+     "name": {
+      "en": "Socialist Party of Ukraine",
+      "uk": "Соціалістична партія України"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#640000"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "democratic-party-of-ukraine-democratic-union",
+     "name": {
+      "en": "Democratic Party of Ukraine–Democratic Union"
+     },
+     "seats": 4,
+     "bloc": "centre"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "ukrainian-marine-party",
+     "name": {
+      "en": "Ukrainian Marine Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#3249B3"
+    },
+    {
+     "id": "party-of-national-economic-development-of-ukraine",
+     "name": {
+      "en": "Party of National Economic Development of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Демократи»"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#EA38AF"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2005,
+   "pm": "yulia-tymoshenko",
+   "seats": 450,
+   "results": [
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 113,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "for-united-ukraine",
+     "name": {
+      "en": "For United Ukraine!",
+      "uk": "За єдину Україну!"
+     },
+     "seats": 101,
+     "bloc": "centre",
+     "color": "#026CAA"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 94,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 64,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "socialist-party-of-ukraine",
+     "name": {
+      "en": "Socialist Party of Ukraine",
+      "uk": "Соціалістична партія України"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#640000"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "democratic-party-of-ukraine-democratic-union",
+     "name": {
+      "en": "Democratic Party of Ukraine–Democratic Union"
+     },
+     "seats": 4,
+     "bloc": "centre"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "ukrainian-marine-party",
+     "name": {
+      "en": "Ukrainian Marine Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#3249B3"
+    },
+    {
+     "id": "party-of-national-economic-development-of-ukraine",
+     "name": {
+      "en": "Party of National Economic Development of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Демократи»"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#EA38AF"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2005,
+   "pm": "yurii-yekhanurov",
+   "seats": 450,
+   "results": [
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 113,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "for-united-ukraine",
+     "name": {
+      "en": "For United Ukraine!",
+      "uk": "За єдину Україну!"
+     },
+     "seats": 101,
+     "bloc": "centre",
+     "color": "#026CAA"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 94,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 64,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "social-democratic-party-of-ukraine-united",
+     "name": {
+      "en": "Social Democratic Party of Ukraine",
+      "uk": "Соціал-демократична партія України (об'єднана)"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#4B0082"
+    },
+    {
+     "id": "socialist-party-of-ukraine",
+     "name": {
+      "en": "Socialist Party of Ukraine",
+      "uk": "Соціалістична партія України"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#640000"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "democratic-party-of-ukraine-democratic-union",
+     "name": {
+      "en": "Democratic Party of Ukraine–Democratic Union"
+     },
+     "seats": 4,
+     "bloc": "centre"
+    },
+    {
+     "id": "unity",
+     "name": {
+      "en": "Unity"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "ukrainian-marine-party",
+     "name": {
+      "en": "Ukrainian Marine Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#3249B3"
+    },
+    {
+     "id": "party-of-national-economic-development-of-ukraine",
+     "name": {
+      "en": "Party of National Economic Development of Ukraine",
+      "uk": "Всеукраїнське об'єднання «Демократи»"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#EA38AF"
+    }
+   ]
+  },
+  {
+   "term": "2006–2007",
+   "year": 2006,
+   "pm": "viktor-yanukovych",
+   "seats": 450,
+   "results": [
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 186,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 129,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 81,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "socialist-party-of-ukraine",
+     "name": {
+      "en": "Socialist Party of Ukraine",
+      "uk": "Соціалістична партія України"
+     },
+     "seats": 33,
+     "bloc": "left",
+     "color": "#640000"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#B70100"
+    }
+   ]
+  },
+  {
+   "term": "2007–2012",
+   "year": 2007,
+   "pm": "yulia-tymoshenko",
+   "seats": 450,
+   "results": [
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 175,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 156,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 72,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 27,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "lytvyn-bloc",
+     "name": {
+      "en": "Lytvyn Bloc",
+      "uk": "Блок Литвина (2007)"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#01B8A4"
+    }
+   ]
+  },
+  {
+   "term": "2007–2012",
+   "year": 2010,
+   "pm": "mykola-azarov",
+   "seats": 450,
+   "results": [
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 175,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "yulia-tymoshenko-bloc",
+     "name": {
+      "en": "Yulia Tymoshenko Bloc",
+      "uk": "Блок Юлії Тимошенко"
+     },
+     "seats": 156,
+     "bloc": "centre-right",
+     "color": "#CC193B"
+    },
+    {
+     "id": "our-ukraine-people-s-self-defense-bloc",
+     "name": {
+      "en": "Our Ukraine – People's Self-Defense Bloc",
+      "uk": "Наша Україна — Народна самооборона"
+     },
+     "seats": 72,
+     "bloc": "centre-right",
+     "color": "#FFB000"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 27,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "lytvyn-bloc",
+     "name": {
+      "en": "Lytvyn Bloc",
+      "uk": "Блок Литвина (2007)"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#01B8A4"
+    }
+   ]
+  },
+  {
+   "term": "2012–2014",
+   "year": 2012,
+   "pm": "mykola-azarov",
+   "seats": 450,
+   "results": [
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 185,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 101,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 43,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "ukrainian-democratic-alliance-for-reform",
+     "name": {
+      "en": "Ukrainian Democratic Alliance for Reform",
+      "uk": "УДАР"
+     },
+     "seats": 40,
+     "bloc": "centre",
+     "color": "#C93732"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 37,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 32,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "andriy-baloha-s-team",
+     "name": {
+      "en": "Andriy Baloha's Team",
+      "uk": "Єдиний центр"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "uk": "Народна партія"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#009CE0"
+    },
+    {
+     "id": "radical-party-of-oleh-liashko",
+     "name": {
+      "en": "Radical Party of Oleh Liashko",
+      "uk": "Радикальна партія Олега Ляшка"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F3534D"
+    },
+    {
+     "id": "soyuz",
+     "name": {
+      "en": "Soyuz",
+      "uk": "Союз"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#302686"
+    }
+   ]
+  },
+  {
+   "term": "2012–2014",
+   "year": 2014,
+   "pm": "arsenii-yatseniuk",
+   "seats": 450,
+   "results": [
+    {
+     "id": "party-of-regions",
+     "name": {
+      "en": "Party of Regions",
+      "uk": "Партія регіонів"
+     },
+     "seats": 185,
+     "bloc": "centre-right",
+     "color": "#003F81"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 101,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 43,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "ukrainian-democratic-alliance-for-reform",
+     "name": {
+      "en": "Ukrainian Democratic Alliance for Reform",
+      "uk": "УДАР"
+     },
+     "seats": 40,
+     "bloc": "centre",
+     "color": "#C93732"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 37,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "communist-party-of-ukraine",
+     "name": {
+      "en": "Communist Party of Ukraine",
+      "uk": "Комуністична партія України"
+     },
+     "seats": 32,
+     "bloc": "left",
+     "color": "#B70100"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "andriy-baloha-s-team",
+     "name": {
+      "en": "Andriy Baloha's Team",
+      "uk": "Єдиний центр"
+     },
+     "seats": 3,
+     "bloc": "centre"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "uk": "Народна партія"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#009CE0"
+    },
+    {
+     "id": "radical-party-of-oleh-liashko",
+     "name": {
+      "en": "Radical Party of Oleh Liashko",
+      "uk": "Радикальна партія Олега Ляшка"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F3534D"
+    },
+    {
+     "id": "soyuz",
+     "name": {
+      "en": "Soyuz",
+      "uk": "Союз"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#302686"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2014,
+   "pm": "arsenii-yatseniuk",
+   "seats": 423,
+   "results": [
+    {
+     "id": "european-solidarity",
+     "name": {
+      "en": "European Solidarity",
+      "uk": "Європейська Солідарність"
+     },
+     "seats": 131,
+     "bloc": "centre-right",
+     "color": "#1B3892"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 97,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-s-front",
+     "name": {
+      "en": "People's Front",
+      "uk": "Народний фронт"
+     },
+     "seats": 82,
+     "bloc": "right",
+     "color": "#E0BF40"
+    },
+    {
+     "id": "self-reliance",
+     "name": {
+      "en": "Self Reliance",
+      "uk": "Самопоміч"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#006B2D"
+    },
+    {
+     "id": "opposition-bloc",
+     "name": {
+      "en": "Opposition Bloc",
+      "uk": "Опозиційний блок"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#004DA5"
+    },
+    {
+     "id": "radical-party-of-oleh-liashko",
+     "name": {
+      "en": "Radical Party of Oleh Liashko",
+      "uk": "Радикальна партія Олега Ляшка"
+     },
+     "seats": 22,
+     "bloc": "centre",
+     "color": "#F3534D"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 6,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "strong-ukraine",
+     "name": {
+      "en": "Strong Ukraine",
+      "uk": "Сильна Україна"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#0080FF"
+    },
+    {
+     "id": "spade",
+     "name": {
+      "en": "Spade",
+      "uk": "Всеукраїнське аграрне об'єднання «Заступ»"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#4C834C"
+    },
+    {
+     "id": "right-sector",
+     "name": {
+      "en": "Right Sector",
+      "uk": "Правий сектор"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#110C17"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2016,
+   "pm": "volodymyr-hroisman",
+   "seats": 423,
+   "results": [
+    {
+     "id": "european-solidarity",
+     "name": {
+      "en": "European Solidarity",
+      "uk": "Європейська Солідарність"
+     },
+     "seats": 131,
+     "bloc": "centre-right",
+     "color": "#1B3892"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 97,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "people-s-front",
+     "name": {
+      "en": "People's Front",
+      "uk": "Народний фронт"
+     },
+     "seats": 82,
+     "bloc": "right",
+     "color": "#E0BF40"
+    },
+    {
+     "id": "self-reliance",
+     "name": {
+      "en": "Self Reliance",
+      "uk": "Самопоміч"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#006B2D"
+    },
+    {
+     "id": "opposition-bloc",
+     "name": {
+      "en": "Opposition Bloc",
+      "uk": "Опозиційний блок"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#004DA5"
+    },
+    {
+     "id": "radical-party-of-oleh-liashko",
+     "name": {
+      "en": "Radical Party of Oleh Liashko",
+      "uk": "Радикальна партія Олега Ляшка"
+     },
+     "seats": 22,
+     "bloc": "centre",
+     "color": "#F3534D"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 6,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "strong-ukraine",
+     "name": {
+      "en": "Strong Ukraine",
+      "uk": "Сильна Україна"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#0080FF"
+    },
+    {
+     "id": "spade",
+     "name": {
+      "en": "Spade",
+      "uk": "Всеукраїнське аграрне об'єднання «Заступ»"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#4C834C"
+    },
+    {
+     "id": "right-sector",
+     "name": {
+      "en": "Right Sector",
+      "uk": "Правий сектор"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#110C17"
+    }
+   ]
+  },
+  {
+   "term": "2019–",
+   "year": 2019,
+   "pm": "olexii-honcharuk",
+   "seats": 424,
+   "results": [
+    {
+     "id": "servant-of-the-people",
+     "name": {
+      "en": "Servant of the People",
+      "uk": "Слуга народу"
+     },
+     "seats": 254,
+     "bloc": "centre",
+     "color": "#38B34A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 46,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "opposition-platform-for-life",
+     "name": {
+      "en": "Opposition Platform — For Life",
+      "uk": "Опозиційна платформа — За життя"
+     },
+     "seats": 43,
+     "bloc": "centre",
+     "color": "#1B62B0"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "european-solidarity",
+     "name": {
+      "en": "European Solidarity",
+      "uk": "Європейська Солідарність"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#1B3892"
+    },
+    {
+     "id": "holos",
+     "name": {
+      "en": "Holos",
+      "uk": "Голос"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#FA4616"
+    },
+    {
+     "id": "opposition-bloc-2019",
+     "name": {
+      "en": "Opposition Bloc",
+      "uk": "Партія миру та розвитку"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#2F52A0"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "self-reliance",
+     "name": {
+      "en": "Self Reliance",
+      "uk": "Самопоміч"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#006B2D"
+    },
+    {
+     "id": "andriy-baloha-s-team",
+     "name": {
+      "en": "Andriy Baloha's Team",
+      "uk": "Єдиний центр"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bila-tserkva-together",
+     "name": {
+      "en": "Bila Tserkva Together",
+      "uk": "Біла Церква разом"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E4022E"
+    }
+   ]
+  },
+  {
+   "term": "2019–",
+   "year": 2020,
+   "pm": "denys-shmyhal",
+   "seats": 424,
+   "results": [
+    {
+     "id": "servant-of-the-people",
+     "name": {
+      "en": "Servant of the People",
+      "uk": "Слуга народу"
+     },
+     "seats": 254,
+     "bloc": "centre",
+     "color": "#38B34A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 46,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "opposition-platform-for-life",
+     "name": {
+      "en": "Opposition Platform — For Life",
+      "uk": "Опозиційна платформа — За життя"
+     },
+     "seats": 43,
+     "bloc": "centre",
+     "color": "#1B62B0"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "european-solidarity",
+     "name": {
+      "en": "European Solidarity",
+      "uk": "Європейська Солідарність"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#1B3892"
+    },
+    {
+     "id": "holos",
+     "name": {
+      "en": "Holos",
+      "uk": "Голос"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#FA4616"
+    },
+    {
+     "id": "opposition-bloc-2019",
+     "name": {
+      "en": "Opposition Bloc",
+      "uk": "Партія миру та розвитку"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#2F52A0"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "self-reliance",
+     "name": {
+      "en": "Self Reliance",
+      "uk": "Самопоміч"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#006B2D"
+    },
+    {
+     "id": "andriy-baloha-s-team",
+     "name": {
+      "en": "Andriy Baloha's Team",
+      "uk": "Єдиний центр"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bila-tserkva-together",
+     "name": {
+      "en": "Bila Tserkva Together",
+      "uk": "Біла Церква разом"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E4022E"
+    }
+   ]
+  },
+  {
+   "term": "2019–",
+   "year": 2025,
+   "pm": "yulia-svyrydenko",
+   "seats": 424,
+   "results": [
+    {
+     "id": "servant-of-the-people",
+     "name": {
+      "en": "Servant of the People",
+      "uk": "Слуга народу"
+     },
+     "seats": 254,
+     "bloc": "centre",
+     "color": "#38B34A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 46,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "opposition-platform-for-life",
+     "name": {
+      "en": "Opposition Platform — For Life",
+      "uk": "Опозиційна платформа — За життя"
+     },
+     "seats": 43,
+     "bloc": "centre",
+     "color": "#1B62B0"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "european-solidarity",
+     "name": {
+      "en": "European Solidarity",
+      "uk": "Європейська Солідарність"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#1B3892"
+    },
+    {
+     "id": "holos",
+     "name": {
+      "en": "Holos",
+      "uk": "Голос"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#FA4616"
+    },
+    {
+     "id": "opposition-bloc-2019",
+     "name": {
+      "en": "Opposition Bloc",
+      "uk": "Партія миру та розвитку"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#2F52A0"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "self-reliance",
+     "name": {
+      "en": "Self Reliance",
+      "uk": "Самопоміч"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#006B2D"
+    },
+    {
+     "id": "andriy-baloha-s-team",
+     "name": {
+      "en": "Andriy Baloha's Team",
+      "uk": "Єдиний центр"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bila-tserkva-together",
+     "name": {
+      "en": "Bila Tserkva Together",
+      "uk": "Біла Церква разом"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E4022E"
+    }
+   ]
+  },
+  {
+   "term": "2019–",
+   "year": 2026,
+   "pm": "serhii-koretskyi",
+   "seats": 424,
+   "results": [
+    {
+     "id": "servant-of-the-people",
+     "name": {
+      "en": "Servant of the People",
+      "uk": "Слуга народу"
+     },
+     "seats": 254,
+     "bloc": "centre",
+     "color": "#38B34A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 46,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "opposition-platform-for-life",
+     "name": {
+      "en": "Opposition Platform — For Life",
+      "uk": "Опозиційна платформа — За життя"
+     },
+     "seats": 43,
+     "bloc": "centre",
+     "color": "#1B62B0"
+    },
+    {
+     "id": "batkivshchyna",
+     "name": {
+      "en": "Batkivshchyna",
+      "uk": "Всеукраїнське об'єднання «Батьківщина»"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#ED1C24"
+    },
+    {
+     "id": "european-solidarity",
+     "name": {
+      "en": "European Solidarity",
+      "uk": "Європейська Солідарність"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#1B3892"
+    },
+    {
+     "id": "holos",
+     "name": {
+      "en": "Holos",
+      "uk": "Голос"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#FA4616"
+    },
+    {
+     "id": "opposition-bloc-2019",
+     "name": {
+      "en": "Opposition Bloc",
+      "uk": "Партія миру та розвитку"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#2F52A0"
+    },
+    {
+     "id": "svoboda",
+     "name": {
+      "en": "Svoboda",
+      "uk": "Всеукраїнське об'єднання «Свобода»"
+     },
+     "seats": 1,
+     "bloc": "far-right",
+     "color": "#0E294D"
+    },
+    {
+     "id": "self-reliance",
+     "name": {
+      "en": "Self Reliance",
+      "uk": "Самопоміч"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#006B2D"
+    },
+    {
+     "id": "andriy-baloha-s-team",
+     "name": {
+      "en": "Andriy Baloha's Team",
+      "uk": "Єдиний центр"
+     },
+     "seats": 1,
+     "bloc": "centre"
+    },
+    {
+     "id": "bila-tserkva-together",
+     "name": {
+      "en": "Bila Tserkva Together",
+      "uk": "Біла Церква разом"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E4022E"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2019_Ukrainian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Valerii Pustovoitenko: Vics77, CC BY-SA 4.0, via Wikimedia Commons",
+  "Viktor Yushchenko: Secretariat of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+  "Anatolii Kinakh: Телеканал САТ-ПлюсЄ. Бондаренко, О. Нечепуренко, CC BY 3.0, via Wikimedia Commons",
+  "Viktor Yanukovych: Administration of the President of Ukraine, CC BY 4.0, via Wikimedia Commons",
+  "Mykola Azarov: Saeima, CC BY-SA 2.0, via Wikimedia Commons",
+  "Yurii Yekhanurov: Nickispeaki, CC BY-SA 3.0, via Wikimedia Commons",
+  "Yulia Tymoshenko: European People's Party, CC BY 2.0, via Wikimedia Commons",
+  "Arsenii Yatseniuk: Andrew Kravchenko, CC BY-SA 3.0, via Wikimedia Commons",
+  "Volodymyr Hroisman: Владислав Мусієнко, CC BY 4.0, via Wikimedia Commons",
+  "Olexii Honcharuk: www.kmu.gov.ua, CC BY 4.0, via Wikimedia Commons",
+  "Denys Shmyhal: Сергей Харченко / Пресс-служба Правительства Украины, CC BY 4.0, via Wikimedia Commons",
+  "Yulia Svyrydenko: Stenbocki maja, CC BY 4.0, via Wikimedia Commons",
+  "Serhii Koretskyi: НАК «Нафтогаз України», CC BY 4.0, via Wikimedia Commons"
+ ]
+}

@@ -1,0 +1,710 @@
+{
+  "code": "ge",
+  "slug": "georgia",
+  "name": {
+    "en": "Georgia",
+    "ka": "საქართველო"
+  },
+  "languages": [
+    "en",
+    "ka"
+  ],
+  "from": 1992,
+  "wikidata": "Q4962",
+  "office": "Q1975365",
+  "chamber": {
+    "en": "Parliament",
+    "ka": "საქართველოს პარლამენტი"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "ka": "საქართველოს პრემიერ-მინისტრი"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "ka": "მემარჯვენეობა"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Georgian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1995,
+      "wiki": "1995 Georgian parliamentary election",
+      "date": "1995-11-19",
+      "key": "1995"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Georgian parliamentary election",
+      "date": "1999-10-31",
+      "key": "1999"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Georgian parliamentary election",
+      "date": "2003-11-02",
+      "key": "2003"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Georgian parliamentary election",
+      "date": "2004-03-28",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Georgian parliamentary election",
+      "date": "2008-05-21",
+      "key": "2008"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Georgian parliamentary election",
+      "date": "2012-10-01",
+      "key": "2012"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Georgian parliamentary election",
+      "date": "2016-10-30",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Georgian parliamentary election",
+      "date": "2020-11-21",
+      "key": "2020"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Georgian parliamentary election",
+      "date": "2024-10-26",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1995,
+      "date": "1995-11-19",
+      "election": "1995",
+      "pm": "otar-patsatsia"
+    },
+    {
+      "year": 1999,
+      "date": "1999-10-31",
+      "election": "1999",
+      "pm": "otar-patsatsia"
+    },
+    {
+      "year": 2004,
+      "date": "2004-02-17",
+      "election": "2003",
+      "pm": "zurab-zhvania"
+    },
+    {
+      "year": 2004,
+      "date": "2004-03-28",
+      "election": "2004",
+      "pm": "zurab-zhvania"
+    },
+    {
+      "year": 2005,
+      "date": "2005-02-17",
+      "election": "2004",
+      "pm": "zurab-noghaideli"
+    },
+    {
+      "year": 2007,
+      "date": "2007-11-22",
+      "election": "2004",
+      "pm": "lado-gurgenidze"
+    },
+    {
+      "year": 2008,
+      "date": "2008-05-21",
+      "election": "2008",
+      "pm": "lado-gurgenidze"
+    },
+    {
+      "year": 2008,
+      "date": "2008-11-01",
+      "election": "2008",
+      "pm": "grigol-mgaloblishvili"
+    },
+    {
+      "year": 2009,
+      "date": "2009-02-06",
+      "election": "2008",
+      "pm": "nika-gilauri"
+    },
+    {
+      "year": 2012,
+      "date": "2012-07-04",
+      "election": "2008",
+      "pm": "vano-merabishvili"
+    },
+    {
+      "year": 2012,
+      "date": "2012-10-25",
+      "election": "2012",
+      "pm": "bidzina-ivanishvili"
+    },
+    {
+      "year": 2013,
+      "date": "2013-11-20",
+      "election": "2012",
+      "pm": "irakli-garibashvili"
+    },
+    {
+      "year": 2015,
+      "date": "2015-12-30",
+      "election": "2012",
+      "pm": "giorgi-kvirikashvili"
+    },
+    {
+      "year": 2016,
+      "date": "2016-10-30",
+      "election": "2016",
+      "pm": "giorgi-kvirikashvili"
+    },
+    {
+      "year": 2018,
+      "date": "2018-06-20",
+      "election": "2016",
+      "pm": "mamuka-bakhtadze"
+    },
+    {
+      "year": 2019,
+      "date": "2019-09-08",
+      "election": "2016",
+      "pm": "giorgi-gakharia"
+    },
+    {
+      "year": 2021,
+      "date": "2021-02-22",
+      "election": "2020",
+      "pm": "irakli-garibashvili"
+    },
+    {
+      "year": 2024,
+      "date": "2024-02-08",
+      "election": "2020",
+      "pm": "irakli-kobakhidze"
+    },
+    {
+      "year": 2024,
+      "date": "2024-10-26",
+      "election": "2024",
+      "pm": "irakli-kobakhidze"
+    }
+  ],
+  "pms": {
+    "tengiz-sigua": {
+      "wiki": "Tengiz Sigua",
+      "wikidata": "Q2018516",
+      "image": "Tengiz Sigua.png",
+      "name": {
+        "en": "Tengiz Sigua",
+        "ka": "თენგიზ სიგუა"
+      }
+    },
+    "otar-patsatsia": {
+      "wiki": "Otar Patsatsia",
+      "wikidata": "Q2920357",
+      "name": {
+        "en": "Otar Patsatsia",
+        "ka": "ოთარ ფაცაცია"
+      }
+    },
+    "zurab-zhvania": {
+      "wiki": "Zurab Zhvania",
+      "wikidata": "Q312493",
+      "image": "Surab Schwania.jpg",
+      "name": {
+        "en": "Zurab Zhvania",
+        "ka": "ზურაბ ჟვანია"
+      }
+    },
+    "zurab-noghaideli": {
+      "wiki": "Zurab Nogaideli",
+      "wikidata": "Q316238",
+      "image": "Zurab Nogaideli.jpg",
+      "name": {
+        "en": "Zurab Noghaideli",
+        "ka": "ზურაბ ნოღაიდელი"
+      }
+    },
+    "lado-gurgenidze": {
+      "wiki": "Lado Gurgenidze",
+      "wikidata": "Q337564",
+      "image": "Lado Gurgenidze (August 25, 2008).jpg",
+      "name": {
+        "en": "Lado Gurgenidze",
+        "ka": "ვლადიმერ გურგენიძე"
+      }
+    },
+    "grigol-mgaloblishvili": {
+      "wiki": "Grigol Mgaloblishvili",
+      "wikidata": "Q372721",
+      "image": "Grigol Mgaloblishvili (November 20, 2008) (A).jpg",
+      "name": {
+        "en": "Grigol Mgaloblishvili",
+        "ka": "გრიგოლ მგალობლიშვილი"
+      }
+    },
+    "nika-gilauri": {
+      "wiki": "Nika Gilauri",
+      "wikidata": "Q310942",
+      "image": "Nika Gilauri (Thailand, 21 April 2010).jpg",
+      "name": {
+        "en": "Nika Gilauri",
+        "ka": "ნიკოლოზ გილაური"
+      }
+    },
+    "vano-merabishvili": {
+      "wiki": "Vano Merabishvili",
+      "wikidata": "Q380730",
+      "image": "Ivane Merabishvili.jpg",
+      "name": {
+        "en": "Vano Merabishvili",
+        "ka": "ივანე მერაბიშვილი"
+      }
+    },
+    "bidzina-ivanishvili": {
+      "wiki": "Bidzina Ivanishvili",
+      "wikidata": "Q57794",
+      "image": "Solvita Āboltiņa tiekas ar Gruzijas premjerministru (cropped).jpg",
+      "name": {
+        "en": "Bidzina Ivanishvili",
+        "ka": "ბიძინა ივანიშვილი"
+      }
+    },
+    "irakli-garibashvili": {
+      "wiki": "Irakli Garibashvili",
+      "wikidata": "Q6066533",
+      "image": "Irakli Garibashvili Government Meeting (cropped).jpg",
+      "name": {
+        "en": "Irakli Garibashvili",
+        "ka": "ირაკლი ღარიბაშვილი"
+      }
+    },
+    "giorgi-kvirikashvili": {
+      "wiki": "Giorgi Kvirikashvili",
+      "wikidata": "Q15277881",
+      "image": "Giorgi Kvirikashvili in meeting with Iranian FM Javad Zarif.jpg",
+      "name": {
+        "en": "Giorgi Kvirikashvili",
+        "ka": "გიორგი კვირიკაშვილი"
+      }
+    },
+    "mamuka-bakhtadze": {
+      "wiki": "Mamuka Bakhtadze",
+      "wikidata": "Q54982996",
+      "image": "Mamuka Bakhtadze MSC 2019.jpg",
+      "name": {
+        "en": "Mamuka Bakhtadze",
+        "ka": "მამუკა ბახტაძე"
+      }
+    },
+    "giorgi-gakharia": {
+      "wiki": "Giorgi Gakharia",
+      "wikidata": "Q43287680",
+      "image": "Giorgi Gakharia (cropped).jpg",
+      "name": {
+        "en": "Giorgi Gakharia",
+        "ka": "გიორგი გახარია"
+      }
+    },
+    "irakli-kobakhidze": {
+      "wiki": "Irakli Kobakhidze",
+      "wikidata": "Q27885302",
+      "image": "Irakli Kobakhidze, Georgian Prime Minister, at the European Commission.jpg",
+      "name": {
+        "en": "Irakli Kobakhidze",
+        "ka": "ირაკლი კობახიძე"
+      }
+    }
+  },
+  "parties": {
+    "Independent": {
+      "key": "independent",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independent"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Union of Citizens of Georgia": {
+      "key": "union-of-citizens-of-georgia",
+      "wikidata": "Q639395",
+      "name": {
+        "en": "Union of Citizens of Georgia",
+        "ka": "საქართველოს მოქალაქეთა კავშირი"
+      },
+      "bloc": "centre-left",
+      "color": "#231577"
+    },
+    "National Democratic Party (Georgia)": {
+      "key": "national-democratic-party",
+      "wikidata": "Q2331103",
+      "name": {
+        "en": "National Democratic Party",
+        "ka": "ეროვნულ-დემოკრატიული პარტია"
+      },
+      "bloc": "centre-right",
+      "color": "#B5011E"
+    },
+    "Democratic Union for Revival": {
+      "key": "democratic-union-for-revival",
+      "wikidata": "Q1367178",
+      "name": {
+        "en": "Democratic Union for Revival",
+        "ka": "დემოკრატიული აღორძინების კავშირი"
+      },
+      "bloc": "centre-left",
+      "color": "#1F2563"
+    },
+    "Union of Georgian Traditionalists": {
+      "key": "union-of-georgian-traditionalists",
+      "wikidata": "Q7886600",
+      "name": {
+        "en": "Union of Georgian Traditionalists",
+        "ka": "ქართველ ტრადიციონალისტთა კავშირი"
+      },
+      "bloc": "other",
+      "color": "#740144"
+    },
+    "Socialist Party of Georgia": {
+      "key": "socialist-party-of-georgia",
+      "name": {
+        "en": "Socialist Party of Georgia"
+      },
+      "bloc": "other"
+    },
+    "Georgian Union of Reformers–National Consent Bloc": {
+      "key": "georgian-union-of-reformers-national-consent-bloc",
+      "name": {
+        "en": "Georgian Union of Reformers–National Consent Bloc"
+      },
+      "bloc": "other"
+    },
+    "Political Union Support": {
+      "key": "political-union-support",
+      "name": {
+        "en": "Political Union Support"
+      },
+      "bloc": "other"
+    },
+    "Republican Party of Georgia": {
+      "key": "republican-party-of-georgia",
+      "wikidata": "Q1429418",
+      "name": {
+        "en": "Republican Party of Georgia",
+        "ka": "საქართველოს რესპუბლიკური პარტია"
+      },
+      "bloc": "centre-right",
+      "color": "#f6741e"
+    },
+    "Progress Bloc": {
+      "key": "progress-bloc",
+      "name": {
+        "en": "Progress Bloc"
+      },
+      "bloc": "other"
+    },
+    "Union for Law-Governed State": {
+      "key": "union-for-law-governed-state",
+      "name": {
+        "en": "Union for Law-Governed State"
+      },
+      "bloc": "other"
+    },
+    "All-Georgian Political Organisation Lemi": {
+      "key": "all-georgian-political-organisation-lemi",
+      "name": {
+        "en": "All-Georgian Political Organisation Lemi"
+      },
+      "bloc": "other"
+    },
+    "Independents": {
+      "key": "independent",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Revival Bloc (UDR–SPG–UGT–KGS–GFUM–MGSVN)": {
+      "key": "revival-bloc",
+      "name": {
+        "en": "Revival Bloc"
+      },
+      "bloc": "centre-left"
+    },
+    "Industry Will Save Georgia": {
+      "key": "industry-will-save-georgia",
+      "wikidata": "Q13612721",
+      "name": {
+        "en": "Industry Will Save Georgia",
+        "ka": "მრეწველობა გადაარჩენს საქართველოს"
+      },
+      "bloc": "centre-right",
+      "color": "#5E1317"
+    },
+    "Georgian Labour Party": {
+      "key": "georgian-labour-party",
+      "wikidata": "Q1509468",
+      "name": {
+        "en": "Georgian Labour Party",
+        "ka": "საქართველოს ლეიბორისტული პარტია"
+      },
+      "bloc": "centre-left",
+      "color": "#E1073B"
+    },
+    "United National Movement (Georgia)": {
+      "key": "united-national-movement",
+      "wikidata": "Q1057495",
+      "name": {
+        "en": "United National Movement",
+        "ka": "ერთიანი ნაციონალური მოძრაობა"
+      },
+      "bloc": "centre-right",
+      "color": "#BC0000"
+    },
+    "Burjanadze-Democrats": {
+      "key": "burjanadze-democrats",
+      "wikidata": "Q4998894",
+      "name": {
+        "en": "Burjanadze-Democrats"
+      },
+      "bloc": "centre-right",
+      "color": "#2442B4"
+    },
+    "New Rights Party": {
+      "key": "new-rights-party",
+      "wikidata": "Q3103162",
+      "name": {
+        "en": "New Rights Party",
+        "ka": "ახალი მემარჯვენეები"
+      },
+      "bloc": "centre-right",
+      "color": "#8CD309"
+    },
+    "National Movement Democrats": {
+      "key": "national-movement-democrats",
+      "name": {
+        "en": "National Movement Democrats"
+      },
+      "bloc": "other"
+    },
+    "National Movement–Democrats": {
+      "key": "national-movement-democrats-2",
+      "name": {
+        "en": "National Movement–Democrats"
+      },
+      "bloc": "centre-right"
+    },
+    "Rightist Opposition (Rightists–Industrialists)": {
+      "key": "rightist-opposition",
+      "name": {
+        "en": "Rightist Opposition"
+      },
+      "bloc": "centre-right"
+    },
+    "United National Council": {
+      "key": "united-national-council",
+      "wikidata": "Q2515222",
+      "name": {
+        "en": "United National Council",
+        "ka": "ერთიანი სახალხო მოძრაობის ეროვნული საბჭო"
+      },
+      "bloc": "centre",
+      "color": "#225BA8"
+    },
+    "Christian-Democratic Movement (Georgia)": {
+      "key": "christian-democratic-movement",
+      "wikidata": "Q3651346",
+      "name": {
+        "en": "Christian-Democratic Movement",
+        "ka": "ქრისტიან-დემოკრატიული მოძრაობა"
+      },
+      "bloc": "centre-right",
+      "color": "#881532"
+    },
+    "Georgian Dream": {
+      "key": "georgian-dream",
+      "wikidata": "Q46516",
+      "name": {
+        "en": "Georgian Dream",
+        "ka": "ქართული ოცნება — დემოკრატიული საქართველო"
+      },
+      "bloc": "centre",
+      "color": "#27509C"
+    },
+    "Alliance of Patriots of Georgia, United Opposition": {
+      "key": "alliance-of-patriots-of-georgia-united-opposition",
+      "wikidata": "Q22093572",
+      "name": {
+        "en": "Alliance of Patriots of Georgia, United Opposition",
+        "ka": "საქართველოს პატრიოტთა ალიანსი"
+      },
+      "bloc": "right",
+      "color": "#BBAF00"
+    },
+    "Strength is in Unity": {
+      "key": "strength-is-in-unity",
+      "wikidata": "Q56274263",
+      "name": {
+        "en": "Strength is in Unity",
+        "ka": "ძალა ერთობაშია"
+      },
+      "bloc": "centre",
+      "color": "#6000A5"
+    },
+    "European Georgia — Movement for Liberty": {
+      "key": "european-georgia-movement-for-liberty",
+      "wikidata": "Q28408322",
+      "name": {
+        "en": "European Georgia — Movement for Liberty",
+        "ka": "ევროპული საქართველო"
+      },
+      "bloc": "centre-right",
+      "color": "#073451"
+    },
+    "Lelo for Georgia": {
+      "key": "lelo-for-georgia",
+      "wikidata": "Q84628662",
+      "name": {
+        "en": "Lelo for Georgia",
+        "ka": "ლელო საქართველოსთვის"
+      },
+      "bloc": "centre",
+      "color": "#F0CE0D"
+    },
+    "Strategy Aghmashenebeli": {
+      "key": "strategy-aghmashenebeli",
+      "wikidata": "Q48988210",
+      "name": {
+        "en": "Strategy Aghmashenebeli",
+        "ka": "სტრატეგია აღმაშენებელი"
+      },
+      "bloc": "centre",
+      "color": "#FF0000"
+    },
+    "Alliance of Patriots of Georgia": {
+      "key": "alliance-of-patriots-of-georgia-united-opposition",
+      "wikidata": "Q22093572",
+      "name": {
+        "en": "Alliance of Patriots of Georgia",
+        "ka": "საქართველოს პატრიოტთა ალიანსი"
+      },
+      "bloc": "right",
+      "color": "#DB9F00"
+    },
+    "Girchi": {
+      "key": "girchi",
+      "wikidata": "Q24817923",
+      "name": {
+        "en": "Girchi",
+        "ka": "თავისუფალი ხალხის პარტია"
+      },
+      "bloc": "centre-right",
+      "color": "#327F37"
+    },
+    "Citizens (Georgia)": {
+      "key": "citizens",
+      "wikidata": "Q107074183",
+      "name": {
+        "en": "Citizens",
+        "ka": "მოქალაქეები"
+      },
+      "bloc": "other",
+      "color": "#8BC43F"
+    },
+    "Coalition for Change (Georgia)": {
+      "key": "coalition-for-change",
+      "wikidata": "Q130377057",
+      "name": {
+        "en": "Coalition for Change"
+      },
+      "bloc": "centre-right",
+      "color": "#0d5e48"
+    },
+    "Unity – National Movement": {
+      "key": "unity-national-movement",
+      "wikidata": "Q130386204",
+      "name": {
+        "en": "Unity – National Movement"
+      },
+      "bloc": "centre-right",
+      "color": "#e0150f"
+    },
+    "Strong Georgia": {
+      "key": "strong-georgia",
+      "wikidata": "Q130377133",
+      "name": {
+        "en": "Strong Georgia"
+      },
+      "bloc": "centre-right",
+      "color": "#fbaf12"
+    },
+    "For Georgia": {
+      "key": "for-georgia",
+      "wikidata": "Q107053787",
+      "name": {
+        "en": "For Georgia",
+        "ka": "საქართველოსთვის"
+      },
+      "bloc": "centre",
+      "color": "#4B2A75"
+    }
+  },
+  "maxGap": 0.07
+}

@@ -1,0 +1,909 @@
+{
+  "code": "my",
+  "slug": "malaysia",
+  "name": {
+    "en": "Malaysia",
+    "ms": "Malaysia"
+  },
+  "languages": [
+    "en",
+    "ms"
+  ],
+  "from": 1959,
+  "wikidata": "Q833",
+  "office": "Q862559",
+  "chamber": {
+    "en": "Dewan Rakyat",
+    "ms": "Dewan Rakyat"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "ms": "Perdana Menteri Malaysia"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "ms": "sayap kiri"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "ms": "politik kiri tengah"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "ms": "sentrisme"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "ms": "sayap kanan"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2022_Malaysian_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1959,
+      "wiki": "1959 Malayan general election",
+      "date": "1959-08-19",
+      "key": "1959"
+    },
+    {
+      "year": 1964,
+      "wiki": "1964 Malaysian general election",
+      "date": "1964-04-25",
+      "key": "1964"
+    },
+    {
+      "year": 1969,
+      "wiki": "1969 Malaysian general election",
+      "date": "1970-07-04",
+      "key": "1969"
+    },
+    {
+      "year": 1974,
+      "wiki": "1974 Malaysian general election",
+      "date": "1974-09-14",
+      "key": "1974"
+    },
+    {
+      "year": 1978,
+      "wiki": "1978 Malaysian general election",
+      "date": "1978-07-08",
+      "key": "1978"
+    },
+    {
+      "year": 1982,
+      "wiki": "1982 Malaysian general election",
+      "date": "1982-04-22",
+      "key": "1982"
+    },
+    {
+      "year": 1986,
+      "wiki": "1986 Malaysian general election",
+      "date": "1986-08-02",
+      "key": "1986"
+    },
+    {
+      "year": 1990,
+      "wiki": "1990 Malaysian general election",
+      "date": "1990-10-20",
+      "key": "1990"
+    },
+    {
+      "year": 1995,
+      "wiki": "1995 Malaysian general election",
+      "date": "1995-04-24",
+      "key": "1995"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Malaysian general election",
+      "date": "1999-11-29",
+      "key": "1999"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Malaysian general election",
+      "date": "2004-03-21",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Malaysian general election",
+      "date": "2008-03-08",
+      "key": "2008"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Malaysian general election",
+      "date": "2013-05-05",
+      "key": "2013"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Malaysian general election",
+      "date": "2018-05-09",
+      "key": "2018"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Malaysian general election",
+      "date": "2022-11-19",
+      "key": "2022"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1959,
+      "date": "1959-08-19",
+      "election": "1959",
+      "pm": "tunku-abdul-rahman"
+    },
+    {
+      "year": 1964,
+      "date": "1964-04-25",
+      "election": "1964",
+      "pm": "tunku-abdul-rahman"
+    },
+    {
+      "year": 1970,
+      "date": "1970-09-22",
+      "election": "1969",
+      "pm": "abdul-razak-hussein"
+    },
+    {
+      "year": 1974,
+      "date": "1974-09-14",
+      "election": "1974",
+      "pm": "abdul-razak-hussein"
+    },
+    {
+      "year": 1976,
+      "date": "1976-01-15",
+      "election": "1974",
+      "pm": "hussein-onn"
+    },
+    {
+      "year": 1978,
+      "date": "1978-07-08",
+      "election": "1978",
+      "pm": "hussein-onn"
+    },
+    {
+      "year": 1981,
+      "date": "1981-07-16",
+      "election": "1978",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 1982,
+      "date": "1982-04-22",
+      "election": "1982",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 1986,
+      "date": "1986-08-02",
+      "election": "1986",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 1990,
+      "date": "1990-10-20",
+      "election": "1990",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 1995,
+      "date": "1995-04-24",
+      "election": "1995",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 1999,
+      "date": "1999-11-29",
+      "election": "1999",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 2003,
+      "date": "2003-10-31",
+      "election": "1999",
+      "pm": "abdullah-ahmad-badawi"
+    },
+    {
+      "year": 2004,
+      "date": "2004-03-21",
+      "election": "2004",
+      "pm": "abdullah-ahmad-badawi"
+    },
+    {
+      "year": 2008,
+      "date": "2008-03-08",
+      "election": "2008",
+      "pm": "abdullah-ahmad-badawi"
+    },
+    {
+      "year": 2009,
+      "date": "2009-04-03",
+      "election": "2008",
+      "pm": "najib-razak"
+    },
+    {
+      "year": 2013,
+      "date": "2013-05-05",
+      "election": "2013",
+      "pm": "najib-razak"
+    },
+    {
+      "year": 2018,
+      "date": "2018-05-10",
+      "election": "2018",
+      "pm": "mahathir-mohamad"
+    },
+    {
+      "year": 2020,
+      "date": "2020-03-01",
+      "election": "2018",
+      "pm": "muhyiddin-yassin"
+    },
+    {
+      "year": 2021,
+      "date": "2021-08-21",
+      "election": "2018",
+      "pm": "ismail-sabri-yaakob"
+    },
+    {
+      "year": 2022,
+      "date": "2022-11-24",
+      "election": "2022",
+      "pm": "anwar-ibrahim"
+    }
+  ],
+  "pms": {
+    "tunku-abdul-rahman": {
+      "wiki": "Tunku Abdul Rahman",
+      "wikidata": "Q296317",
+      "image": "Tunku abd rahman.jpg",
+      "name": {
+        "en": "Tunku Abdul Rahman",
+        "ms": "Tunku Abdul Rahman"
+      }
+    },
+    "abdul-razak-hussein": {
+      "wiki": "Abdul Razak Hussein",
+      "wikidata": "Q264516",
+      "image": "Tun Abdul Razak 1968.jpg",
+      "name": {
+        "en": "Abdul Razak Hussein",
+        "ms": "Abdul Razak Hussein"
+      }
+    },
+    "hussein-onn": {
+      "wiki": "Hussein Onn",
+      "wikidata": "Q529391",
+      "image": "Signature of Hussein Onn.svg",
+      "name": {
+        "en": "Hussein Onn",
+        "ms": "Hussein Onn"
+      }
+    },
+    "mahathir-mohamad": {
+      "wiki": "Mahathir Mohamad",
+      "wikidata": "Q181383",
+      "image": "Mahathir Mohamad 13112018 (cropped).jpg",
+      "name": {
+        "en": "Mahathir Mohamad",
+        "ms": "Mahathir Mohamad"
+      }
+    },
+    "abdullah-ahmad-badawi": {
+      "wiki": "Abdullah Ahmad Badawi",
+      "wikidata": "Q272588",
+      "image": "Abdullah Ahmad Badawi at the XIVth Non-Aligned Movement Summit at Havana, Cuba on September 16, 2006.jpg",
+      "name": {
+        "en": "Abdullah Ahmad Badawi",
+        "ms": "Abdullah Ahmad Badawi"
+      }
+    },
+    "najib-razak": {
+      "wiki": "Najib Razak",
+      "wikidata": "Q57675",
+      "image": "Najib Razak 2008-08-21.jpg",
+      "name": {
+        "en": "Najib Razak",
+        "ms": "Mohd Najib bin Abdul Razak"
+      }
+    },
+    "muhyiddin-yassin": {
+      "wiki": "Muhyiddin Yassin",
+      "wikidata": "Q1060949",
+      "image": "Muhyiddin Yassin (51087589446) (cropped).jpg",
+      "name": {
+        "en": "Muhyiddin Yassin",
+        "ms": "Muhyiddin Yassin"
+      }
+    },
+    "ismail-sabri-yaakob": {
+      "wiki": "Ismail Sabri Yaakob",
+      "wikidata": "Q6084858",
+      "image": "Ismail Sabri Yaakob 01042022 (cropped).jpg",
+      "name": {
+        "en": "Ismail Sabri Yaakob",
+        "ms": "Ismail Sabri Yaakob"
+      }
+    },
+    "anwar-ibrahim": {
+      "wiki": "Anwar Ibrahim",
+      "wikidata": "Q299574",
+      "image": "Anwar Ibrahim in June 2026.jpg",
+      "name": {
+        "en": "Anwar Ibrahim",
+        "ms": "Anwar Ibrahim"
+      }
+    }
+  },
+  "parties": {
+    "United Malays National Organisation": {
+      "key": "united-malays-national-organisation",
+      "wikidata": "Q1668154",
+      "name": {
+        "en": "United Malays National Organisation",
+        "ms": "Pertubuhan Kebangsaan Melayu Bersatu"
+      },
+      "bloc": "right",
+      "color": "#C00000"
+    },
+    "Malaysian Chinese Association": {
+      "key": "malaysian-chinese-association",
+      "wikidata": "Q1886920",
+      "name": {
+        "en": "Malaysian Chinese Association",
+        "ms": "Persatuan Cina Malaysia"
+      },
+      "bloc": "centre-right",
+      "color": "#102a7e"
+    },
+    "Malaysian Indian Congress": {
+      "key": "malaysian-indian-congress",
+      "wikidata": "Q958983",
+      "name": {
+        "en": "Malaysian Indian Congress",
+        "ms": "Kongres India Malaysia"
+      },
+      "bloc": "right",
+      "color": "#00A988"
+    },
+    "Malaysian Islamic Party": {
+      "key": "malaysian-islamic-party",
+      "wikidata": "Q1547025",
+      "name": {
+        "en": "Malaysian Islamic Party",
+        "ms": "Parti Islam Se-Malaysia"
+      },
+      "bloc": "right",
+      "color": "#009000"
+    },
+    "Labour Party of Malaya": {
+      "key": "labour-party-of-malaya",
+      "wikidata": "Q6467507",
+      "name": {
+        "en": "Labour Party of Malaya",
+        "ms": "Parti Buruh Malaya"
+      },
+      "bloc": "left",
+      "color": "#FAAFBA"
+    },
+    "Parti Rakyat Malaysia": {
+      "key": "parti-rakyat-malaysia",
+      "wikidata": "Q1500043",
+      "name": {
+        "en": "Parti Rakyat Malaysia",
+        "ms": "Parti Rakyat Malaysia"
+      },
+      "bloc": "centre-left",
+      "color": "#D00000"
+    },
+    "People's Progressive Party (Malaysia)": {
+      "key": "people-s-progressive-party",
+      "wikidata": "Q1002594",
+      "name": {
+        "en": "People's Progressive Party",
+        "ms": "Parti Progresif Penduduk"
+      },
+      "bloc": "centre-right",
+      "color": "#DAA520"
+    },
+    "Parti Negara": {
+      "key": "parti-negara",
+      "wikidata": "Q7140287",
+      "name": {
+        "en": "Parti Negara",
+        "ms": "Parti Negara"
+      },
+      "bloc": "right"
+    },
+    "Malayan Party": {
+      "key": "malayan-party",
+      "wikidata": "Q23732258",
+      "name": {
+        "en": "Malayan Party",
+        "ms": "Parti Malaya"
+      },
+      "bloc": "other"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Pan-Malayan Islamic Party": {
+      "key": "malaysian-islamic-party",
+      "wikidata": "Q1547025",
+      "name": {
+        "en": "Pan-Malayan Islamic Party",
+        "ms": "Parti Islam Se-Malaysia"
+      },
+      "bloc": "other",
+      "color": "#009000"
+    },
+    "United Democratic Party (Malaysia)": {
+      "key": "united-democratic-party",
+      "wikidata": "Q17374760",
+      "name": {
+        "en": "United Democratic Party",
+        "ms": "Parti Demokratik Bersatu"
+      },
+      "bloc": "other",
+      "color": "#FF0000"
+    },
+    "People's Action Party": {
+      "key": "people-s-action-party",
+      "wikidata": "Q371395",
+      "name": {
+        "en": "People's Action Party",
+        "ms": "Parti Tindakan Rakyat"
+      },
+      "bloc": "centre-right",
+      "color": "#2C59AC"
+    },
+    "United Sabah National Organisation": {
+      "key": "united-sabah-national-organisation",
+      "wikidata": "Q1243071",
+      "name": {
+        "en": "United Sabah National Organisation",
+        "ms": "Pertubuhan Kebangsaan Sabah Bersatu"
+      },
+      "bloc": "centre-right",
+      "color": "#008000"
+    },
+    "Parti Pesaka Bumiputera Bersatu": {
+      "key": "parti-pesaka-bumiputera-bersatu",
+      "wikidata": "Q4918646",
+      "name": {
+        "en": "Parti Pesaka Bumiputera Bersatu",
+        "ms": "Parti Pesaka Bumiputera Bersatu Sarawak"
+      },
+      "bloc": "right",
+      "color": "#FDEF8B"
+    },
+    "United Pasokmomogun Kadazan Organisation": {
+      "key": "united-pasokmomogun-kadazan-organisation",
+      "wikidata": "Q19646469",
+      "name": {
+        "en": "United Pasokmomogun Kadazan Organisation",
+        "ms": "Pertubuhan Pasok-Momogun Kadazan Bersatu"
+      },
+      "bloc": "centre",
+      "color": "#ABCDFF"
+    },
+    "Sabah Chinese Association": {
+      "key": "sabah-chinese-association",
+      "wikidata": "Q23777605",
+      "name": {
+        "en": "Sabah Chinese Association",
+        "ms": "Persatuan Cina Sabah"
+      },
+      "bloc": "centre-right",
+      "color": "#FF0000"
+    },
+    "Sarawak National Party": {
+      "key": "sarawak-national-party",
+      "wikidata": "Q7423427",
+      "name": {
+        "en": "Sarawak National Party",
+        "ms": "Parti Kebangsaan Sarawak"
+      },
+      "bloc": "centre",
+      "color": "#717190"
+    },
+    "Sarawak Chinese Association": {
+      "key": "sarawak-chinese-association",
+      "wikidata": "Q23777604",
+      "name": {
+        "en": "Sarawak Chinese Association",
+        "ms": "Persatuan Cina Sarawak"
+      },
+      "bloc": "other",
+      "color": "#0000FF"
+    },
+    "Sarawak United Peoples' Party": {
+      "key": "sarawak-united-peoples-party",
+      "wikidata": "Q1100205",
+      "name": {
+        "en": "Sarawak United Peoples' Party",
+        "ms": "Parti Rakyat Bersatu Sarawak"
+      },
+      "bloc": "centre",
+      "color": "#FFFF00"
+    },
+    "Barisan Sosialis": {
+      "key": "barisan-sosialis",
+      "wikidata": "Q60518",
+      "name": {
+        "en": "Barisan Sosialis",
+        "ms": "Barisan Sosialis"
+      },
+      "bloc": "other",
+      "color": "#ADD8E6"
+    },
+    "United Pasok Momogun Organisation": {
+      "key": "united-pasok-momogun-organisation",
+      "wikidata": "Q12700502",
+      "name": {
+        "en": "United Pasok Momogun Organisation",
+        "ms": "Pertubuhan Pasok Momogun Bersatu"
+      },
+      "bloc": "other"
+    },
+    "Democratic Action Party": {
+      "key": "democratic-action-party",
+      "wikidata": "Q1185837",
+      "name": {
+        "en": "Democratic Action Party",
+        "ms": "Parti Tindakan Demokratik"
+      },
+      "bloc": "centre-left",
+      "color": "#ED1C24"
+    },
+    "Parti Gerakan Rakyat Malaysia": {
+      "key": "parti-gerakan-rakyat-malaysia",
+      "wikidata": "Q3048772",
+      "name": {
+        "en": "Parti Gerakan Rakyat Malaysia",
+        "ms": "Parti Gerakan Rakyat Malaysia"
+      },
+      "bloc": "centre",
+      "color": "#FF0000"
+    },
+    "Malaysian Social Justice Party": {
+      "key": "malaysian-social-justice-party",
+      "wikidata": "Q20463219",
+      "name": {
+        "en": "Malaysian Social Justice Party",
+        "ms": "Parti Keadilan Masyarakat Malaysia"
+      },
+      "bloc": "other",
+      "color": "#C00000"
+    },
+    "Sabah People's United Front": {
+      "key": "sabah-people-s-united-front",
+      "wikidata": "Q795824",
+      "name": {
+        "en": "Sabah People's United Front",
+        "ms": "Parti Bersatu Rakyat Jelata Sabah"
+      },
+      "bloc": "centre",
+      "color": "#000000"
+    },
+    "Direct Candidate": {
+      "key": "direct-candidate",
+      "name": {
+        "en": "Direct Candidate"
+      },
+      "bloc": "other"
+    },
+    "Sarawak People's Organisation": {
+      "key": "sarawak-people-s-organisation",
+      "name": {
+        "en": "Sarawak People's Organisation"
+      },
+      "bloc": "other",
+      "color": "#A600A6"
+    },
+    "Pan-Malaysian Islamic Party": {
+      "key": "malaysian-islamic-party",
+      "wikidata": "Q1547025",
+      "name": {
+        "en": "Pan-Malaysian Islamic Party",
+        "ms": "Parti Islam Se-Malaysia"
+      },
+      "bloc": "right",
+      "color": "#009000"
+    },
+    "United Sabah Party": {
+      "key": "united-sabah-party",
+      "wikidata": "Q1635641",
+      "name": {
+        "en": "United Sabah Party",
+        "ms": "Parti Bersatu Sabah"
+      },
+      "bloc": "centre",
+      "color": "#ADD8E6"
+    },
+    "Parti Hizbul Muslimin Malaysia": {
+      "key": "parti-hizbul-muslimin-malaysia",
+      "wikidata": "Q12699609",
+      "name": {
+        "en": "Parti Hizbul Muslimin Malaysia",
+        "ms": "Parti Hizbul Muslimin Malaysia"
+      },
+      "bloc": "other"
+    },
+    "Parti Bansa Dayak Sarawak": {
+      "key": "parti-bansa-dayak-sarawak",
+      "wikidata": "Q4454959",
+      "name": {
+        "en": "Parti Bansa Dayak Sarawak",
+        "ms": "Parti Bansa Dayak Sarawak"
+      },
+      "bloc": "centre",
+      "color": "#E0F810"
+    },
+    "Parti Melayu Semangat 46": {
+      "key": "parti-melayu-semangat-46",
+      "wikidata": "Q7449024",
+      "name": {
+        "en": "Parti Melayu Semangat 46",
+        "ms": "Parti Melayu Semangat 46"
+      },
+      "bloc": "centre-right",
+      "color": "#FFFF00"
+    },
+    "Sabah Progressive Party": {
+      "key": "sabah-progressive-party",
+      "wikidata": "Q1349609",
+      "name": {
+        "en": "Sabah Progressive Party",
+        "ms": "Parti Maju Sabah"
+      },
+      "bloc": "centre",
+      "color": "#F8F6BC"
+    },
+    "Liberal Democratic Party (Malaysia)": {
+      "key": "liberal-democratic-party",
+      "wikidata": "Q6540635",
+      "name": {
+        "en": "Liberal Democratic Party",
+        "ms": "Parti Liberal Demokratik"
+      },
+      "bloc": "centre-right",
+      "color": "#FF7F00"
+    },
+    "Independent": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independent"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "United Pasokmomogun Kadazandusun Murut Organisation": {
+      "key": "united-pasokmomogun-kadazandusun-murut-organisation",
+      "wikidata": "Q175657",
+      "name": {
+        "en": "United Pasokmomogun Kadazandusun Murut Organisation",
+        "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+      },
+      "bloc": "centre",
+      "color": "#ABCDFF"
+    },
+    "People's Justice Party (Malaysia)": {
+      "key": "people-s-justice-party",
+      "wikidata": "Q1756601",
+      "name": {
+        "en": "People's Justice Party",
+        "ms": "Parti Keadilan Rakyat"
+      },
+      "bloc": "centre",
+      "color": "#00ADEF"
+    },
+    "Progressive Democratic Party (Malaysia)": {
+      "key": "progressive-democratic-party",
+      "wikidata": "Q7423428",
+      "name": {
+        "en": "Progressive Democratic Party",
+        "ms": "Parti Demokratik Progresif"
+      },
+      "bloc": "centre",
+      "color": "#6ABFE6"
+    },
+    "Parti Bersatu Rakyat Sabah": {
+      "key": "parti-bersatu-rakyat-sabah",
+      "wikidata": "Q9085704",
+      "name": {
+        "en": "Parti Bersatu Rakyat Sabah",
+        "ms": "Parti Bersatu Rakyat Sabah"
+      },
+      "bloc": "centre",
+      "color": "#FEDF00"
+    },
+    "Sarawak Progressive Democratic Party": {
+      "key": "progressive-democratic-party",
+      "wikidata": "Q7423428",
+      "name": {
+        "en": "Sarawak Progressive Democratic Party",
+        "ms": "Parti Demokratik Progresif"
+      },
+      "bloc": "centre",
+      "color": "#6ABFE6"
+    },
+    "Parti Rakyat Sarawak": {
+      "key": "parti-rakyat-sarawak",
+      "wikidata": "Q4921498",
+      "name": {
+        "en": "Parti Rakyat Sarawak",
+        "ms": "Parti Rakyat Sarawak"
+      },
+      "bloc": "centre",
+      "color": "#186d43"
+    },
+    "Socialist Party of Malaysia": {
+      "key": "socialist-party-of-malaysia",
+      "wikidata": "Q857555",
+      "name": {
+        "en": "Socialist Party of Malaysia",
+        "ms": "Parti Sosialis Malaysia"
+      },
+      "bloc": "left",
+      "color": "#800000"
+    },
+    "Malaysian United Indigenous Party": {
+      "key": "malaysian-united-indigenous-party",
+      "wikidata": "Q26871088",
+      "name": {
+        "en": "Malaysian United Indigenous Party",
+        "ms": "Parti Pribumi Bersatu Malaysia"
+      },
+      "bloc": "centre",
+      "color": "#E62020"
+    },
+    "National Trust Party (Malaysia)": {
+      "key": "national-trust-party",
+      "wikidata": "Q4919308",
+      "name": {
+        "en": "National Trust Party",
+        "ms": "Parti Amanah Negara"
+      },
+      "bloc": "centre-left",
+      "color": "#FFA009"
+    },
+    "Sabah Heritage Party": {
+      "key": "sabah-heritage-party",
+      "wikidata": "Q27547071",
+      "name": {
+        "en": "Sabah Heritage Party",
+        "ms": "Parti Warisan"
+      },
+      "bloc": "centre",
+      "color": "#A4E5FC"
+    },
+    "Homeland Solidarity Party": {
+      "key": "homeland-solidarity-party",
+      "wikidata": "Q30591536",
+      "name": {
+        "en": "Homeland Solidarity Party",
+        "ms": "Parti Solidariti Tanah Airku"
+      },
+      "bloc": "other",
+      "color": "#78D7F5"
+    },
+    "Malaysian United Democratic Alliance": {
+      "key": "malaysian-united-democratic-alliance",
+      "wikidata": "Q99442238",
+      "name": {
+        "en": "Malaysian United Democratic Alliance",
+        "ms": "Ikatan Demokratik Malaysia"
+      },
+      "bloc": "centre",
+      "color": "#000000"
+    },
+    "United Progressive Kinabalu Organisation": {
+      "key": "united-pasokmomogun-kadazandusun-murut-organisation",
+      "wikidata": "Q175657",
+      "name": {
+        "en": "United Progressive Kinabalu Organisation",
+        "ms": "Pertubuhan Kinabalu Progresif Bersatu"
+      },
+      "bloc": "other",
+      "color": "#ABCDFF"
+    },
+    "Heritage Party (Malaysia)": {
+      "key": "sabah-heritage-party",
+      "wikidata": "Q27547071",
+      "name": {
+        "en": "Heritage Party",
+        "ms": "Parti Warisan"
+      },
+      "bloc": "other",
+      "color": "#A4E5FC"
+    },
+    "Gabungan Rakyat Sabah": {
+      "key": "gabungan-rakyat-sabah",
+      "wikidata": "Q99688630",
+      "name": {
+        "en": "Gabungan Rakyat Sabah",
+        "ms": "Gabungan Rakyat Sabah"
+      },
+      "bloc": "other",
+      "color": "#4682B4"
+    },
+    "Social Democratic Harmony Party": {
+      "key": "social-democratic-harmony-party",
+      "wikidata": "Q111085385",
+      "name": {
+        "en": "Social Democratic Harmony Party",
+        "ms": "Parti Kesejahteraan Demokratik Masyarakat"
+      },
+      "bloc": "other",
+      "color": "#F6787F"
+    },
+    "Parti Bangsa Malaysia": {
+      "key": "parti-bangsa-malaysia",
+      "wikidata": "Q109678369",
+      "name": {
+        "en": "Parti Bangsa Malaysia",
+        "ms": "Parti Bangsa Malaysia"
+      },
+      "bloc": "other",
+      "color": "#622CA8"
+    }
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "code": "am",
+  "slug": "armenia",
+  "name": {
+    "en": "Armenia",
+    "hy": "Հայաստան"
+  },
+  "languages": [
+    "en",
+    "hy"
+  ],
+  "from": 1995,
+  "wikidata": "Q399",
+  "office": "Q1123764",
+  "chamber": {
+    "en": "National Assembly",
+    "hy": "Հայաստանի Ազգային ժողով"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "hy": "Հայաստանի վարչապետ"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "hy": "ձախ ուժեր"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "hy": "ձախակենտրոն"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "hy": "ցենտրիզմ"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "hy": "աջակենտրոն"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "hy": "աջական"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Armenian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1995,
+      "wiki": "1995 Armenian parliamentary election",
+      "date": "1995-07-05",
+      "key": "1995"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Armenian parliamentary election",
+      "date": "1999-05-30",
+      "key": "1999"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Armenian parliamentary election",
+      "date": "2003-05-25",
+      "key": "2003"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Armenian parliamentary election",
+      "date": "2007-05-12",
+      "key": "2007"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Armenian parliamentary election",
+      "date": "2012-05-06",
+      "key": "2012"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Armenian parliamentary election",
+      "date": "2017-04-02",
+      "key": "2017"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Armenian parliamentary election",
+      "date": "2018-12-09",
+      "key": "2018"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Armenian parliamentary election",
+      "date": "2021-06-20",
+      "key": "2021"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Armenian parliamentary election",
+      "date": "2026-06-07",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1995,
+      "date": "1995-07-05",
+      "election": "1995",
+      "pm": "hrant-bagratyan"
+    },
+    {
+      "year": 1996,
+      "date": "1996-11-04",
+      "election": "1995",
+      "pm": "armen-sarkissian"
+    },
+    {
+      "year": 1997,
+      "date": "1997-03-20",
+      "election": "1995",
+      "pm": "robert-kocharyan"
+    },
+    {
+      "year": 1998,
+      "date": "1998-04-10",
+      "election": "1995",
+      "pm": "armen-darbinyan"
+    },
+    {
+      "year": 1999,
+      "date": "1999-06-11",
+      "election": "1999",
+      "pm": "vazgen-sargsyan"
+    },
+    {
+      "year": 1999,
+      "date": "1999-11-03",
+      "election": "1999",
+      "pm": "aram-sargsyan"
+    },
+    {
+      "year": 2000,
+      "date": "2000-05-12",
+      "election": "1999",
+      "pm": "andranik-margaryan"
+    },
+    {
+      "year": 2003,
+      "date": "2003-05-25",
+      "election": "2003",
+      "pm": "andranik-margaryan"
+    },
+    {
+      "year": 2007,
+      "date": "2007-04-04",
+      "election": "2003",
+      "pm": "serzh-sargsyan"
+    },
+    {
+      "year": 2007,
+      "date": "2007-05-12",
+      "election": "2007",
+      "pm": "serzh-sargsyan"
+    },
+    {
+      "year": 2008,
+      "date": "2008-04-09",
+      "election": "2007",
+      "pm": "tigran-sargsyan"
+    },
+    {
+      "year": 2012,
+      "date": "2012-05-06",
+      "election": "2012",
+      "pm": "tigran-sargsyan"
+    },
+    {
+      "year": 2014,
+      "date": "2014-04-13",
+      "election": "2012",
+      "pm": "hovik-abrahamyan"
+    },
+    {
+      "year": 2016,
+      "date": "2016-09-13",
+      "election": "2012",
+      "pm": "karen-karapetyan"
+    },
+    {
+      "year": 2017,
+      "date": "2017-04-02",
+      "election": "2017",
+      "pm": "karen-karapetyan"
+    },
+    {
+      "year": 2018,
+      "date": "2018-05-08",
+      "election": "2017",
+      "pm": "nikol-pashinyan"
+    },
+    {
+      "year": 2018,
+      "date": "2018-12-09",
+      "election": "2018",
+      "pm": "nikol-pashinyan"
+    },
+    {
+      "year": 2021,
+      "date": "2021-06-20",
+      "election": "2021",
+      "pm": "nikol-pashinyan"
+    },
+    {
+      "year": 2026,
+      "date": "2026-06-07",
+      "election": "2026",
+      "pm": "nikol-pashinyan"
+    }
+  ],
+  "pms": {
+    "hrant-bagratyan": {
+      "wiki": "Hrant Bagratyan",
+      "wikidata": "Q1975243",
+      "image": "Hrant Bagratyan 1.jpg",
+      "name": {
+        "en": "Hrant Bagratyan",
+        "hy": "Հրանտ Բագրատյան"
+      }
+    },
+    "armen-sarkissian": {
+      "wiki": "Armen Sarkissian",
+      "wikidata": "Q93153",
+      "image": "President of the Republic of Armenia Armen Sarkissian (cropped).jpg",
+      "name": {
+        "en": "Armen Sarkissian",
+        "hy": "Արմեն Սարգսյան"
+      }
+    },
+    "robert-kocharyan": {
+      "wiki": "Robert Kocharyan",
+      "wikidata": "Q613051",
+      "image": "Robert Kocharyan official portrait.jpg",
+      "name": {
+        "en": "Robert Kocharyan",
+        "hy": "Ռոբերտ Քոչարյան"
+      }
+    },
+    "armen-darbinyan": {
+      "wiki": "Armen Darbinyan",
+      "wikidata": "Q681530",
+      "image": "Armen Darbinyan.jpeg",
+      "name": {
+        "en": "Armen Darbinyan",
+        "hy": "Արմեն Դարբինյան"
+      }
+    },
+    "vazgen-sargsyan": {
+      "wiki": "Vazgen Sargsyan",
+      "wikidata": "Q279396",
+      "image": "Վազգեն Սարգսյան.jpg",
+      "name": {
+        "en": "Vazgen Sargsyan",
+        "hy": "Վազգեն Սարգսյան"
+      }
+    },
+    "aram-sargsyan": {
+      "wiki": "Aram Sargsyan",
+      "wikidata": "Q501736",
+      "image": "Aram Sargsyan 2010.jpg",
+      "name": {
+        "en": "Aram Sargsyan",
+        "hy": "Արամ Զ. Սարգսյան"
+      }
+    },
+    "andranik-margaryan": {
+      "wiki": "Andranik Margaryan",
+      "wikidata": "Q215782",
+      "image": "AndranikMargaryan (cropped2).jpg",
+      "name": {
+        "en": "Andranik Margaryan",
+        "hy": "Անդրանիկ Մարգարյան"
+      }
+    },
+    "serzh-sargsyan": {
+      "wiki": "Serzh Sargsyan",
+      "wikidata": "Q612803",
+      "image": "Serzh Sargsyan official portrait.jpg",
+      "name": {
+        "en": "Serzh Sargsyan",
+        "hy": "Սերժ Սարգսյան"
+      }
+    },
+    "tigran-sargsyan": {
+      "wiki": "Tigran Sargsyan",
+      "wikidata": "Q110233",
+      "image": "Tigran Sargsyan.jpg",
+      "name": {
+        "en": "Tigran Sargsyan",
+        "hy": "Տիգրան Սարգսյան"
+      }
+    },
+    "hovik-abrahamyan": {
+      "wiki": "Hovik Abrahamyan",
+      "wikidata": "Q2633067",
+      "image": "President of the National Assembly.jpg",
+      "name": {
+        "en": "Hovik Abrahamyan",
+        "hy": "Հովիկ Աբրահամյան"
+      }
+    },
+    "karen-karapetyan": {
+      "wiki": "Karen Karapetyan",
+      "wikidata": "Q1979923",
+      "image": "Karen Karapetyan (2017-01-24).jpg",
+      "name": {
+        "en": "Karen Karapetyan",
+        "hy": "Կարեն Կարապետյան"
+      }
+    },
+    "nikol-pashinyan": {
+      "wiki": "Nikol Pashinyan",
+      "wikidata": "Q7035479",
+      "image": "Nikol Pashinyan 2026-04-01.png",
+      "name": {
+        "en": "Nikol Pashinyan",
+        "hy": "Նիկոլ Փաշինյան"
+      }
+    }
+  },
+  "parties": {
+    "Republic Bloc": {
+      "key": "republic-bloc",
+      "name": {
+        "en": "Republic Bloc"
+      },
+      "bloc": "centre-right"
+    },
+    "Shamiram (political party)": {
+      "key": "shamiram",
+      "name": {
+        "en": "Shamiram"
+      },
+      "bloc": "other",
+      "color": "#FF1D9A"
+    },
+    "Armenian Communist Party": {
+      "key": "armenian-communist-party",
+      "wikidata": "Q682280",
+      "name": {
+        "en": "Armenian Communist Party",
+        "hy": "Հայաստանի կոմունիստական կուսակցություն"
+      },
+      "bloc": "left"
+    },
+    "National Democratic Union (Armenia)": {
+      "key": "national-democratic-union",
+      "wikidata": "Q6972251",
+      "name": {
+        "en": "National Democratic Union",
+        "hy": "Ազգային ժողովրդավարական միություն"
+      },
+      "bloc": "centre-right",
+      "color": "#011166"
+    },
+    "Union for National Self-Determination": {
+      "key": "union-for-national-self-determination",
+      "wikidata": "Q868894",
+      "name": {
+        "en": "Union for National Self-Determination",
+        "hy": "Ազգային ինքնորոշում միավորում"
+      },
+      "bloc": "centre-right",
+      "color": "#000000"
+    },
+    "Ramgavar": {
+      "key": "ramgavar",
+      "wikidata": "Q1186110",
+      "name": {
+        "en": "Ramgavar",
+        "hy": "Ռամկավար ազատական կուսակցություն"
+      },
+      "bloc": "right",
+      "color": "#2554C7"
+    },
+    "Armenian Revolutionary Federation": {
+      "key": "armenian-revolutionary-federation",
+      "wikidata": "Q318657",
+      "name": {
+        "en": "Armenian Revolutionary Federation",
+        "hy": "Հայ Հեղափոխական Դաշնակցություն"
+      },
+      "bloc": "left",
+      "color": "#AA0000"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Unity Bloc (HZK–HHK)": {
+      "key": "unity-bloc",
+      "name": {
+        "en": "Unity Bloc"
+      },
+      "bloc": "centre"
+    },
+    "Law and Unity Bloc": {
+      "key": "law-and-unity-bloc",
+      "name": {
+        "en": "Law and Unity Bloc"
+      },
+      "bloc": "centre-right"
+    },
+    "Orinats Yerkir": {
+      "key": "orinats-yerkir",
+      "wikidata": "Q1346313",
+      "name": {
+        "en": "Orinats Yerkir",
+        "hy": "Օրինաց երկիր"
+      },
+      "bloc": "centre-right",
+      "color": "#022161"
+    },
+    "Republican Party of Armenia": {
+      "key": "republican-party-of-armenia",
+      "wikidata": "Q1144610",
+      "name": {
+        "en": "Republican Party of Armenia",
+        "hy": "Հայաստանի հանրապետական կուսակցություն"
+      },
+      "bloc": "right",
+      "color": "#D2691E"
+    },
+    "Justice (Armenia)": {
+      "key": "justice",
+      "wikidata": "Q687937",
+      "name": {
+        "en": "Justice",
+        "hy": "Արդարություն"
+      },
+      "bloc": "centre-left"
+    },
+    "National Unity (Armenia)": {
+      "key": "national-unity",
+      "wikidata": "Q4314930",
+      "name": {
+        "en": "National Unity",
+        "hy": "«Ազգային միաբանություն» կուսակցություն"
+      },
+      "bloc": "centre-right",
+      "color": "#2B3A8D"
+    },
+    "United Labour Party (Armenia)": {
+      "key": "united-labour-party",
+      "wikidata": "Q3366799",
+      "name": {
+        "en": "United Labour Party",
+        "hy": "Միավոված աշխատանքային կուսակցություն"
+      },
+      "bloc": "centre-left",
+      "color": "#2A5E41"
+    },
+    "Hanrapetutyun Party": {
+      "key": "hanrapetutyun-party",
+      "wikidata": "Q4393593",
+      "name": {
+        "en": "Hanrapetutyun Party",
+        "hy": "Հանրապետություն կուսակցություն"
+      },
+      "bloc": "centre",
+      "color": "#F8B202"
+    },
+    "All Armenian Labour Party": {
+      "key": "all-armenian-labour-party",
+      "wikidata": "Q4728607",
+      "name": {
+        "en": "All Armenian Labour Party",
+        "hy": "Համահայկական աշխատավորական կուսակցություն"
+      },
+      "bloc": "centre-left"
+    },
+    "Prosperous Armenia": {
+      "key": "prosperous-armenia",
+      "wikidata": "Q887193",
+      "name": {
+        "en": "Prosperous Armenia",
+        "hy": "Բարգավաճ Հայաստան կուսակցություն"
+      },
+      "bloc": "centre-right",
+      "color": "#183883"
+    },
+    "Heritage (Armenia)": {
+      "key": "heritage",
+      "wikidata": "Q1348278",
+      "name": {
+        "en": "Heritage",
+        "hy": "Ժառանգություն"
+      },
+      "bloc": "centre",
+      "color": "#0A628C"
+    },
+    "Dashink Party": {
+      "key": "dashink-party",
+      "name": {
+        "en": "Dashink Party"
+      },
+      "bloc": "other"
+    },
+    "Armenian National Congress": {
+      "key": "armenian-national-congress",
+      "wikidata": "Q284853",
+      "name": {
+        "en": "Armenian National Congress",
+        "hy": "Հայ ազգային կոնգրես"
+      },
+      "bloc": "centre",
+      "color": "#0033A0"
+    },
+    "Pan-Armenian National Movement": {
+      "key": "pan-armenian-national-movement",
+      "wikidata": "Q683458",
+      "name": {
+        "en": "Pan-Armenian National Movement",
+        "hy": "Հայոց համազգային շարժում"
+      },
+      "bloc": "centre",
+      "color": "#FFC601"
+    },
+    "Tsarukyan Alliance": {
+      "key": "tsarukyan-alliance",
+      "wikidata": "Q31195347",
+      "name": {
+        "en": "Tsarukyan Alliance",
+        "hy": "Ծառուկյան դաշինք"
+      },
+      "bloc": "centre",
+      "color": "#6495ED"
+    },
+    "Way Out Alliance": {
+      "key": "way-out-alliance",
+      "wikidata": "Q30183853",
+      "name": {
+        "en": "Way Out Alliance",
+        "hy": "«Ելք» դաշինք"
+      },
+      "bloc": "centre",
+      "color": "#F2A800"
+    },
+    "My Step Alliance": {
+      "key": "my-step-alliance",
+      "wikidata": "Q58353776",
+      "name": {
+        "en": "My Step Alliance",
+        "hy": "«Իմ քայլը» դաշինք"
+      },
+      "bloc": "centre",
+      "color": "#ED1A24"
+    },
+    "Bright Armenia": {
+      "key": "bright-armenia",
+      "wikidata": "Q27972481",
+      "name": {
+        "en": "Bright Armenia",
+        "hy": "Լուսավոր Հայաստան"
+      },
+      "bloc": "centre",
+      "color": "#6D2889"
+    },
+    "Civil Contract (Armenia)": {
+      "key": "civil-contract",
+      "wikidata": "Q17305307",
+      "name": {
+        "en": "Civil Contract",
+        "hy": "Քաղաքացիական պայմանագիր"
+      },
+      "bloc": "centre",
+      "color": "#5169B1"
+    },
+    "Armenia Alliance": {
+      "key": "armenia-alliance",
+      "wikidata": "Q106833126",
+      "name": {
+        "en": "Armenia Alliance",
+        "hy": "Հայաստան դաշինք"
+      },
+      "bloc": "centre-left",
+      "color": "#1D2E69"
+    },
+    "I Have Honor Alliance": {
+      "key": "i-have-honor-alliance",
+      "wikidata": "Q107087931",
+      "name": {
+        "en": "I Have Honor Alliance",
+        "hy": "Պատիվ ունեմ դաշինք"
+      },
+      "bloc": "right",
+      "color": "#D9222A"
+    },
+    "Strong Armenia": {
+      "key": "strong-armenia",
+      "wikidata": "Q139265655",
+      "name": {
+        "en": "Strong Armenia",
+        "hy": "Ուժեղ Հայաստան"
+      },
+      "bloc": "centre-right",
+      "color": "#001489"
+    }
+  }
+}

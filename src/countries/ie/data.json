@@ -1,0 +1,2481 @@
+{
+ "meta": {
+  "code": "ie",
+  "slug": "ireland",
+  "name": {
+   "en": "Ireland",
+   "ga": "Éire"
+  },
+  "languages": [
+   "en",
+   "ga"
+  ],
+  "emblem": "/countries/ie/emblem.png",
+  "flag": "/countries/ie/flag.png"
+ },
+ "chamber": {
+  "en": "Dáil Éireann",
+  "ga": "Dáil Éireann"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Taoiseach",
+  "ga": "Taoiseach"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "ga": "an eite fhíorchlé"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "ga": "eite chlé"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "ga": "ar chlé ón lár"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "ga": "lárnachas"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "ga": "ar dheis ón lár"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "ga": "eite dheis"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "john-a-costello": {
+   "name": {
+    "en": "John A. Costello",
+    "ga": "Seán A Mac Coisdealbha"
+   },
+   "photo": "/countries/ie/pm/john-a-costello.jpg"
+  },
+  "eamon-de-valera": {
+   "name": {
+    "en": "Éamon de Valera",
+    "ga": "Éamon de Valera"
+   },
+   "photo": "/countries/ie/pm/eamon-de-valera.jpg"
+  },
+  "sean-lemass": {
+   "name": {
+    "en": "Seán Lemass",
+    "ga": "Seán F. Lemass"
+   },
+   "photo": "/countries/ie/pm/sean-lemass.jpg"
+  },
+  "jack-lynch": {
+   "name": {
+    "en": "Jack Lynch",
+    "ga": "Seán Ó Loingsigh"
+   },
+   "photo": "/countries/ie/pm/jack-lynch.jpg"
+  },
+  "liam-cosgrave": {
+   "name": {
+    "en": "Liam Cosgrave",
+    "ga": "Liam Mac Cosgair"
+   },
+   "photo": "/countries/ie/pm/liam-cosgrave.jpg"
+  },
+  "charles-haughey": {
+   "name": {
+    "en": "Charles Haughey",
+    "ga": "Cathal Ó hEochaidh"
+   },
+   "photo": "/countries/ie/pm/charles-haughey.jpg"
+  },
+  "garret-fitzgerald": {
+   "name": {
+    "en": "Garret FitzGerald",
+    "ga": "Gearóid Mac Gearailt"
+   },
+   "photo": "/countries/ie/pm/garret-fitzgerald.jpg"
+  },
+  "albert-reynolds": {
+   "name": {
+    "en": "Albert Reynolds",
+    "ga": "Ailbhe Mac Raghnaill"
+   },
+   "photo": "/countries/ie/pm/albert-reynolds.jpg"
+  },
+  "john-bruton": {
+   "name": {
+    "en": "John Bruton",
+    "ga": "Seán de Briotún"
+   },
+   "photo": "/countries/ie/pm/john-bruton.jpg"
+  },
+  "bertie-ahern": {
+   "name": {
+    "en": "Bertie Ahern",
+    "ga": "Parthalán Ó hEachthairn"
+   },
+   "photo": "/countries/ie/pm/bertie-ahern.jpg"
+  },
+  "brian-cowen": {
+   "name": {
+    "en": "Brian Cowen",
+    "ga": "Brian Ó Comhain"
+   },
+   "photo": "/countries/ie/pm/brian-cowen.jpg"
+  },
+  "enda-kenny": {
+   "name": {
+    "en": "Enda Kenny",
+    "ga": "Éanna Ó Coinnigh"
+   },
+   "photo": "/countries/ie/pm/enda-kenny.jpg"
+  },
+  "leo-varadkar": {
+   "name": {
+    "en": "Leo Varadkar",
+    "ga": "Leo de Varad"
+   },
+   "photo": "/countries/ie/pm/leo-varadkar.jpg"
+  },
+  "micheal-martin": {
+   "name": {
+    "en": "Micheál Martin",
+    "ga": "Mícheál Ó Máirtín"
+   },
+   "photo": "/countries/ie/pm/micheal-martin.jpg"
+  },
+  "simon-harris": {
+   "name": {
+    "en": "Simon Harris",
+    "ga": "Síomón Ó hEarchaí"
+   },
+   "photo": "/countries/ie/pm/simon-harris.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1948–1951",
+   "year": 1948,
+   "pm": "john-a-costello",
+   "seats": 147,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 68,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 12,
+     "bloc": "other"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    },
+    {
+     "id": "clann-na-talmhan",
+     "name": {
+      "en": "Clann na Talmhan",
+      "ga": "Clann na Talmhan"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#BDB76B"
+    },
+    {
+     "id": "national-labour-party",
+     "name": {
+      "en": "National Labour Party",
+      "ga": "Páirtí Náisiúnta an Lucht Oibre"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#FF7F50"
+    }
+   ]
+  },
+  {
+   "term": "1951–1954",
+   "year": 1951,
+   "pm": "eamon-de-valera",
+   "seats": 147,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 69,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 14,
+     "bloc": "other"
+    },
+    {
+     "id": "clann-na-talmhan",
+     "name": {
+      "en": "Clann na Talmhan",
+      "ga": "Clann na Talmhan"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#BDB76B"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1954–1957",
+   "year": 1954,
+   "pm": "john-a-costello",
+   "seats": 147,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 65,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "clann-na-talmhan",
+     "name": {
+      "en": "Clann na Talmhan",
+      "ga": "Clann na Talmhan"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#BDB76B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1957–1961",
+   "year": 1957,
+   "pm": "eamon-de-valera",
+   "seats": 147,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 78,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 9,
+     "bloc": "other"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "clann-na-talmhan",
+     "name": {
+      "en": "Clann na Talmhan",
+      "ga": "Clann na Talmhan"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#BDB76B"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1957–1961",
+   "year": 1959,
+   "pm": "sean-lemass",
+   "seats": 147,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 78,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 9,
+     "bloc": "other"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "clann-na-talmhan",
+     "name": {
+      "en": "Clann na Talmhan",
+      "ga": "Clann na Talmhan"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#BDB76B"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1961–1965",
+   "year": 1961,
+   "pm": "sean-lemass",
+   "seats": 144,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 70,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 47,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 6,
+     "bloc": "other"
+    },
+    {
+     "id": "clann-na-talmhan",
+     "name": {
+      "en": "Clann na Talmhan",
+      "ga": "Clann na Talmhan"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#BDB76B"
+    },
+    {
+     "id": "national-progressive-democrats",
+     "name": {
+      "en": "National Progressive Democrats",
+      "ga": "Daonlathaithe Forchéimnitheacha Náisiúnta"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#FA8072"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1965–1969",
+   "year": 1965,
+   "pm": "sean-lemass",
+   "seats": 144,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 72,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 47,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1965–1969",
+   "year": 1966,
+   "pm": "jack-lynch",
+   "seats": 144,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 72,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 47,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "clann-na-poblachta",
+     "name": {
+      "en": "Clann na Poblachta",
+      "ga": "Clann na Poblachta"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#BBE549"
+    }
+   ]
+  },
+  {
+   "term": "1969–1973",
+   "year": 1969,
+   "pm": "jack-lynch",
+   "seats": 144,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 75,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 18,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1973–1977",
+   "year": 1973,
+   "pm": "liam-cosgrave",
+   "seats": 144,
+   "results": [
+    {
+     "id": "national-coalition",
+     "name": {
+      "en": "National Coalition"
+     },
+     "seats": 73,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 69,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1977–1981",
+   "year": 1977,
+   "pm": "jack-lynch",
+   "seats": 148,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 84,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "national-coalition",
+     "name": {
+      "en": "National Coalition"
+     },
+     "seats": 60,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1977–1981",
+   "year": 1979,
+   "pm": "charles-haughey",
+   "seats": 148,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 84,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "national-coalition",
+     "name": {
+      "en": "National Coalition"
+     },
+     "seats": 60,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1981–1982",
+   "year": 1981,
+   "pm": "garret-fitzgerald",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 78,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 65,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 6,
+     "bloc": "other"
+    },
+    {
+     "id": "workers-party",
+     "name": {
+      "en": "Workers' Party",
+      "ga": "Páirtí na nOibrithe"
+     },
+     "seats": 1,
+     "bloc": "far-left",
+     "color": "#930C1A"
+    },
+    {
+     "id": "socialist-labour-party",
+     "name": {
+      "en": "Socialist Labour Party"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#AD3030"
+    }
+   ]
+  },
+  {
+   "term": "1982–1982",
+   "year": 1982,
+   "pm": "charles-haughey",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 81,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 63,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "workers-party",
+     "name": {
+      "en": "Sinn Féin The Workers' Party",
+      "ga": "Páirtí na nOibrithe"
+     },
+     "seats": 3,
+     "bloc": "far-left",
+     "color": "#D73D3D"
+    }
+   ]
+  },
+  {
+   "term": "1982–1987",
+   "year": 1982,
+   "pm": "garret-fitzgerald",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 75,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 70,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "workers-party",
+     "name": {
+      "en": "Workers' Party",
+      "ga": "Páirtí na nOibrithe"
+     },
+     "seats": 2,
+     "bloc": "far-left",
+     "color": "#930C1A"
+    }
+   ]
+  },
+  {
+   "term": "1987–1989",
+   "year": 1987,
+   "pm": "charles-haughey",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 81,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 51,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "workers-party",
+     "name": {
+      "en": "Workers' Party",
+      "ga": "Páirtí na nOibrithe"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#930C1A"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ga": "Páirtí Sóisialach Daonlathach"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#FF0099"
+    }
+   ]
+  },
+  {
+   "term": "1989–1992",
+   "year": 1989,
+   "pm": "charles-haughey",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 77,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 55,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "workers-party",
+     "name": {
+      "en": "Workers' Party",
+      "ga": "Páirtí na nOibrithe"
+     },
+     "seats": 7,
+     "bloc": "far-left",
+     "color": "#930C1A"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  },
+  {
+   "term": "1989–1992",
+   "year": 1992,
+   "pm": "albert-reynolds",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 77,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 55,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "workers-party",
+     "name": {
+      "en": "Workers' Party",
+      "ga": "Páirtí na nOibrithe"
+     },
+     "seats": 7,
+     "bloc": "far-left",
+     "color": "#930C1A"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  },
+  {
+   "term": "1992–1997",
+   "year": 1992,
+   "pm": "albert-reynolds",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 68,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-left",
+     "name": {
+      "en": "Democratic Left",
+      "ga": "Daonlathas Clé"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#C700C7"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  },
+  {
+   "term": "1992–1997",
+   "year": 1994,
+   "pm": "john-bruton",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 68,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-left",
+     "name": {
+      "en": "Democratic Left",
+      "ga": "Daonlathas Clé"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#C700C7"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  },
+  {
+   "term": "1997–2002",
+   "year": 1997,
+   "pm": "bertie-ahern",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 77,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 54,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 6,
+     "bloc": "other"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "democratic-left",
+     "name": {
+      "en": "Democratic Left",
+      "ga": "Daonlathas Clé"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#C700C7"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "socialist-party",
+     "name": {
+      "en": "Socialist Party",
+      "ga": "Comhaontas Frith-Ghéire"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#FF3300"
+    }
+   ]
+  },
+  {
+   "term": "2002–2007",
+   "year": 2002,
+   "pm": "bertie-ahern",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 81,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 21,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 14,
+     "bloc": "other"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#326760"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2007,
+   "pm": "bertie-ahern",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 78,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 51,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2008,
+   "pm": "brian-cowen",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 78,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 51,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 5,
+     "bloc": "other"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "progressive-democrats",
+     "name": {
+      "en": "Progressive Democrats",
+      "ga": "An Páirtí Daonlathach"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#1251A2"
+    }
+   ]
+  },
+  {
+   "term": "2011–2016",
+   "year": 2011,
+   "pm": "enda-kenny",
+   "seats": 166,
+   "results": [
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 76,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 37,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 14,
+     "bloc": "other"
+    },
+    {
+     "id": "united-left-alliance",
+     "name": {
+      "en": "United Left Alliance",
+      "ga": "Comhaontas Aontaithe an Chlé"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#FF3300"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "enda-kenny",
+   "seats": 158,
+   "results": [
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 44,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 19,
+     "bloc": "other"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "anti-austerity-alliance-people-before-profit",
+     "name": {
+      "en": "Anti-Austerity Alliance–People Before Profit",
+      "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#E5E500"
+    },
+    {
+     "id": "independents-4-change",
+     "name": {
+      "en": "Independents 4 Change",
+      "ga": "Independents 4 Change"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#FFC0CB"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "ga": "Na Daonlathaigh Shóisialta"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#752F8B"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2017,
+   "pm": "leo-varadkar",
+   "seats": 158,
+   "results": [
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 44,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 19,
+     "bloc": "other"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "anti-austerity-alliance-people-before-profit",
+     "name": {
+      "en": "Anti-Austerity Alliance–People Before Profit",
+      "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#E5E500"
+    },
+    {
+     "id": "independents-4-change",
+     "name": {
+      "en": "Independents 4 Change",
+      "ga": "Independents 4 Change"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#FFC0CB"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "ga": "Na Daonlathaigh Shóisialta"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#752F8B"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2020,
+   "pm": "micheal-martin",
+   "seats": 160,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 38,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 37,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 19,
+     "bloc": "other"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "ga": "Na Daonlathaigh Shóisialta"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#752F8B"
+    },
+    {
+     "id": "anti-austerity-alliance-people-before-profit",
+     "name": {
+      "en": "Solidarity–People Before Profit",
+      "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#8E2420"
+    },
+    {
+     "id": "aontu",
+     "name": {
+      "en": "Aontú",
+      "ga": "Aontú"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#44532A"
+    },
+    {
+     "id": "independents-4-change",
+     "name": {
+      "en": "Independents 4 Change",
+      "ga": "Independents 4 Change"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#FFC0CB"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2022,
+   "pm": "leo-varadkar",
+   "seats": 160,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 38,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 37,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 19,
+     "bloc": "other"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "ga": "Na Daonlathaigh Shóisialta"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#752F8B"
+    },
+    {
+     "id": "anti-austerity-alliance-people-before-profit",
+     "name": {
+      "en": "Solidarity–People Before Profit",
+      "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#8E2420"
+    },
+    {
+     "id": "aontu",
+     "name": {
+      "en": "Aontú",
+      "ga": "Aontú"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#44532A"
+    },
+    {
+     "id": "independents-4-change",
+     "name": {
+      "en": "Independents 4 Change",
+      "ga": "Independents 4 Change"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#FFC0CB"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2024,
+   "pm": "simon-harris",
+   "seats": 160,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 38,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 37,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 19,
+     "bloc": "other"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "ga": "Na Daonlathaigh Shóisialta"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#752F8B"
+    },
+    {
+     "id": "anti-austerity-alliance-people-before-profit",
+     "name": {
+      "en": "Solidarity–People Before Profit",
+      "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#8E2420"
+    },
+    {
+     "id": "aontu",
+     "name": {
+      "en": "Aontú",
+      "ga": "Aontú"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#44532A"
+    },
+    {
+     "id": "independents-4-change",
+     "name": {
+      "en": "Independents 4 Change",
+      "ga": "Independents 4 Change"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#FFC0CB"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2025,
+   "pm": "micheal-martin",
+   "seats": 174,
+   "results": [
+    {
+     "id": "fianna-fail",
+     "name": {
+      "en": "Fianna Fáil",
+      "ga": "Fianna Fáil"
+     },
+     "seats": 48,
+     "bloc": "centre",
+     "color": "#66BB66"
+    },
+    {
+     "id": "sinn-fein",
+     "name": {
+      "en": "Sinn Féin",
+      "ga": "Sinn Féin"
+     },
+     "seats": 39,
+     "bloc": "left",
+     "color": "#326760"
+    },
+    {
+     "id": "fine-gael",
+     "name": {
+      "en": "Fine Gael",
+      "ga": "Fine Gael"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#6699FF"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 17,
+     "bloc": "other"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "ga": "Na Daonlathaigh Shóisialta"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#752F8B"
+    },
+    {
+     "id": "labour-party",
+     "name": {
+      "en": "Labour Party",
+      "ga": "Páirtí an Lucht Oibre"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "independent-ireland",
+     "name": {
+      "en": "Independent Ireland",
+      "ga": "Independent Ireland"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#3BEE56"
+    },
+    {
+     "id": "anti-austerity-alliance-people-before-profit",
+     "name": {
+      "en": "People Before Profit–Solidarity",
+      "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#FF0090"
+    },
+    {
+     "id": "aontu",
+     "name": {
+      "en": "Aontú",
+      "ga": "Aontú"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#44532A"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "ga": "Comhaontas Glas"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#22AC6F"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Irish_general_election"
+  }
+ ],
+ "credits": [
+  "John A. Costello: NARA, Public domain, via Wikimedia Commons",
+  "Jack Lynch: European Communities, CC BY 4.0, via Wikimedia Commons",
+  "Seán Lemass: Unknown authorUnknown author, CC0, via Wikimedia Commons",
+  "Éamon de Valera: National Photo Company, Public domain, via Wikimedia Commons",
+  "Garret FitzGerald: Christian Lambiotte, CC BY 4.0, via Wikimedia Commons",
+  "Charles Haughey: Joost Evers, CC0, via Wikimedia Commons",
+  "Liam Cosgrave: David Hume Kennerly, Public domain, via Wikimedia Commons",
+  "Albert Reynolds: Sharon Farmer, Public domain, via Wikimedia Commons",
+  "John Bruton: Friends of Europe, CC BY 2.0, via Wikimedia Commons",
+  "Brian Cowen: US Government / The White House, Public domain, via Wikimedia Commons",
+  "Enda Kenny: Cornelia Smet, CC BY 4.0, via Wikimedia Commons",
+  "Bertie Ahern: ProhibitOnions at English Wikipedia, CC BY 2.5, via Wikimedia Commons",
+  "Leo Varadkar: Oireachtas, CC BY 4.0, via Wikimedia Commons",
+  "Micheál Martin: The White House, Public domain, via Wikimedia Commons",
+  "Simon Harris: European Union, Attribution, via Wikimedia Commons"
+ ]
+}

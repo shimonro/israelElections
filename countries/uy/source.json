@@ -1,0 +1,347 @@
+{
+  "code": "uy",
+  "slug": "uruguay",
+  "name": {
+    "en": "Uruguay"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1989,
+  "wikidata": "Q77",
+  "office": "Q4524807",
+  "chamber": {
+    "en": "Chamber of Representatives"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "President"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Uruguayan_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1989,
+      "wiki": "1989 Uruguayan general election",
+      "date": null,
+      "key": "1989"
+    },
+    {
+      "year": 1994,
+      "wiki": "1994 Uruguayan general election",
+      "date": null,
+      "key": "1994"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Uruguayan general election",
+      "date": "1999-11-29",
+      "key": "1999"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Uruguayan general election",
+      "date": "2004-10-31",
+      "key": "2004"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Uruguayan general election",
+      "date": "2009-11-29",
+      "key": "2009"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Uruguayan general election",
+      "date": "2014-11-30",
+      "key": "2014"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Uruguayan general election",
+      "date": "2019-11-24",
+      "key": "2019"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Uruguayan general election",
+      "date": "2024-11-24",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1989,
+      "date": "1989-01-01",
+      "election": "1989",
+      "pm": "julio-maria-sanguinetti"
+    },
+    {
+      "year": 1990,
+      "date": "1990-03-01",
+      "election": "1989",
+      "pm": "luis-alberto-lacalle"
+    },
+    {
+      "year": 1994,
+      "date": "1994-01-01",
+      "election": "1994",
+      "pm": "luis-alberto-lacalle"
+    },
+    {
+      "year": 1995,
+      "date": "1995-03-01",
+      "election": "1994",
+      "pm": "julio-maria-sanguinetti"
+    },
+    {
+      "year": 2000,
+      "date": "2000-03-01",
+      "election": "1999",
+      "pm": "jorge-batlle-ibanez"
+    },
+    {
+      "year": 2005,
+      "date": "2005-03-01",
+      "election": "2004",
+      "pm": "tabare-vazquez"
+    },
+    {
+      "year": 2010,
+      "date": "2010-03-01",
+      "election": "2009",
+      "pm": "jose-mujica"
+    },
+    {
+      "year": 2015,
+      "date": "2015-03-01",
+      "election": "2014",
+      "pm": "tabare-vazquez"
+    },
+    {
+      "year": 2020,
+      "date": "2020-03-01",
+      "election": "2019",
+      "pm": "luis-lacalle-pou"
+    },
+    {
+      "year": 2025,
+      "date": "2025-03-01",
+      "election": "2024",
+      "pm": "yamandu-orsi"
+    }
+  ],
+  "pms": {
+    "julio-maria-sanguinetti": {
+      "wiki": "Julio María Sanguinetti",
+      "wikidata": "Q311428",
+      "image": "PresidenteSanguinetti.jpg",
+      "name": {
+        "en": "Julio María Sanguinetti"
+      }
+    },
+    "luis-alberto-lacalle": {
+      "wiki": "Luis Alberto Lacalle",
+      "wikidata": "Q336253",
+      "image": "Luisalbertolacalle2.jpg",
+      "name": {
+        "en": "Luis Alberto Lacalle"
+      }
+    },
+    "jorge-batlle-ibanez": {
+      "wiki": "Jorge Batlle",
+      "wikidata": "Q15147",
+      "image": "Jorge Batlle.jpg",
+      "name": {
+        "en": "Jorge Batlle Ibáñez"
+      }
+    },
+    "tabare-vazquez": {
+      "wiki": "Tabaré Vázquez",
+      "wikidata": "Q9099",
+      "image": "Tabaré26022007.jpg",
+      "name": {
+        "en": "Tabaré Vázquez"
+      }
+    },
+    "jose-mujica": {
+      "wiki": "José Mujica",
+      "wikidata": "Q9094",
+      "image": "13.07.2023 - 59º Congresso da União Nacional dos Estudantes – UNE (53044654694) (cropped2).jpg",
+      "name": {
+        "en": "José Mujica"
+      }
+    },
+    "luis-lacalle-pou": {
+      "wiki": "Luis Lacalle Pou",
+      "wikidata": "Q6800406",
+      "image": "Foto Oficial Presidente Luis Lacalle Pou (cropped).jpg",
+      "name": {
+        "en": "Luis Lacalle Pou"
+      }
+    },
+    "yamandu-orsi": {
+      "wiki": "Yamandú Orsi",
+      "wikidata": "Q19946921",
+      "image": "Yamandú Orsi.jpg",
+      "name": {
+        "en": "Yamandú Orsi"
+      }
+    }
+  },
+  "parties": {
+    "National Party (Uruguay)": {
+      "key": "national-party",
+      "wikidata": "Q1549793",
+      "name": {
+        "en": "National Party"
+      },
+      "bloc": "centre-right",
+      "color": "#80BFFF"
+    },
+    "Colorado Party (Uruguay)": {
+      "key": "colorado-party",
+      "wikidata": "Q1430823",
+      "name": {
+        "en": "Colorado Party"
+      },
+      "bloc": "centre",
+      "color": "#E30511"
+    },
+    "Broad Front (Uruguay)": {
+      "key": "broad-front",
+      "wikidata": "Q1066799",
+      "name": {
+        "en": "Broad Front"
+      },
+      "bloc": "centre-left",
+      "color": "#003f7f"
+    },
+    "Party for the Government of the People": {
+      "key": "party-for-the-government-of-the-people",
+      "wikidata": "Q3242654",
+      "name": {
+        "en": "Party for the Government of the People"
+      },
+      "bloc": "centre-right"
+    },
+    "New Space (Uruguay)": {
+      "key": "new-space",
+      "wikidata": "Q1851370",
+      "name": {
+        "en": "New Space"
+      },
+      "bloc": "centre-left",
+      "color": "#F34723"
+    },
+    "Independent Party (Uruguay)": {
+      "key": "independent-party",
+      "wikidata": "Q1624802",
+      "name": {
+        "en": "Independent Party"
+      },
+      "bloc": "centre",
+      "color": "#500778"
+    },
+    "Popular Unity (Uruguay)": {
+      "key": "popular-unity",
+      "wikidata": "Q18417007",
+      "name": {
+        "en": "Popular Unity"
+      },
+      "bloc": "left",
+      "color": "#000000"
+    },
+    "Open Cabildo (Uruguay)": {
+      "key": "open-cabildo",
+      "wikidata": "Q63495952",
+      "name": {
+        "en": "Open Cabildo"
+      },
+      "bloc": "right",
+      "color": "#FCBD33"
+    },
+    "Partido Ecologista Radical Intransigente": {
+      "key": "partido-ecologista-radical-intransigente",
+      "wikidata": "Q17166476",
+      "name": {
+        "en": "Partido Ecologista Radical Intransigente"
+      },
+      "bloc": "centre-left",
+      "color": "#009000"
+    },
+    "Partido de la Gente": {
+      "key": "partido-de-la-gente",
+      "wikidata": "Q27893843",
+      "name": {
+        "en": "Partido de la Gente"
+      },
+      "bloc": "centre-right",
+      "color": "#92D050"
+    },
+    "Sovereign Identity": {
+      "key": "sovereign-identity",
+      "wikidata": "Q127347656",
+      "name": {
+        "en": "Sovereign Identity"
+      },
+      "bloc": "other",
+      "color": "#0030fe"
+    }
+  }
+}

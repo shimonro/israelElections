@@ -1,0 +1,523 @@
+{
+  "code": "mu",
+  "slug": "mauritius",
+  "name": {
+    "en": "Mauritius",
+    "fr": "Maurice"
+  },
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "from": 1967,
+  "wikidata": "Q1027",
+  "office": "Q1826694",
+  "chamber": {
+    "en": "National Assembly",
+    "fr": "Assemblée nationale"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "fr": "Premier ministre"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "fr": "gauche"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "fr": "centre gauche"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "fr": "centre droit"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Mauritian_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1967,
+      "wiki": "1967 Mauritian general election",
+      "date": "1967-08-07",
+      "key": "1967"
+    },
+    {
+      "year": 1976,
+      "wiki": "1976 Mauritian general election",
+      "date": "1976-12-20",
+      "key": "1976"
+    },
+    {
+      "year": 1982,
+      "wiki": "1982 Mauritian general election",
+      "date": "1982-06-11",
+      "key": "1982"
+    },
+    {
+      "year": 1983,
+      "wiki": "1983 Mauritian general election",
+      "date": "1983-08-21",
+      "key": "1983"
+    },
+    {
+      "year": 1987,
+      "wiki": "1987 Mauritian general election",
+      "date": "1987-08-30",
+      "key": "1987"
+    },
+    {
+      "year": 1991,
+      "wiki": "1991 Mauritian general election",
+      "date": "1991-09-15",
+      "key": "1991"
+    },
+    {
+      "year": 1995,
+      "wiki": "1995 Mauritian general election",
+      "date": "1995-12-20",
+      "key": "1995"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Mauritian general election",
+      "date": "2000-09-11",
+      "key": "2000"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Mauritian general election",
+      "date": "2005-07-03",
+      "key": "2005"
+    },
+    {
+      "year": 2010,
+      "wiki": "2010 Mauritian general election",
+      "date": "2010-05-05",
+      "key": "2010"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Mauritian general election",
+      "date": "2014-12-10",
+      "key": "2014"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Mauritian general election",
+      "date": "2019-11-07",
+      "key": "2019"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Mauritian general election",
+      "date": "2024-11-10",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1968,
+      "date": "1968-03-12",
+      "election": "1967",
+      "pm": "seewoosagur-ramgoolam"
+    },
+    {
+      "year": 1976,
+      "date": "1976-12-20",
+      "election": "1976",
+      "pm": "seewoosagur-ramgoolam"
+    },
+    {
+      "year": 1982,
+      "date": "1982-06-30",
+      "election": "1982",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 1983,
+      "date": "1983-08-21",
+      "election": "1983",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 1987,
+      "date": "1987-08-30",
+      "election": "1987",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 1991,
+      "date": "1991-09-15",
+      "election": "1991",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 1995,
+      "date": "1995-12-20",
+      "election": "1995",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 2000,
+      "date": "2000-09-11",
+      "election": "2000",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 2003,
+      "date": "2003-09-30",
+      "election": "2000",
+      "pm": "paul-berenger"
+    },
+    {
+      "year": 2005,
+      "date": "2005-07-05",
+      "election": "2005",
+      "pm": "navin-ramgoolam"
+    },
+    {
+      "year": 2010,
+      "date": "2010-05-05",
+      "election": "2010",
+      "pm": "navin-ramgoolam"
+    },
+    {
+      "year": 2014,
+      "date": "2014-12-17",
+      "election": "2014",
+      "pm": "anerood-jugnauth"
+    },
+    {
+      "year": 2017,
+      "date": "2017-01-23",
+      "election": "2014",
+      "pm": "pravind-jugnauth"
+    },
+    {
+      "year": 2019,
+      "date": "2019-11-07",
+      "election": "2019",
+      "pm": "pravind-jugnauth"
+    },
+    {
+      "year": 2024,
+      "date": "2024-11-10",
+      "election": "2024",
+      "pm": "pravind-jugnauth"
+    }
+  ],
+  "pms": {
+    "seewoosagur-ramgoolam": {
+      "wiki": "Seewoosagur Ramgoolam",
+      "wikidata": "Q2166580",
+      "image": "Seewoosagur Ramgoolam.jpg",
+      "name": {
+        "en": "Seewoosagur Ramgoolam",
+        "fr": "Seewoosagur Ramgoolam"
+      }
+    },
+    "anerood-jugnauth": {
+      "wiki": "Anerood Jugnauth",
+      "wikidata": "Q217566",
+      "image": "President of Mauritius Rt.Hon Sir Anerood Jugnauth (cropped).jpg",
+      "name": {
+        "en": "Anerood Jugnauth",
+        "fr": "Anerood Jugnauth"
+      }
+    },
+    "paul-berenger": {
+      "wiki": "Paul Bérenger",
+      "wikidata": "Q138970",
+      "image": "The former Prime Minister and Leader of MMM, Mr. Paul Berenger calling on the President, Shri Ram Nath Kovind, at Port Louis, in Mauritius on March 13, 2018 (cropped).jpg",
+      "name": {
+        "en": "Paul Bérenger",
+        "fr": "Paul Bérenger"
+      }
+    },
+    "navin-ramgoolam": {
+      "wiki": "Navin Ramgoolam",
+      "wikidata": "Q57836",
+      "image": "Navin Ramgoolam, 2025.jpg",
+      "name": {
+        "en": "Navin Ramgoolam",
+        "fr": "Navin Ramgoolam"
+      }
+    },
+    "pravind-jugnauth": {
+      "wiki": "Pravind Jugnauth",
+      "wikidata": "Q3401447",
+      "image": "The Prime Minister, Shri Narendra Modi meeting the Prime Minister of the Republic of Mauritius, Mr. Pravind Kumar Jugnauth, in New Delhi on December 06, 2019 (1) (cropped).jpg",
+      "name": {
+        "en": "Pravind Jugnauth",
+        "fr": "Pravind Jugnauth"
+      }
+    }
+  },
+  "parties": {
+    "Labour Party (Mauritius)": {
+      "key": "labour-party",
+      "wikidata": "Q3366796",
+      "name": {
+        "en": "Labour Party",
+        "fr": "Parti travailliste mauricien"
+      },
+      "bloc": "centre-left",
+      "color": "#EC0000"
+    },
+    "Independent Forward Bloc": {
+      "key": "independent-forward-bloc",
+      "wikidata": "Q96584891",
+      "name": {
+        "en": "Independent Forward Bloc",
+        "fr": "Independent Forward Bloc"
+      },
+      "bloc": "centre-right"
+    },
+    "Muslim Committee of Action": {
+      "key": "muslim-committee-of-action",
+      "wikidata": "Q96146403",
+      "name": {
+        "en": "Muslim Committee of Action",
+        "fr": "comité d'action musulman"
+      },
+      "bloc": "other"
+    },
+    "Parti Mauricien Social Démocrate": {
+      "key": "parti-mauricien-social-democrate",
+      "wikidata": "Q6793756",
+      "name": {
+        "en": "Parti Mauricien Social Démocrate",
+        "fr": "parti mauricien social-démocrate"
+      },
+      "bloc": "centre-right",
+      "color": "#0000CD"
+    },
+    "Mauritian Militant Movement": {
+      "key": "mauritian-militant-movement",
+      "wikidata": "Q3326727",
+      "name": {
+        "en": "Mauritian Militant Movement",
+        "fr": "Mouvement militant mauricien"
+      },
+      "bloc": "left",
+      "color": "#8c51a1"
+    },
+    "Parti Socialiste Mauricien": {
+      "key": "parti-socialiste-mauricien",
+      "wikidata": "Q104873600",
+      "name": {
+        "en": "Parti Socialiste Mauricien"
+      },
+      "bloc": "left",
+      "color": "#E65F55"
+    },
+    "Rodrigues People's Organisation": {
+      "key": "rodrigues-people-s-organisation",
+      "wikidata": "Q7357462",
+      "name": {
+        "en": "Rodrigues People's Organisation",
+        "fr": "Organisation du peuple rodriguais"
+      },
+      "bloc": "other",
+      "color": "#5E171D"
+    },
+    "Militant Socialist Movement": {
+      "key": "militant-socialist-movement",
+      "wikidata": "Q6851928",
+      "name": {
+        "en": "Militant Socialist Movement",
+        "fr": "Mouvement socialiste militant"
+      },
+      "bloc": "centre-left",
+      "color": "#f5881f"
+    },
+    "Union (MMM–DLM–SWF)": {
+      "key": "union",
+      "name": {
+        "en": "Union"
+      },
+      "bloc": "left"
+    },
+    "Alliance (MSM–Labour Party)": {
+      "key": "alliance",
+      "name": {
+        "en": "Alliance"
+      },
+      "bloc": "centre-left"
+    },
+    "Mauritian Social Democrat Party": {
+      "key": "parti-mauricien-social-democrate",
+      "wikidata": "Q6793756",
+      "name": {
+        "en": "Mauritian Social Democrat Party",
+        "fr": "parti mauricien social-démocrate"
+      },
+      "bloc": "left"
+    },
+    "Democratic Labour Movement": {
+      "key": "democratic-labour-movement",
+      "wikidata": "Q5255630",
+      "name": {
+        "en": "Democratic Labour Movement"
+      },
+      "bloc": "other"
+    },
+    "Parti Gaëtan Duval": {
+      "key": "parti-gaetan-duval",
+      "wikidata": "Q3099909",
+      "name": {
+        "en": "Parti Gaëtan Duval",
+        "fr": "Gaëtan Duval"
+      },
+      "bloc": "other",
+      "color": "#0000FF"
+    },
+    "Mauritian Solidarity Front": {
+      "key": "mauritian-solidarity-front",
+      "wikidata": "Q15980710",
+      "name": {
+        "en": "Mauritian Solidarity Front"
+      },
+      "bloc": "centre-right",
+      "color": "#294F36"
+    },
+    "Rodrigues Movement": {
+      "key": "rodrigues-movement",
+      "wikidata": "Q7357460",
+      "name": {
+        "en": "Rodrigues Movement",
+        "fr": "Mouvement rodriguais"
+      },
+      "bloc": "other",
+      "color": "#21FF21"
+    },
+    "MSM-MMM": {
+      "key": "msm-mmm",
+      "name": {
+        "en": "MSM-MMM"
+      },
+      "bloc": "centre-left"
+    },
+    "Labour Party–PMXD": {
+      "key": "labour-party-pmxd",
+      "name": {
+        "en": "Labour Party–PMXD"
+      },
+      "bloc": "centre-left"
+    },
+    "Alliance Sociale (PTR–PMXD–LVF–MR–MMSM)": {
+      "key": "alliance-sociale",
+      "name": {
+        "en": "Alliance Sociale"
+      },
+      "bloc": "centre-left"
+    },
+    "MSM/MMM (MMM–MSM–PMSD)": {
+      "key": "msm-mmm-mmm-msm-pmsd",
+      "name": {
+        "en": "MSM/MMM"
+      },
+      "bloc": "left"
+    },
+    "Alliance de L'Avenir (PTR–PMSD–MSM)": {
+      "key": "alliance-de-l-avenir",
+      "name": {
+        "en": "Alliance de L'Avenir"
+      },
+      "bloc": "centre-left"
+    },
+    "Alliance du Coeur (MMM–UN–MMSD)": {
+      "key": "alliance-du-coeur",
+      "name": {
+        "en": "Alliance du Coeur"
+      },
+      "bloc": "left"
+    },
+    "Muvman Liberater": {
+      "key": "muvman-liberater",
+      "wikidata": "Q18712455",
+      "name": {
+        "en": "Muvman Liberater"
+      },
+      "bloc": "left",
+      "color": "#941e41"
+    },
+    "Mouvement Alan Ganoo": {
+      "key": "mouvement-alan-ganoo",
+      "name": {
+        "en": "Mouvement Alan Ganoo"
+      },
+      "bloc": "other",
+      "color": "#D1E231"
+    },
+    "Plateforme Militante (Mauritius)": {
+      "key": "plateforme-militante",
+      "wikidata": "Q85793560",
+      "name": {
+        "en": "Plateforme Militante"
+      },
+      "bloc": "other",
+      "color": "#7EFF54"
+    },
+    "New Democrats (Mauritius)": {
+      "key": "new-democrats",
+      "wikidata": "Q131176237",
+      "name": {
+        "en": "New Democrats",
+        "fr": "Nouveaux démocrates"
+      },
+      "bloc": "other",
+      "color": "#1034A6"
+    },
+    "Rezistans ek Alternativ": {
+      "key": "rezistans-ek-alternativ",
+      "wikidata": "Q131172091",
+      "name": {
+        "en": "Rezistans ek Alternativ",
+        "fr": "Rezistans ek Alternativ"
+      },
+      "bloc": "left",
+      "color": "#fad400"
+    },
+    "Alliance Liberation": {
+      "key": "alliance-liberation",
+      "wikidata": "Q131180744",
+      "name": {
+        "en": "Alliance Liberation"
+      },
+      "bloc": "other",
+      "color": "#EE008C"
+    }
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "code": "tt",
+  "slug": "trinidad-and-tobago",
+  "name": {
+    "en": "Trinidad and Tobago"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1956,
+  "wikidata": "Q754",
+  "office": "Q20530301",
+  "chamber": {
+    "en": "House of Representatives"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Trinidad_and_Tobago_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1956,
+      "wiki": "1956 Trinidad and Tobago general election",
+      "date": "1956-09-24",
+      "key": "1956"
+    },
+    {
+      "year": 1961,
+      "wiki": "1961 Trinidad and Tobago general election",
+      "date": "1961-12-04",
+      "key": "1961"
+    },
+    {
+      "year": 1966,
+      "wiki": "1966 Trinidad and Tobago general election",
+      "date": "1966-11-07",
+      "key": "1966"
+    },
+    {
+      "year": 1971,
+      "wiki": "1971 Trinidad and Tobago general election",
+      "date": "1971-05-24",
+      "key": "1971"
+    },
+    {
+      "year": 1976,
+      "wiki": "1976 Trinidad and Tobago general election",
+      "date": "1976-09-13",
+      "key": "1976"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 Trinidad and Tobago general election",
+      "date": "1981-11-09",
+      "key": "1981"
+    },
+    {
+      "year": 1986,
+      "wiki": "1986 Trinidad and Tobago general election",
+      "date": "1986-12-15",
+      "key": "1986"
+    },
+    {
+      "year": 1991,
+      "wiki": "1991 Trinidad and Tobago general election",
+      "date": "1991-12-16",
+      "key": "1991"
+    },
+    {
+      "year": 1995,
+      "wiki": "1995 Trinidad and Tobago general election",
+      "date": "1995-11-06",
+      "key": "1995"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Trinidad and Tobago general election",
+      "date": "2000-12-11",
+      "key": "2000"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Trinidad and Tobago general election",
+      "date": "2001-12-10",
+      "key": "2001"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Trinidad and Tobago general election",
+      "date": "2002-10-07",
+      "key": "2002"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Trinidad and Tobago general election",
+      "date": "2007-11-05",
+      "key": "2007"
+    },
+    {
+      "year": 2010,
+      "wiki": "2010 Trinidad and Tobago general election",
+      "date": "2010-05-24",
+      "key": "2010"
+    },
+    {
+      "year": 2015,
+      "wiki": "2015 Trinidad and Tobago general election",
+      "date": "2015-09-07",
+      "key": "2015"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Trinidad and Tobago general election",
+      "date": "2020-08-10",
+      "key": "2020"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Trinidad and Tobago general election",
+      "date": "2025-04-28",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1962,
+      "date": "1962-08-31",
+      "election": "1961",
+      "pm": "eric-williams"
+    },
+    {
+      "year": 1966,
+      "date": "1966-11-07",
+      "election": "1966",
+      "pm": "eric-williams"
+    },
+    {
+      "year": 1971,
+      "date": "1971-05-24",
+      "election": "1971",
+      "pm": "eric-williams"
+    },
+    {
+      "year": 1976,
+      "date": "1976-09-13",
+      "election": "1976",
+      "pm": "eric-williams"
+    },
+    {
+      "year": 1981,
+      "date": "1981-11-09",
+      "election": "1981",
+      "pm": "eric-williams"
+    },
+    {
+      "year": 1986,
+      "date": "1986-12-18",
+      "election": "1986",
+      "pm": "a-n-r-robinson"
+    },
+    {
+      "year": 1991,
+      "date": "1991-12-17",
+      "election": "1991",
+      "pm": "patrick-manning"
+    },
+    {
+      "year": 1995,
+      "date": "1995-11-09",
+      "election": "1995",
+      "pm": "basdeo-panday"
+    },
+    {
+      "year": 2000,
+      "date": "2000-12-11",
+      "election": "2000",
+      "pm": "basdeo-panday"
+    },
+    {
+      "year": 2001,
+      "date": "2001-12-24",
+      "election": "2001",
+      "pm": "patrick-manning"
+    },
+    {
+      "year": 2002,
+      "date": "2002-10-07",
+      "election": "2002",
+      "pm": "patrick-manning"
+    },
+    {
+      "year": 2007,
+      "date": "2007-11-05",
+      "election": "2007",
+      "pm": "patrick-manning"
+    },
+    {
+      "year": 2010,
+      "date": "2010-05-26",
+      "election": "2010",
+      "pm": "kamla-persad-bissessar"
+    },
+    {
+      "year": 2015,
+      "date": "2015-09-09",
+      "election": "2015",
+      "pm": "keith-rowley"
+    },
+    {
+      "year": 2020,
+      "date": "2020-08-10",
+      "election": "2020",
+      "pm": "keith-rowley"
+    },
+    {
+      "year": 2025,
+      "date": "2025-03-17",
+      "election": "2020",
+      "pm": "stuart-young"
+    },
+    {
+      "year": 2025,
+      "date": "2025-05-01",
+      "election": "2025",
+      "pm": "kamla-persad-bissessar"
+    }
+  ],
+  "pms": {
+    "eric-williams": {
+      "wiki": "Eric Williams",
+      "wikidata": "Q1338879",
+      "image": "Eric Williams (cropped).jpg",
+      "name": {
+        "en": "Eric Williams"
+      }
+    },
+    "a-n-r-robinson": {
+      "wiki": "A. N. R. Robinson",
+      "wikidata": "Q634551",
+      "image": "A. N. R. Robinson.jpg",
+      "name": {
+        "en": "A. N. R. Robinson"
+      }
+    },
+    "patrick-manning": {
+      "wiki": "Patrick Manning",
+      "wikidata": "Q365206",
+      "image": "Patrick Manning 2008.jpg",
+      "name": {
+        "en": "Patrick Manning"
+      }
+    },
+    "basdeo-panday": {
+      "wiki": "Basdeo Panday",
+      "wikidata": "Q809814",
+      "image": "Basdeo Panday with Mikko Pyhälä (Ambassador of Finland) (cropped).jpg",
+      "name": {
+        "en": "Basdeo Panday"
+      }
+    },
+    "kamla-persad-bissessar": {
+      "wiki": "Kamla Persad-Bissessar",
+      "wikidata": "Q57712",
+      "image": "2025 Kamla Persad-Bissessar (cropped).jpg",
+      "name": {
+        "en": "Kamla Persad-Bissessar"
+      }
+    },
+    "keith-rowley": {
+      "wiki": "Keith Rowley",
+      "wikidata": "Q6384971",
+      "image": "Trinidad and Tobago Prime Minister Keith Rowley on 6 July 2023 - (53027345558) (cropped).jpg",
+      "name": {
+        "en": "Keith Rowley"
+      }
+    },
+    "stuart-young": {
+      "wiki": "Stuart Young",
+      "wikidata": "Q107504646",
+      "image": "Stuart Young 2016 (cropped).jpg",
+      "name": {
+        "en": "Stuart Young"
+      }
+    }
+  },
+  "parties": {
+    "People's National Movement": {
+      "key": "people-s-national-movement",
+      "wikidata": "Q3326740",
+      "name": {
+        "en": "People's National Movement"
+      },
+      "bloc": "centre",
+      "color": "#D71A16"
+    },
+    "People's Democratic Party (Trinidad and Tobago)": {
+      "key": "people-s-democratic-party",
+      "wikidata": "Q7165534",
+      "name": {
+        "en": "People's Democratic Party"
+      },
+      "bloc": "other",
+      "color": "#f4c430"
+    },
+    "Butler Party": {
+      "key": "butler-party",
+      "wikidata": "Q5002635",
+      "name": {
+        "en": "Butler Party"
+      },
+      "bloc": "other",
+      "color": "#6f9940"
+    },
+    "Trinidad Labour Party": {
+      "key": "trinidad-labour-party",
+      "wikidata": "Q7842392",
+      "name": {
+        "en": "Trinidad Labour Party"
+      },
+      "bloc": "other",
+      "color": "#DC241f"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Democratic Labour Party (Trinidad and Tobago)": {
+      "key": "democratic-labour-party",
+      "wikidata": "Q5255633",
+      "name": {
+        "en": "Democratic Labour Party"
+      },
+      "bloc": "centre",
+      "color": "#e25822"
+    },
+    "United Labour Front": {
+      "key": "united-labour-front",
+      "wikidata": "Q7888203",
+      "name": {
+        "en": "United Labour Front"
+      },
+      "bloc": "left",
+      "color": "#aaa9ad"
+    },
+    "Democratic Action Congress": {
+      "key": "democratic-action-congress",
+      "wikidata": "Q5255537",
+      "name": {
+        "en": "Democratic Action Congress"
+      },
+      "bloc": "centre-left",
+      "color": "#aa00d4"
+    },
+    "National Alliance for Reconstruction": {
+      "key": "national-alliance-for-reconstruction",
+      "wikidata": "Q6970302",
+      "name": {
+        "en": "National Alliance for Reconstruction"
+      },
+      "bloc": "centre",
+      "color": "#F35D46"
+    },
+    "United National Congress": {
+      "key": "united-national-congress",
+      "wikidata": "Q1024804",
+      "name": {
+        "en": "United National Congress"
+      },
+      "bloc": "centre-left",
+      "color": "#ffd400"
+    },
+    "United National Congress (PP)": {
+      "key": "united-national-congress-pp",
+      "name": {
+        "en": "United National Congress"
+      },
+      "bloc": "centre-left"
+    },
+    "Congress of the People (PP)": {
+      "key": "congress-of-the-people",
+      "name": {
+        "en": "Congress of the People"
+      },
+      "bloc": "centre-left"
+    },
+    "Tobago Organisation of the People (PP)": {
+      "key": "tobago-organisation-of-the-people",
+      "name": {
+        "en": "Tobago Organisation of the People"
+      },
+      "bloc": "centre-left"
+    },
+    "Congress of the People  (PP)": {
+      "key": "congress-of-the-people-pp",
+      "name": {
+        "en": "Congress of the People"
+      },
+      "bloc": "centre-left"
+    },
+    "Tobago People's Party": {
+      "key": "tobago-people-s-party",
+      "wikidata": "Q121653561",
+      "name": {
+        "en": "Tobago People's Party"
+      },
+      "bloc": "other",
+      "color": "#008BE4"
+    }
+  }
+}

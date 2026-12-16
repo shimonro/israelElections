@@ -1,0 +1,1396 @@
+{
+ "meta": {
+  "code": "mn",
+  "slug": "mongolia",
+  "name": {
+   "en": "Mongolia",
+   "mn": "Монгол Улс"
+  },
+  "languages": [
+   "en",
+   "mn"
+  ],
+  "emblem": "/countries/mn/emblem.png",
+  "flag": "/countries/mn/flag.png"
+ },
+ "chamber": {
+  "en": "State Great Khural",
+  "mn": "Улсын Их Хурал"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "mn": "Монгол Улсын Ерөнхий Сайд"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "puntsagiin-jasrai": {
+   "name": {
+    "en": "Puntsagiin Jasrai",
+    "mn": "Пунцагийн Жасрай"
+   },
+   "photo": "/countries/mn/pm/puntsagiin-jasrai.jpg"
+  },
+  "mendsaikhany-enkhsaikhan": {
+   "name": {
+    "en": "Mendsaikhany Enkhsaikhan",
+    "mn": "Мэндсайханы Энхсайхан"
+   },
+   "photo": "/countries/mn/pm/mendsaikhany-enkhsaikhan.jpg"
+  },
+  "tsakhiagiin-elbegdorj": {
+   "name": {
+    "en": "Tsakhiagiin Elbegdorj",
+    "mn": "Цахиагийн Элбэгдорж"
+   },
+   "photo": "/countries/mn/pm/tsakhiagiin-elbegdorj.jpg"
+  },
+  "janlavyn-narantsatsralt": {
+   "name": {
+    "en": "Janlavyn Narantsatsralt",
+    "mn": "Жанлавын Наранцацралт"
+   },
+   "photo": "/countries/mn/pm/janlavyn-narantsatsralt.jpg"
+  },
+  "rinchinnyamyn-amarjargal": {
+   "name": {
+    "en": "Rinchinnyamyn Amarjargal",
+    "mn": "Ринчиннямын Амаржаргал"
+   },
+   "photo": "/countries/mn/pm/rinchinnyamyn-amarjargal.jpg"
+  },
+  "nambaryn-enkhbayar": {
+   "name": {
+    "en": "Nambaryn Enkhbayar",
+    "mn": "Намбарын Энхбаяр"
+   },
+   "photo": "/countries/mn/pm/nambaryn-enkhbayar.jpg"
+  },
+  "miyeegombyn-enkhbold": {
+   "name": {
+    "en": "Miyeegombyn Enkhbold",
+    "mn": "Миеэгомбын Энхболд"
+   },
+   "photo": "/countries/mn/pm/miyeegombyn-enkhbold.png"
+  },
+  "sanjaagiin-bayar": {
+   "name": {
+    "en": "Sanjaagiin Bayar",
+    "mn": "Санжаагийн Баяр"
+   },
+   "photo": "/countries/mn/pm/sanjaagiin-bayar.jpg"
+  },
+  "sukhbaataryn-batbold": {
+   "name": {
+    "en": "Sükhbaataryn Batbold",
+    "mn": "Сүхбаатарын Батболд"
+   },
+   "photo": "/countries/mn/pm/sukhbaataryn-batbold.jpg"
+  },
+  "norovyn-altankhuyag": {
+   "name": {
+    "en": "Norovyn Altankhuyag",
+    "mn": "Норовын Алтанхуяг"
+   },
+   "photo": "/countries/mn/pm/norovyn-altankhuyag.jpg"
+  },
+  "dendev-terbishdagva": {
+   "name": {
+    "en": "Dendev Terbishdagva",
+    "mn": "Дэндэвийн Тэрбишдагва"
+   },
+   "photo": "/countries/mn/pm/dendev-terbishdagva.jpg"
+  },
+  "chimediin-saikhanbileg": {
+   "name": {
+    "en": "Chimediin Saikhanbileg",
+    "mn": "Чимэдийн Сайханбилэг"
+   },
+   "photo": "/countries/mn/pm/chimediin-saikhanbileg.jpg"
+  },
+  "jargaltulga-erdenebat": {
+   "name": {
+    "en": "Jargaltulga Erdenebat",
+    "mn": "Жаргалтулгын Эрдэнэбат"
+   },
+   "photo": "/countries/mn/pm/jargaltulga-erdenebat.jpg"
+  },
+  "khurelsukh-ukhnaa": {
+   "name": {
+    "en": "Khurelsukh Ukhnaa",
+    "mn": "Ухнаагийн Хүрэлсүх"
+   },
+   "photo": "/countries/mn/pm/khurelsukh-ukhnaa.jpg"
+  },
+  "luvsannamsrain-oyun-erdene": {
+   "name": {
+    "en": "Luvsannamsrain Oyun-Erdene",
+    "mn": "Лувсаннамсрайн Оюун-Эрдэнэ"
+   },
+   "photo": "/countries/mn/pm/luvsannamsrain-oyun-erdene.jpg"
+  },
+  "gombojavyn-zandanshatar": {
+   "name": {
+    "en": "Gombojavyn Zandanshatar",
+    "mn": "Гомбожавын Занданшатар"
+   },
+   "photo": "/countries/mn/pm/gombojavyn-zandanshatar.jpg"
+  },
+  "uchral-nyam-osor": {
+   "name": {
+    "en": "Uchral Nyam-Osor",
+    "mn": "Ням-Осорын Учрал"
+   },
+   "photo": "/countries/mn/pm/uchral-nyam-osor.png"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "puntsagiin-jasrai",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "mdp-mnpp-mup-alliance",
+     "name": {
+      "en": "MDP–MNPP–MUP Alliance"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "mongolian-social-democratic-party",
+     "name": {
+      "en": "Mongolian Social Democratic Party",
+      "mn": "Монголын Социал Демократ Нам"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#1C5CAC"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1996,
+   "pm": "mendsaikhany-enkhsaikhan",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-national-democratic-party",
+     "name": {
+      "en": "Mongolian National Democratic Party"
+     },
+     "seats": 34,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "mongolian-social-democratic-party",
+     "name": {
+      "en": "Mongolian Social Democratic Party",
+      "mn": "Монголын Социал Демократ Нам"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#1C5CAC"
+    },
+    {
+     "id": "non-party",
+     "name": {
+      "en": "Non-party",
+      "mn": "Бие даагч"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DDDDDD"
+    },
+    {
+     "id": "mongolian-traditional-united-party",
+     "name": {
+      "en": "Mongolian Traditional United Party",
+      "mn": "Монголын Уламжлалын Нэгдсэн Нам"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#085CB6"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1998,
+   "pm": "tsakhiagiin-elbegdorj",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-national-democratic-party",
+     "name": {
+      "en": "Mongolian National Democratic Party"
+     },
+     "seats": 34,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "mongolian-social-democratic-party",
+     "name": {
+      "en": "Mongolian Social Democratic Party",
+      "mn": "Монголын Социал Демократ Нам"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#1C5CAC"
+    },
+    {
+     "id": "non-party",
+     "name": {
+      "en": "Non-party",
+      "mn": "Бие даагч"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DDDDDD"
+    },
+    {
+     "id": "mongolian-traditional-united-party",
+     "name": {
+      "en": "Mongolian Traditional United Party",
+      "mn": "Монголын Уламжлалын Нэгдсэн Нам"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#085CB6"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1998,
+   "pm": "janlavyn-narantsatsralt",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-national-democratic-party",
+     "name": {
+      "en": "Mongolian National Democratic Party"
+     },
+     "seats": 34,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "mongolian-social-democratic-party",
+     "name": {
+      "en": "Mongolian Social Democratic Party",
+      "mn": "Монголын Социал Демократ Нам"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#1C5CAC"
+    },
+    {
+     "id": "non-party",
+     "name": {
+      "en": "Non-party",
+      "mn": "Бие даагч"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DDDDDD"
+    },
+    {
+     "id": "mongolian-traditional-united-party",
+     "name": {
+      "en": "Mongolian Traditional United Party",
+      "mn": "Монголын Уламжлалын Нэгдсэн Нам"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#085CB6"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1999,
+   "pm": "rinchinnyamyn-amarjargal",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-national-democratic-party",
+     "name": {
+      "en": "Mongolian National Democratic Party"
+     },
+     "seats": 34,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 25,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "mongolian-social-democratic-party",
+     "name": {
+      "en": "Mongolian Social Democratic Party",
+      "mn": "Монголын Социал Демократ Нам"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#1C5CAC"
+    },
+    {
+     "id": "non-party",
+     "name": {
+      "en": "Non-party",
+      "mn": "Бие даагч"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DDDDDD"
+    },
+    {
+     "id": "mongolian-traditional-united-party",
+     "name": {
+      "en": "Mongolian Traditional United Party",
+      "mn": "Монголын Уламжлалын Нэгдсэн Нам"
+     },
+     "seats": 1,
+     "bloc": "right",
+     "color": "#085CB6"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2000,
+   "pm": "nambaryn-enkhbayar",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 72,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-union-coalition",
+     "name": {
+      "en": "Democratic Union Coalition",
+      "mn": "Монголын Ардчилсан Холбоо"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#074DA9"
+    },
+    {
+     "id": "motherland-party",
+     "name": {
+      "en": "Motherland Party",
+      "mn": "Эх орон нам"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "civil-will-party-green-party",
+     "name": {
+      "en": "Civil Will Party–Green Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2004,
+   "pm": "tsakhiagiin-elbegdorj",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 72,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "motherland-party",
+     "name": {
+      "en": "Motherland Party",
+      "mn": "Эх орон нам"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "civic-will-republican-party",
+     "name": {
+      "en": "Civic Will - Republican Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2006,
+   "pm": "miyeegombyn-enkhbold",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 72,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "motherland-party",
+     "name": {
+      "en": "Motherland Party",
+      "mn": "Эх орон нам"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "civic-will-republican-party",
+     "name": {
+      "en": "Civic Will - Republican Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2008,
+   "pm": "miyeegombyn-enkhbold",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 45,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "civic-coalition",
+     "name": {
+      "en": "Civic Coalition"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "civil-will-party",
+     "name": {
+      "en": "Civil Will Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#1968e5"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2009,
+   "pm": "sanjaagiin-bayar",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 45,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "civic-coalition",
+     "name": {
+      "en": "Civic Coalition"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "civil-will-party",
+     "name": {
+      "en": "Civil Will Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#1968e5"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2008–2012",
+   "year": 2009,
+   "pm": "sukhbaataryn-batbold",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 45,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "civic-coalition",
+     "name": {
+      "en": "Civic Coalition"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "civil-will-party",
+     "name": {
+      "en": "Civil Will Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#1968e5"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "norovyn-altankhuyag",
+   "seats": 76,
+   "results": [
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "justice-coalition",
+     "name": {
+      "en": "Justice Coalition"
+     },
+     "seats": 11,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2014,
+   "pm": "dendev-terbishdagva",
+   "seats": 76,
+   "results": [
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "justice-coalition",
+     "name": {
+      "en": "Justice Coalition"
+     },
+     "seats": 11,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2014,
+   "pm": "chimediin-saikhanbileg",
+   "seats": 76,
+   "results": [
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "justice-coalition",
+     "name": {
+      "en": "Justice Coalition"
+     },
+     "seats": 11,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2016,
+   "pm": "jargaltulga-erdenebat",
+   "seats": 76,
+   "results": [
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "justice-coalition",
+     "name": {
+      "en": "Justice Coalition"
+     },
+     "seats": 11,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "jargaltulga-erdenebat",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "mongolian-people-s-revolutionary-party",
+     "name": {
+      "en": "Mongolian People's Revolutionary Party",
+      "mn": "Монгол Ардын Хувьсгалт Нам"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#FE001A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2017,
+   "pm": "khurelsukh-ukhnaa",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "mongolian-people-s-revolutionary-party",
+     "name": {
+      "en": "Mongolian People's Revolutionary Party",
+      "mn": "Монгол Ардын Хувьсгалт Нам"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#FE001A"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2020,
+   "pm": "khurelsukh-ukhnaa",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 62,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "our-coalition",
+     "name": {
+      "en": "Our Coalition",
+      "mn": "Та бидний эвсэл"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#F35C5C"
+    },
+    {
+     "id": "right-person-electorate-coalition",
+     "name": {
+      "en": "Right Person Electorate Coalition",
+      "mn": "Зөв Хүн Электорат Эвсэл"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#6D3290"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2020–2024",
+   "year": 2021,
+   "pm": "luvsannamsrain-oyun-erdene",
+   "seats": 76,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 62,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "our-coalition",
+     "name": {
+      "en": "Our Coalition",
+      "mn": "Та бидний эвсэл"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#F35C5C"
+    },
+    {
+     "id": "right-person-electorate-coalition",
+     "name": {
+      "en": "Right Person Electorate Coalition",
+      "mn": "Зөв Хүн Электорат Эвсэл"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#6D3290"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "luvsannamsrain-oyun-erdene",
+   "seats": 126,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "hun-party",
+     "name": {
+      "en": "HUN Party",
+      "mn": "Хүн Нам"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#6D3290"
+    },
+    {
+     "id": "national-coalition",
+     "name": {
+      "en": "National Coalition",
+      "mn": "Үндэсний Эвсэл (Монгол)"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#2E6956"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2025,
+   "pm": "gombojavyn-zandanshatar",
+   "seats": 126,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "hun-party",
+     "name": {
+      "en": "HUN Party",
+      "mn": "Хүн Нам"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#6D3290"
+    },
+    {
+     "id": "national-coalition",
+     "name": {
+      "en": "National Coalition",
+      "mn": "Үндэсний Эвсэл (Монгол)"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#2E6956"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2026,
+   "pm": "uchral-nyam-osor",
+   "seats": 126,
+   "results": [
+    {
+     "id": "mongolian-people-s-party",
+     "name": {
+      "en": "Mongolian People's Party",
+      "mn": "Монгол Ардын Нам"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#ED1B34"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "mn": "Монголын Ардчилсан Нам"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#11479E"
+    },
+    {
+     "id": "hun-party",
+     "name": {
+      "en": "HUN Party",
+      "mn": "Хүн Нам"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#6D3290"
+    },
+    {
+     "id": "national-coalition",
+     "name": {
+      "en": "National Coalition",
+      "mn": "Үндэсний Эвсэл (Монгол)"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#2E6956"
+    },
+    {
+     "id": "civil-will-green-party",
+     "name": {
+      "en": "Civil Will–Green Party",
+      "mn": "Иргэний Зориг Ногоон Нам"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#027E40"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Mongolian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Puntsagiin Jasrai: Өнөөдөр Сонин, CC BY-SA 4.0, via Wikimedia Commons",
+  "Mendsaikhany Enkhsaikhan: Unknown authorUnknown author, CC0, via Wikimedia Commons",
+  "Tsakhiagiin Elbegdorj: Government of Mongolia, CC BY 4.0, via Wikimedia Commons",
+  "Janlavyn Narantsatsralt: Unknown authorUnknown author, CC BY 4.0, via Wikimedia Commons",
+  "Rinchinnyamyn Amarjargal: AmarjargalR, CC BY-SA 4.0, via Wikimedia Commons",
+  "Nambaryn Enkhbayar: Chris Greenberg (original photo)cropped by Lq12, Public domain, via Wikimedia Commons",
+  "Miyeegombyn Enkhbold: Миеэгомбын Энхболд, CC BY 4.0, via Wikimedia Commons",
+  "Sanjaagiin Bayar: Premier.gov.ru, CC BY 4.0, via Wikimedia Commons",
+  "Sükhbaataryn Batbold: Alexey Druzhinin / Government.ru, CC BY 4.0, via Wikimedia Commons",
+  "Norovyn Altankhuyag: DOD photo by Erin A. Kirk-Cuomo, Public domain, via Wikimedia Commons",
+  "Chimediin Saikhanbileg: Foreign and Commonwealth Office, CC BY 2.0, via Wikimedia Commons",
+  "Dendev Terbishdagva: SurenBat, CC BY-SA 4.0, via Wikimedia Commons",
+  "Jargaltulga Erdenebat: Russian Government, CC BY 4.0, via Wikimedia Commons",
+  "Khurelsukh Ukhnaa: UK Government, CC BY 2.0, via Wikimedia Commons",
+  "Luvsannamsrain Oyun-Erdene: NASA Headquarters / NASA/Bill Ingalls, Public domain, via Wikimedia Commons",
+  "Gombojavyn Zandanshatar: Пресс-служба Президента России, CC BY 4.0, via Wikimedia Commons",
+  "Uchral Nyam-Osor: The Government of Mongolia, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

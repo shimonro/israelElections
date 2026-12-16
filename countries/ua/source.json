@@ -1,0 +1,964 @@
+{
+  "code": "ua",
+  "slug": "ukraine",
+  "name": {
+    "en": "Ukraine",
+    "uk": "Україна"
+  },
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "from": 1998,
+  "wikidata": "Q212",
+  "office": "Q1145714",
+  "chamber": {
+    "en": "Verkhovna Rada",
+    "uk": "Верховна Рада України"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "uk": "Прем'єр-міністр України"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "uk": "ліві"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "uk": "лівоцентризм"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "uk": "центризм"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "uk": "правоцентризм"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "uk": "права політика"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "uk": "ультраправі"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2019_Ukrainian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1998,
+      "wiki": "1998 Ukrainian parliamentary election",
+      "date": "1998-03-29",
+      "key": "1998"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Ukrainian parliamentary election",
+      "date": "2002-03-31",
+      "key": "2002"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Ukrainian parliamentary election",
+      "date": "2006-03-26",
+      "key": "2006"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Ukrainian parliamentary election",
+      "date": "2007-09-30",
+      "key": "2007"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Ukrainian parliamentary election",
+      "date": "2012-10-28",
+      "key": "2012"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Ukrainian parliamentary election",
+      "date": "2014-10-26",
+      "key": "2014"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Ukrainian parliamentary election",
+      "date": "2019-07-21",
+      "key": "2019"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1998,
+      "date": "1998-03-29",
+      "election": "1998",
+      "pm": "valerii-pustovoitenko"
+    },
+    {
+      "year": 1999,
+      "date": "1999-12-22",
+      "election": "1998",
+      "pm": "viktor-yushchenko"
+    },
+    {
+      "year": 2001,
+      "date": "2001-05-29",
+      "election": "1998",
+      "pm": "anatolii-kinakh"
+    },
+    {
+      "year": 2002,
+      "date": "2002-03-31",
+      "election": "2002",
+      "pm": "anatolii-kinakh"
+    },
+    {
+      "year": 2002,
+      "date": "2002-11-21",
+      "election": "2002",
+      "pm": "viktor-yanukovych"
+    },
+    {
+      "year": 2005,
+      "date": "2005-02-04",
+      "election": "2002",
+      "pm": "yulia-tymoshenko"
+    },
+    {
+      "year": 2005,
+      "date": "2005-09-22",
+      "election": "2002",
+      "pm": "yurii-yekhanurov"
+    },
+    {
+      "year": 2006,
+      "date": "2006-08-04",
+      "election": "2006",
+      "pm": "viktor-yanukovych"
+    },
+    {
+      "year": 2007,
+      "date": "2007-12-18",
+      "election": "2007",
+      "pm": "yulia-tymoshenko"
+    },
+    {
+      "year": 2010,
+      "date": "2010-03-11",
+      "election": "2007",
+      "pm": "mykola-azarov"
+    },
+    {
+      "year": 2012,
+      "date": "2012-10-28",
+      "election": "2012",
+      "pm": "mykola-azarov"
+    },
+    {
+      "year": 2014,
+      "date": "2014-02-27",
+      "election": "2012",
+      "pm": "arsenii-yatseniuk"
+    },
+    {
+      "year": 2014,
+      "date": "2014-10-26",
+      "election": "2014",
+      "pm": "arsenii-yatseniuk"
+    },
+    {
+      "year": 2016,
+      "date": "2016-04-14",
+      "election": "2014",
+      "pm": "volodymyr-hroisman"
+    },
+    {
+      "year": 2019,
+      "date": "2019-08-29",
+      "election": "2019",
+      "pm": "olexii-honcharuk"
+    },
+    {
+      "year": 2020,
+      "date": "2020-03-04",
+      "election": "2019",
+      "pm": "denys-shmyhal"
+    },
+    {
+      "year": 2025,
+      "date": "2025-07-17",
+      "election": "2019",
+      "pm": "yulia-svyrydenko"
+    },
+    {
+      "year": 2026,
+      "date": "2026-07-16",
+      "election": "2019",
+      "pm": "serhii-koretskyi"
+    }
+  ],
+  "pms": {
+    "yukhym-zvyahilskyi": {
+      "wiki": "Yukhym Zvyahilsky",
+      "wikidata": "Q927269",
+      "image": "Yukhym Zvyahilsky 2013.jpg",
+      "name": {
+        "en": "Yukhym Zvyahilskyi",
+        "uk": "Юхим Леонідович Звягільський"
+      }
+    },
+    "vitalii-masol": {
+      "wiki": "Vitaliy Masol",
+      "wikidata": "Q546694",
+      "image": "Masol.jpg",
+      "name": {
+        "en": "Vitalii Masol",
+        "uk": "Віталій Масол"
+      }
+    },
+    "yevhen-marchuk": {
+      "wiki": "Yevhen Marchuk",
+      "wikidata": "Q715633",
+      "image": "Yevhen Marchuk.jpg",
+      "name": {
+        "en": "Yevhen Marchuk",
+        "uk": "Євген Кирилович Марчук"
+      }
+    },
+    "pavlo-lazarenko": {
+      "wiki": "Pavlo Lazarenko",
+      "wikidata": "Q559607",
+      "image": "Pavlo Lazarenko.jpg",
+      "name": {
+        "en": "Pavlo Lazarenko",
+        "uk": "Павло Лазаренко"
+      }
+    },
+    "vasyl-durdynets": {
+      "wiki": "Vasyl Durdynets",
+      "wikidata": "Q964173",
+      "image": "Василь Дурдинець.jpg",
+      "name": {
+        "en": "Vasyl Durdynets",
+        "uk": "Василь Дурдинець"
+      }
+    },
+    "valerii-pustovoitenko": {
+      "wiki": "Valeriy Pustovoitenko",
+      "wikidata": "Q553216",
+      "image": "Valerii Pustovoitenko cr.jpg",
+      "name": {
+        "en": "Valerii Pustovoitenko",
+        "uk": "Валерій Пустовойтенко"
+      }
+    },
+    "viktor-yushchenko": {
+      "wiki": "Viktor Yushchenko",
+      "wikidata": "Q1459699",
+      "image": "Портрет 3-го президента України Віктора Ющенка.jpeg",
+      "name": {
+        "en": "Viktor Yushchenko",
+        "uk": "Віктор Ющенко"
+      }
+    },
+    "anatolii-kinakh": {
+      "wiki": "Anatoliy Kinakh",
+      "wikidata": "Q488180",
+      "image": "Anatoliy Kinakh.jpg",
+      "name": {
+        "en": "Anatolii Kinakh",
+        "uk": "Анатолій Кінах"
+      }
+    },
+    "viktor-yanukovych": {
+      "wiki": "Viktor Yanukovych",
+      "wikidata": "Q1459658",
+      "image": "Viktor Yanukovych official portrait.jpg",
+      "name": {
+        "en": "Viktor Yanukovych",
+        "uk": "Віктор Янукович"
+      }
+    },
+    "yulia-tymoshenko": {
+      "wiki": "Yulia Tymoshenko",
+      "wikidata": "Q48283",
+      "image": "Yulia Tymoshenko at EPP Political Assembly, 13 & 14 January 2025 (54265908219).jpg",
+      "name": {
+        "en": "Yulia Tymoshenko",
+        "uk": "Юлія Тимошенко"
+      }
+    },
+    "yurii-yekhanurov": {
+      "wiki": "Yuriy Yekhanurov",
+      "wikidata": "Q311116",
+      "image": "Yuriy Yekhanurov 2013.jpg",
+      "name": {
+        "en": "Yurii Yekhanurov",
+        "uk": "Юрій Єхануров"
+      }
+    },
+    "mykola-azarov": {
+      "wiki": "Mykola Azarov",
+      "wikidata": "Q57590",
+      "image": "Mykola Azarov 2012.jpg",
+      "name": {
+        "en": "Mykola Azarov",
+        "uk": "Микола Азаров"
+      }
+    },
+    "arsenii-yatseniuk": {
+      "wiki": "Arseniy Yatsenyuk",
+      "wikidata": "Q471730",
+      "image": "Арсеній Петрович Яценюк.jpg",
+      "name": {
+        "en": "Arsenii Yatseniuk",
+        "uk": "Арсеній Петрович Яценюк"
+      }
+    },
+    "volodymyr-hroisman": {
+      "wiki": "Volodymyr Groysman",
+      "wikidata": "Q4150130",
+      "image": "Володимир Гройсман у Верховній Раді.jpg",
+      "name": {
+        "en": "Volodymyr Hroisman",
+        "uk": "Володимир Борисович Гройсман"
+      }
+    },
+    "olexii-honcharuk": {
+      "wiki": "Oleksiy Honcharuk",
+      "wikidata": "Q64486491",
+      "image": "Oleksiy Honcharuk 3 crop.jpg",
+      "name": {
+        "en": "Olexii Honcharuk",
+        "uk": "Олексій Валерійович Гончарук"
+      }
+    },
+    "denys-shmyhal": {
+      "wiki": "Denys Shmyhal",
+      "wikidata": "Q66094865",
+      "image": "Министр обороны Украины Денис Шмыгаль (cropped).jpg",
+      "name": {
+        "en": "Denys Shmyhal",
+        "uk": "Денис Анатолійович Шмигаль"
+      }
+    },
+    "yulia-svyrydenko": {
+      "wiki": "Yulia Svyrydenko",
+      "wikidata": "Q61112536",
+      "image": "Ukraina peaminister Julija Svõrõdenko, 02.06.2026 (55309582751) (cropped 1).jpg",
+      "name": {
+        "en": "Yulia Svyrydenko",
+        "uk": "Юлія Анатоліївна Свириденко"
+      }
+    },
+    "serhii-koretskyi": {
+      "wiki": "Serhii Koretskyi",
+      "wikidata": "Q124101558",
+      "image": "Корецький Сергій.webp",
+      "name": {
+        "en": "Serhii Koretskyi",
+        "uk": "Сергій Федорович Корецький"
+      }
+    }
+  },
+  "parties": {
+    "Communist Party of Ukraine": {
+      "key": "communist-party-of-ukraine",
+      "wikidata": "Q1122797",
+      "name": {
+        "en": "Communist Party of Ukraine",
+        "uk": "Комуністична партія України"
+      },
+      "bloc": "left",
+      "color": "#B70100"
+    },
+    "People's Movement of Ukraine": {
+      "key": "people-s-movement-of-ukraine",
+      "wikidata": "Q2351483",
+      "name": {
+        "en": "People's Movement of Ukraine",
+        "uk": "Народний рух України"
+      },
+      "bloc": "centre-right",
+      "color": "#0091D5"
+    },
+    "Socialist Party of Ukraine": {
+      "key": "socialist-party-of-ukraine",
+      "wikidata": "Q922724",
+      "name": {
+        "en": "Socialist Party of Ukraine",
+        "uk": "Соціалістична партія України"
+      },
+      "bloc": "left",
+      "color": "#640000"
+    },
+    "Peasant Party of Ukraine": {
+      "key": "peasant-party-of-ukraine",
+      "wikidata": "Q4415027",
+      "name": {
+        "en": "Peasant Party of Ukraine",
+        "uk": "Селянська партія України"
+      },
+      "bloc": "centre",
+      "color": "#FFD438"
+    },
+    "Ukrainian Republican Party": {
+      "key": "ukrainian-republican-party",
+      "wikidata": "Q7878502",
+      "name": {
+        "en": "Ukrainian Republican Party",
+        "uk": "Українська республіканська партія"
+      },
+      "bloc": "right",
+      "color": "#FEBF10"
+    },
+    "Congress of Ukrainian Nationalists": {
+      "key": "congress-of-ukrainian-nationalists",
+      "wikidata": "Q1519770",
+      "name": {
+        "en": "Congress of Ukrainian Nationalists",
+        "uk": "Конгрес українських націоналістів"
+      },
+      "bloc": "other",
+      "color": "#B30027"
+    },
+    "Democratic Party of Ukraine": {
+      "key": "democratic-party-of-ukraine",
+      "wikidata": "Q4157651",
+      "name": {
+        "en": "Democratic Party of Ukraine",
+        "uk": "Демократична партія України"
+      },
+      "bloc": "centre",
+      "color": "#025BAB"
+    },
+    "Party of Democratic Revival of Ukraine": {
+      "key": "party-of-democratic-revival-of-ukraine",
+      "wikidata": "Q12139017",
+      "name": {
+        "en": "Party of Democratic Revival of Ukraine",
+        "uk": "Партія демократичного відродження України"
+      },
+      "bloc": "other",
+      "color": "#5D91DA"
+    },
+    "Ukrainian National Assembly – Ukrainian People's Self-Defence": {
+      "key": "ukrainian-national-assembly-ukrainian-people-s-self-defence",
+      "wikidata": "Q2034609",
+      "name": {
+        "en": "Ukrainian National Assembly – Ukrainian People's Self-Defence",
+        "uk": "УНА-УНСО"
+      },
+      "bloc": "far-right",
+      "color": "#d90000"
+    },
+    "Party of Labor (Ukraine)": {
+      "key": "party-of-labor",
+      "wikidata": "Q7141088",
+      "name": {
+        "en": "Party of Labor",
+        "uk": "Партія праці"
+      },
+      "bloc": "other",
+      "color": "#D1A82D"
+    },
+    "Social Democratic Party of Ukraine": {
+      "key": "social-democratic-party-of-ukraine",
+      "wikidata": "Q4430186",
+      "name": {
+        "en": "Social Democratic Party of Ukraine",
+        "uk": "Соціал-демократична партія України"
+      },
+      "bloc": "centre",
+      "color": "#FE0002"
+    },
+    "All-Ukrainian Union \"Cherkashchany\"": {
+      "key": "all-ukrainian-union-cherkashchany",
+      "wikidata": "Q12167877",
+      "name": {
+        "en": "All-Ukrainian Union \"Cherkashchany\"",
+        "uk": "Всеукраїнське об'єднання «Черкащани»"
+      },
+      "bloc": "other",
+      "color": "#019CDE"
+    },
+    "Ukrainian Conservative Republican Party": {
+      "key": "ukrainian-conservative-republican-party",
+      "wikidata": "Q12163836",
+      "name": {
+        "en": "Ukrainian Conservative Republican Party",
+        "uk": "Українська консервативна республіканська партія"
+      },
+      "bloc": "other",
+      "color": "#0C7EBD"
+    },
+    "Slavic Party (Ukraine)": {
+      "key": "slavic-party",
+      "wikidata": "Q4423053",
+      "name": {
+        "en": "Slavic Party",
+        "uk": "Слов'янська партія"
+      },
+      "bloc": "other",
+      "color": "#F528C3"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Socialist Party – Peasant Party": {
+      "key": "socialist-party-peasant-party",
+      "wikidata": "Q12089124",
+      "name": {
+        "en": "Socialist Party – Peasant Party",
+        "uk": "Виборчий блок Соціалістичної партії України та Селянської партії України «За правду, за народ, за Україну!» (1998)"
+      },
+      "bloc": "left",
+      "color": "#F6584D"
+    },
+    "Party of Greens of Ukraine": {
+      "key": "party-of-greens-of-ukraine",
+      "wikidata": "Q2415479",
+      "name": {
+        "en": "Party of Greens of Ukraine",
+        "uk": "Партія зелених України"
+      },
+      "bloc": "centre-left",
+      "color": "#02A24E"
+    },
+    "People's Democratic Party (Ukraine)": {
+      "key": "people-s-democratic-party",
+      "wikidata": "Q2636074",
+      "name": {
+        "en": "People's Democratic Party",
+        "uk": "Народно-демократична партія"
+      },
+      "bloc": "centre-right",
+      "color": "#87C86E"
+    },
+    "Hromada (political party)": {
+      "key": "hromada",
+      "wikidata": "Q1984877",
+      "name": {
+        "en": "Hromada",
+        "uk": "Всеукраїнське об'єднання «Громада»"
+      },
+      "bloc": "centre-left",
+      "color": "#FD8401"
+    },
+    "Progressive Socialist Party of Ukraine": {
+      "key": "progressive-socialist-party-of-ukraine",
+      "wikidata": "Q947126",
+      "name": {
+        "en": "Progressive Socialist Party of Ukraine",
+        "uk": "Прогресивна соціалістична партія України"
+      },
+      "bloc": "left",
+      "color": "#EF1635"
+    },
+    "Social Democratic Party of Ukraine (united)": {
+      "key": "social-democratic-party-of-ukraine-united",
+      "wikidata": "Q1499300",
+      "name": {
+        "en": "Social Democratic Party of Ukraine",
+        "uk": "Соціал-демократична партія України (об'єднана)"
+      },
+      "bloc": "centre",
+      "color": "#4B0082"
+    },
+    "People's Party (Ukraine)": {
+      "key": "people-s-party",
+      "wikidata": "Q2003166",
+      "name": {
+        "en": "People's Party",
+        "uk": "Народна партія"
+      },
+      "bloc": "centre",
+      "color": "#009CE0"
+    },
+    "Reforms and Order Party": {
+      "key": "reforms-and-order-party",
+      "wikidata": "Q1629755",
+      "name": {
+        "en": "Reforms and Order Party",
+        "uk": "Реформи і порядок"
+      },
+      "bloc": "centre-right",
+      "color": "#2581CC"
+    },
+    "Laborious Ukraine (GKU–UPS)": {
+      "key": "laborious-ukraine",
+      "name": {
+        "en": "Laborious Ukraine"
+      },
+      "bloc": "other"
+    },
+    "National Front (KUN–UKRP–URP)": {
+      "key": "national-front",
+      "name": {
+        "en": "National Front"
+      },
+      "bloc": "right"
+    },
+    "Razom (LPU–PP)": {
+      "key": "razom",
+      "name": {
+        "en": "Razom"
+      },
+      "bloc": "centre"
+    },
+    "Forward Ukraine! (KDS–UKDP)": {
+      "key": "forward-ukraine",
+      "name": {
+        "en": "Forward Ukraine!"
+      },
+      "bloc": "centre-right"
+    },
+    "Christian Democratic Party of Ukraine": {
+      "key": "all-ukrainian-union-cherkashchany",
+      "wikidata": "Q12167877",
+      "name": {
+        "en": "Christian Democratic Party of Ukraine",
+        "uk": "Всеукраїнське об'єднання «Черкащани»"
+      },
+      "bloc": "centre",
+      "color": "#222629"
+    },
+    "Bloc of Democratic Parties – NEP (DPU–PEV)": {
+      "key": "bloc-of-democratic-parties-nep",
+      "name": {
+        "en": "Bloc of Democratic Parties – NEP"
+      },
+      "bloc": "centre"
+    },
+    "SLON – Social Liberal Association (Viche–MBR)": {
+      "key": "slon-social-liberal-association",
+      "name": {
+        "en": "SLON – Social Liberal Association"
+      },
+      "bloc": "other"
+    },
+    "Party of Regions": {
+      "key": "party-of-regions",
+      "wikidata": "Q4266",
+      "name": {
+        "en": "Party of Regions",
+        "uk": "Партія регіонів"
+      },
+      "bloc": "centre-right",
+      "color": "#003F81"
+    },
+    "Soyuz (political party)": {
+      "key": "soyuz",
+      "wikidata": "Q4430448",
+      "name": {
+        "en": "Soyuz",
+        "uk": "Союз"
+      },
+      "bloc": "other",
+      "color": "#302686"
+    },
+    "Fewer Words (SNPU–DSU)": {
+      "key": "fewer-words",
+      "name": {
+        "en": "Fewer Words"
+      },
+      "bloc": "other"
+    },
+    "Our Ukraine – People's Self-Defense Bloc": {
+      "key": "our-ukraine-people-s-self-defense-bloc",
+      "wikidata": "Q788180",
+      "name": {
+        "en": "Our Ukraine – People's Self-Defense Bloc",
+        "uk": "Наша Україна — Народна самооборона"
+      },
+      "bloc": "centre-right",
+      "color": "#FFB000"
+    },
+    "For United Ukraine!": {
+      "key": "for-united-ukraine",
+      "wikidata": "Q974724",
+      "name": {
+        "en": "For United Ukraine!",
+        "uk": "За єдину Україну!"
+      },
+      "bloc": "centre",
+      "color": "#026CAA"
+    },
+    "Yulia Tymoshenko Bloc": {
+      "key": "yulia-tymoshenko-bloc",
+      "wikidata": "Q383371",
+      "name": {
+        "en": "Yulia Tymoshenko Bloc",
+        "uk": "Блок Юлії Тимошенко"
+      },
+      "bloc": "centre-right",
+      "color": "#CC193B"
+    },
+    "Unity (Ye–SDS–UPS)": {
+      "key": "unity",
+      "name": {
+        "en": "Unity"
+      },
+      "bloc": "centre"
+    },
+    "Democratic Party of Ukraine–Democratic Union": {
+      "key": "democratic-party-of-ukraine-democratic-union",
+      "name": {
+        "en": "Democratic Party of Ukraine–Democratic Union"
+      },
+      "bloc": "centre"
+    },
+    "Ukrainian Marine Party": {
+      "key": "ukrainian-marine-party",
+      "name": {
+        "en": "Ukrainian Marine Party"
+      },
+      "bloc": "other",
+      "color": "#3249B3"
+    },
+    "Party of National Economic Development of Ukraine": {
+      "key": "party-of-national-economic-development-of-ukraine",
+      "wikidata": "Q7141098",
+      "name": {
+        "en": "Party of National Economic Development of Ukraine",
+        "uk": "Всеукраїнське об'єднання «Демократи»"
+      },
+      "bloc": "other",
+      "color": "#EA38AF"
+    },
+    "Lytvyn Bloc": {
+      "key": "lytvyn-bloc",
+      "wikidata": "Q884932",
+      "name": {
+        "en": "Lytvyn Bloc",
+        "uk": "Блок Литвина (2007)"
+      },
+      "bloc": "centre",
+      "color": "#01B8A4"
+    },
+    "Batkivshchyna": {
+      "key": "batkivshchyna",
+      "wikidata": "Q45376",
+      "name": {
+        "en": "Batkivshchyna",
+        "uk": "Всеукраїнське об'єднання «Батьківщина»"
+      },
+      "bloc": "centre-right",
+      "color": "#ED1C24"
+    },
+    "Ukrainian Democratic Alliance for Reform": {
+      "key": "ukrainian-democratic-alliance-for-reform",
+      "wikidata": "Q290441",
+      "name": {
+        "en": "Ukrainian Democratic Alliance for Reform",
+        "uk": "УДАР"
+      },
+      "bloc": "centre",
+      "color": "#C93732"
+    },
+    "Svoboda (political party)": {
+      "key": "svoboda",
+      "wikidata": "Q4396",
+      "name": {
+        "en": "Svoboda",
+        "uk": "Всеукраїнське об'єднання «Свобода»"
+      },
+      "bloc": "far-right",
+      "color": "#0E294D"
+    },
+    "Radical Party of Oleh Liashko": {
+      "key": "radical-party-of-oleh-liashko",
+      "wikidata": "Q2355317",
+      "name": {
+        "en": "Radical Party of Oleh Liashko",
+        "uk": "Радикальна партія Олега Ляшка"
+      },
+      "bloc": "centre",
+      "color": "#F3534D"
+    },
+    "Andriy Baloha's Team": {
+      "key": "andriy-baloha-s-team",
+      "wikidata": "Q937266",
+      "name": {
+        "en": "Andriy Baloha's Team",
+        "uk": "Єдиний центр"
+      },
+      "bloc": "centre"
+    },
+    "People's Front (Ukraine)": {
+      "key": "people-s-front",
+      "wikidata": "Q18015490",
+      "name": {
+        "en": "People's Front",
+        "uk": "Народний фронт"
+      },
+      "bloc": "right",
+      "color": "#E0BF40"
+    },
+    "European Solidarity": {
+      "key": "european-solidarity",
+      "wikidata": "Q4349891",
+      "name": {
+        "en": "European Solidarity",
+        "uk": "Європейська Солідарність"
+      },
+      "bloc": "centre-right",
+      "color": "#1B3892"
+    },
+    "Self Reliance (political party)": {
+      "key": "self-reliance",
+      "wikidata": "Q12139013",
+      "name": {
+        "en": "Self Reliance",
+        "uk": "Самопоміч"
+      },
+      "bloc": "centre-right",
+      "color": "#006B2D"
+    },
+    "Opposition Bloc": {
+      "key": "opposition-bloc",
+      "wikidata": "Q18121206",
+      "name": {
+        "en": "Opposition Bloc",
+        "uk": "Опозиційний блок"
+      },
+      "bloc": "centre",
+      "color": "#004DA5"
+    },
+    "Strong Ukraine": {
+      "key": "strong-ukraine",
+      "wikidata": "Q2065158",
+      "name": {
+        "en": "Strong Ukraine",
+        "uk": "Сильна Україна"
+      },
+      "bloc": "centre",
+      "color": "#0080FF"
+    },
+    "Spade (political party)": {
+      "key": "spade",
+      "wikidata": "Q18346923",
+      "name": {
+        "en": "Spade",
+        "uk": "Всеукраїнське аграрне об'єднання «Заступ»"
+      },
+      "bloc": "centre",
+      "color": "#4C834C"
+    },
+    "Right Sector": {
+      "key": "right-sector",
+      "wikidata": "Q15361249",
+      "name": {
+        "en": "Right Sector",
+        "uk": "Правий сектор"
+      },
+      "bloc": "far-right",
+      "color": "#110C17"
+    },
+    "Servant of the People": {
+      "key": "servant-of-the-people",
+      "wikidata": "Q52292915",
+      "name": {
+        "en": "Servant of the People",
+        "uk": "Слуга народу"
+      },
+      "bloc": "centre",
+      "color": "#38B34A"
+    },
+    "Opposition Platform — For Life": {
+      "key": "opposition-platform-for-life",
+      "wikidata": "Q4127627",
+      "name": {
+        "en": "Opposition Platform — For Life",
+        "uk": "Опозиційна платформа — За життя"
+      },
+      "bloc": "centre",
+      "color": "#1B62B0"
+    },
+    "Holos (political party)": {
+      "key": "holos",
+      "wikidata": "Q63869413",
+      "name": {
+        "en": "Holos",
+        "uk": "Голос"
+      },
+      "bloc": "centre",
+      "color": "#FA4616"
+    },
+    "Opposition Bloc (2019)": {
+      "key": "opposition-bloc-2019",
+      "wikidata": "Q61958904",
+      "name": {
+        "en": "Opposition Bloc",
+        "uk": "Партія миру та розвитку"
+      },
+      "bloc": "centre",
+      "color": "#2F52A0"
+    },
+    "Bila Tserkva Together": {
+      "key": "bila-tserkva-together",
+      "wikidata": "Q61116281",
+      "name": {
+        "en": "Bila Tserkva Together",
+        "uk": "Біла Церква разом"
+      },
+      "bloc": "other",
+      "color": "#E4022E"
+    }
+  }
+}

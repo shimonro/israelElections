@@ -1,0 +1,786 @@
+{
+ "meta": {
+  "code": "bw",
+  "slug": "botswana",
+  "name": {
+   "en": "Botswana"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/bw/emblem.png",
+  "flag": "/countries/bw/flag.png"
+ },
+ "chamber": {
+  "en": "National Assembly"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "President"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "seretse-khama": {
+   "name": {
+    "en": "Seretse Khama"
+   },
+   "photo": "/countries/bw/pm/seretse-khama.png"
+  },
+  "quett-masire": {
+   "name": {
+    "en": "Quett Masire"
+   },
+   "photo": "/countries/bw/pm/quett-masire.jpg"
+  },
+  "festus-mogae": {
+   "name": {
+    "en": "Festus Mogae"
+   },
+   "photo": "/countries/bw/pm/festus-mogae.jpg"
+  },
+  "seretse-khama-ian-khama": {
+   "name": {
+    "en": "Seretse Khama Ian Khama"
+   },
+   "photo": "/countries/bw/pm/seretse-khama-ian-khama.jpg"
+  },
+  "mokgweetsi-masisi": {
+   "name": {
+    "en": "Mokgweetsi Masisi"
+   },
+   "photo": "/countries/bw/pm/mokgweetsi-masisi.jpg"
+  },
+  "duma-boko": {
+   "name": {
+    "en": "Duma Boko"
+   },
+   "photo": "/countries/bw/pm/duma-boko.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1965–1969",
+   "year": 1966,
+   "pm": "seretse-khama",
+   "seats": 31,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#00CC00"
+    }
+   ]
+  },
+  {
+   "term": "1969–1974",
+   "year": 1969,
+   "pm": "seretse-khama",
+   "seats": 31,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#00CC00"
+    },
+    {
+     "id": "botswana-independence-party",
+     "name": {
+      "en": "Botswana Independence Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#000099"
+    }
+   ]
+  },
+  {
+   "term": "1974–1979",
+   "year": 1974,
+   "pm": "seretse-khama",
+   "seats": 32,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#00CC00"
+    },
+    {
+     "id": "botswana-independence-party",
+     "name": {
+      "en": "Botswana Independence Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#000099"
+    }
+   ]
+  },
+  {
+   "term": "1979–1984",
+   "year": 1979,
+   "pm": "seretse-khama",
+   "seats": 32,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#00CC00"
+    }
+   ]
+  },
+  {
+   "term": "1979–1984",
+   "year": 1980,
+   "pm": "quett-masire",
+   "seats": 32,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#00CC00"
+    }
+   ]
+  },
+  {
+   "term": "1984–1989",
+   "year": 1984,
+   "pm": "quett-masire",
+   "seats": 34,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#00CC00"
+    }
+   ]
+  },
+  {
+   "term": "1989–1994",
+   "year": 1989,
+   "pm": "quett-masire",
+   "seats": 34,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1994,
+   "pm": "quett-masire",
+   "seats": 40,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    }
+   ]
+  },
+  {
+   "term": "1994–1999",
+   "year": 1998,
+   "pm": "festus-mogae",
+   "seats": 40,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    }
+   ]
+  },
+  {
+   "term": "1999–2004",
+   "year": 1999,
+   "pm": "festus-mogae",
+   "seats": 40,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 33,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    }
+   ]
+  },
+  {
+   "term": "2004–2009",
+   "year": 2004,
+   "pm": "festus-mogae",
+   "seats": 57,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 44,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    }
+   ]
+  },
+  {
+   "term": "2004–2009",
+   "year": 2008,
+   "pm": "seretse-khama-ian-khama",
+   "seats": 57,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 44,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    }
+   ]
+  },
+  {
+   "term": "2009–2014",
+   "year": 2009,
+   "pm": "seretse-khama-ian-khama",
+   "seats": 57,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 45,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    },
+    {
+     "id": "botswana-alliance-movement",
+     "name": {
+      "en": "Botswana Alliance Movement"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#0000CD"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2014,
+   "pm": "seretse-khama-ian-khama",
+   "seats": 57,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 37,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-movement-for-democracy",
+     "name": {
+      "en": "Botswana Movement for Democracy"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#F58924"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    }
+   ]
+  },
+  {
+   "term": "2014–2019",
+   "year": 2018,
+   "pm": "mokgweetsi-masisi",
+   "seats": 57,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 37,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-movement-for-democracy",
+     "name": {
+      "en": "Botswana Movement for Democracy"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#F58924"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    }
+   ]
+  },
+  {
+   "term": "2019–2024",
+   "year": 2019,
+   "pm": "mokgweetsi-masisi",
+   "seats": 57,
+   "results": [
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 38,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    },
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-patriotic-front",
+     "name": {
+      "en": "Botswana Patriotic Front"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#fece00"
+    },
+    {
+     "id": "alliance-for-progressives",
+     "name": {
+      "en": "Alliance for Progressives"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#662E91"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "duma-boko",
+   "seats": 61,
+   "results": [
+    {
+     "id": "botswana-national-front",
+     "name": {
+      "en": "Botswana National Front"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#EEB01F"
+    },
+    {
+     "id": "botswana-congress-party",
+     "name": {
+      "en": "Botswana Congress Party"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#92C947"
+    },
+    {
+     "id": "alliance-for-progressives",
+     "name": {
+      "en": "Alliance for Progressives"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#662E91"
+    },
+    {
+     "id": "botswana-patriotic-front",
+     "name": {
+      "en": "Botswana Patriotic Front"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#fece00"
+    },
+    {
+     "id": "botswana-people-s-party",
+     "name": {
+      "en": "Botswana People's Party"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#00CC00"
+    },
+    {
+     "id": "botswana-democratic-party",
+     "name": {
+      "en": "Botswana Democratic Party"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#e61c23"
+    },
+    {
+     "id": "independent-politician",
+     "name": {
+      "en": "Independent politician"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
+  }
+ ],
+ "credits": [
+  "Seretse Khama Ian Khama: Foreign and Commonwealth Office, OGL v1.0, via Wikimedia Commons",
+  "Festus Mogae: Greenweek, CC BY 2.0, via Wikimedia Commons",
+  "Quett Masire: European Communities / Jean-Louis Debaize, CC BY 4.0, via Wikimedia Commons",
+  "Seretse Khama: European Communities Director: Allan Watson Architect: Jean Polak,Jean Gilson,Lucien De Vestel,André Polak, CC BY 4.0, via Wikimedia Commons",
+  "Duma Boko: U.S. Department of State, Public domain, via Wikimedia Commons",
+  "Mokgweetsi Masisi: World Intellectual Property Organization, CC BY 2.0, via Wikimedia Commons"
+ ]
+}

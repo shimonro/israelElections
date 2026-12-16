@@ -1,0 +1,1179 @@
+{
+ "meta": {
+  "code": "me",
+  "slug": "montenegro",
+  "name": {
+   "en": "Montenegro",
+   "sr": "Црна Гора"
+  },
+  "languages": [
+   "en",
+   "sr"
+  ],
+  "emblem": "/countries/me/emblem.png",
+  "flag": "/countries/me/flag.png"
+ },
+ "chamber": {
+  "en": "Parliament"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "sr": "предсједник Владе Црне Горе"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "sr": "левоцентризм"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "sr": "центар"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "sr": "десни центар"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "sr": "десница"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "milo-ukanovic": {
+   "name": {
+    "en": "Milo Đukanović",
+    "sr": "Мило Ђукановић"
+   },
+   "photo": "/countries/me/pm/milo-ukanovic.jpg"
+  },
+  "zeljko-sturanovic": {
+   "name": {
+    "en": "Željko Šturanović",
+    "sr": "Жељко Штурановић"
+   },
+   "photo": "/countries/me/pm/zeljko-sturanovic.jpg"
+  },
+  "igor-luksic": {
+   "name": {
+    "en": "Igor Lukšić",
+    "sr": "Игор Лукшић"
+   },
+   "photo": "/countries/me/pm/igor-luksic.jpg"
+  },
+  "dusko-markovic": {
+   "name": {
+    "en": "Duško Marković",
+    "sr": "Душко Марковић"
+   },
+   "photo": "/countries/me/pm/dusko-markovic.jpg"
+  },
+  "zdravko-krivokapic": {
+   "name": {
+    "en": "Zdravko Krivokapić",
+    "sr": "Здравко Кривокапић"
+   },
+   "photo": "/countries/me/pm/zdravko-krivokapic.jpg"
+  },
+  "dritan-abazovic": {
+   "name": {
+    "en": "Dritan Abazović",
+    "sr": "Dritan Abazović"
+   },
+   "photo": "/countries/me/pm/dritan-abazovic.jpg"
+  },
+  "milojko-spajic": {
+   "name": {
+    "en": "Milojko Spajić",
+    "sr": "Милојко Спајић"
+   },
+   "photo": "/countries/me/pm/milojko-spajic.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "milo-ukanovic",
+   "seats": 85,
+   "results": [
+    {
+     "id": "democratic-party-of-socialists-of-montenegro",
+     "name": {
+      "en": "Democratic Party of Socialists of Montenegro",
+      "sr": "Демократска партија социјалиста Црне Горе"
+     },
+     "seats": 46,
+     "bloc": "centre",
+     "color": "#F58634"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "sr": "Народна странка"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#2A1C5A"
+    },
+    {
+     "id": "liberal-alliance-of-montenegro",
+     "name": {
+      "en": "Liberal Alliance of Montenegro",
+      "sr": "Либерални савез Црне Горе"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#007F00"
+    },
+    {
+     "id": "party-of-serb-radicals",
+     "name": {
+      "en": "Party of Serb Radicals",
+      "sr": "Странка српских радикала"
+     },
+     "seats": 8,
+     "bloc": "far-right",
+     "color": "#002366"
+    },
+    {
+     "id": "social-democratic-party-of-montenegro",
+     "name": {
+      "en": "Social Democratic Party of Montenegro",
+      "sr": "Социјалдемократска партија Црне Горе"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF1A1A"
+    }
+   ]
+  },
+  {
+   "term": "1996–1998",
+   "year": 1996,
+   "pm": "milo-ukanovic",
+   "seats": 71,
+   "results": [
+    {
+     "id": "democratic-party-of-socialists-of-montenegro",
+     "name": {
+      "en": "Democratic Party of Socialists of Montenegro",
+      "sr": "Демократска партија социјалиста Црне Горе"
+     },
+     "seats": 45,
+     "bloc": "centre",
+     "color": "#F58634"
+    },
+    {
+     "id": "popular-unity",
+     "name": {
+      "en": "Popular Unity"
+     },
+     "seats": 19,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "party-of-democratic-action-of-montenegro",
+     "name": {
+      "en": "Party of Democratic Action of Montenegro"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#00A859"
+    },
+    {
+     "id": "democratic-league-in-montenegro",
+     "name": {
+      "en": "Democratic League in Montenegro"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#E65532"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 1998,
+   "pm": "milo-ukanovic",
+   "seats": 78,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 42,
+     "bloc": "centre"
+    },
+    {
+     "id": "socialist-people-s-party-of-montenegro",
+     "name": {
+      "en": "Socialist People's Party of Montenegro",
+      "sr": "Социјалистичка народна партија Црне Горе"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#00A2E4"
+    },
+    {
+     "id": "liberal-alliance-of-montenegro",
+     "name": {
+      "en": "Liberal Alliance of Montenegro",
+      "sr": "Либерални савез Црне Горе"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#007F00"
+    },
+    {
+     "id": "democratic-league-in-montenegro",
+     "name": {
+      "en": "Democratic League in Montenegro"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E65532"
+    }
+   ]
+  },
+  {
+   "term": "2001–2002",
+   "year": 2001,
+   "pm": "milo-ukanovic",
+   "seats": 77,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 36,
+     "bloc": "centre"
+    },
+    {
+     "id": "together-for-change",
+     "name": {
+      "en": "Together for Change"
+     },
+     "seats": 33,
+     "bloc": "centre"
+    },
+    {
+     "id": "liberal-alliance-of-montenegro",
+     "name": {
+      "en": "Liberal Alliance of Montenegro",
+      "sr": "Либерални савез Црне Горе"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#007F00"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E65532"
+    },
+    {
+     "id": "democratic-league-in-montenegro",
+     "name": {
+      "en": "Democratic League in Montenegro"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2002,
+   "pm": "milo-ukanovic",
+   "seats": 75,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 39,
+     "bloc": "centre"
+    },
+    {
+     "id": "together-for-change",
+     "name": {
+      "en": "Together for Change"
+     },
+     "seats": 30,
+     "bloc": "centre"
+    },
+    {
+     "id": "liberal-alliance-of-montenegro",
+     "name": {
+      "en": "Liberal Alliance of Montenegro",
+      "sr": "Либерални савез Црне Горе"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#007F00"
+    },
+    {
+     "id": "albanians-together",
+     "name": {
+      "en": "Albanians Together"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2006–2009",
+   "year": 2006,
+   "pm": "zeljko-sturanovic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 41,
+     "bloc": "centre"
+    },
+    {
+     "id": "serb-list",
+     "name": {
+      "en": "Serb List",
+      "sr": "Српска листа (2006)"
+     },
+     "seats": 12,
+     "bloc": "right"
+    },
+    {
+     "id": "snp-ns-dss",
+     "name": {
+      "en": "SNP–NS–DSS"
+     },
+     "seats": 11,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "movement-for-changes",
+     "name": {
+      "en": "Movement for Changes",
+      "sr": "Покрет за промјене"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#0D70B1"
+    },
+    {
+     "id": "liberals-and-bosniak-party",
+     "name": {
+      "en": "Liberals and Bosniak Party"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "dscg-pdp-coalition",
+     "name": {
+      "en": "DSCG–PDP Coalition"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E65532"
+    },
+    {
+     "id": "albanian-alternative",
+     "name": {
+      "en": "Albanian Alternative",
+      "sr": "Албанска Алтернатива"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2006–2009",
+   "year": 2008,
+   "pm": "milo-ukanovic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 41,
+     "bloc": "centre"
+    },
+    {
+     "id": "serb-list",
+     "name": {
+      "en": "Serb List",
+      "sr": "Српска листа (2006)"
+     },
+     "seats": 12,
+     "bloc": "right"
+    },
+    {
+     "id": "snp-ns-dss",
+     "name": {
+      "en": "SNP–NS–DSS"
+     },
+     "seats": 11,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "movement-for-changes",
+     "name": {
+      "en": "Movement for Changes",
+      "sr": "Покрет за промјене"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#0D70B1"
+    },
+    {
+     "id": "liberals-and-bosniak-party",
+     "name": {
+      "en": "Liberals and Bosniak Party"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "dscg-pdp-coalition",
+     "name": {
+      "en": "DSCG–PDP Coalition"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E65532"
+    },
+    {
+     "id": "albanian-alternative",
+     "name": {
+      "en": "Albanian Alternative",
+      "sr": "Албанска Алтернатива"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2009,
+   "pm": "milo-ukanovic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 48,
+     "bloc": "centre"
+    },
+    {
+     "id": "socialist-people-s-party-of-montenegro",
+     "name": {
+      "en": "Socialist People's Party of Montenegro",
+      "sr": "Социјалистичка народна партија Црне Горе"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#00A2E4"
+    },
+    {
+     "id": "new-serb-democracy",
+     "name": {
+      "en": "New Serb Democracy",
+      "sr": "Нова српска демократија"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#163868"
+    },
+    {
+     "id": "movement-for-changes",
+     "name": {
+      "en": "Movement for Changes",
+      "sr": "Покрет за промјене"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#0D70B1"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E65532"
+    },
+    {
+     "id": "new-democratic-force",
+     "name": {
+      "en": "New Democratic Force",
+      "sr": "Нова демократска снага (Црна Гора)"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#06437A"
+    },
+    {
+     "id": "albanian-list",
+     "name": {
+      "en": "Albanian List"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "albanian-coalition-perspective",
+     "name": {
+      "en": "Albanian Coalition \"Perspective\""
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2010,
+   "pm": "igor-luksic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 48,
+     "bloc": "centre"
+    },
+    {
+     "id": "socialist-people-s-party-of-montenegro",
+     "name": {
+      "en": "Socialist People's Party of Montenegro",
+      "sr": "Социјалистичка народна партија Црне Горе"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#00A2E4"
+    },
+    {
+     "id": "new-serb-democracy",
+     "name": {
+      "en": "New Serb Democracy",
+      "sr": "Нова српска демократија"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#163868"
+    },
+    {
+     "id": "movement-for-changes",
+     "name": {
+      "en": "Movement for Changes",
+      "sr": "Покрет за промјене"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#0D70B1"
+    },
+    {
+     "id": "democratic-union-of-albanians",
+     "name": {
+      "en": "Democratic Union of Albanians"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E65532"
+    },
+    {
+     "id": "new-democratic-force",
+     "name": {
+      "en": "New Democratic Force",
+      "sr": "Нова демократска снага (Црна Гора)"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#06437A"
+    },
+    {
+     "id": "albanian-list",
+     "name": {
+      "en": "Albanian List"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "albanian-coalition-perspective",
+     "name": {
+      "en": "Albanian Coalition \"Perspective\""
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2012–2016",
+   "year": 2012,
+   "pm": "milo-ukanovic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "european-montenegro",
+     "name": {
+      "en": "European Montenegro",
+      "sr": "Европска Црна Гора"
+     },
+     "seats": 39,
+     "bloc": "centre"
+    },
+    {
+     "id": "democratic-front",
+     "name": {
+      "en": "Democratic Front",
+      "sr": "Демократски фронт"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#00008B"
+    },
+    {
+     "id": "socialist-people-s-party-of-montenegro",
+     "name": {
+      "en": "Socialist People's Party of Montenegro",
+      "sr": "Социјалистичка народна партија Црне Горе"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#00A2E4"
+    },
+    {
+     "id": "positive-montenegro",
+     "name": {
+      "en": "Positive Montenegro",
+      "sr": "Позитивна Црна Гора"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#F39C12"
+    },
+    {
+     "id": "bosniak-party",
+     "name": {
+      "en": "Bosniak Party",
+      "sr": "Бошњачка странка"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#0B9444"
+    },
+    {
+     "id": "for-unity",
+     "name": {
+      "en": "For Unity"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "albanian-coalition",
+     "name": {
+      "en": "Albanian Coalition"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#800000"
+    },
+    {
+     "id": "croatian-civic-initiative",
+     "name": {
+      "en": "Croatian Civic Initiative",
+      "sr": "Хрватска грађанска иницијатива"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#f08080"
+    }
+   ]
+  },
+  {
+   "term": "2016–2020",
+   "year": 2016,
+   "pm": "dusko-markovic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "democratic-party-of-socialists-of-montenegro",
+     "name": {
+      "en": "Democratic Party of Socialists of Montenegro",
+      "sr": "Демократска партија социјалиста Црне Горе"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#F58634"
+    },
+    {
+     "id": "democratic-front",
+     "name": {
+      "en": "Democratic Front",
+      "sr": "Демократски фронт"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#00008B"
+    },
+    {
+     "id": "key-coalition",
+     "name": {
+      "en": "Key Coalition"
+     },
+     "seats": 9,
+     "bloc": "centre"
+    },
+    {
+     "id": "democratic-montenegro",
+     "name": {
+      "en": "Democratic Montenegro",
+      "sr": "Демократска Црна Гора"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#F5911D"
+    },
+    {
+     "id": "social-democratic-party-of-montenegro",
+     "name": {
+      "en": "Social Democratic Party of Montenegro",
+      "sr": "Социјалдемократска партија Црне Горе"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF1A1A"
+    },
+    {
+     "id": "social-democrats-of-montenegro",
+     "name": {
+      "en": "Social Democrats of Montenegro",
+      "sr": "Socijaldemokrate Crne Gore"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#F04949"
+    },
+    {
+     "id": "bosniak-party",
+     "name": {
+      "en": "Bosniak Party",
+      "sr": "Бошњачка странка"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#0B9444"
+    },
+    {
+     "id": "albanians-decisively",
+     "name": {
+      "en": "Albanians Decisively"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#00aae5"
+    },
+    {
+     "id": "croatian-civic-initiative",
+     "name": {
+      "en": "Croatian Civic Initiative",
+      "sr": "Хрватска грађанска иницијатива"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#f08080"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2020,
+   "pm": "zdravko-krivokapic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "democratic-party-of-socialists-of-montenegro",
+     "name": {
+      "en": "Democratic Party of Socialists of Montenegro",
+      "sr": "Демократска партија социјалиста Црне Горе"
+     },
+     "seats": 30,
+     "bloc": "centre",
+     "color": "#F58634"
+    },
+    {
+     "id": "for-the-future-of-montenegro",
+     "name": {
+      "en": "For the Future of Montenegro",
+      "sr": "За будућност Црне Горе"
+     },
+     "seats": 27,
+     "bloc": "right",
+     "color": "#4682B4"
+    },
+    {
+     "id": "peace-is-our-nation",
+     "name": {
+      "en": "Peace is Our Nation",
+      "sr": "Мир је наша нација"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#F4AA09"
+    },
+    {
+     "id": "in-black-and-white",
+     "name": {
+      "en": "In Black and White"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#812991"
+    },
+    {
+     "id": "social-democrats-of-montenegro",
+     "name": {
+      "en": "Social Democrats of Montenegro",
+      "sr": "Socijaldemokrate Crne Gore"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#F04949"
+    },
+    {
+     "id": "bosniak-party",
+     "name": {
+      "en": "Bosniak Party",
+      "sr": "Бошњачка странка"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#0B9444"
+    },
+    {
+     "id": "social-democratic-party-of-montenegro",
+     "name": {
+      "en": "Social Democratic Party of Montenegro",
+      "sr": "Социјалдемократска партија Црне Горе"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#FF1A1A"
+    },
+    {
+     "id": "albanian-list-montenegro",
+     "name": {
+      "en": "Albanian List"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E62927"
+    },
+    {
+     "id": "albanian-coalition",
+     "name": {
+      "en": "Albanian Coalition"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#800000"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2022,
+   "pm": "dritan-abazovic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "democratic-party-of-socialists-of-montenegro",
+     "name": {
+      "en": "Democratic Party of Socialists of Montenegro",
+      "sr": "Демократска партија социјалиста Црне Горе"
+     },
+     "seats": 30,
+     "bloc": "centre",
+     "color": "#F58634"
+    },
+    {
+     "id": "for-the-future-of-montenegro",
+     "name": {
+      "en": "For the Future of Montenegro",
+      "sr": "За будућност Црне Горе"
+     },
+     "seats": 27,
+     "bloc": "right",
+     "color": "#4682B4"
+    },
+    {
+     "id": "peace-is-our-nation",
+     "name": {
+      "en": "Peace is Our Nation",
+      "sr": "Мир је наша нација"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#F4AA09"
+    },
+    {
+     "id": "in-black-and-white",
+     "name": {
+      "en": "In Black and White"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#812991"
+    },
+    {
+     "id": "social-democrats-of-montenegro",
+     "name": {
+      "en": "Social Democrats of Montenegro",
+      "sr": "Socijaldemokrate Crne Gore"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#F04949"
+    },
+    {
+     "id": "bosniak-party",
+     "name": {
+      "en": "Bosniak Party",
+      "sr": "Бошњачка странка"
+     },
+     "seats": 3,
+     "bloc": "other",
+     "color": "#0B9444"
+    },
+    {
+     "id": "social-democratic-party-of-montenegro",
+     "name": {
+      "en": "Social Democratic Party of Montenegro",
+      "sr": "Социјалдемократска партија Црне Горе"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#FF1A1A"
+    },
+    {
+     "id": "albanian-list-montenegro",
+     "name": {
+      "en": "Albanian List"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E62927"
+    },
+    {
+     "id": "albanian-coalition",
+     "name": {
+      "en": "Albanian Coalition"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#800000"
+    }
+   ]
+  },
+  {
+   "term": "2023–",
+   "year": 2023,
+   "pm": "milojko-spajic",
+   "seats": 81,
+   "results": [
+    {
+     "id": "europe-now-civis-ucg",
+     "name": {
+      "en": "Europe Now!–Civis–UCG"
+     },
+     "seats": 24,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "together",
+     "name": {
+      "en": "Together!"
+     },
+     "seats": 21,
+     "bloc": "centre"
+    },
+    {
+     "id": "for-the-future-of-montenegro-nsd-dnp-rp",
+     "name": {
+      "en": "For the Future of Montenegro"
+     },
+     "seats": 13,
+     "bloc": "right"
+    },
+    {
+     "id": "aleksa-and-dritan-count-bravely",
+     "name": {
+      "en": "Aleksa and Dritan – Count Bravely!"
+     },
+     "seats": 11,
+     "bloc": "centre"
+    },
+    {
+     "id": "bosniak-party",
+     "name": {
+      "en": "Bosniak Party",
+      "sr": "Бошњачка странка"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#0B9444"
+    },
+    {
+     "id": "snp-demos",
+     "name": {
+      "en": "SNP–DEMOS"
+     },
+     "seats": 2,
+     "bloc": "centre"
+    },
+    {
+     "id": "albanian-forum",
+     "name": {
+      "en": "Albanian Forum"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "albanian-alliance",
+     "name": {
+      "en": "Albanian Alliance"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "croatian-civic-initiative",
+     "name": {
+      "en": "Croatian Civic Initiative",
+      "sr": "Хрватска грађанска иницијатива"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#f08080"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2023_Montenegrin_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Milo Đukanović: © European Union 2018, European Parliament, via Wikimedia Commons",
+  "Duško Marković: Aurore Martignoni / European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Željko Šturanović: Georges Boulougouris, CC BY 4.0, via Wikimedia Commons",
+  "Igor Lukšić: Government of Montenegro, CC BY-SA 3.0, via Wikimedia Commons",
+  "Zdravko Krivokapić: European Union, Attribution, via Wikimedia Commons",
+  "Dritan Abazović: Dritan Abazović, CC BY-SA 3.0 hr, via Wikimedia Commons",
+  "Milojko Spajić: belgium24.eu, CC BY 2.0, via Wikimedia Commons"
+ ]
+}

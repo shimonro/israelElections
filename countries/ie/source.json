@@ -1,0 +1,804 @@
+{
+  "code": "ie",
+  "slug": "ireland",
+  "name": {
+    "en": "Ireland",
+    "ga": "Éire"
+  },
+  "languages": [
+    "en",
+    "ga"
+  ],
+  "from": 1948,
+  "wikidata": "Q22890",
+  "office": "Q191827",
+  "chamber": {
+    "en": "Dáil Éireann",
+    "ga": "Dáil Éireann"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Taoiseach",
+    "ga": "Taoiseach"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "ga": "an eite fhíorchlé"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "ga": "eite chlé"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "ga": "ar chlé ón lár"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "ga": "lárnachas"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "ga": "ar dheis ón lár"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "ga": "eite dheis"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Irish_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1948,
+      "wiki": "1948 Irish general election",
+      "date": "1948-02-04",
+      "key": "1948"
+    },
+    {
+      "year": 1951,
+      "wiki": "1951 Irish general election",
+      "date": "1951-05-30",
+      "key": "1951"
+    },
+    {
+      "year": 1954,
+      "wiki": "1954 Irish general election",
+      "date": "1954-05-18",
+      "key": "1954"
+    },
+    {
+      "year": 1957,
+      "wiki": "1957 Irish general election",
+      "date": "1957-03-05",
+      "key": "1957"
+    },
+    {
+      "year": 1961,
+      "wiki": "1961 Irish general election",
+      "date": "1961-10-04",
+      "key": "1961"
+    },
+    {
+      "year": 1965,
+      "wiki": "1965 Irish general election",
+      "date": "1965-04-07",
+      "key": "1965"
+    },
+    {
+      "year": 1969,
+      "wiki": "1969 Irish general election",
+      "date": "1969-06-18",
+      "key": "1969"
+    },
+    {
+      "year": 1973,
+      "wiki": "1973 Irish general election",
+      "date": "1973-02-28",
+      "key": "1973"
+    },
+    {
+      "year": 1977,
+      "wiki": "1977 Irish general election",
+      "date": "1977-06-16",
+      "key": "1977"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 Irish general election",
+      "date": "1981-06-11",
+      "key": "1981"
+    },
+    {
+      "year": 1982,
+      "wiki": "February 1982 Irish general election",
+      "date": "1982-02-18",
+      "key": "1982"
+    },
+    {
+      "year": 1982,
+      "wiki": "November 1982 Irish general election",
+      "date": "1982-11-24",
+      "key": "1982-2"
+    },
+    {
+      "year": 1987,
+      "wiki": "1987 Irish general election",
+      "date": "1987-02-17",
+      "key": "1987"
+    },
+    {
+      "year": 1989,
+      "wiki": "1989 Irish general election",
+      "date": "1989-06-15",
+      "key": "1989"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 Irish general election",
+      "date": "1992-11-25",
+      "key": "1992"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Irish general election",
+      "date": "1997-06-06",
+      "key": "1997"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Irish general election",
+      "date": "2002-05-17",
+      "key": "2002"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Irish general election",
+      "date": "2007-05-24",
+      "key": "2007"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Irish general election",
+      "date": "2011-02-25",
+      "key": "2011"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Irish general election",
+      "date": "2016-02-26",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Irish general election",
+      "date": "2020-02-08",
+      "key": "2020"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Irish general election",
+      "date": "2024-11-29",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1948,
+      "date": "1948-02-18",
+      "election": "1948",
+      "pm": "john-a-costello"
+    },
+    {
+      "year": 1951,
+      "date": "1951-06-13",
+      "election": "1951",
+      "pm": "eamon-de-valera"
+    },
+    {
+      "year": 1954,
+      "date": "1954-06-02",
+      "election": "1954",
+      "pm": "john-a-costello"
+    },
+    {
+      "year": 1957,
+      "date": "1957-03-20",
+      "election": "1957",
+      "pm": "eamon-de-valera"
+    },
+    {
+      "year": 1959,
+      "date": "1959-06-23",
+      "election": "1957",
+      "pm": "sean-lemass"
+    },
+    {
+      "year": 1961,
+      "date": "1961-10-04",
+      "election": "1961",
+      "pm": "sean-lemass"
+    },
+    {
+      "year": 1965,
+      "date": "1965-04-07",
+      "election": "1965",
+      "pm": "sean-lemass"
+    },
+    {
+      "year": 1966,
+      "date": "1966-11-10",
+      "election": "1965",
+      "pm": "jack-lynch"
+    },
+    {
+      "year": 1969,
+      "date": "1969-06-18",
+      "election": "1969",
+      "pm": "jack-lynch"
+    },
+    {
+      "year": 1973,
+      "date": "1973-03-14",
+      "election": "1973",
+      "pm": "liam-cosgrave"
+    },
+    {
+      "year": 1977,
+      "date": "1977-07-05",
+      "election": "1977",
+      "pm": "jack-lynch"
+    },
+    {
+      "year": 1979,
+      "date": "1979-12-11",
+      "election": "1977",
+      "pm": "charles-haughey"
+    },
+    {
+      "year": 1981,
+      "date": "1981-06-30",
+      "election": "1981",
+      "pm": "garret-fitzgerald"
+    },
+    {
+      "year": 1982,
+      "date": "1982-03-09",
+      "election": "1982",
+      "pm": "charles-haughey"
+    },
+    {
+      "year": 1982,
+      "date": "1982-12-14",
+      "election": "1982-2",
+      "pm": "garret-fitzgerald"
+    },
+    {
+      "year": 1987,
+      "date": "1987-03-10",
+      "election": "1987",
+      "pm": "charles-haughey"
+    },
+    {
+      "year": 1989,
+      "date": "1989-06-15",
+      "election": "1989",
+      "pm": "charles-haughey"
+    },
+    {
+      "year": 1992,
+      "date": "1992-02-11",
+      "election": "1989",
+      "pm": "albert-reynolds"
+    },
+    {
+      "year": 1992,
+      "date": "1992-11-25",
+      "election": "1992",
+      "pm": "albert-reynolds"
+    },
+    {
+      "year": 1994,
+      "date": "1994-12-15",
+      "election": "1992",
+      "pm": "john-bruton"
+    },
+    {
+      "year": 1997,
+      "date": "1997-06-26",
+      "election": "1997",
+      "pm": "bertie-ahern"
+    },
+    {
+      "year": 2002,
+      "date": "2002-05-17",
+      "election": "2002",
+      "pm": "bertie-ahern"
+    },
+    {
+      "year": 2007,
+      "date": "2007-05-24",
+      "election": "2007",
+      "pm": "bertie-ahern"
+    },
+    {
+      "year": 2008,
+      "date": "2008-05-07",
+      "election": "2007",
+      "pm": "brian-cowen"
+    },
+    {
+      "year": 2011,
+      "date": "2011-03-09",
+      "election": "2011",
+      "pm": "enda-kenny"
+    },
+    {
+      "year": 2016,
+      "date": "2016-02-26",
+      "election": "2016",
+      "pm": "enda-kenny"
+    },
+    {
+      "year": 2017,
+      "date": "2017-06-14",
+      "election": "2016",
+      "pm": "leo-varadkar"
+    },
+    {
+      "year": 2020,
+      "date": "2020-06-27",
+      "election": "2020",
+      "pm": "micheal-martin"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-17",
+      "election": "2020",
+      "pm": "leo-varadkar"
+    },
+    {
+      "year": 2024,
+      "date": "2024-04-09",
+      "election": "2020",
+      "pm": "simon-harris"
+    },
+    {
+      "year": 2025,
+      "date": "2025-01-23",
+      "election": "2024",
+      "pm": "micheal-martin"
+    }
+  ],
+  "pms": {
+    "eamon-de-valera": {
+      "wiki": "Éamon de Valera",
+      "wikidata": "Q173347",
+      "image": "Eamon de Valera c 1922-30.jpg",
+      "name": {
+        "en": "Éamon de Valera",
+        "ga": "Éamon de Valera"
+      }
+    },
+    "john-a-costello": {
+      "wiki": "John A. Costello",
+      "wikidata": "Q381690",
+      "image": "US visit of Taoiseach Costello in 1956 (cropped).jpg",
+      "name": {
+        "en": "John A. Costello",
+        "ga": "Seán A Mac Coisdealbha"
+      }
+    },
+    "sean-lemass": {
+      "wiki": "Seán Lemass",
+      "wikidata": "Q467680",
+      "image": "Seán Lemass, 1966.jpg",
+      "name": {
+        "en": "Seán Lemass",
+        "ga": "Seán F. Lemass"
+      }
+    },
+    "jack-lynch": {
+      "wiki": "Jack Lynch",
+      "wikidata": "Q381681",
+      "image": "Jack Lynch, 1972 (cropped).jpg",
+      "name": {
+        "en": "Jack Lynch",
+        "ga": "Seán Ó Loingsigh"
+      }
+    },
+    "liam-cosgrave": {
+      "wiki": "Liam Cosgrave",
+      "wikidata": "Q381661",
+      "image": "Taoiseach Liam Cosgrave-Patricks Day 1976.jpg",
+      "name": {
+        "en": "Liam Cosgrave",
+        "ga": "Liam Mac Cosgair"
+      }
+    },
+    "charles-haughey": {
+      "wiki": "Charles Haughey",
+      "wikidata": "Q333735",
+      "image": "Charles Haughey 1967 (cropped).jpg",
+      "name": {
+        "en": "Charles Haughey",
+        "ga": "Cathal Ó hEochaidh"
+      }
+    },
+    "garret-fitzgerald": {
+      "wiki": "Garret FitzGerald",
+      "wikidata": "Q1425313",
+      "image": "Garret FitzGerald 1975 (cropped).jpg",
+      "name": {
+        "en": "Garret FitzGerald",
+        "ga": "Gearóid Mac Gearailt"
+      }
+    },
+    "albert-reynolds": {
+      "wiki": "Albert Reynolds",
+      "wikidata": "Q380182",
+      "image": "Albert Reynolds (cropped).jpg",
+      "name": {
+        "en": "Albert Reynolds",
+        "ga": "Ailbhe Mac Raghnaill"
+      }
+    },
+    "john-bruton": {
+      "wiki": "John Bruton",
+      "wikidata": "Q333701",
+      "image": "John Bruton 2011.jpg",
+      "name": {
+        "en": "John Bruton",
+        "ga": "Seán de Briotún"
+      }
+    },
+    "bertie-ahern": {
+      "wiki": "Bertie Ahern",
+      "wikidata": "Q154550",
+      "image": "BertieAhernBerlin2007-bis.jpg",
+      "name": {
+        "en": "Bertie Ahern",
+        "ga": "Parthalán Ó hEachthairn"
+      }
+    },
+    "brian-cowen": {
+      "wiki": "Brian Cowen",
+      "wikidata": "Q185272",
+      "image": "Brian Cowen at White House on Saint Patrick's Day 2009.jpg",
+      "name": {
+        "en": "Brian Cowen",
+        "ga": "Brian Ó Comhain"
+      }
+    },
+    "enda-kenny": {
+      "wiki": "Enda Kenny",
+      "wikidata": "Q57815",
+      "image": "Enda Kenny (2012) (cropped).jpg",
+      "name": {
+        "en": "Enda Kenny",
+        "ga": "Éanna Ó Coinnigh"
+      }
+    },
+    "leo-varadkar": {
+      "wiki": "Leo Varadkar",
+      "wikidata": "Q1728820",
+      "image": "Leo Varadkar TD (cropped).jpg",
+      "name": {
+        "en": "Leo Varadkar",
+        "ga": "Leo de Varad"
+      }
+    },
+    "micheal-martin": {
+      "wiki": "Micheál Martin",
+      "wikidata": "Q920403",
+      "image": "2026 Micheál Martin - (cropped).jpg",
+      "name": {
+        "en": "Micheál Martin",
+        "ga": "Mícheál Ó Máirtín"
+      }
+    },
+    "simon-harris": {
+      "wiki": "Simon Harris",
+      "wikidata": "Q7518922",
+      "image": "Simon Harris at the Special European Council - 2024 (cropped).jpg",
+      "name": {
+        "en": "Simon Harris",
+        "ga": "Síomón Ó hEarchaí"
+      }
+    }
+  },
+  "parties": {
+    "Fianna Fáil": {
+      "key": "fianna-fail",
+      "wikidata": "Q216517",
+      "name": {
+        "en": "Fianna Fáil",
+        "ga": "Fianna Fáil"
+      },
+      "bloc": "centre",
+      "color": "#66BB66"
+    },
+    "Fine Gael": {
+      "key": "fine-gael",
+      "wikidata": "Q247135",
+      "name": {
+        "en": "Fine Gael",
+        "ga": "Fine Gael"
+      },
+      "bloc": "centre-right",
+      "color": "#6699FF"
+    },
+    "Labour Party (Ireland)": {
+      "key": "labour-party",
+      "wikidata": "Q503614",
+      "name": {
+        "en": "Labour Party",
+        "ga": "Páirtí an Lucht Oibre"
+      },
+      "bloc": "centre-left",
+      "color": "#CC0000"
+    },
+    "Clann na Poblachta": {
+      "key": "clann-na-poblachta",
+      "wikidata": "Q548562",
+      "name": {
+        "en": "Clann na Poblachta",
+        "ga": "Clann na Poblachta"
+      },
+      "bloc": "centre-left",
+      "color": "#BBE549"
+    },
+    "Clann na Talmhan": {
+      "key": "clann-na-talmhan",
+      "wikidata": "Q944018",
+      "name": {
+        "en": "Clann na Talmhan",
+        "ga": "Clann na Talmhan"
+      },
+      "bloc": "centre-left",
+      "color": "#BDB76B"
+    },
+    "National Labour Party (Ireland)": {
+      "key": "national-labour-party",
+      "wikidata": "Q3776735",
+      "name": {
+        "en": "National Labour Party",
+        "ga": "Páirtí Náisiúnta an Lucht Oibre"
+      },
+      "bloc": "centre-left",
+      "color": "#FF7F50"
+    },
+    "Sinn Féin": {
+      "key": "sinn-fein",
+      "wikidata": "Q76382",
+      "name": {
+        "en": "Sinn Féin",
+        "ga": "Sinn Féin"
+      },
+      "bloc": "left",
+      "color": "#326760"
+    },
+    "National Progressive Democrats": {
+      "key": "national-progressive-democrats",
+      "wikidata": "Q3775658",
+      "name": {
+        "en": "National Progressive Democrats",
+        "ga": "Daonlathaithe Forchéimnitheacha Náisiúnta"
+      },
+      "bloc": "left",
+      "color": "#FA8072"
+    },
+    "National Coalition": {
+      "key": "national-coalition",
+      "wikidata": "Q32506",
+      "name": {
+        "en": "National Coalition"
+      },
+      "bloc": "centre-right"
+    },
+    "Workers' Party (Ireland)": {
+      "key": "workers-party",
+      "wikidata": "Q1860218",
+      "name": {
+        "en": "Workers' Party",
+        "ga": "Páirtí na nOibrithe"
+      },
+      "bloc": "far-left",
+      "color": "#930C1A"
+    },
+    "Socialist Labour Party (Ireland)": {
+      "key": "socialist-labour-party",
+      "wikidata": "Q15980502",
+      "name": {
+        "en": "Socialist Labour Party"
+      },
+      "bloc": "left",
+      "color": "#AD3030"
+    },
+    "Sinn Féin The Workers' Party": {
+      "key": "workers-party",
+      "wikidata": "Q1860218",
+      "name": {
+        "en": "Sinn Féin The Workers' Party",
+        "ga": "Páirtí na nOibrithe"
+      },
+      "bloc": "far-left",
+      "color": "#D73D3D"
+    },
+    "Progressive Democrats": {
+      "key": "progressive-democrats",
+      "wikidata": "Q661973",
+      "name": {
+        "en": "Progressive Democrats",
+        "ga": "An Páirtí Daonlathach"
+      },
+      "bloc": "centre-right",
+      "color": "#1251A2"
+    },
+    "Democratic Socialist Party (Ireland)": {
+      "key": "democratic-socialist-party",
+      "wikidata": "Q471405",
+      "name": {
+        "en": "Democratic Socialist Party",
+        "ga": "Páirtí Sóisialach Daonlathach"
+      },
+      "bloc": "left",
+      "color": "#FF0099"
+    },
+    "Green Party (Ireland)": {
+      "key": "green-party",
+      "wikidata": "Q831015",
+      "name": {
+        "en": "Green Party",
+        "ga": "Comhaontas Glas"
+      },
+      "bloc": "centre-left",
+      "color": "#22AC6F"
+    },
+    "Democratic Left (Ireland)": {
+      "key": "democratic-left",
+      "wikidata": "Q1185856",
+      "name": {
+        "en": "Democratic Left",
+        "ga": "Daonlathas Clé"
+      },
+      "bloc": "left",
+      "color": "#C700C7"
+    },
+    "Socialist Party (Ireland)": {
+      "key": "socialist-party",
+      "wikidata": "Q16000050",
+      "name": {
+        "en": "Socialist Party",
+        "ga": "Comhaontas Frith-Ghéire"
+      },
+      "bloc": "left",
+      "color": "#FF3300"
+    },
+    "United Left Alliance": {
+      "key": "united-left-alliance",
+      "wikidata": "Q2838064",
+      "name": {
+        "en": "United Left Alliance",
+        "ga": "Comhaontas Aontaithe an Chlé"
+      },
+      "bloc": "left",
+      "color": "#FF3300"
+    },
+    "Anti-Austerity Alliance–People Before Profit": {
+      "key": "anti-austerity-alliance-people-before-profit",
+      "wikidata": "Q21218940",
+      "name": {
+        "en": "Anti-Austerity Alliance–People Before Profit",
+        "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+      },
+      "bloc": "left",
+      "color": "#E5E500"
+    },
+    "Independents 4 Change": {
+      "key": "independents-4-change",
+      "wikidata": "Q17100320",
+      "name": {
+        "en": "Independents 4 Change",
+        "ga": "Independents 4 Change"
+      },
+      "bloc": "left",
+      "color": "#FFC0CB"
+    },
+    "Social Democrats (Ireland)": {
+      "key": "social-democrats",
+      "wikidata": "Q20682633",
+      "name": {
+        "en": "Social Democrats",
+        "ga": "Na Daonlathaigh Shóisialta"
+      },
+      "bloc": "centre-left",
+      "color": "#752F8B"
+    },
+    "Solidarity–People Before Profit": {
+      "key": "anti-austerity-alliance-people-before-profit",
+      "wikidata": "Q21218940",
+      "name": {
+        "en": "Solidarity–People Before Profit",
+        "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+      },
+      "bloc": "left",
+      "color": "#8E2420"
+    },
+    "Aontú": {
+      "key": "aontu",
+      "wikidata": "Q61090509",
+      "name": {
+        "en": "Aontú",
+        "ga": "Aontú"
+      },
+      "bloc": "centre-left",
+      "color": "#44532A"
+    },
+    "Independent Ireland": {
+      "key": "independent-ireland",
+      "wikidata": "Q124516371",
+      "name": {
+        "en": "Independent Ireland",
+        "ga": "Independent Ireland"
+      },
+      "bloc": "right",
+      "color": "#3BEE56"
+    },
+    "People Before Profit–Solidarity": {
+      "key": "anti-austerity-alliance-people-before-profit",
+      "wikidata": "Q21218940",
+      "name": {
+        "en": "People Before Profit–Solidarity",
+        "ga": "Comhghuaillíocht Frith-Dhéine-Comhghuaillíocht an Phobail roimh Bhrabús"
+      },
+      "bloc": "left",
+      "color": "#FF0090"
+    }
+  },
+  "maxGap": 0.15
+}

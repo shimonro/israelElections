@@ -1,0 +1,624 @@
+{
+ "results": {
+  "1945": {
+   "wiki": "1945 Liechtenstein general election",
+   "date": "1945-04-29",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1949": {
+   "wiki": "1949 Liechtenstein general election",
+   "date": "1949-02-06",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1953": {
+   "wiki": "February 1953 Liechtenstein general election",
+   "date": "1953-02-15",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1957": {
+   "wiki": "1957 Liechtenstein general election",
+   "date": "1957-09-01",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1958": {
+   "wiki": "1958 Liechtenstein general election",
+   "date": "1958-03-23",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 9
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1962": {
+   "wiki": "1962 Liechtenstein general election",
+   "date": "1962-03-25",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1966": {
+   "wiki": "1966 Liechtenstein general election",
+   "date": "1966-02-06",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1970": {
+   "wiki": "1970 Liechtenstein general election",
+   "date": "1970-02-01",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 8
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1974": {
+   "wiki": "1974 Liechtenstein general election",
+   "date": "1974-02-03",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1978": {
+   "wiki": "1978 Liechtenstein general election",
+   "date": "1978-02-03",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 8
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1982": {
+   "wiki": "1982 Liechtenstein general election",
+   "date": "1982-02-07",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 8
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1986": {
+   "wiki": "1986 Liechtenstein general election",
+   "date": null,
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 8
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1989": {
+   "wiki": "1989 Liechtenstein general election",
+   "date": "1989-03-05",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 13
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1993": {
+   "wiki": "February 1993 Liechtenstein general election",
+   "date": "1993-02-07",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 12
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 11
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1997": {
+   "wiki": "1997 Liechtenstein general election",
+   "date": "1997-02-02",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 13
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 10
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2001": {
+   "wiki": "2001 Liechtenstein general election",
+   "date": "2001-02-09",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 13
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 11
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2005": {
+   "wiki": "2005 Liechtenstein general election",
+   "date": "2005-03-13",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 12
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 10
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2009": {
+   "wiki": "2009 Liechtenstein general election",
+   "date": "2009-02-08",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 13
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 11
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Liechtenstein general election",
+   "date": "2013-02-03",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 10
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 8
+    },
+    {
+     "name": "The Independents",
+     "link": "The Independents (Liechtenstein)",
+     "seats": 4
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Liechtenstein general election",
+   "date": "2017-02-05",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 9
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 8
+    },
+    {
+     "name": "The Independents",
+     "link": "The Independents (Liechtenstein)",
+     "seats": 5
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Liechtenstein general election",
+   "date": "2021-02-07",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 10
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 10
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 3
+    },
+    {
+     "name": "Democrats for Liechtenstein",
+     "link": "Democrats for Liechtenstein",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "2025": {
+   "wiki": "2025 Liechtenstein general election",
+   "date": "2025-02-09",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 10
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 7
+    },
+    {
+     "name": "Democrats for Liechtenstein",
+     "link": "Democrats for Liechtenstein",
+     "seats": 6
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1953-2": {
+   "wiki": "June 1953 Liechtenstein general election",
+   "date": "1953-06-14",
+   "seats": 15,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 8
+    },
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  },
+  "1993-2": {
+   "wiki": "October 1993 Liechtenstein general election",
+   "date": "1993-10-24",
+   "seats": 25,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Patriotic Union",
+     "link": "Patriotic Union (Liechtenstein)",
+     "seats": 13
+    },
+    {
+     "name": "Progressive Citizens' Party",
+     "link": "Progressive Citizens' Party",
+     "seats": 11
+    },
+    {
+     "name": "Free List",
+     "link": "Free List (Liechtenstein)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Landtag of Liechtenstein",
+    "text": "Landtag"
+   }
+  }
+ },
+ "credits": {
+  "josef-hoop": {
+   "file": "Josef Hoop (cropped).jpg",
+   "author": "Unknown author",
+   "license": "Public domain"
+  },
+  "alfred-hilbe": {
+   "file": "Alfred Hilbe (cropped).jpg",
+   "author": "Walter Wachter, Schaan",
+   "license": "CC BY-SA 4.0"
+  },
+  "gerard-batliner": {
+   "file": "Gerard Batliner.jpg",
+   "author": "Walter Wachter, Schaan",
+   "license": "CC BY-SA 4.0"
+  },
+  "alexander-frick": {
+   "file": "Landesarchiv LLV Frick Alexander.jpg",
+   "author": "Walter Wachter",
+   "license": "CC BY-SA 4.0"
+  }
+ }
+}

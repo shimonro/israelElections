@@ -17,7 +17,12 @@ export default function App() {
   const [country, setCountry] = useState<Country | null>(null)
 
   useEffect(() => {
-    if (meta) loadCountry(meta.code).then(setCountry)
+    // A slow load of a country the visitor has already left must not replace the one they opened since.
+    let current = true
+    if (meta) loadCountry(meta.code).then((c) => current && setCountry(c))
+    return () => {
+      current = false
+    }
   }, [meta])
 
   return (

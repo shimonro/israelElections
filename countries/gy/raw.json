@@ -1,0 +1,297 @@
+{
+ "results": {
+  "1992": {
+   "wiki": "1992 Guyanese general election",
+   "date": "1992-10-05",
+   "seats": 53,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 32
+    },
+    {
+     "name": "People's National Congress",
+     "link": "People's National Congress (Guyana)",
+     "seats": 31
+    },
+    {
+     "name": "Working People's Alliance",
+     "link": "Working People's Alliance",
+     "seats": 1
+    },
+    {
+     "name": "United Force",
+     "link": "The United Force",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Guyana",
+    "text": "National Assembly"
+   }
+  },
+  "1997": {
+   "wiki": "1997 Guyanese general election",
+   "date": "1997-12-15",
+   "seats": 53,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 34
+    },
+    {
+     "name": "People's National Congress",
+     "link": "People's National Congress (Guyana)",
+     "seats": 26
+    },
+    {
+     "name": "United Force",
+     "link": "The United Force",
+     "seats": 1
+    },
+    {
+     "name": "Working People's Alliance–Guyana Labour Party",
+     "link": "Working People's Alliance–Guyana Labour Party",
+     "seats": 1,
+     "parts": [
+      "Working People's Alliance",
+      "Guyana Labour Party"
+     ]
+    },
+    {
+     "name": "Guyana Democratic Party",
+     "link": "Guyana Democratic Party",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Guyana",
+    "text": "National Assembly"
+   }
+  },
+  "2001": {
+   "wiki": "2001 Guyanese general election",
+   "date": "2001-03-19",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 34
+    },
+    {
+     "name": "People's National Congress/Reform",
+     "link": "People's National Congress Reform",
+     "seats": 27
+    },
+    {
+     "name": "Guyana Action Party–Working People's Alliance",
+     "link": "Guyana Action Party–Working People's Alliance",
+     "seats": 2,
+     "parts": [
+      "Guyana Action Party",
+      "Working People's Alliance"
+     ]
+    },
+    {
+     "name": "Rise Organise and Rebuild Guyana",
+     "link": "Rise Organise and Rebuild Guyana",
+     "seats": 1
+    },
+    {
+     "name": "The United Force",
+     "link": "The United Force",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Guyana",
+    "text": "National Assembly"
+   }
+  },
+  "2006": {
+   "wiki": "2006 Guyanese general election",
+   "date": "2006-08-28",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 36
+    },
+    {
+     "name": "People's National Congress Reform–One Guyana",
+     "link": "People's National Congress Reform",
+     "seats": 22
+    },
+    {
+     "name": "Alliance for Change",
+     "link": "Alliance for Change (Guyana)",
+     "seats": 5
+    },
+    {
+     "name": "Guyana Action Party–ROAR",
+     "link": "Guyana Action Party–ROAR",
+     "seats": 1,
+     "parts": [
+      "Guyana Action Party",
+      "Rise Organise and Rebuild Guyana"
+     ]
+    },
+    {
+     "name": "The United Force",
+     "link": "The United Force",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Guyana",
+    "text": "National Assembly"
+   }
+  },
+  "2011": {
+   "wiki": "2011 Guyanese general election",
+   "date": "2011-11-28",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 32
+    },
+    {
+     "name": "A Partnership for National Unity",
+     "link": "A Partnership for National Unity",
+     "seats": 26
+    },
+    {
+     "name": "Alliance for Change",
+     "link": "Alliance for Change (Guyana)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Guyana)",
+    "text": "National Assembly"
+   }
+  },
+  "2015": {
+   "wiki": "2015 Guyanese general election",
+   "date": "2015-05-11",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "A Partnership for National Unity+Alliance for Change",
+     "link": "A Partnership for National Unity+Alliance for Change",
+     "seats": 33,
+     "parts": [
+      "A Partnership for National Unity",
+      "Alliance for Change (Guyana)"
+     ]
+    },
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 32
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Guyana)",
+    "text": "National Assembly"
+   }
+  },
+  "2020": {
+   "wiki": "2020 Guyanese general election",
+   "date": "2020-03-02",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 33
+    },
+    {
+     "name": "APNU+AFC",
+     "link": "APNU+AFC",
+     "seats": 31,
+     "parts": [
+      "A Partnership for National Unity",
+      "Alliance for Change (Guyana)"
+     ]
+    },
+    {
+     "name": "Liberty and Justice Party",
+     "link": "Liberty and Justice Party",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Guyana)",
+    "text": "National Assembly"
+   }
+  },
+  "2025": {
+   "wiki": "2025 Guyanese general election",
+   "date": "2025-09-01",
+   "seats": 65,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Progressive Party/Civic",
+     "link": "People's Progressive Party/Civic",
+     "seats": 36
+    },
+    {
+     "name": "We Invest in Nationhood",
+     "link": "We Invest in Nationhood",
+     "seats": 16
+    },
+    {
+     "name": "A Partnership for National Unity",
+     "link": "A Partnership for National Unity",
+     "seats": 12
+    },
+    {
+     "name": "Forward Guyana Movement",
+     "link": "Forward Guyana Movement",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Guyana",
+    "text": "National Assembly"
+   }
+  }
+ },
+ "credits": {
+  "sam-hinds": {
+   "file": "Sam Hinds 2006.jpg",
+   "author": "Government Information Agency (GINA)",
+   "license": "Copyrighted free use"
+  },
+  "hugo-chavez": {
+   "file": "PM Mark Phillips (cropped).jpg",
+   "author": "PMO Barbados",
+   "license": "Public domain"
+  },
+  "janet-jagan": {
+   "file": "Janet Jagan.png",
+   "author": "Government Information Agency, Guyana",
+   "license": "Copyrighted free use"
+  },
+  "moses-nagamootoo": {
+   "file": "Fotografía Oficial Cumbre de Jefas y Jefes de Estados Partes del MERCOSUR y Estados Asociados (23265837203) cropped.jpg",
+   "author": "Gobierno de Chile. Cropped by User:Andrew Dalby",
+   "license": "CC BY 2.0"
+  }
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "results": {
+  "1967": {
+   "wiki": "1967 Mauritian general election",
+   "date": "1967-08-07",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 26
+    },
+    {
+     "name": "Independent Forward Bloc",
+     "link": "Independent Forward Bloc",
+     "seats": 12
+    },
+    {
+     "name": "Muslim Committee of Action",
+     "link": "Muslim Committee of Action",
+     "seats": 5
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 27
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "Legislative Council"
+   }
+  },
+  "1976": {
+   "wiki": "1976 Mauritian general election",
+   "date": "1976-12-20",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 34
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 28
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "Legislative Assembly"
+   }
+  },
+  "1982": {
+   "wiki": "1982 Mauritian general election",
+   "date": "1982-06-11",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 42
+    },
+    {
+     "name": "Parti Socialiste Mauricien",
+     "link": "Parti Socialiste Mauricien",
+     "seats": 18
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 2
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 2
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "Legislative Assembly"
+   }
+  },
+  "1983": {
+   "wiki": "1983 Mauritian general election",
+   "date": "1983-08-21",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 22
+    },
+    {
+     "name": "Militant Socialist Movement",
+     "link": "Militant Socialist Movement",
+     "seats": 31
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 10
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 5
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "Legislative Assembly"
+   }
+  },
+  "1987": {
+   "wiki": "1987 Mauritian general election",
+   "date": "1987-08-30",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Union (MMM–DLM–SWF)",
+     "link": "Union (MMM–DLM–SWF)",
+     "seats": 24,
+     "parts": [
+      "Mauritian Militant Movement",
+      "Democratic Labour Movement (Mauritius)",
+      "Socialist Workers' Front"
+     ]
+    },
+    {
+     "name": "Alliance (MSM–Labour Party)",
+     "link": "Alliance (MSM–Labour Party)",
+     "seats": 40,
+     "parts": [
+      "Militant Socialist Movement",
+      "Labour Party (Mauritius)"
+     ]
+    },
+    {
+     "name": "Mauritian Social Democrat Party",
+     "link": "Mauritian Social Democrat Party",
+     "seats": 4
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Mauritius)",
+    "text": "Legislative Assembly"
+   }
+  },
+  "1991": {
+   "wiki": "1991 Mauritian general election",
+   "date": "1991-09-15",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Militant Socialist Movement",
+     "link": "Militant Socialist Movement",
+     "seats": 29
+    },
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 26
+    },
+    {
+     "name": "Democratic Labour Movement",
+     "link": "Democratic Labour Movement",
+     "seats": 2
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 6
+    },
+    {
+     "name": "Mauritian Social Democratic Party",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 1
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Mauritius)",
+    "text": "Legislative Assembly"
+   }
+  },
+  "1995": {
+   "wiki": "1995 Mauritian general election",
+   "date": "1995-12-20",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 35
+    },
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 25
+    },
+    {
+     "name": "Parti Gaëtan Duval",
+     "link": "Parti Gaëtan Duval",
+     "seats": 1
+    },
+    {
+     "name": "MMP–Hizbullah",
+     "link": "Mauritian Solidarity Front",
+     "seats": 1
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    },
+    {
+     "name": "Rodrigues Movement",
+     "link": "Rodrigues Movement",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Mauritius)",
+    "text": "National Assembly"
+   }
+  },
+  "2000": {
+   "wiki": "2000 Mauritian general election",
+   "date": "2000-09-11",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "MSM-MMM",
+     "link": "MSM-MMM",
+     "seats": 58,
+     "parts": [
+      "Militant Socialist Movement",
+      "Mauritian Militant Movement"
+     ]
+    },
+    {
+     "name": "Labour Party–PMXD",
+     "link": "Labour Party–PMXD",
+     "seats": 8,
+     "parts": [
+      "Labour Party (Mauritius)",
+      "Mauritian Party of Xavier-Luc Duval"
+     ]
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    },
+    {
+     "name": "Rodrigues Movement",
+     "link": "Rodrigues Movement",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "National Assembly"
+   }
+  },
+  "2005": {
+   "wiki": "2005 Mauritian general election",
+   "date": "2005-07-03",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Alliance Sociale (PTR–PMXD–LVF–MR–MMSM)",
+     "link": "Alliance Sociale (PTR–PMXD–LVF–MR–MMSM)",
+     "seats": 42,
+     "parts": [
+      "Alliance Sociale",
+      "Labour Party (Mauritius)",
+      "Parti Mauricien Xavier-Luc Duval",
+      "Les Verts Fraternels",
+      "Mouvement Républicain",
+      "Mouvement Militant Socialiste Mauricien"
+     ]
+    },
+    {
+     "name": "MSM/MMM (MMM–MSM–PMSD)",
+     "link": "MSM/MMM (MMM–MSM–PMSD)",
+     "seats": 24,
+     "parts": [
+      "MSM/MMM",
+      "Mouvement Militant Mauricien",
+      "Mouvement Socialiste Militant",
+      "Parti Mauricien Social-Démocrate"
+     ]
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    },
+    {
+     "name": "Rodrigues Movement",
+     "link": "Rodrigues Movement",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "National Assembly"
+   }
+  },
+  "2010": {
+   "wiki": "2010 Mauritian general election",
+   "date": "2010-05-05",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Alliance de L'Avenir (PTR–PMSD–MSM)",
+     "link": "Alliance de L'Avenir (PTR–PMSD–MSM)",
+     "seats": 45,
+     "parts": [
+      "Alliance de L'Avenir",
+      "Labour Party (Mauritius)",
+      "Parti Mauricien Social Démocrate",
+      "Militant Socialist Movement"
+     ]
+    },
+    {
+     "name": "Alliance du Coeur (MMM–UN–MMSD)",
+     "link": "Alliance du Coeur (MMM–UN–MMSD)",
+     "seats": 20,
+     "parts": [
+      "Mauritian Militant Movement",
+      "Union Nationale (Mauritius)",
+      "Mouvement Mauricien Socialiste Démocrate"
+     ]
+    },
+    {
+     "name": "Mauritian Solidarity Front",
+     "link": "Mauritian Solidarity Front",
+     "seats": 1
+    },
+    {
+     "name": "Rodrigues Movement",
+     "link": "Rodrigues Movement",
+     "seats": 2
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "National Assembly"
+   }
+  },
+  "2014": {
+   "wiki": "2014 Mauritian general election",
+   "date": "2014-12-10",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Militant Socialist Movement",
+     "link": "Militant Socialist Movement",
+     "seats": 33
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 11
+    },
+    {
+     "name": "Muvman Liberater",
+     "link": "Muvman Liberater",
+     "seats": 7
+    },
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 12
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 4
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "National Assembly"
+   }
+  },
+  "2019": {
+   "wiki": "2019 Mauritian general election",
+   "date": "2019-11-07",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Militant Socialist Movement",
+     "link": "Militant Socialist Movement",
+     "seats": 36
+    },
+    {
+     "name": "Muvman Liberater",
+     "link": "Muvman Liberater",
+     "seats": 3
+    },
+    {
+     "name": "Mouvement Alan Ganoo",
+     "link": "Mouvement Alan Ganoo",
+     "seats": 2
+    },
+    {
+     "name": "Plateforme Militante",
+     "link": "Plateforme Militante (Mauritius)",
+     "seats": 1
+    },
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 12
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 5
+    },
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 9
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly of Mauritius",
+    "text": "National Assembly"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Mauritian general election",
+   "date": "2024-11-10",
+   "seats": 62,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Labour Party",
+     "link": "Labour Party (Mauritius)",
+     "seats": 35
+    },
+    {
+     "name": "Mauritian Militant Movement",
+     "link": "Mauritian Militant Movement",
+     "seats": 19
+    },
+    {
+     "name": "New Democrats",
+     "link": "New Democrats (Mauritius)",
+     "seats": 3
+    },
+    {
+     "name": "Rezistans ek Alternativ",
+     "link": "Rezistans ek Alternativ",
+     "seats": 3
+    },
+    {
+     "name": "Militant Socialist Movement",
+     "link": "Militant Socialist Movement",
+     "seats": 1
+    },
+    {
+     "name": "Parti Mauricien Social Démocrate",
+     "link": "Parti Mauricien Social Démocrate",
+     "seats": 1
+    },
+    {
+     "name": "Rodrigues People's Organisation",
+     "link": "Rodrigues People's Organisation",
+     "seats": 2
+    },
+    {
+     "name": "Alliance Liberation",
+     "link": "Alliance Liberation",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Mauritius)",
+    "text": "National Assembly"
+   }
+  }
+ },
+ "credits": {
+  "anerood-jugnauth": {
+   "file": "President of Mauritius Rt.Hon Sir Anerood Jugnauth (cropped).jpg",
+   "author": "President's Secretariat",
+   "license": "GODL-India"
+  },
+  "paul-berenger": {
+   "file": "The former Prime Minister and Leader of MMM, Mr. Paul Berenger calling on the President, Shri Ram Nath Kovind, at Port Louis, in Mauritius on March 13, 2018 (cropped).jpg",
+   "author": "President's Secretariat",
+   "license": "GODL-India"
+  },
+  "navin-ramgoolam": {
+   "file": "Navin Ramgoolam, 2025.jpg",
+   "author": "Ministry of External Affairs",
+   "license": "GODL-India"
+  },
+  "seewoosagur-ramgoolam": {
+   "file": "Seewoosagur Ramgoolam.jpg",
+   "author": "GPO",
+   "license": "Public domain"
+  },
+  "pravind-jugnauth": {
+   "file": "The Prime Minister, Shri Narendra Modi meeting the Prime Minister of the Republic of Mauritius, Mr. Pravind Kumar Jugnauth, in New Delhi on December 06, 2019 (1) (cropped).jpg",
+   "author": "Prime Minister's Office",
+   "license": "GODL-India"
+  }
+ }
+}

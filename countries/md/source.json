@@ -1,0 +1,735 @@
+{
+  "code": "md",
+  "slug": "moldova",
+  "name": {
+    "en": "Moldova",
+    "ro": "Republica Moldova"
+  },
+  "languages": [
+    "en",
+    "ro"
+  ],
+  "from": 1994,
+  "wikidata": "Q217",
+  "office": "Q1769526",
+  "chamber": {
+    "en": "Parliament",
+    "ro": "Parlamentul Republicii Moldova"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "ro": "prim-ministru al Moldovei"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "ro": "extrema stângă"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "ro": "stânga"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "ro": "centru-stânga"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "ro": "centrism"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "ro": "centru-dreapta"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "ro": "dreapta"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Moldovan_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1994,
+      "wiki": "1994 Moldovan parliamentary election",
+      "date": "1994-02-27",
+      "key": "1994"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Moldovan parliamentary election",
+      "date": "1998-03-22",
+      "key": "1998"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Moldovan parliamentary election",
+      "date": "2001-02-25",
+      "key": "2001"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Moldovan parliamentary election",
+      "date": "2005-03-06",
+      "key": "2005"
+    },
+    {
+      "year": 2009,
+      "wiki": "April 2009 Moldovan parliamentary election",
+      "date": "2009-04-05",
+      "key": "2009"
+    },
+    {
+      "year": 2009,
+      "wiki": "July 2009 Moldovan parliamentary election",
+      "date": "2009-07-29",
+      "key": "2009-2"
+    },
+    {
+      "year": 2010,
+      "wiki": "2010 Moldovan parliamentary election",
+      "date": "2010-11-28",
+      "key": "2010"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Moldovan parliamentary election",
+      "date": "2014-11-30",
+      "key": "2014"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Moldovan parliamentary election",
+      "date": "2019-02-24",
+      "key": "2019"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Moldovan parliamentary election",
+      "date": "2021-07-11",
+      "key": "2021"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Moldovan parliamentary election",
+      "date": "2025-09-28",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1994,
+      "date": "1994-02-27",
+      "election": "1994",
+      "pm": "andrei-sangheli"
+    },
+    {
+      "year": 1997,
+      "date": "1997-01-24",
+      "election": "1994",
+      "pm": "ion-ciubuc"
+    },
+    {
+      "year": 1998,
+      "date": "1998-03-22",
+      "election": "1998",
+      "pm": "ion-ciubuc"
+    },
+    {
+      "year": 1999,
+      "date": "1999-03-12",
+      "election": "1998",
+      "pm": "ion-sturza"
+    },
+    {
+      "year": 1999,
+      "date": "1999-12-21",
+      "election": "1998",
+      "pm": "dumitru-braghis"
+    },
+    {
+      "year": 2001,
+      "date": "2001-04-19",
+      "election": "2001",
+      "pm": "vasile-tarlev"
+    },
+    {
+      "year": 2005,
+      "date": "2005-03-06",
+      "election": "2005",
+      "pm": "vasile-tarlev"
+    },
+    {
+      "year": 2008,
+      "date": "2008-03-31",
+      "election": "2005",
+      "pm": "zinaida-greceanii"
+    },
+    {
+      "year": 2009,
+      "date": "2009-04-05",
+      "election": "2009",
+      "pm": "zinaida-greceanii"
+    },
+    {
+      "year": 2009,
+      "date": "2009-09-25",
+      "election": "2009-2",
+      "pm": "vlad-filat"
+    },
+    {
+      "year": 2010,
+      "date": "2010-11-28",
+      "election": "2010",
+      "pm": "vlad-filat"
+    },
+    {
+      "year": 2013,
+      "date": "2013-04-25",
+      "election": "2010",
+      "pm": "iurie-leanca"
+    },
+    {
+      "year": 2015,
+      "date": "2015-02-18",
+      "election": "2014",
+      "pm": "chiril-gaburici"
+    },
+    {
+      "year": 2015,
+      "date": "2015-06-22",
+      "election": "2014",
+      "pm": "natalia-gherman"
+    },
+    {
+      "year": 2015,
+      "date": "2015-07-30",
+      "election": "2014",
+      "pm": "valeriu-strelet"
+    },
+    {
+      "year": 2015,
+      "date": "2015-10-30",
+      "election": "2014",
+      "pm": "gheorghe-brega"
+    },
+    {
+      "year": 2016,
+      "date": "2016-01-20",
+      "election": "2014",
+      "pm": "pavel-filip"
+    },
+    {
+      "year": 2019,
+      "date": "2019-06-08",
+      "election": "2019",
+      "pm": "maia-sandu"
+    },
+    {
+      "year": 2019,
+      "date": "2019-11-14",
+      "election": "2019",
+      "pm": "ion-chicu"
+    },
+    {
+      "year": 2020,
+      "date": "2020-12-31",
+      "election": "2019",
+      "pm": "aureliu-ciocoi"
+    },
+    {
+      "year": 2021,
+      "date": "2021-08-06",
+      "election": "2021",
+      "pm": "natalia-gavrilita"
+    },
+    {
+      "year": 2023,
+      "date": "2023-02-16",
+      "election": "2021",
+      "pm": "dorin-recean"
+    },
+    {
+      "year": 2025,
+      "date": "2025-11-01",
+      "election": "2025",
+      "pm": "alexandru-munteanu"
+    },
+    {
+      "year": 2026,
+      "date": "2026-07-22",
+      "election": "2025",
+      "pm": "vasile-tofan"
+    }
+  ],
+  "pms": {
+    "andrei-sangheli": {
+      "wiki": "Andrei Sangheli",
+      "wikidata": "Q438706",
+      "name": {
+        "en": "Andrei Sangheli",
+        "ro": "Andrei Sangheli"
+      }
+    },
+    "ion-ciubuc": {
+      "wiki": "Ion Ciubuc",
+      "wikidata": "Q438715",
+      "image": "Flickr - Ion Chibzii - Ion Ciubuc.jpg",
+      "name": {
+        "en": "Ion Ciubuc",
+        "ro": "Ion Ciubuc"
+      }
+    },
+    "ion-sturza": {
+      "wiki": "Ion Sturza",
+      "wikidata": "Q1672026",
+      "image": "Ion Sturza (December 2015).png",
+      "name": {
+        "en": "Ion Sturza",
+        "ro": "Ion Sturza"
+      }
+    },
+    "dumitru-braghis": {
+      "wiki": "Dumitru Braghiș",
+      "wikidata": "Q1265040",
+      "image": "Braghis.jpg",
+      "name": {
+        "en": "Dumitru Braghiș",
+        "ro": "Dumitru Braghiș"
+      }
+    },
+    "vasile-tarlev": {
+      "wiki": "Vasile Tarlev",
+      "wikidata": "Q182230",
+      "image": "Vasile TARLEV, deputat neafiliat.jpg",
+      "name": {
+        "en": "Vasile Tarlev",
+        "ro": "Vasile Tarlev"
+      }
+    },
+    "zinaida-greceanii": {
+      "wiki": "Zinaida Greceanîi",
+      "wikidata": "Q61299",
+      "image": "Zinaida GRECEANÎI, Fracțiunea parlamentară a Partidului Socialiștilor din Republica Moldova.jpg",
+      "name": {
+        "en": "Zinaida Greceanîi",
+        "ro": "Zinaida Greceanîi"
+      }
+    },
+    "vlad-filat": {
+      "wiki": "Vlad Filat",
+      "wikidata": "Q57685",
+      "image": "Vladimir Filat.jpg",
+      "name": {
+        "en": "Vlad Filat",
+        "ro": "Vlad Filat"
+      }
+    },
+    "iurie-leanca": {
+      "wiki": "Iurie Leancă",
+      "wikidata": "Q58087",
+      "image": "Iurie Leancă Senate of Poland.JPG",
+      "name": {
+        "en": "Iurie Leancă",
+        "ro": "Iurie Leancă"
+      }
+    },
+    "chiril-gaburici": {
+      "wiki": "Chiril Gaburici",
+      "wikidata": "Q19281444",
+      "image": "Кирилл Габурич (27-02-2015).jpg",
+      "name": {
+        "en": "Chiril Gaburici",
+        "ro": "Chiril Gaburici"
+      }
+    },
+    "natalia-gherman": {
+      "wiki": "Natalia Gherman",
+      "wikidata": "Q6968023",
+      "image": "NataliaGherman̠Wien.jpg",
+      "name": {
+        "en": "Natalia Gherman",
+        "ro": "Natalia Gherman"
+      }
+    },
+    "valeriu-strelet": {
+      "wiki": "Valeriu Streleț",
+      "wikidata": "Q7911417",
+      "image": "Валерий Стрелец (10-12-2015).jpg",
+      "name": {
+        "en": "Valeriu Streleț",
+        "ro": "Valeriu Streleț"
+      }
+    },
+    "gheorghe-brega": {
+      "wiki": "Gheorghe Brega",
+      "wikidata": "Q15715802",
+      "image": "Gheorghe Brega (01).png",
+      "name": {
+        "en": "Gheorghe Brega",
+        "ro": "Gheorghe Brega"
+      }
+    },
+    "pavel-filip": {
+      "wiki": "Pavel Filip",
+      "wikidata": "Q7155601",
+      "image": "Volodymyr Groysman met with Moldovan PM Pavel Filip 2018 (8) (cropped).jpg",
+      "name": {
+        "en": "Pavel Filip",
+        "ro": "Pavel Filip"
+      }
+    },
+    "maia-sandu": {
+      "wiki": "Maia Sandu",
+      "wikidata": "Q15071069",
+      "image": "Maia Sandu, September 2025.jpg",
+      "name": {
+        "en": "Maia Sandu",
+        "ro": "Maia Sandu"
+      }
+    },
+    "ion-chicu": {
+      "wiki": "Ion Chicu",
+      "wikidata": "Q75020865",
+      "image": "Ion CHICU, Fracțiunea parlamentară „Alternativa”.jpg",
+      "name": {
+        "en": "Ion Chicu",
+        "ro": "Ion Chicu"
+      }
+    },
+    "aureliu-ciocoi": {
+      "wiki": "Aureliu Ciocoi",
+      "wikidata": "Q4822275",
+      "image": "Aureliu Ciocoi (13-04-2021).jpg",
+      "name": {
+        "en": "Aureliu Ciocoi",
+        "ro": "Aureliu Ciocoi"
+      }
+    },
+    "natalia-gavrilita": {
+      "wiki": "Natalia Gavrilița",
+      "wikidata": "Q105193792",
+      "image": "Natalia Gavrilița Feb 2023 (cropped).jpg",
+      "name": {
+        "en": "Natalia Gavrilița",
+        "ro": "Natalia Gavrilița"
+      }
+    },
+    "dorin-recean": {
+      "wiki": "Dorin Recean",
+      "wikidata": "Q13407948",
+      "image": "Dorin RECEAN, Fracțiunea parlamentară „Partidul Acțiune și Solidaritate”.jpg",
+      "name": {
+        "en": "Dorin Recean",
+        "ro": "Dorin Recean"
+      }
+    },
+    "alexandru-munteanu": {
+      "wiki": "Alexandru Munteanu",
+      "wikidata": "Q136489383",
+      "image": "Alexandru Munteanu official portrait.jpg",
+      "name": {
+        "en": "Alexandru Munteanu",
+        "ro": "Alexandru Munteanu"
+      }
+    },
+    "vasile-tofan": {
+      "wiki": "Vasile Tofan",
+      "wikidata": "Q140480413",
+      "image": "Vasile Tofan official portrait (cropped).jpg",
+      "name": {
+        "en": "Vasile Tofan",
+        "ro": "Vasile Tofan"
+      }
+    }
+  },
+  "parties": {
+    "Agrarian Party of Moldova": {
+      "key": "agrarian-party-of-moldova",
+      "wikidata": "Q3776593",
+      "name": {
+        "en": "Agrarian Party of Moldova",
+        "ro": "Partidul Agrar din Moldova"
+      },
+      "bloc": "centre",
+      "color": "#16924C"
+    },
+    "Socialist Party–Unity Movement": {
+      "key": "socialist-party-unity-movement",
+      "name": {
+        "en": "Socialist Party–Unity Movement"
+      },
+      "bloc": "left"
+    },
+    "Bloc of Peasants and Intellectuals": {
+      "key": "bloc-of-peasants-and-intellectuals",
+      "wikidata": "Q17510445",
+      "name": {
+        "en": "Bloc of Peasants and Intellectuals",
+        "ro": "Blocul Țăranilor și Intelectualilor"
+      },
+      "bloc": "centre",
+      "color": "#1184D4"
+    },
+    "Alliance of the Christian Democratic Popular Front": {
+      "key": "alliance-of-the-christian-democratic-popular-front",
+      "wikidata": "Q17511225",
+      "name": {
+        "en": "Alliance of the Christian Democratic Popular Front",
+        "ro": "Alianța Frontului Popular Creștin Democrat"
+      },
+      "bloc": "centre-right",
+      "color": "#C1500C"
+    },
+    "Party of Communists of the Republic of Moldova": {
+      "key": "party-of-communists-of-the-republic-of-moldova",
+      "wikidata": "Q750116",
+      "name": {
+        "en": "Party of Communists of the Republic of Moldova",
+        "ro": "Partidul Comuniștilor din Republica Moldova"
+      },
+      "bloc": "left",
+      "color": "#C00302"
+    },
+    "Democratic Convention of Moldova": {
+      "key": "democratic-convention-of-moldova",
+      "wikidata": "Q17513660",
+      "name": {
+        "en": "Democratic Convention of Moldova"
+      },
+      "bloc": "centre-right",
+      "color": "#0061D4"
+    },
+    "For a Democratic and Prosperous Moldova": {
+      "key": "for-a-democratic-and-prosperous-moldova",
+      "wikidata": "Q28725875",
+      "name": {
+        "en": "For a Democratic and Prosperous Moldova",
+        "ro": "Blocul electoral „Pentru o Moldovă Democratică și Prosperă”"
+      },
+      "bloc": "centre",
+      "color": "#333399"
+    },
+    "Party of Democratic Forces": {
+      "key": "party-of-democratic-forces",
+      "wikidata": "Q17327578",
+      "name": {
+        "en": "Party of Democratic Forces",
+        "ro": "Partidul Forțelor Democratice"
+      },
+      "bloc": "centre-left",
+      "color": "#1184D4"
+    },
+    "Braghiș Alliance": {
+      "key": "braghis-alliance",
+      "wikidata": "Q17470301",
+      "name": {
+        "en": "Braghiș Alliance",
+        "ro": "Blocul electoral „Alianța Braghiș”"
+      },
+      "bloc": "centre",
+      "color": "#00AD4A"
+    },
+    "Christian-Democratic People's Party (Moldova)": {
+      "key": "christian-democratic-people-s-party",
+      "wikidata": "Q1811403",
+      "name": {
+        "en": "Christian-Democratic People's Party",
+        "ro": "Partidul Popular Creștin Democrat"
+      },
+      "bloc": "centre-right",
+      "color": "#8D8E56"
+    },
+    "Electoral Bloc Democratic Moldova": {
+      "key": "electoral-bloc-democratic-moldova",
+      "wikidata": "Q3505477",
+      "name": {
+        "en": "Electoral Bloc Democratic Moldova",
+        "ro": "Blocul „Moldova Democrată”"
+      },
+      "bloc": "centre",
+      "color": "#F8DF00"
+    },
+    "Liberal Party (Moldova)": {
+      "key": "liberal-party",
+      "wikidata": "Q1822918",
+      "name": {
+        "en": "Liberal Party",
+        "ro": "Partidul Liberal"
+      },
+      "bloc": "centre-right",
+      "color": "#73C2FB"
+    },
+    "Liberal Democratic Party of Moldova": {
+      "key": "liberal-democratic-party-of-moldova",
+      "wikidata": "Q663461",
+      "name": {
+        "en": "Liberal Democratic Party of Moldova",
+        "ro": "Partidul Liberal Democrat din Moldova"
+      },
+      "bloc": "centre-right",
+      "color": "#0E8A4A"
+    },
+    "Our Moldova Alliance": {
+      "key": "our-moldova-alliance",
+      "wikidata": "Q542010",
+      "name": {
+        "en": "Our Moldova Alliance",
+        "ro": "Alianța Moldova Noastră"
+      },
+      "bloc": "centre-left",
+      "color": "#FFE400"
+    },
+    "Democratic Party of Moldova": {
+      "key": "democratic-party-of-moldova",
+      "wikidata": "Q1186294",
+      "name": {
+        "en": "Democratic Party of Moldova",
+        "ro": "Partidul Social Democrat European"
+      },
+      "bloc": "centre-left",
+      "color": "#264B9D"
+    },
+    "Party of Socialists of the Republic of Moldova": {
+      "key": "party-of-socialists-of-the-republic-of-moldova",
+      "wikidata": "Q2603304",
+      "name": {
+        "en": "Party of Socialists of the Republic of Moldova",
+        "ro": "Partidul Socialiștilor din Republica Moldova"
+      },
+      "bloc": "centre-left",
+      "color": "#9C162E"
+    },
+    "ACUM Electoral Bloc (DA and PAS)": {
+      "key": "acum-electoral-bloc",
+      "name": {
+        "en": "ACUM Electoral Bloc"
+      },
+      "bloc": "centre-right"
+    },
+    "Șor Party": {
+      "key": "sor-party",
+      "wikidata": "Q3624010",
+      "name": {
+        "en": "Șor Party",
+        "ro": "Partidul Șor"
+      },
+      "bloc": "right",
+      "color": "#5CBB72"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents",
+        "ro": "Independent"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Party of Action and Solidarity": {
+      "key": "party-of-action-and-solidarity",
+      "wikidata": "Q24909066",
+      "name": {
+        "en": "Party of Action and Solidarity",
+        "ro": "Partidul Acțiune și Solidaritate"
+      },
+      "bloc": "centre-right",
+      "color": "#FFDD00"
+    },
+    "Bloc of Communists and Socialists": {
+      "key": "bloc-of-communists-and-socialists",
+      "wikidata": "Q106833368",
+      "name": {
+        "en": "Bloc of Communists and Socialists",
+        "ro": "Blocul Comuniștilor și Socialiștilor"
+      },
+      "bloc": "left",
+      "color": "#CE2A1E"
+    },
+    "Patriotic Electoral Bloc": {
+      "key": "patriotic-electoral-bloc",
+      "wikidata": "Q135670828",
+      "name": {
+        "en": "Patriotic Electoral Bloc",
+        "ro": "Blocul Electoral Patriotic"
+      },
+      "bloc": "left",
+      "color": "#BA1906"
+    },
+    "Alternative (political bloc)": {
+      "key": "alternative",
+      "wikidata": "Q133445620",
+      "name": {
+        "en": "Alternative",
+        "ro": "Blocul Alternativa"
+      },
+      "bloc": "centre-left",
+      "color": "#026D59"
+    },
+    "Our Party (Moldova)": {
+      "key": "our-party",
+      "wikidata": "Q7314695",
+      "name": {
+        "en": "Our Party",
+        "ro": "Partidul Nostru"
+      },
+      "bloc": "right",
+      "color": "#2680FA"
+    },
+    "Democracy at Home Party": {
+      "key": "democracy-at-home-party",
+      "wikidata": "Q4345957",
+      "name": {
+        "en": "Democracy at Home Party",
+        "ro": "Partidul Democrația Acasă"
+      },
+      "bloc": "right",
+      "color": "#24247A"
+    }
+  }
+}

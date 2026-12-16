@@ -1,0 +1,563 @@
+{
+ "results": {
+  "1991": {
+   "wiki": "1991 Albanian parliamentary election",
+   "date": "1991-04-14",
+   "seats": 250,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Labour",
+     "link": "Party of Labour of Albania",
+     "seats": 169
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party of Albania",
+     "seats": 75
+    },
+    {
+     "name": "Omonoia",
+     "link": "Omonoia (organization)",
+     "seats": 5
+    },
+    {
+     "name": "Veteran's Committee",
+     "link": "National Veteran's Committee",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania#People's Assembly of Albania",
+    "text": "People's Assembly"
+   }
+  },
+  "1992": {
+   "wiki": "1992 Albanian parliamentary election",
+   "date": "1992-03-22",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 92
+    },
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 38
+    },
+    {
+     "name": "Social Democratic Party of Albania",
+     "link": "Social Democratic Party of Albania",
+     "seats": 7
+    },
+    {
+     "name": "Republican Party of Albania",
+     "link": "Republican Party of Albania",
+     "seats": 1
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "People's Assembly (Albania)",
+    "text": "People's Assembly"
+   }
+  },
+  "1996": {
+   "wiki": "1996 Albanian parliamentary election",
+   "date": "1996-05-26",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 122
+    },
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 10
+    },
+    {
+     "name": "Republican Party of Albania",
+     "link": "Republican Party of Albania",
+     "seats": 3
+    },
+    {
+     "name": "Albanian National Front Party",
+     "link": "Albanian National Front Party",
+     "seats": 2
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "People's Assembly (Albania)",
+    "text": "People's Assembly"
+   }
+  },
+  "1997": {
+   "wiki": "1997 Albanian parliamentary election",
+   "date": "1997-06-29",
+   "seats": 155,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 100
+    },
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 27
+    },
+    {
+     "name": "Legality Movement Party",
+     "link": "Legality Movement Party",
+     "seats": 2
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Alliance Party",
+     "link": "Democratic Alliance Party (Albania)",
+     "seats": 2
+    },
+    {
+     "name": "Social Democratic Party of Albania",
+     "link": "Social Democratic Party of Albania",
+     "seats": 9
+    },
+    {
+     "name": "Republican Party of Albania",
+     "link": "Republican Party of Albania",
+     "seats": 1
+    },
+    {
+     "name": "Albanian National Front Party",
+     "link": "Albanian National Front Party",
+     "seats": 1
+    },
+    {
+     "name": "Demochristian Party of Albania",
+     "link": "Demochristian Party of Albania",
+     "seats": 1
+    },
+    {
+     "name": "Agrarian Party",
+     "link": "Environmentalist Agrarian Party",
+     "seats": 1
+    },
+    {
+     "name": "National Unity Party",
+     "link": "National Unity Party (Albania)",
+     "seats": 1
+    },
+    {
+     "name": "Albanian United Right",
+     "link": "Albanian United Right",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 3
+    }
+   ],
+   "chamber": null
+  },
+  "2001": {
+   "wiki": "2001 Albanian parliamentary election",
+   "date": "2001-07-08",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 73
+    },
+    {
+     "name": "Union for Victory Coalition",
+     "link": "Union for Victory Coalition",
+     "seats": 46
+    },
+    {
+     "name": "New Democratic Party",
+     "link": "New Democratic Party (Albania)",
+     "seats": 6
+    },
+    {
+     "name": "Social Democratic Party of Albania",
+     "link": "Social Democratic Party of Albania",
+     "seats": 4
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 3
+    },
+    {
+     "name": "Democratic Alliance Party",
+     "link": "Democratic Alliance Party (Albania)",
+     "seats": 3
+    },
+    {
+     "name": "Environmentalist Agrarian Party",
+     "link": "Environmentalist Agrarian Party",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Parliament of Albania"
+   }
+  },
+  "2005": {
+   "wiki": "2005 Albanian parliamentary election",
+   "date": "2005-07-03",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 56
+    },
+    {
+     "name": "Republican Party of Albania",
+     "link": "Republican Party of Albania",
+     "seats": 11
+    },
+    {
+     "name": "New Democratic Party",
+     "link": "New Democratic Party (Albania)",
+     "seats": 4
+    },
+    {
+     "name": "Demochristian Party of Albania",
+     "link": "Demochristian Party of Albania",
+     "seats": 2
+    },
+    {
+     "name": "Liberal Democratic Union",
+     "link": "Liberal Democratic Union (Albania)",
+     "seats": 1
+    },
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 42
+    },
+    {
+     "name": "Socialist Movement for Integration",
+     "link": "Socialist Movement for Integration",
+     "seats": 5
+    },
+    {
+     "name": "Social Democratic Party of Albania",
+     "link": "Social Democratic Party of Albania",
+     "seats": 7
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 2
+    },
+    {
+     "name": "Democratic Alliance Party",
+     "link": "Democratic Alliance Party (Albania)",
+     "seats": 3
+    },
+    {
+     "name": "Environmentalist Agrarian Party",
+     "link": "Environmentalist Agrarian Party",
+     "seats": 4
+    },
+    {
+     "name": "Social Democracy Party of Albania",
+     "link": "Social Democracy Party of Albania",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Parliament"
+   }
+  },
+  "2009": {
+   "wiki": "2009 Albanian parliamentary election",
+   "date": "2009-06-28",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 68
+    },
+    {
+     "name": "Republican Party of Albania",
+     "link": "Republican Party of Albania",
+     "seats": 1
+    },
+    {
+     "name": "Party for Justice and Integration",
+     "link": "Party for Justice and Integration",
+     "seats": 1
+    },
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 65
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 1
+    },
+    {
+     "name": "Socialist Movement for Integration",
+     "link": "Socialist Movement for Integration",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Parliament of Albania"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Albanian parliamentary election",
+   "date": "2013-06-23",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 65
+    },
+    {
+     "name": "Socialist Movement for Integration",
+     "link": "Socialist Movement for Integration",
+     "seats": 16
+    },
+    {
+     "name": "Unity for Human Rights Party",
+     "link": "Unity for Human Rights Party",
+     "seats": 1
+    },
+    {
+     "name": "Christian Democratic Party of Albania",
+     "link": "Christian Democratic Party of Albania",
+     "seats": 1
+    },
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 50
+    },
+    {
+     "name": "Republican Party of Albania",
+     "link": "Republican Party of Albania",
+     "seats": 3
+    },
+    {
+     "name": "Party for Justice, Integration and Unity",
+     "link": "Party for Justice, Integration and Unity",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Parliament of Albania"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Albanian parliamentary election",
+   "date": "2017-06-25",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 74
+    },
+    {
+     "name": "Democratic Party of Albania",
+     "link": "Democratic Party of Albania",
+     "seats": 43
+    },
+    {
+     "name": "Socialist Movement for Integration",
+     "link": "Socialist Movement for Integration",
+     "seats": 19
+    },
+    {
+     "name": "Party for Justice, Integration and Unity",
+     "link": "Party for Justice, Integration and Unity",
+     "seats": 3
+    },
+    {
+     "name": "Social Democratic Party of Albania",
+     "link": "Social Democratic Party of Albania",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Parliament of Albania"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Albanian parliamentary election",
+   "date": "2021-04-25",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Socialist Party",
+     "link": "Socialist Party of Albania",
+     "seats": 74
+    },
+    {
+     "name": "Democratic PartyAlliance for Change",
+     "link": "Democratic Party of Albania",
+     "seats": 59
+    },
+    {
+     "name": "Socialist Movement for Integration",
+     "link": "Freedom Party of Albania",
+     "seats": 4
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party of Albania",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Parliament"
+   }
+  },
+  "2025": {
+   "wiki": "2025 Albanian parliamentary election",
+   "date": "2025-05-11",
+   "seats": 140,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Socialist Party of Albania",
+     "link": "Socialist Party of Albania",
+     "seats": 83
+    },
+    {
+     "name": "Democratic Party – Alliance for a Magnificent Albania",
+     "link": "Democratic Party – Alliance for a Magnificent Albania",
+     "seats": 50,
+     "parts": [
+      "Democratic Party of Albania",
+      "Alliance for a Magnificent Albania"
+     ]
+    },
+    {
+     "name": "Albania Becomes Initiative (LSHB–NTH–LDPSH)",
+     "link": "Albania Becomes Initiative (LSHB–NTH–LDPSH)",
+     "seats": 1,
+     "parts": [
+      "Lëvizja Shqipëria Bëhet",
+      "Nisma Thurje"
+     ]
+    },
+    {
+     "name": "Social Democratic Party of Albania",
+     "link": "Social Democratic Party of Albania",
+     "seats": 3
+    },
+    {
+     "name": "Opportunity Party",
+     "link": "Opportunity Party (Albania)",
+     "seats": 2
+    },
+    {
+     "name": "Lëvizja Bashkë",
+     "link": "Lëvizja Bashkë",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Albania",
+    "text": "Kuvendi"
+   }
+  }
+ },
+ "credits": {
+  "aleksander-meksi": {
+   "file": "Aleksandër Meksi.jpg",
+   "author": "AndiChrisP",
+   "license": "CC BY-SA 4.0"
+  },
+  "fatos-nano": {
+   "file": "Фатос Нано (20-01-2004).jpg",
+   "author": "Jock Fistick / European Communities",
+   "license": "CC BY 4.0"
+  },
+  "ylli-bufi": {
+   "file": "Ylli Bufi (nënshkrim).svg",
+   "author": "Vectorized by Kj1595",
+   "license": "Public domain"
+  },
+  "bashkim-fino": {
+   "file": "Bashkim Fino 2014.jpg",
+   "author": "VOA",
+   "license": "Public domain"
+  },
+  "pandeli-majko": {
+   "file": "Pandeli Majko.jpg",
+   "author": "Prime Minister of Kosovo Office Press",
+   "license": "Public domain"
+  },
+  "ilir-meta": {
+   "file": "President of Albania Ilir Meta.jpg",
+   "author": "Malton Dibra / European Commission",
+   "license": "CC BY 4.0"
+  },
+  "edi-rama": {
+   "file": "Edi Rama 2026 (cropped).jpg",
+   "author": "© European Union 2026",
+   "license": "Attribution"
+  },
+  "sali-berisha": {
+   "file": "Sali Berisha 2025.jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  }
+ }
+}

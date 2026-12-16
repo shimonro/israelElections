@@ -1,0 +1,346 @@
+{
+  "code": "fj",
+  "slug": "fiji",
+  "name": {
+    "en": "Fiji",
+    "fj": "Viti",
+    "hif": "Fiji"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1999,
+  "wikidata": "Q712",
+  "office": "Q1469153",
+  "chamber": {
+    "en": "Parliament"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "hif": "Fiji ke prime minister ke suchi"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2022_Fijian_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1999,
+      "wiki": "1999 Fijian general election",
+      "date": "1999-05-08",
+      "key": "1999"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Fijian general election",
+      "date": "2001-01-01",
+      "key": "2001"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Fijian general election",
+      "date": "2006-05-15",
+      "key": "2006"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Fijian general election",
+      "date": "2014-09-17",
+      "key": "2014"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Fijian general election",
+      "date": "2018-11-14",
+      "key": "2018"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Fijian general election",
+      "date": "2022-12-14",
+      "key": "2022"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1999,
+      "date": "1999-05-19",
+      "election": "1999",
+      "pm": "mahendra-chaudhry"
+    },
+    {
+      "year": 2001,
+      "date": "2001-03-16",
+      "election": "2001",
+      "pm": "laisenia-qarase"
+    },
+    {
+      "year": 2006,
+      "date": "2006-05-15",
+      "election": "2006",
+      "pm": "laisenia-qarase"
+    },
+    {
+      "year": 2006,
+      "date": "2006-12-05",
+      "election": "2006",
+      "pm": "jona-senilagakali"
+    },
+    {
+      "year": 2007,
+      "date": "2007-01-05",
+      "election": "2006",
+      "pm": "frank-bainimarama"
+    },
+    {
+      "year": 2014,
+      "date": "2014-09-17",
+      "election": "2014",
+      "pm": "frank-bainimarama"
+    },
+    {
+      "year": 2018,
+      "date": "2018-11-14",
+      "election": "2018",
+      "pm": "frank-bainimarama"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-24",
+      "election": "2022",
+      "pm": "sitiveni-rabuka"
+    }
+  ],
+  "pms": {
+    "sitiveni-rabuka": {
+      "wiki": "Sitiveni Rabuka",
+      "wikidata": "Q981549",
+      "image": "2025 Sitiveni Rabuka (cropped).jpg",
+      "name": {
+        "en": "Sitiveni Rabuka",
+        "fj": "Sitiveni Rabuka",
+        "hif": "Sitiveni Rabuka"
+      }
+    },
+    "mahendra-chaudhry": {
+      "wiki": "Mahendra Chaudhry",
+      "wikidata": "Q558880",
+      "image": "Mahendra Chaudhry 2023.jpg",
+      "name": {
+        "en": "Mahendra Chaudhry",
+        "fj": "Mahendra Chaudhry",
+        "hif": "Mahendra Chaudhry"
+      }
+    },
+    "laisenia-qarase": {
+      "wiki": "Laisenia Qarase",
+      "wikidata": "Q473214",
+      "image": "Laisenia Qarase 2005.jpg",
+      "name": {
+        "en": "Laisenia Qarase",
+        "fj": "Laisenia Qarase",
+        "hif": "Laisenia Qarase"
+      }
+    },
+    "jona-senilagakali": {
+      "wiki": "Jona Senilagakali",
+      "wikidata": "Q1374014",
+      "name": {
+        "en": "Jona Senilagakali",
+        "fj": "Jona Baravilala Senilagakali"
+      }
+    },
+    "frank-bainimarama": {
+      "wiki": "Frank Bainimarama",
+      "wikidata": "Q57830",
+      "image": "Frank Bainimarama September 2014.jpg",
+      "name": {
+        "en": "Frank Bainimarama",
+        "fj": "Frank Bainimarama",
+        "hif": "Commodore Bainimarama"
+      }
+    }
+  },
+  "parties": {
+    "Fiji Labour Party": {
+      "key": "fiji-labour-party",
+      "wikidata": "Q612939",
+      "name": {
+        "en": "Fiji Labour Party",
+        "fj": "Viti cakacaka pati",
+        "hif": "Fiji Labour Party"
+      },
+      "bloc": "centre-left",
+      "color": "#FF0000"
+    },
+    "Soqosoqo ni Vakavulewa ni Taukei": {
+      "key": "soqosoqo-ni-vakavulewa-ni-taukei",
+      "wikidata": "Q7563246",
+      "name": {
+        "en": "Soqosoqo ni Vakavulewa ni Taukei",
+        "hif": "Fijian Political Party"
+      },
+      "bloc": "right"
+    },
+    "Fijian Association Party": {
+      "key": "fijian-association-party",
+      "wikidata": "Q5448184",
+      "name": {
+        "en": "Fijian Association Party",
+        "hif": "Fijian Association Party"
+      },
+      "bloc": "centre-right"
+    },
+    "Christian Democratic Alliance (Fiji)": {
+      "key": "christian-democratic-alliance",
+      "wikidata": "Q5109501",
+      "name": {
+        "en": "Christian Democratic Alliance",
+        "hif": "Christian Democratic Alliance (Fiji)"
+      },
+      "bloc": "other"
+    },
+    "Nationalist Vanua Tako Lavo Party": {
+      "key": "nationalist-vanua-tako-lavo-party",
+      "wikidata": "Q6979802",
+      "name": {
+        "en": "Nationalist Vanua Tako Lavo Party",
+        "hif": "Nationalist Vanua Tako Lavo Party"
+      },
+      "bloc": "other"
+    },
+    "Party of National Unity (Fiji)": {
+      "key": "party-of-national-unity",
+      "wikidata": "Q7141100",
+      "name": {
+        "en": "Party of National Unity",
+        "hif": "Party of National Unity (Fiji)"
+      },
+      "bloc": "other"
+    },
+    "United Peoples Party (Fiji)": {
+      "key": "united-peoples-party",
+      "wikidata": "Q3815118",
+      "name": {
+        "en": "United Peoples Party"
+      },
+      "bloc": "centre",
+      "color": "#32CD32"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Soqosoqo Duavata ni Lewenivanua": {
+      "key": "soqosoqo-duavata-ni-lewenivanua",
+      "wikidata": "Q640308",
+      "name": {
+        "en": "Soqosoqo Duavata ni Lewenivanua",
+        "fj": "Soqosoqo Duavata ni Lewenivanua",
+        "hif": "United Fiji Party"
+      },
+      "bloc": "right",
+      "color": "#73C2FB"
+    },
+    "National Federation Party": {
+      "key": "national-federation-party",
+      "wikidata": "Q6972579",
+      "name": {
+        "en": "National Federation Party",
+        "hif": "National Federation Party (Fiji)"
+      },
+      "bloc": "centre-left",
+      "color": "#145935"
+    },
+    "Conservative Alliance-Matanitu Vanua": {
+      "key": "conservative-alliance-matanitu-vanua",
+      "wikidata": "Q5163020",
+      "name": {
+        "en": "Conservative Alliance-Matanitu Vanua"
+      },
+      "bloc": "right"
+    },
+    "New Labour Unity Party": {
+      "key": "new-labour-unity-party",
+      "wikidata": "Q7009720",
+      "name": {
+        "en": "New Labour Unity Party",
+        "hif": "New Labour Unity Party (Fiji)"
+      },
+      "bloc": "other"
+    },
+    "FijiFirst": {
+      "key": "fijifirst",
+      "wikidata": "Q17069868",
+      "name": {
+        "en": "FijiFirst",
+        "fj": "IMatai ni Viti",
+        "hif": "FijiFirst"
+      },
+      "bloc": "centre",
+      "color": "#00BFFF"
+    },
+    "Social Democratic Liberal Party": {
+      "key": "social-democratic-liberal-party",
+      "wikidata": "Q7550539",
+      "name": {
+        "en": "Social Democratic Liberal Party",
+        "hif": "SODELPA"
+      },
+      "bloc": "right",
+      "color": "#00529F"
+    },
+    "People's Alliance (Fiji)": {
+      "key": "people-s-alliance",
+      "wikidata": "Q110677493",
+      "name": {
+        "en": "People's Alliance"
+      },
+      "bloc": "centre-right",
+      "color": "#A30001"
+    }
+  }
+}

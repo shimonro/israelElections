@@ -20,6 +20,7 @@ const problems = []
 const notes = []
 // Parties moved to a standard bloc the country did not list yet bring that bloc along.
 const blocs = withStandardBlocs(source.blocs, new Set(Object.values(source.parties).map((p) => p.bloc)))
+if (!source.chamber?.en) problems.push('The chamber has no name; set "chamber": { "en": "..." } in source.json')
 const keys = source.elections.map((e) => e.key ?? String(e.year))
 // One key may cover several titles of one party, never two different parties.
 const itemOfKey = {}
@@ -58,6 +59,8 @@ const terms = source.governments.map((g, i) => {
     else merged.set(p.key, { id: p.key, name: p.name, seats: row.seats, bloc, ...(p.color && { color: p.color }) })
   }
   let total = [...merged.values()].reduce((a, p) => a + p.seats, 0)
+  // Some articles keep the parliament's results on another page (general elections that also elect a president).
+  if (total === 0) return problems.push(`${key}: no seats in "${r.wiki}" (its results may be on a separate article for the parliament); add "fixes" or leave the election out`)
   // More seats than the infobox states usually means members it leaves out (such as West
   // Berlin's non-voting members of the Bundestag); trust the table.
   if (total > r.seats) notes.push(`${key}: the table has ${total} seats, the infobox ${r.seats}; using ${total}`)
@@ -136,8 +139,10 @@ const strip = (o) => {
   if (Array.isArray(o)) return o.forEach(strip)
   if (!o || typeof o !== 'object') return
   const keys = Object.keys(o)
-  if (keys.length && keys.every((k) => /^[a-z]{2,3}$/.test(k))) for (const k of keys) if (!keep.includes(k)) delete o[k]
-  else Object.values(o).forEach(strip)
+  // An object whose keys are all language codes ("en", "zh-tw") is a name in several languages.
+  if (keys.length && keys.every((k) => /^[a-z]{2,3}(-[a-z]+)?$/.test(k))) {
+    for (const k of keys) if (!keep.includes(k)) delete o[k]
+  } else Object.values(o).forEach(strip)
 }
 strip(data)
 data.meta.languages = keep

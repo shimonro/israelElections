@@ -3,6 +3,7 @@ import { blocColor, bySpectrum, majorityOf, partyColor, tr } from './data'
 import type { Bloc, Party } from './data'
 
 const R_OUTER = 100
+const MAX_DOT = 5
 
 /** Seat centres of a semicircular parliament of `total` seats, ordered left to right by angle. */
 const layouts = new Map<number, { x: number; y: number; r: number }[]>()
@@ -16,7 +17,8 @@ function seatLayout(total: number) {
   const sum = radii.reduce((a, b) => a + b, 0)
   const perRow = radii.map((r) => Math.round((total * r) / sum))
   perRow[rows - 1] += total - perRow.reduce((a, b) => a + b, 0)
-  const dot = Math.min(step, (Math.PI * R_OUTER) / perRow[rows - 1]) * 0.43
+  // Capped so the outer dots stay inside the view box (it extends 6 units past the outer ring) in small chambers.
+  const dot = Math.min(MAX_DOT, Math.min(step, (Math.PI * R_OUTER) / perRow[rows - 1]) * 0.43)
   const seats = radii.flatMap((r, row) =>
     Array.from({ length: perRow[row] }, (_, i) => {
       const angle = Math.PI - (Math.PI * i) / Math.max(1, perRow[row] - 1)

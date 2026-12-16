@@ -5,7 +5,7 @@ description: Refreshes Election Lapser's data from Wikipedia and Wikidata, so ne
 
 # Updating election data
 
-Run `npm run data:update` (or `npm run data:update -- de nl` for some countries). For each country built from Wikipedia it follows the infobox's "next election" links to the newest election that has results, re-reads every result, adds the governments that began since, rebuilds `src/countries/<code>/`, regenerates `src/compare.json` (the Compare page's statistics and insights), and stamps `src/updated.json` (the "Data updated" date on the landing page). Israel and Hungary are hand-curated and skipped (Hungary's `source.json` has `"autoUpdate": false`); add their elections by hand, Israel in `src/countries/il/data.json` then `npm run country:meta -- il`, Hungary in `countries/hu/source.json` then `npm run country:build -- hu`.
+Run `npm run data:update` (or `npm run data:update -- de nl` for some countries). For each country built from Wikipedia it follows the infobox's "next election" links to the newest election that has results, re-reads every result, adds the governments that began since, rebuilds `src/countries/<code>/`, regenerates `src/compare.json` (the Global analysis page's statistics and insights), and stamps `src/updated.json` (the "Data updated" date on the landing page). Israel and Hungary are hand-curated and skipped (Hungary's `source.json` has `"autoUpdate": false`); add their elections by hand, Israel in `src/countries/il/data.json` then `npm run country:meta -- il`, Hungary in `countries/hu/source.json` then `npm run country:build -- hu`.
 
 ## Steps
 

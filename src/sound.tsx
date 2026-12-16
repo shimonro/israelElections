@@ -3,6 +3,7 @@ import { ui } from './i18n'
 
 const TRACK = '/music/times-they-are-a-changin.mp3'
 
+/* v8 ignore next -- the default toggle is only reachable without a provider, where the button is disabled */
 const SoundContext = createContext({ on: false, available: false, toggle: () => {} })
 
 /** Holds the one audio element for the whole site; sound starts off on every visit. */

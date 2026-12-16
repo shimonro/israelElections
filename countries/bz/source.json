@@ -1,0 +1,305 @@
+{
+  "code": "bz",
+  "slug": "belize",
+  "name": {
+    "en": "Belize"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1954,
+  "wikidata": "Q242",
+  "office": "Q862638",
+  "chamber": {
+    "en": "House of Representatives"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Belizean_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1954,
+      "wiki": "1954 British Honduras general election",
+      "date": "1954-04-28",
+      "key": "1954"
+    },
+    {
+      "year": 1957,
+      "wiki": "1957 British Honduras general election",
+      "date": "1957-03-20",
+      "key": "1957"
+    },
+    {
+      "year": 1961,
+      "wiki": "1961 British Honduras general election",
+      "date": "1961-03-26",
+      "key": "1961"
+    },
+    {
+      "year": 1965,
+      "wiki": "1965 British Honduras general election",
+      "date": "1965-03-01",
+      "key": "1965"
+    },
+    {
+      "year": 1969,
+      "wiki": "1969 British Honduras general election",
+      "date": "1969-12-05",
+      "key": "1969"
+    },
+    {
+      "year": 1974,
+      "wiki": "1974 Belizean general election",
+      "date": "1974-10-30",
+      "key": "1974"
+    },
+    {
+      "year": 1979,
+      "wiki": "1979 Belizean general election",
+      "date": "1979-11-21",
+      "key": "1979"
+    },
+    {
+      "year": 1984,
+      "wiki": "1984 Belizean general election",
+      "date": "1984-12-14",
+      "key": "1984"
+    },
+    {
+      "year": 1989,
+      "wiki": "1989 Belizean general election",
+      "date": "1989-09-04",
+      "key": "1989"
+    },
+    {
+      "year": 1993,
+      "wiki": "1993 Belizean general election",
+      "date": "1993-06-30",
+      "key": "1993"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Belizean general election",
+      "date": "1998-08-27",
+      "key": "1998"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Belizean general election",
+      "date": "2003-03-05",
+      "key": "2003"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Belizean general election",
+      "date": "2008-02-07",
+      "key": "2008"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Belizean general election",
+      "date": "2012-03-07",
+      "key": "2012"
+    },
+    {
+      "year": 2015,
+      "wiki": "2015 Belizean general election",
+      "date": "2015-11-04",
+      "key": "2015"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Belizean general election",
+      "date": "2020-11-11",
+      "key": "2020"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Belizean general election",
+      "date": "2025-03-12",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1984,
+      "date": "1984-12-17",
+      "election": "1984",
+      "pm": "manuel-esquivel"
+    },
+    {
+      "year": 1989,
+      "date": "1989-09-07",
+      "election": "1989",
+      "pm": "george-cadle-price"
+    },
+    {
+      "year": 1993,
+      "date": "1993-07-03",
+      "election": "1993",
+      "pm": "manuel-esquivel"
+    },
+    {
+      "year": 1998,
+      "date": "1998-08-28",
+      "election": "1998",
+      "pm": "said-musa"
+    },
+    {
+      "year": 2003,
+      "date": "2003-03-05",
+      "election": "2003",
+      "pm": "said-musa"
+    },
+    {
+      "year": 2008,
+      "date": "2008-02-08",
+      "election": "2008",
+      "pm": "dean-barrow"
+    },
+    {
+      "year": 2012,
+      "date": "2012-03-07",
+      "election": "2012",
+      "pm": "dean-barrow"
+    },
+    {
+      "year": 2015,
+      "date": "2015-11-04",
+      "election": "2015",
+      "pm": "dean-barrow"
+    },
+    {
+      "year": 2020,
+      "date": "2020-11-12",
+      "election": "2020",
+      "pm": "johnny-briceno"
+    },
+    {
+      "year": 2025,
+      "date": "2025-03-12",
+      "election": "2025",
+      "pm": "johnny-briceno"
+    }
+  ],
+  "pms": {
+    "manuel-esquivel": {
+      "wiki": "Manuel Esquivel",
+      "wikidata": "Q951969",
+      "image": "Manuel Esquivel.jpg",
+      "name": {
+        "en": "Manuel Esquivel"
+      }
+    },
+    "george-cadle-price": {
+      "wiki": "George Cadle Price",
+      "wikidata": "Q542559",
+      "image": "George Cadle Price.jpg",
+      "name": {
+        "en": "George Cadle Price"
+      }
+    },
+    "said-musa": {
+      "wiki": "Said Musa",
+      "wikidata": "Q335215",
+      "image": "Said Musa 2007.jpg",
+      "name": {
+        "en": "Said Musa"
+      }
+    },
+    "dean-barrow": {
+      "wiki": "Dean Barrow",
+      "wikidata": "Q57701",
+      "image": "Belizean Prime Minister, Dean Barrow in London, 27 June 2013 (cropped).jpg",
+      "name": {
+        "en": "Dean Barrow"
+      }
+    },
+    "johnny-briceno": {
+      "wiki": "Johnny Briceño",
+      "wikidata": "Q6266369",
+      "image": "Johnny Briceño (52135383761) (cropped).jpg",
+      "name": {
+        "en": "Johnny Briceño"
+      }
+    }
+  },
+  "parties": {
+    "People's United Party": {
+      "key": "people-s-united-party",
+      "wikidata": "Q1759613",
+      "name": {
+        "en": "People's United Party"
+      },
+      "bloc": "centre-left",
+      "color": "#003F87"
+    },
+    "National Party (Belize)": {
+      "key": "national-party",
+      "wikidata": "Q6974787",
+      "name": {
+        "en": "National Party"
+      },
+      "bloc": "other"
+    },
+    "National Independence Party (Belize)": {
+      "key": "national-independence-party",
+      "wikidata": "Q17139489",
+      "name": {
+        "en": "National Independence Party"
+      },
+      "bloc": "other",
+      "color": "#FF0000"
+    },
+    "United Democratic Party (Belize)": {
+      "key": "united-democratic-party",
+      "wikidata": "Q1809323",
+      "name": {
+        "en": "United Democratic Party"
+      },
+      "bloc": "centre-right",
+      "color": "#CE1126"
+    },
+    "UDP–NABR": {
+      "key": "udp-nabr",
+      "name": {
+        "en": "UDP–NABR"
+      },
+      "bloc": "centre-right"
+    }
+  }
+}

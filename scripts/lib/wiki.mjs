@@ -43,6 +43,24 @@ export async function wikitext(title) {
 }
 
 /**
+ * The latest article titled like `query`, such as "Albanian parliamentary election" ->
+ * "2025 Albanian parliamentary election": a year, the wording, optionally "(June)". Skips by-elections,
+ * referendums, polls and the like. Returns null when nothing matches.
+ */
+export async function findElection(query, today = new Date().getFullYear()) {
+  const data = await api({ action: 'query', list: 'search', srsearch: `intitle:"${query}"`, srlimit: '100', srnamespace: '0' })
+  const wording = query.toLowerCase()
+  const years = data.query.search
+    .map((r) => r.title)
+    .filter((t) => /^\d{4} /.test(t) && t.replace(/\s*\(.*\)$/, '').toLowerCase().endsWith(wording))
+    .filter((t) => !/(by-election|referendum|opinion|polling|results|candidates|primary|local|municipal)/i.test(t))
+    .map((t) => ({ t, y: Number(t.slice(0, 4)) }))
+    .filter((c) => c.y <= today)
+    .sort((a, b) => b.y - a.y)
+  return years[0]?.t ?? null
+}
+
+/**
  * Follows each infobox's "next election" link to the latest election that has happened and has
  * results, so any election article is enough to find the current one. Returns the title unchanged
  * when nothing newer qualifies.
@@ -167,13 +185,15 @@ export function electionResults(text) {
     }
   }
   if (rows.some((r) => r.seats > 0)) return { source: 'Election results', rows: rows.filter((r) => r.seats > 0) }
+  // A table that lists no seats (only votes) does not count; the infobox may still have them.
+  const fromBox = []
   const box = template(text, INFOBOX) ?? {}
   for (const n of rowNumbers(box, 'party')) {
     const seats = num(box[`seats${n}`] ?? box[`seats_after${n}`])
     const r = row(box[`alliance${n}`] || box[`party${n}`], seats)
-    if (seats > 0 && (r.name || r.template)) rows.push(r)
+    if (seats > 0 && (r.name || r.template)) fromBox.push(r)
   }
-  return { source: 'Infobox election', rows }
+  return { source: 'Infobox election', rows: fromBox }
 }
 
 export const INFOBOX = 'Infobox (?:legislative )?election'

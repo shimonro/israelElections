@@ -1,0 +1,970 @@
+{
+ "results": {
+  "1948": {
+   "wiki": "1948 Irish general election",
+   "date": "1948-02-04",
+   "seats": 147,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 68
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 31
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 14
+    },
+    {
+     "name": "Clann na Poblachta",
+     "link": "Clann na Poblachta",
+     "seats": 10
+    },
+    {
+     "name": "Clann na Talmhan",
+     "link": "Clann na Talmhan",
+     "seats": 7
+    },
+    {
+     "name": "National Labour Party (Ireland)",
+     "link": "National Labour Party (Ireland)",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1951": {
+   "wiki": "1951 Irish general election",
+   "date": "1951-05-30",
+   "seats": 147,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 69
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 40
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 16
+    },
+    {
+     "name": "Clann na Talmhan",
+     "link": "Clann na Talmhan",
+     "seats": 6
+    },
+    {
+     "name": "Clann na Poblachta",
+     "link": "Clann na Poblachta",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1954": {
+   "wiki": "1954 Irish general election",
+   "date": "1954-05-18",
+   "seats": 147,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 65
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 50
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 19
+    },
+    {
+     "name": "Clann na Talmhan",
+     "link": "Clann na Talmhan",
+     "seats": 5
+    },
+    {
+     "name": "Clann na Poblachta",
+     "link": "Clann na Poblachta",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1957": {
+   "wiki": "1957 Irish general election",
+   "date": "1957-03-05",
+   "seats": 147,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 78
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 40
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 12
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 4
+    },
+    {
+     "name": "Clann na Talmhan",
+     "link": "Clann na Talmhan",
+     "seats": 3
+    },
+    {
+     "name": "Clann na Poblachta",
+     "link": "Clann na Poblachta",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1961": {
+   "wiki": "1961 Irish general election",
+   "date": "1961-10-04",
+   "seats": 144,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 70
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 47
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 16
+    },
+    {
+     "name": "Clann na Talmhan",
+     "link": "Clann na Talmhan",
+     "seats": 2
+    },
+    {
+     "name": "National Progressive Democrats",
+     "link": "National Progressive Democrats",
+     "seats": 2
+    },
+    {
+     "name": "Clann na Poblachta",
+     "link": "Clann na Poblachta",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1965": {
+   "wiki": "1965 Irish general election",
+   "date": "1965-04-07",
+   "seats": 144,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 72
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 47
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 22
+    },
+    {
+     "name": "Clann na Poblachta",
+     "link": "Clann na Poblachta",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1969": {
+   "wiki": "1969 Irish general election",
+   "date": "1969-06-18",
+   "seats": 144,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 75
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 50
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 18
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1973": {
+   "wiki": "1973 Irish general election",
+   "date": "1973-02-28",
+   "seats": 144,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 69
+    },
+    {
+     "name": "National Coalition",
+     "link": "National Coalition",
+     "seats": 54
+    },
+    {
+     "name": "National Coalition",
+     "link": "National Coalition",
+     "seats": 19
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1977": {
+   "wiki": "1977 Irish general election",
+   "date": "1977-06-16",
+   "seats": 148,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 84
+    },
+    {
+     "name": "National Coalition",
+     "link": "National Coalition",
+     "seats": 43
+    },
+    {
+     "name": "National Coalition",
+     "link": "National Coalition",
+     "seats": 17
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1981": {
+   "wiki": "1981 Irish general election",
+   "date": "1981-06-11",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 78
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 65
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 15
+    },
+    {
+     "name": "Sinn Féin The Workers' Party",
+     "link": "Workers' Party (Ireland)",
+     "seats": 1
+    },
+    {
+     "name": "Socialist Labour Party (Ireland)",
+     "link": "Socialist Labour Party (Ireland)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1982": {
+   "wiki": "February 1982 Irish general election",
+   "date": "1982-02-18",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 81
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 63
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 15
+    },
+    {
+     "name": "Sinn Féin The Workers' Party",
+     "link": "Sinn Féin The Workers' Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1987": {
+   "wiki": "1987 Irish general election",
+   "date": "1987-02-17",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 81
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 51
+    },
+    {
+     "name": "Progressive Democrats",
+     "link": "Progressive Democrats",
+     "seats": 14
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 12
+    },
+    {
+     "name": "Workers' Party (Ireland)",
+     "link": "Workers' Party (Ireland)",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Socialist Party (Ireland)",
+     "link": "Democratic Socialist Party (Ireland)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1989": {
+   "wiki": "1989 Irish general election",
+   "date": "1989-06-15",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 77
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 55
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 15
+    },
+    {
+     "name": "Workers' Party (Ireland)",
+     "link": "Workers' Party (Ireland)",
+     "seats": 7
+    },
+    {
+     "name": "Progressive Democrats",
+     "link": "Progressive Democrats",
+     "seats": 6
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1992": {
+   "wiki": "1992 Irish general election",
+   "date": "1992-11-25",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 68
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 45
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 33
+    },
+    {
+     "name": "Progressive Democrats",
+     "link": "Progressive Democrats",
+     "seats": 10
+    },
+    {
+     "name": "Democratic Left (Ireland)",
+     "link": "Democratic Left (Ireland)",
+     "seats": 4
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1997": {
+   "wiki": "1997 Irish general election",
+   "date": "1997-06-06",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 77
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 54
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 17
+    },
+    {
+     "name": "Progressive Democrats",
+     "link": "Progressive Democrats",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Left (Ireland)",
+     "link": "Democratic Left (Ireland)",
+     "seats": 4
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 2
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 1
+    },
+    {
+     "name": "Socialist Party (Ireland)",
+     "link": "Socialist Party (Ireland)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "2002": {
+   "wiki": "2002 Irish general election",
+   "date": "2002-05-17",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 81
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 31
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 21
+    },
+    {
+     "name": "Progressive Democrats",
+     "link": "Progressive Democrats",
+     "seats": 8
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 6
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Irish general election",
+   "date": "2007-05-24",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 78
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 51
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 20
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 6
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 4
+    },
+    {
+     "name": "Progressive Democrats",
+     "link": "Progressive Democrats",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "2011": {
+   "wiki": "2011 Irish general election",
+   "date": "2011-02-25",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 76
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 37
+    },
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 20
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 14
+    },
+    {
+     "name": "United Left Alliance",
+     "link": "United Left Alliance",
+     "seats": 2
+    },
+    {
+     "name": "United Left Alliance",
+     "link": "United Left Alliance",
+     "seats": 2
+    },
+    {
+     "name": "United Left Alliance",
+     "link": "United Left Alliance",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Irish general election",
+   "date": "2016-02-26",
+   "seats": 158,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 50
+    },
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 44
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 23
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 7
+    },
+    {
+     "name": "Anti-Austerity Alliance–People Before Profit",
+     "link": "Anti-Austerity Alliance–People Before Profit",
+     "seats": 6
+    },
+    {
+     "name": "Independents 4 Change",
+     "link": "Independents 4 Change",
+     "seats": 4
+    },
+    {
+     "name": "Social Democrats (Ireland)",
+     "link": "Social Democrats (Ireland)",
+     "seats": 3
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "2020": {
+   "wiki": "2020 Irish general election",
+   "date": "2020-02-08",
+   "seats": 160,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 38
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 37
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 35
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 12
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 6
+    },
+    {
+     "name": "Social Democrats (Ireland)",
+     "link": "Social Democrats (Ireland)",
+     "seats": 6
+    },
+    {
+     "name": "Solidarity–People Before Profit",
+     "link": "Solidarity–People Before Profit",
+     "seats": 5
+    },
+    {
+     "name": "Aontú",
+     "link": "Aontú",
+     "seats": 1
+    },
+    {
+     "name": "Independents 4 Change",
+     "link": "Independents 4 Change",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Irish general election",
+   "date": "2024-11-29",
+   "seats": 174,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 48
+    },
+    {
+     "name": "Sinn Féin",
+     "link": "Sinn Féin",
+     "seats": 39
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 38
+    },
+    {
+     "name": "Social Democrats (Ireland)",
+     "link": "Social Democrats (Ireland)",
+     "seats": 11
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 11
+    },
+    {
+     "name": "Independent Ireland",
+     "link": "Independent Ireland",
+     "seats": 4
+    },
+    {
+     "name": "People Before Profit–Solidarity",
+     "link": "People Before Profit–Solidarity",
+     "seats": 3
+    },
+    {
+     "name": "Aontú",
+     "link": "Aontú",
+     "seats": 2
+    },
+    {
+     "name": "Green Party (Ireland)",
+     "link": "Green Party (Ireland)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  },
+  "1982-2": {
+   "wiki": "November 1982 Irish general election",
+   "date": "1982-11-24",
+   "seats": 166,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "Fianna Fáil",
+     "link": "Fianna Fáil",
+     "seats": 75
+    },
+    {
+     "name": "Fine Gael",
+     "link": "Fine Gael",
+     "seats": 70
+    },
+    {
+     "name": "Labour Party (Ireland)",
+     "link": "Labour Party (Ireland)",
+     "seats": 16
+    },
+    {
+     "name": "Workers' Party (Ireland)",
+     "link": "Workers' Party (Ireland)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Dáil Éireann",
+    "text": "Dáil Éireann"
+   }
+  }
+ },
+ "credits": {
+  "john-a-costello": {
+   "file": "US visit of Taoiseach Costello in 1956 (cropped).jpg",
+   "author": "NARA",
+   "license": "Public domain"
+  },
+  "jack-lynch": {
+   "file": "Jack Lynch, 1972 (cropped).jpg",
+   "author": "European Communities",
+   "license": "CC BY 4.0"
+  },
+  "sean-lemass": {
+   "file": "Seán Lemass, 1966.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC0"
+  },
+  "eamon-de-valera": {
+   "file": "Eamon de Valera c 1922-30.jpg",
+   "author": "National Photo Company",
+   "license": "Public domain"
+  },
+  "garret-fitzgerald": {
+   "file": "Garret FitzGerald 1975 (cropped).jpg",
+   "author": "Christian Lambiotte",
+   "license": "CC BY 4.0"
+  },
+  "charles-haughey": {
+   "file": "Charles Haughey 1967 (cropped).jpg",
+   "author": "Joost Evers",
+   "license": "CC0"
+  },
+  "liam-cosgrave": {
+   "file": "Taoiseach Liam Cosgrave-Patricks Day 1976.jpg",
+   "author": "David Hume Kennerly",
+   "license": "Public domain"
+  },
+  "albert-reynolds": {
+   "file": "Albert Reynolds (cropped).jpg",
+   "author": "Sharon Farmer",
+   "license": "Public domain"
+  },
+  "john-bruton": {
+   "file": "John Bruton 2011.jpg",
+   "author": "Friends of Europe",
+   "license": "CC BY 2.0"
+  },
+  "brian-cowen": {
+   "file": "Brian Cowen at White House on Saint Patrick's Day 2009.jpg",
+   "author": "US Government / The White House",
+   "license": "Public domain"
+  },
+  "enda-kenny": {
+   "file": "Enda Kenny (2012) (cropped).jpg",
+   "author": "Cornelia Smet",
+   "license": "CC BY 4.0"
+  },
+  "bertie-ahern": {
+   "file": "BertieAhernBerlin2007-bis.jpg",
+   "author": "ProhibitOnions at English Wikipedia",
+   "license": "CC BY 2.5"
+  },
+  "leo-varadkar": {
+   "file": "Leo Varadkar TD (cropped).jpg",
+   "author": "Oireachtas",
+   "license": "CC BY 4.0"
+  },
+  "micheal-martin": {
+   "file": "2026 Micheál Martin - (cropped).jpg",
+   "author": "The White House",
+   "license": "Public domain"
+  },
+  "simon-harris": {
+   "file": "Simon Harris at the Special European Council - 2024 (cropped).jpg",
+   "author": "European Union",
+   "license": "Attribution"
+  }
+ }
+}

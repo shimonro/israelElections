@@ -1,0 +1,445 @@
+{
+ "results": {
+  "1951": {
+   "wiki": "1951 Barbadian general election",
+   "date": "1951-12-13",
+   "seats": 24,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 15
+    },
+    {
+     "name": "Barbados Electors' Association",
+     "link": "Barbados National Party",
+     "seats": 4
+    },
+    {
+     "name": "West Indian National Congress Party",
+     "link": "West Indian National Congress Party",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independent politician",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1956": {
+   "wiki": "1956 Barbadian general election",
+   "date": "1956-12-07",
+   "seats": 24,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 15
+    },
+    {
+     "name": "Progressive Conservative Party",
+     "link": "Barbados National Party",
+     "seats": 3
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 4
+    },
+    {
+     "name": "Independents",
+     "link": "Independent politician",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1961": {
+   "wiki": "1961 Barbadian general election",
+   "date": "1961-12-04",
+   "seats": 24,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 5
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 14
+    },
+    {
+     "name": "Barbados National Party",
+     "link": "Barbados National Party",
+     "seats": 4
+    },
+    {
+     "name": "Independents",
+     "link": "Independent politician",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1966": {
+   "wiki": "1966 Barbadian general election",
+   "date": "1966-11-03",
+   "seats": 24,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 14
+    },
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 8
+    },
+    {
+     "name": "Barbados National Party",
+     "link": "Barbados National Party",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1971": {
+   "wiki": "1971 Barbadian general election",
+   "date": "1971-09-09",
+   "seats": 24,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 18
+    },
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1976": {
+   "wiki": "1976 Barbadian general election",
+   "date": "1976-09-02",
+   "seats": 24,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1981": {
+   "wiki": "1981 Barbadian general election",
+   "date": "1981-06-18",
+   "seats": 27,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1986": {
+   "wiki": "1986 Barbadian general election",
+   "date": "1986-05-28",
+   "seats": 27,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 24
+    },
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1991": {
+   "wiki": "1991 Barbadian general election",
+   "date": "1991-01-22",
+   "seats": 28,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 18
+    },
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1994": {
+   "wiki": "1994 Barbadian general election",
+   "date": "1994-09-06",
+   "seats": 28,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 19
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 8
+    },
+    {
+     "name": "National Democratic Party",
+     "link": "National Democratic Party (Barbados)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "1999": {
+   "wiki": "1999 Barbadian general election",
+   "date": "1999-01-20",
+   "seats": 28,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 26
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Barbadian general election",
+   "date": "2003-05-21",
+   "seats": 30,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 23
+    },
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "2008": {
+   "wiki": "2008 Barbadian general election",
+   "date": "2008-01-15",
+   "seats": 30,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 20
+    },
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Barbadian general election",
+   "date": "2013-02-21",
+   "seats": 30,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Labour Party",
+     "link": "Democratic Labour Party (Barbados)",
+     "seats": 16
+    },
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 14
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "2018": {
+   "wiki": "2018 Barbadian general election",
+   "date": "2018-05-24",
+   "seats": 30,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "2022": {
+   "wiki": "2022 Barbadian general election",
+   "date": "2022-01-19",
+   "seats": 30,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Barbadian general election",
+   "date": "2026-02-11",
+   "seats": 30,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Barbados Labour Party",
+     "link": "Barbados Labour Party",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "House of Assembly of Barbados",
+    "text": "House of Assembly"
+   }
+  }
+ },
+ "credits": {
+  "grantley-herbert-adams": {
+   "file": "Grantley Adams 1955.jpg",
+   "author": "The National Archives UK",
+   "license": "No restrictions"
+  },
+  "lloyd-erskine-sandiford": {
+   "file": "Sandiford in US (cropped).jpg",
+   "author": "White House Communications Agency",
+   "license": "Public domain"
+  },
+  "errol-barrow": {
+   "file": "Errol Barrow 1976.jpg",
+   "author": "Democratic Labour Party",
+   "license": "Public domain"
+  },
+  "tom-adams": {
+   "file": "Tom Adams 1976.jpg",
+   "author": "Barbados Labour Party",
+   "license": "Public domain"
+  },
+  "david-thompson": {
+   "file": "David John Howard Thompson - World Economic Forum on Latin America 2010 (cropped).jpg",
+   "author": "Copyright by World Economic Forum . Photo by Edgar Alberto Domínguez Cataño (editorgeneral@fotoeditores.com)",
+   "license": "CC BY-SA 2.0"
+  },
+  "mia-mottley": {
+   "file": "06.11.2025 – Recepção Oficial dos Chefes de Delegação da Cúpula do Clima (54906293485) (Mia Mottley).jpg",
+   "author": "Lula Oficial",
+   "license": "CC BY-SA 4.0"
+  },
+  "freundel-stuart": {
+   "file": "Freundel Stuart.jpg",
+   "author": "International Telecommunication Union",
+   "license": "CC BY 2.0"
+  },
+  "owen-arthur": {
+   "file": "Owen Arthur-2.jpg",
+   "author": "Unknown",
+   "license": "Public domain"
+  }
+ }
+}

@@ -1,0 +1,499 @@
+{
+ "meta": {
+  "code": "fj",
+  "slug": "fiji",
+  "name": {
+   "en": "Fiji"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/fj/emblem.png",
+  "flag": "/countries/fj/flag.png"
+ },
+ "chamber": {
+  "en": "Parliament"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "mahendra-chaudhry": {
+   "name": {
+    "en": "Mahendra Chaudhry"
+   },
+   "photo": "/countries/fj/pm/mahendra-chaudhry.jpg"
+  },
+  "laisenia-qarase": {
+   "name": {
+    "en": "Laisenia Qarase"
+   },
+   "photo": "/countries/fj/pm/laisenia-qarase.jpg"
+  },
+  "jona-senilagakali": {
+   "name": {
+    "en": "Jona Senilagakali"
+   }
+  },
+  "frank-bainimarama": {
+   "name": {
+    "en": "Frank Bainimarama"
+   },
+   "photo": "/countries/fj/pm/frank-bainimarama.jpg"
+  },
+  "sitiveni-rabuka": {
+   "name": {
+    "en": "Sitiveni Rabuka"
+   },
+   "photo": "/countries/fj/pm/sitiveni-rabuka.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1999–2001",
+   "year": 1999,
+   "pm": "mahendra-chaudhry",
+   "seats": 71,
+   "results": [
+    {
+     "id": "fiji-labour-party",
+     "name": {
+      "en": "Fiji Labour Party"
+     },
+     "seats": 37,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "fijian-association-party",
+     "name": {
+      "en": "Fijian Association Party"
+     },
+     "seats": 10,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "soqosoqo-ni-vakavulewa-ni-taukei",
+     "name": {
+      "en": "Soqosoqo ni Vakavulewa ni Taukei"
+     },
+     "seats": 8,
+     "bloc": "right"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "party-of-national-unity",
+     "name": {
+      "en": "Party of National Unity"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "christian-democratic-alliance",
+     "name": {
+      "en": "Christian Democratic Alliance"
+     },
+     "seats": 3,
+     "bloc": "other"
+    },
+    {
+     "id": "nationalist-vanua-tako-lavo-party",
+     "name": {
+      "en": "Nationalist Vanua Tako Lavo Party"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "united-peoples-party",
+     "name": {
+      "en": "United Peoples Party"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#32CD32"
+    }
+   ]
+  },
+  {
+   "term": "2001–2006",
+   "year": 2001,
+   "pm": "laisenia-qarase",
+   "seats": 71,
+   "results": [
+    {
+     "id": "soqosoqo-duavata-ni-lewenivanua",
+     "name": {
+      "en": "Soqosoqo Duavata ni Lewenivanua"
+     },
+     "seats": 32,
+     "bloc": "right",
+     "color": "#73C2FB"
+    },
+    {
+     "id": "fiji-labour-party",
+     "name": {
+      "en": "Fiji Labour Party"
+     },
+     "seats": 27,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "conservative-alliance-matanitu-vanua",
+     "name": {
+      "en": "Conservative Alliance-Matanitu Vanua"
+     },
+     "seats": 6,
+     "bloc": "right"
+    },
+    {
+     "id": "new-labour-unity-party",
+     "name": {
+      "en": "New Labour Unity Party"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "national-federation-party",
+     "name": {
+      "en": "National Federation Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#145935"
+    },
+    {
+     "id": "united-peoples-party",
+     "name": {
+      "en": "United Peoples Party"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#32CD32"
+    }
+   ]
+  },
+  {
+   "term": "2006–2014",
+   "year": 2006,
+   "pm": "laisenia-qarase",
+   "seats": 71,
+   "results": [
+    {
+     "id": "soqosoqo-duavata-ni-lewenivanua",
+     "name": {
+      "en": "Soqosoqo Duavata ni Lewenivanua"
+     },
+     "seats": 36,
+     "bloc": "right",
+     "color": "#73C2FB"
+    },
+    {
+     "id": "fiji-labour-party",
+     "name": {
+      "en": "Fiji Labour Party"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "united-peoples-party",
+     "name": {
+      "en": "United Peoples Party"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#32CD32"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2006–2014",
+   "year": 2006,
+   "pm": "jona-senilagakali",
+   "seats": 71,
+   "results": [
+    {
+     "id": "soqosoqo-duavata-ni-lewenivanua",
+     "name": {
+      "en": "Soqosoqo Duavata ni Lewenivanua"
+     },
+     "seats": 36,
+     "bloc": "right",
+     "color": "#73C2FB"
+    },
+    {
+     "id": "fiji-labour-party",
+     "name": {
+      "en": "Fiji Labour Party"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "united-peoples-party",
+     "name": {
+      "en": "United Peoples Party"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#32CD32"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2006–2014",
+   "year": 2007,
+   "pm": "frank-bainimarama",
+   "seats": 71,
+   "results": [
+    {
+     "id": "soqosoqo-duavata-ni-lewenivanua",
+     "name": {
+      "en": "Soqosoqo Duavata ni Lewenivanua"
+     },
+     "seats": 36,
+     "bloc": "right",
+     "color": "#73C2FB"
+    },
+    {
+     "id": "fiji-labour-party",
+     "name": {
+      "en": "Fiji Labour Party"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "united-peoples-party",
+     "name": {
+      "en": "United Peoples Party"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#32CD32"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "2014–2018",
+   "year": 2014,
+   "pm": "frank-bainimarama",
+   "seats": 50,
+   "results": [
+    {
+     "id": "fijifirst",
+     "name": {
+      "en": "FijiFirst"
+     },
+     "seats": 32,
+     "bloc": "centre",
+     "color": "#00BFFF"
+    },
+    {
+     "id": "social-democratic-liberal-party",
+     "name": {
+      "en": "Social Democratic Liberal Party"
+     },
+     "seats": 15,
+     "bloc": "right",
+     "color": "#00529F"
+    },
+    {
+     "id": "national-federation-party",
+     "name": {
+      "en": "National Federation Party"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#145935"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2018,
+   "pm": "frank-bainimarama",
+   "seats": 51,
+   "results": [
+    {
+     "id": "fijifirst",
+     "name": {
+      "en": "FijiFirst"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#00BFFF"
+    },
+    {
+     "id": "social-democratic-liberal-party",
+     "name": {
+      "en": "Social Democratic Liberal Party"
+     },
+     "seats": 21,
+     "bloc": "right",
+     "color": "#00529F"
+    },
+    {
+     "id": "national-federation-party",
+     "name": {
+      "en": "National Federation Party"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#145935"
+    }
+   ]
+  },
+  {
+   "term": "2022–",
+   "year": 2022,
+   "pm": "sitiveni-rabuka",
+   "seats": 55,
+   "results": [
+    {
+     "id": "fijifirst",
+     "name": {
+      "en": "FijiFirst"
+     },
+     "seats": 26,
+     "bloc": "centre",
+     "color": "#00BFFF"
+    },
+    {
+     "id": "people-s-alliance",
+     "name": {
+      "en": "People's Alliance"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#A30001"
+    },
+    {
+     "id": "national-federation-party",
+     "name": {
+      "en": "National Federation Party"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#145935"
+    },
+    {
+     "id": "social-democratic-liberal-party",
+     "name": {
+      "en": "Social Democratic Liberal Party"
+     },
+     "seats": 3,
+     "bloc": "right",
+     "color": "#00529F"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2022_Fijian_general_election"
+  }
+ ],
+ "credits": [
+  "Sitiveni Rabuka: Prime Minister's Office, GODL-India, via Wikimedia Commons",
+  "Frank Bainimarama: Stemoc, CC0, via Wikimedia Commons",
+  "Mahendra Chaudhry: US Embassy Suva, Public domain, via Wikimedia Commons",
+  "Laisenia Qarase: Prime Minister's Office, GODL-India, via Wikimedia Commons"
+ ]
+}

@@ -1,0 +1,442 @@
+{
+  "code": "li",
+  "slug": "liechtenstein",
+  "name": {
+    "en": "Liechtenstein",
+    "de": "Liechtenstein"
+  },
+  "languages": [
+    "en",
+    "de"
+  ],
+  "from": 1945,
+  "wikidata": "Q347",
+  "office": "Q62396915",
+  "chamber": {
+    "en": "Landtag",
+    "de": "Landtag des Fürstentums Liechtenstein"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "de": "Mitte-links"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "de": "Mitte-rechts"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "de": "politische Rechte"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Liechtenstein_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1945,
+      "wiki": "1945 Liechtenstein general election",
+      "date": "1945-04-29",
+      "key": "1945"
+    },
+    {
+      "year": 1949,
+      "wiki": "1949 Liechtenstein general election",
+      "date": "1949-02-06",
+      "key": "1949"
+    },
+    {
+      "year": 1953,
+      "wiki": "February 1953 Liechtenstein general election",
+      "date": "1953-02-15",
+      "key": "1953"
+    },
+    {
+      "year": 1953,
+      "wiki": "June 1953 Liechtenstein general election",
+      "date": "1953-06-14",
+      "key": "1953-2"
+    },
+    {
+      "year": 1957,
+      "wiki": "1957 Liechtenstein general election",
+      "date": "1957-09-01",
+      "key": "1957"
+    },
+    {
+      "year": 1958,
+      "wiki": "1958 Liechtenstein general election",
+      "date": "1958-03-23",
+      "key": "1958"
+    },
+    {
+      "year": 1962,
+      "wiki": "1962 Liechtenstein general election",
+      "date": "1962-03-25",
+      "key": "1962"
+    },
+    {
+      "year": 1966,
+      "wiki": "1966 Liechtenstein general election",
+      "date": "1966-02-06",
+      "key": "1966"
+    },
+    {
+      "year": 1970,
+      "wiki": "1970 Liechtenstein general election",
+      "date": "1970-02-01",
+      "key": "1970"
+    },
+    {
+      "year": 1974,
+      "wiki": "1974 Liechtenstein general election",
+      "date": "1974-02-03",
+      "key": "1974"
+    },
+    {
+      "year": 1978,
+      "wiki": "1978 Liechtenstein general election",
+      "date": "1978-02-03",
+      "key": "1978"
+    },
+    {
+      "year": 1982,
+      "wiki": "1982 Liechtenstein general election",
+      "date": "1982-02-07",
+      "key": "1982"
+    },
+    {
+      "year": 1986,
+      "wiki": "1986 Liechtenstein general election",
+      "date": null,
+      "key": "1986"
+    },
+    {
+      "year": 1989,
+      "wiki": "1989 Liechtenstein general election",
+      "date": "1989-03-05",
+      "key": "1989"
+    },
+    {
+      "year": 1993,
+      "wiki": "February 1993 Liechtenstein general election",
+      "date": "1993-02-07",
+      "key": "1993"
+    },
+    {
+      "year": 1993,
+      "wiki": "October 1993 Liechtenstein general election",
+      "date": "1993-10-24",
+      "key": "1993-2"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Liechtenstein general election",
+      "date": "1997-02-02",
+      "key": "1997"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Liechtenstein general election",
+      "date": "2001-02-09",
+      "key": "2001"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Liechtenstein general election",
+      "date": "2005-03-13",
+      "key": "2005"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Liechtenstein general election",
+      "date": "2009-02-08",
+      "key": "2009"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Liechtenstein general election",
+      "date": "2013-02-03",
+      "key": "2013"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Liechtenstein general election",
+      "date": "2017-02-05",
+      "key": "2017"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Liechtenstein general election",
+      "date": "2021-02-07",
+      "key": "2021"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Liechtenstein general election",
+      "date": "2025-02-09",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1945,
+      "date": "1945-09-03",
+      "election": "1945",
+      "pm": "alexander-frick"
+    },
+    {
+      "year": 1949,
+      "date": "1949-02-06",
+      "election": "1949",
+      "pm": "alexander-frick"
+    },
+    {
+      "year": 1953,
+      "date": "1953-02-15",
+      "election": "1953",
+      "pm": "alexander-frick"
+    },
+    {
+      "year": 1953,
+      "date": "1953-06-14",
+      "election": "1953-2",
+      "pm": "alexander-frick"
+    },
+    {
+      "year": 1957,
+      "date": "1957-09-01",
+      "election": "1957",
+      "pm": "alexander-frick"
+    },
+    {
+      "year": 1958,
+      "date": "1958-03-23",
+      "election": "1958",
+      "pm": "alexander-frick"
+    },
+    {
+      "year": 1962,
+      "date": "1962-07-16",
+      "election": "1962",
+      "pm": "gerard-batliner"
+    },
+    {
+      "year": 1966,
+      "date": "1966-02-06",
+      "election": "1966",
+      "pm": "gerard-batliner"
+    },
+    {
+      "year": 1970,
+      "date": "1970-03-18",
+      "election": "1970",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1974,
+      "date": "1974-02-03",
+      "election": "1974",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1978,
+      "date": "1978-02-03",
+      "election": "1978",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1982,
+      "date": "1982-02-07",
+      "election": "1982",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1986,
+      "date": "1986-01-01",
+      "election": "1986",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1989,
+      "date": "1989-03-05",
+      "election": "1989",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1993,
+      "date": "1993-02-07",
+      "election": "1993",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1993,
+      "date": "1993-10-24",
+      "election": "1993-2",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 1997,
+      "date": "1997-02-02",
+      "election": "1997",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2001,
+      "date": "2001-02-09",
+      "election": "2001",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2005,
+      "date": "2005-03-13",
+      "election": "2005",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2009,
+      "date": "2009-02-08",
+      "election": "2009",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2013,
+      "date": "2013-02-03",
+      "election": "2013",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2017,
+      "date": "2017-02-05",
+      "election": "2017",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2021,
+      "date": "2021-02-07",
+      "election": "2021",
+      "pm": "alfred-hilbe"
+    },
+    {
+      "year": 2025,
+      "date": "2025-02-09",
+      "election": "2025",
+      "pm": "alfred-hilbe"
+    }
+  ],
+  "pms": {
+    "josef-hoop": {
+      "wiki": "Josef Hoop",
+      "wikidata": "Q345112",
+      "image": "Josef Hoop (cropped).jpg",
+      "name": {
+        "en": "Josef Hoop",
+        "de": "Josef Hoop"
+      }
+    },
+    "alexander-frick": {
+      "wiki": "Alexander Frick",
+      "wikidata": "Q689754",
+      "image": "Landesarchiv LLV Frick Alexander.jpg",
+      "name": {
+        "en": "Alexander Frick",
+        "de": "Alexander Frick"
+      }
+    },
+    "gerard-batliner": {
+      "wiki": "Gerard Batliner",
+      "wikidata": "Q268968",
+      "image": "Gerard Batliner.jpg",
+      "name": {
+        "en": "Gerard Batliner",
+        "de": "Gerard Batliner"
+      }
+    },
+    "alfred-hilbe": {
+      "wiki": "Alfred Hilbe",
+      "wikidata": "Q1368902",
+      "image": "Alfred Hilbe (cropped).jpg",
+      "name": {
+        "en": "Alfred Hilbe",
+        "de": "Alfred Hilbe"
+      }
+    }
+  },
+  "parties": {
+    "Progressive Citizens' Party": {
+      "key": "progressive-citizens-party",
+      "wikidata": "Q49670",
+      "name": {
+        "en": "Progressive Citizens' Party",
+        "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+      },
+      "bloc": "centre-right",
+      "color": "#12254a"
+    },
+    "Patriotic Union (Liechtenstein)": {
+      "key": "patriotic-union",
+      "wikidata": "Q49673",
+      "name": {
+        "en": "Patriotic Union",
+        "de": "Vaterländische Union"
+      },
+      "bloc": "centre-right",
+      "color": "#d4003d"
+    },
+    "Free List (Liechtenstein)": {
+      "key": "free-list",
+      "wikidata": "Q49668",
+      "name": {
+        "en": "Free List",
+        "de": "Freie Liste"
+      },
+      "bloc": "centre-left",
+      "color": "#009234"
+    },
+    "The Independents (Liechtenstein)": {
+      "key": "the-independents",
+      "wikidata": "Q4502447",
+      "name": {
+        "en": "The Independents",
+        "de": "Die Unabhängigen"
+      },
+      "bloc": "right",
+      "color": "#e5cf29"
+    },
+    "Democrats for Liechtenstein": {
+      "key": "democrats-for-liechtenstein",
+      "wikidata": "Q64441611",
+      "name": {
+        "en": "Democrats for Liechtenstein",
+        "de": "Demokraten pro Liechtenstein"
+      },
+      "bloc": "right",
+      "color": "#005EA8"
+    }
+  }
+}

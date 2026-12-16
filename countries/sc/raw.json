@@ -1,0 +1,117 @@
+{
+ "results": {
+  "2002": {
+   "wiki": "2002 Seychellois parliamentary election",
+   "date": null,
+   "seats": 34,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Seychelles People's Progressive Front",
+     "link": "United Seychelles",
+     "seats": 23
+    },
+    {
+     "name": "Seychelles National Party",
+     "link": "Seychelles National Party",
+     "seats": 11
+    }
+   ],
+   "chamber": null
+  },
+  "2007": {
+   "wiki": "2007 Seychellois parliamentary election",
+   "date": null,
+   "seats": 34,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Seychelles People's Progressive Front",
+     "link": "United Seychelles",
+     "seats": 23
+    },
+    {
+     "name": "SNP–SDP",
+     "link": "SNP–SDP",
+     "seats": 11,
+     "parts": [
+      "Seychelles National Party",
+      "Seychelles Democratic Party"
+     ]
+    }
+   ],
+   "chamber": null
+  },
+  "2011": {
+   "wiki": "2011 Seychellois parliamentary election",
+   "date": "2011-10-01",
+   "seats": 34,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "People's Party",
+     "link": "United Seychelles",
+     "seats": 33
+    },
+    {
+     "name": "Popular Democratic Movement",
+     "link": "Popular Democratic Movement (Seychelles)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Seychelles)",
+    "text": "National Assembly"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Seychellois parliamentary election",
+   "date": "2016-09-08",
+   "seats": 33,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Linyon Demokratik Seselwa",
+     "link": "Linyon Demokratik Seselwa",
+     "seats": 19
+    },
+    {
+     "name": "People's Party",
+     "link": "United Seychelles",
+     "seats": 14
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Seychelles)",
+    "text": "National Assembly"
+   }
+  }
+ },
+ "credits": {
+  "james-michel": {
+   "file": "James Michel 2014.png",
+   "author": "Amanda Lucidon / White House",
+   "license": "Public domain"
+  },
+  "france-albert-rene": {
+   "file": "France Albert-René.png",
+   "author": "Seychelles Nation",
+   "license": "Public domain"
+  },
+  "wavel-ramkalawan": {
+   "file": "Wavel Ramkalawan - president of Seychelles (cropped).jpg",
+   "author": "State House, Seychelles",
+   "license": "CC BY 4.0"
+  },
+  "danny-faure": {
+   "file": "Danny Faure 2010 Moscow Unesco.jpg",
+   "author": "A.Savin",
+   "license": "CC BY-SA 3.0"
+  },
+  "patrick-herminie": {
+   "file": "Patrick Herminie - President of Seychelles (cropped).jpg",
+   "author": "State House",
+   "license": "CC BY 4.0"
+  }
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "code": "sc",
+  "slug": "seychelles",
+  "name": {
+   "en": "Seychelles"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/sc/emblem.png",
+  "flag": "/countries/sc/flag.png"
+ },
+ "chamber": {
+  "en": "National Assembly"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "President"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "france-albert-rene": {
+   "name": {
+    "en": "France-Albert René"
+   },
+   "photo": "/countries/sc/pm/france-albert-rene.png"
+  },
+  "james-michel": {
+   "name": {
+    "en": "James Michel"
+   },
+   "photo": "/countries/sc/pm/james-michel.png"
+  },
+  "danny-faure": {
+   "name": {
+    "en": "Danny Faure"
+   },
+   "photo": "/countries/sc/pm/danny-faure.jpg"
+  },
+  "wavel-ramkalawan": {
+   "name": {
+    "en": "Wavel Ramkalawan"
+   },
+   "photo": "/countries/sc/pm/wavel-ramkalawan.jpg"
+  },
+  "patrick-herminie": {
+   "name": {
+    "en": "Patrick Herminie"
+   },
+   "photo": "/countries/sc/pm/patrick-herminie.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "2002–2007",
+   "year": 2002,
+   "pm": "france-albert-rene",
+   "seats": 34,
+   "results": [
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    },
+    {
+     "id": "seychelles-national-party",
+     "name": {
+      "en": "Seychelles National Party"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#059649"
+    }
+   ]
+  },
+  {
+   "term": "2002–2007",
+   "year": 2004,
+   "pm": "james-michel",
+   "seats": 34,
+   "results": [
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    },
+    {
+     "id": "seychelles-national-party",
+     "name": {
+      "en": "Seychelles National Party"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#059649"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2007,
+   "pm": "james-michel",
+   "seats": 34,
+   "results": [
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    },
+    {
+     "id": "snp-sdp",
+     "name": {
+      "en": "SNP–SDP"
+     },
+     "seats": 11,
+     "bloc": "centre"
+    }
+   ]
+  },
+  {
+   "term": "2011–2016",
+   "year": 2011,
+   "pm": "james-michel",
+   "seats": 34,
+   "results": [
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    },
+    {
+     "id": "popular-democratic-movement",
+     "name": {
+      "en": "Popular Democratic Movement"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2016–",
+   "year": 2016,
+   "pm": "danny-faure",
+   "seats": 33,
+   "results": [
+    {
+     "id": "linyon-demokratik-seselwa",
+     "name": {
+      "en": "Linyon Demokratik Seselwa"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#2C50A4"
+    },
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    }
+   ]
+  },
+  {
+   "term": "2016–",
+   "year": 2020,
+   "pm": "wavel-ramkalawan",
+   "seats": 33,
+   "results": [
+    {
+     "id": "linyon-demokratik-seselwa",
+     "name": {
+      "en": "Linyon Demokratik Seselwa"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#2C50A4"
+    },
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    }
+   ]
+  },
+  {
+   "term": "2016–",
+   "year": 2025,
+   "pm": "patrick-herminie",
+   "seats": 33,
+   "results": [
+    {
+     "id": "linyon-demokratik-seselwa",
+     "name": {
+      "en": "Linyon Demokratik Seselwa"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#2C50A4"
+    },
+    {
+     "id": "united-seychelles",
+     "name": {
+      "en": "United Seychelles"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#ba2833"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2016_Seychellois_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "James Michel: Amanda Lucidon / White House, Public domain, via Wikimedia Commons",
+  "France-Albert René: Seychelles Nation, Public domain, via Wikimedia Commons",
+  "Wavel Ramkalawan: State House, Seychelles, CC BY 4.0, via Wikimedia Commons",
+  "Danny Faure: A.Savin, CC BY-SA 3.0, via Wikimedia Commons",
+  "Patrick Herminie: State House, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

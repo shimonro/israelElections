@@ -1,0 +1,243 @@
+{
+ "results": {
+  "1999": {
+   "wiki": "1999 Fijian general election",
+   "date": "1999-05-08",
+   "seats": 71,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Fiji Labour Party",
+     "link": "Fiji Labour Party",
+     "seats": 37
+    },
+    {
+     "name": "Soqosoqo ni Vakavulewa ni Taukei",
+     "link": "Soqosoqo ni Vakavulewa ni Taukei",
+     "seats": 8
+    },
+    {
+     "name": "Fijian Association Party",
+     "link": "Fijian Association Party",
+     "seats": 10
+    },
+    {
+     "name": "Christian Democratic Alliance",
+     "link": "Christian Democratic Alliance (Fiji)",
+     "seats": 3
+    },
+    {
+     "name": "Nationalist Vanua Tako Lavo Party",
+     "link": "Nationalist Vanua Tako Lavo Party",
+     "seats": 2
+    },
+    {
+     "name": "Party of National Unity",
+     "link": "Party of National Unity (Fiji)",
+     "seats": 4
+    },
+    {
+     "name": "United General Party",
+     "link": "United Peoples Party (Fiji)",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Fiji",
+    "text": "House of Representatives"
+   }
+  },
+  "2001": {
+   "wiki": "2001 Fijian general election",
+   "date": "2001-01-01",
+   "seats": 71,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Fiji Labour Party",
+     "link": "Fiji Labour Party",
+     "seats": 27
+    },
+    {
+     "name": "Soqosoqo Duavata ni Lewenivanua",
+     "link": "Soqosoqo Duavata ni Lewenivanua",
+     "seats": 32
+    },
+    {
+     "name": "National Federation Party",
+     "link": "National Federation Party",
+     "seats": 1
+    },
+    {
+     "name": "Conservative Alliance-Matanitu Vanua",
+     "link": "Conservative Alliance-Matanitu Vanua",
+     "seats": 6
+    },
+    {
+     "name": "New Labour Unity Party",
+     "link": "New Labour Unity Party",
+     "seats": 2
+    },
+    {
+     "name": "United General Party",
+     "link": "United Peoples Party (Fiji)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Fiji",
+    "text": "House of Representatives"
+   }
+  },
+  "2006": {
+   "wiki": "2006 Fijian general election",
+   "date": "2006-05-15",
+   "seats": 71,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Soqosoqo Duavata ni Lewenivanua",
+     "link": "Soqosoqo Duavata ni Lewenivanua",
+     "seats": 36
+    },
+    {
+     "name": "Fiji Labour Party",
+     "link": "Fiji Labour Party",
+     "seats": 31
+    },
+    {
+     "name": "United Peoples Party",
+     "link": "United Peoples Party (Fiji)",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Fiji",
+    "text": "House of Representatives"
+   }
+  },
+  "2014": {
+   "wiki": "2014 Fijian general election",
+   "date": "2014-09-17",
+   "seats": 50,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "FijiFirst",
+     "link": "FijiFirst",
+     "seats": 32
+    },
+    {
+     "name": "Social Democratic Liberal Party",
+     "link": "Social Democratic Liberal Party",
+     "seats": 15
+    },
+    {
+     "name": "National Federation Party",
+     "link": "National Federation Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Fiji",
+    "text": "Parliament of Fiji"
+   }
+  },
+  "2018": {
+   "wiki": "2018 Fijian general election",
+   "date": "2018-11-14",
+   "seats": 51,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "FijiFirst",
+     "link": "FijiFirst",
+     "seats": 27
+    },
+    {
+     "name": "Social Democratic Liberal Party",
+     "link": "Social Democratic Liberal Party",
+     "seats": 21
+    },
+    {
+     "name": "National Federation Party",
+     "link": "National Federation Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Fiji",
+    "text": "Parliament of Fiji"
+   }
+  },
+  "2022": {
+   "wiki": "2022 Fijian general election",
+   "date": "2022-12-14",
+   "seats": 55,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "FijiFirst",
+     "link": "FijiFirst",
+     "seats": 26
+    },
+    {
+     "name": "People's Alliance",
+     "link": "People's Alliance (Fiji)",
+     "seats": 21
+    },
+    {
+     "name": "National Federation Party",
+     "link": "National Federation Party",
+     "seats": 5
+    },
+    {
+     "name": "Social Democratic Liberal Party",
+     "link": "Social Democratic Liberal Party",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Parliament of Fiji",
+    "text": "Parliament"
+   }
+  }
+ },
+ "credits": {
+  "sitiveni-rabuka": {
+   "file": "2025 Sitiveni Rabuka (cropped).jpg",
+   "author": "Prime Minister's Office",
+   "license": "GODL-India"
+  },
+  "frank-bainimarama": {
+   "file": "Frank Bainimarama September 2014.jpg",
+   "author": "Stemoc",
+   "license": "CC0"
+  },
+  "mahendra-chaudhry": {
+   "file": "Mahendra Chaudhry 2023.jpg",
+   "author": "US Embassy Suva",
+   "license": "Public domain"
+  },
+  "laisenia-qarase": {
+   "file": "Laisenia Qarase 2005.jpg",
+   "author": "Prime Minister's Office",
+   "license": "GODL-India"
+  }
+ }
+}

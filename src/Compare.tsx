@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import raw from './compare.json'
+import { GlobeIcon } from './icons'
 import { Link } from './nav'
 import { SoundButton } from './sound'
 
@@ -367,7 +368,7 @@ export default function Compare() {
   useEffect(() => {
     document.documentElement.lang = 'en'
     document.documentElement.dir = 'ltr'
-    document.title = 'Compare countries · Election Lapser'
+    document.title = 'Global analysis · Election Lapser'
   }, [])
   const C = data.countries
   const totalElections = C.reduce((a, c) => a + c.summary.elections, 0)
@@ -382,7 +383,9 @@ export default function Compare() {
       <header className="top">
         <div className="brand">
           <div>
-            <h1>Compare countries</h1>
+            <h1>
+              <GlobeIcon size={26} /> Global analysis
+            </h1>
             <p>
               {C.length} countries, {totalElections} elections, {Math.min(...C.map((c) => c.first))}–{Math.max(...C.map((c) => c.last))}
             </p>

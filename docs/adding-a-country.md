@@ -7,11 +7,11 @@ The scripts build both files from two sources:
 - **Wikipedia**: every election article has an infobox that links to the previous election, and an `{{Election results}}` table with seats per party.
 - **Wikidata**: the country's languages, its head of government and every holder of that office with their photos, the coat of arms, and each party's native name, colour and political alignment.
 
-A country works with these scripts when its election articles use `{{Election results}}` and it has a single head of government. That holds for most parliamentary democracies, such as Germany, the US House, the Nordic countries, Japan, New Zealand and South Africa. The UK, Spain, Italy, Ireland, Australia and Canada don't (their tables are hand-made wikitables, or the infobox leaves out seats), and Switzerland has no head of government (its Federal Council presidency rotates every year), so they need hand-written data. Bicameral histories can double-count seats (Iceland before 1991); start `--from` after them.
+A country works with these scripts when its election articles use `{{Election results}}` and it has a single head of government. That holds for most parliamentary democracies, such as Germany, the US House, the Nordic countries, Japan, New Zealand and South Africa. The UK, Spain, Italy, Ireland, Australia and Canada don't (their tables are hand-made wikitables, or the infobox leaves out seats), and Switzerland has no head of government (its Federal Council presidency rotates every year), so they need hand-written data. Bicameral histories can double-count seats (Iceland before 1991); start `--from` after them. Countries whose general-election articles cover the president and the parliament together often keep the seats on a separate article (Brazil, Ghana, the Philippines, Turkey, Namibia, Serbia): the build refuses an election with no seats ("no seats in …"), and those countries need the parliamentary articles by hand.
 
 ## Steps
 
-1. **Fetch.** Pass any election's English Wikipedia article and the first year to include; the infobox's "next election" links are followed to the latest election that has results:
+1. **Fetch.** Pass a phrase such as `"Albanian parliamentary election"` (the newest article with that wording is found) or any election's English Wikipedia article, and the first year to include; the infobox's "next election" links are followed to the latest election that has results:
 
    ```sh
    npm run country:fetch -- nl "2025 Dutch general election" --from 1946
@@ -46,7 +46,7 @@ A country works with these scripts when its election articles use `{{Election re
 
    It lists every problem to fix in `source.json` and writes nothing until there are none: unknown parties or blocs, seat totals that don't add up, two different parties sharing a key, missing leaders. Notes (such as a leader shown with initials because no photo exists) don't block the build.
 
-4. **Refresh the Compare page:** `npm run compare:build` regenerates `src/compare.json` (the statistics and insights on `/compare`); `npm test` fails when it is stale.
+4. **Refresh the Global analysis page:** `npm run compare:build` regenerates `src/compare.json` (the statistics and insights on the Global analysis page, `/compare`); `npm test` fails when it is stale.
 
 5. **Check:** `npm test` validates every country (seat totals, blocs, photos, meta up to date), then `npm run dev` and open `/<slug>`.
 

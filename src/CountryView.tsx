@@ -22,6 +22,7 @@ export default function CountryView({ country }: { country: Country }) {
   const timelineRef = useRef<HTMLElement>(null)
   useEffect(() => {
     const el = timelineRef.current
+    /* v8 ignore next -- unreachable: the timeline section is always rendered, so the ref is set when effects run */
     if (!el) return
     const observer = new ResizeObserver(([entry]) => setTimelineWidth(entry.contentRect.width))
     observer.observe(el)
@@ -78,7 +79,7 @@ export default function CountryView({ country }: { country: Country }) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLButtonElement) return
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLButtonElement || e.target instanceof HTMLSelectElement) return
       const dir = RTL.has(lang) ? -1 : 1
       if (e.key === ' ') setPlaying((p) => !p)
       else if (e.key === 'ArrowRight') step(dir)

@@ -1,0 +1,406 @@
+{
+  "code": "jm",
+  "slug": "jamaica",
+  "name": {
+    "en": "Jamaica",
+    "jam": "Jumieka"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1944,
+  "wikidata": "Q766",
+  "office": "Q1430943",
+  "chamber": {
+    "en": "House of Representatives",
+    "jam": "Paaliment a Jumieka"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "jam": "Praim Minista a Jumieka"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Jamaican_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1944,
+      "wiki": "1944 Jamaican general election",
+      "date": "1944-12-12",
+      "key": "1944"
+    },
+    {
+      "year": 1949,
+      "wiki": "1949 Jamaican general election",
+      "date": "1949-12-20",
+      "key": "1949"
+    },
+    {
+      "year": 1955,
+      "wiki": "1955 Jamaican general election",
+      "date": "1955-01-12",
+      "key": "1955"
+    },
+    {
+      "year": 1959,
+      "wiki": "1959 Jamaican general election",
+      "date": "1959-07-28",
+      "key": "1959"
+    },
+    {
+      "year": 1962,
+      "wiki": "1962 Jamaican general election",
+      "date": "1962-04-10",
+      "key": "1962"
+    },
+    {
+      "year": 1967,
+      "wiki": "1967 Jamaican general election",
+      "date": "1967-02-21",
+      "key": "1967"
+    },
+    {
+      "year": 1972,
+      "wiki": "1972 Jamaican general election",
+      "date": "1972-02-29",
+      "key": "1972"
+    },
+    {
+      "year": 1976,
+      "wiki": "1976 Jamaican general election",
+      "date": "1976-12-15",
+      "key": "1976"
+    },
+    {
+      "year": 1980,
+      "wiki": "1980 Jamaican general election",
+      "date": "1980-10-30",
+      "key": "1980"
+    },
+    {
+      "year": 1983,
+      "wiki": "1983 Jamaican general election",
+      "date": "1983-12-15",
+      "key": "1983"
+    },
+    {
+      "year": 1989,
+      "wiki": "1989 Jamaican general election",
+      "date": "1989-02-09",
+      "key": "1989"
+    },
+    {
+      "year": 1993,
+      "wiki": "1993 Jamaican general election",
+      "date": "1993-03-30",
+      "key": "1993"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Jamaican general election",
+      "date": "1997-12-18",
+      "key": "1997"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Jamaican general election",
+      "date": "2002-10-16",
+      "key": "2002"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Jamaican general election",
+      "date": "2007-09-03",
+      "key": "2007"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Jamaican general election",
+      "date": "2011-12-29",
+      "key": "2011"
+    },
+    {
+      "year": 2016,
+      "wiki": "2016 Jamaican general election",
+      "date": "2016-02-25",
+      "key": "2016"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 Jamaican general election",
+      "date": "2020-09-03",
+      "key": "2020"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Jamaican general election",
+      "date": "2025-09-03",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1962,
+      "date": "1962-04-29",
+      "election": "1962",
+      "pm": "alexander-bustamante"
+    },
+    {
+      "year": 1967,
+      "date": "1967-02-23",
+      "election": "1967",
+      "pm": "donald-sangster"
+    },
+    {
+      "year": 1967,
+      "date": "1967-04-11",
+      "election": "1967",
+      "pm": "hugh-shearer"
+    },
+    {
+      "year": 1972,
+      "date": "1972-03-02",
+      "election": "1972",
+      "pm": "michael-manley"
+    },
+    {
+      "year": 1976,
+      "date": "1976-12-15",
+      "election": "1976",
+      "pm": "michael-manley"
+    },
+    {
+      "year": 1980,
+      "date": "1980-11-01",
+      "election": "1980",
+      "pm": "edward-seaga"
+    },
+    {
+      "year": 1983,
+      "date": "1983-12-15",
+      "election": "1983",
+      "pm": "edward-seaga"
+    },
+    {
+      "year": 1989,
+      "date": "1989-02-09",
+      "election": "1989",
+      "pm": "edward-seaga"
+    },
+    {
+      "year": 1992,
+      "date": "1992-03-30",
+      "election": "1989",
+      "pm": "p-j-patterson"
+    },
+    {
+      "year": 1993,
+      "date": "1993-03-30",
+      "election": "1993",
+      "pm": "p-j-patterson"
+    },
+    {
+      "year": 1997,
+      "date": "1997-12-18",
+      "election": "1997",
+      "pm": "p-j-patterson"
+    },
+    {
+      "year": 2002,
+      "date": "2002-10-16",
+      "election": "2002",
+      "pm": "p-j-patterson"
+    },
+    {
+      "year": 2006,
+      "date": "2006-03-30",
+      "election": "2002",
+      "pm": "portia-simpson-miller"
+    },
+    {
+      "year": 2007,
+      "date": "2007-09-11",
+      "election": "2007",
+      "pm": "bruce-golding"
+    },
+    {
+      "year": 2011,
+      "date": "2011-10-23",
+      "election": "2007",
+      "pm": "andrew-holness"
+    },
+    {
+      "year": 2012,
+      "date": "2012-01-05",
+      "election": "2011",
+      "pm": "portia-simpson-miller"
+    },
+    {
+      "year": 2016,
+      "date": "2016-03-03",
+      "election": "2016",
+      "pm": "andrew-holness"
+    },
+    {
+      "year": 2020,
+      "date": "2020-09-03",
+      "election": "2020",
+      "pm": "andrew-holness"
+    },
+    {
+      "year": 2025,
+      "date": "2025-09-03",
+      "election": "2025",
+      "pm": "andrew-holness"
+    }
+  ],
+  "pms": {
+    "alexander-bustamante": {
+      "wiki": "Alexander Bustamante",
+      "wikidata": "Q265034",
+      "image": "Prime Minister of Jamaica, Sir Alexander Bustamante (04) (cropped).jpg",
+      "name": {
+        "en": "Alexander Bustamante",
+        "jam": "Aligzanda Bostamanti"
+      }
+    },
+    "donald-sangster": {
+      "wiki": "Donald Sangster",
+      "wikidata": "Q1240351",
+      "image": "Jamaica 100 Dollar observe.jpg",
+      "name": {
+        "en": "Donald Sangster"
+      }
+    },
+    "hugh-shearer": {
+      "wiki": "Hugh Shearer",
+      "wikidata": "Q982324",
+      "image": "Hugh Shearer.png",
+      "name": {
+        "en": "Hugh Shearer"
+      }
+    },
+    "michael-manley": {
+      "wiki": "Michael Manley",
+      "wikidata": "Q365395",
+      "image": "Michael Manley.jpg",
+      "name": {
+        "en": "Michael Manley"
+      }
+    },
+    "edward-seaga": {
+      "wiki": "Edward Seaga",
+      "wikidata": "Q470950",
+      "image": "Seaga at AFB Andrews (cropped).jpeg",
+      "name": {
+        "en": "Edward Seaga"
+      }
+    },
+    "p-j-patterson": {
+      "wiki": "P. J. Patterson",
+      "wikidata": "Q109130",
+      "image": "PJPatterson.jpg",
+      "name": {
+        "en": "P. J. Patterson",
+        "jam": "P. J. Patisn"
+      }
+    },
+    "portia-simpson-miller": {
+      "wiki": "Portia Simpson-Miller",
+      "wikidata": "Q57597",
+      "image": "Portia Miller Shoot.Jpeg",
+      "name": {
+        "en": "Portia Simpson-Miller"
+      }
+    },
+    "bruce-golding": {
+      "wiki": "Bruce Golding",
+      "wikidata": "Q315662",
+      "image": "Bruce Golding.jpg",
+      "name": {
+        "en": "Bruce Golding",
+        "jam": "Bruce Golding"
+      }
+    },
+    "andrew-holness": {
+      "wiki": "Andrew Holness",
+      "wikidata": "Q505200",
+      "image": "Andrew Holness Press (cropped).jpg",
+      "name": {
+        "en": "Andrew Holness",
+        "jam": "Anju Uolnis"
+      }
+    }
+  },
+  "parties": {
+    "Jamaica Labour Party": {
+      "key": "jamaica-labour-party",
+      "wikidata": "Q1539301",
+      "name": {
+        "en": "Jamaica Labour Party",
+        "jam": "Jumieka Lieba Paati"
+      },
+      "bloc": "centre-right",
+      "color": "#00A94C"
+    },
+    "People's National Party": {
+      "key": "people-s-national-party",
+      "wikidata": "Q1162691",
+      "name": {
+        "en": "People's National Party",
+        "jam": "Piiplz Nashinal Paati"
+      },
+      "bloc": "centre-left",
+      "color": "#fb740a"
+    },
+    "Independent politician": {
+      "key": "independent-politician",
+      "wikidata": "Q327591",
+      "name": {
+        "en": "Independent politician"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    }
+  }
+}

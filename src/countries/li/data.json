@@ -1,0 +1,903 @@
+{
+ "meta": {
+  "code": "li",
+  "slug": "liechtenstein",
+  "name": {
+   "en": "Liechtenstein",
+   "de": "Liechtenstein"
+  },
+  "languages": [
+   "en",
+   "de"
+  ],
+  "emblem": "/countries/li/emblem.png",
+  "flag": "/countries/li/flag.png"
+ },
+ "chamber": {
+  "en": "Landtag",
+  "de": "Landtag des Fürstentums Liechtenstein"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "de": "Mitte-links"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "de": "Mitte-rechts"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "de": "politische Rechte"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  }
+ ],
+ "pms": {
+  "alexander-frick": {
+   "name": {
+    "en": "Alexander Frick",
+    "de": "Alexander Frick"
+   },
+   "photo": "/countries/li/pm/alexander-frick.jpg"
+  },
+  "gerard-batliner": {
+   "name": {
+    "en": "Gerard Batliner",
+    "de": "Gerard Batliner"
+   },
+   "photo": "/countries/li/pm/gerard-batliner.jpg"
+  },
+  "alfred-hilbe": {
+   "name": {
+    "en": "Alfred Hilbe",
+    "de": "Alfred Hilbe"
+   },
+   "photo": "/countries/li/pm/alfred-hilbe.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1945–1949",
+   "year": 1945,
+   "pm": "alexander-frick",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1949–1953",
+   "year": 1949,
+   "pm": "alexander-frick",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1953–1953",
+   "year": 1953,
+   "pm": "alexander-frick",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1953–1957",
+   "year": 1953,
+   "pm": "alexander-frick",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1957–1958",
+   "year": 1957,
+   "pm": "alexander-frick",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1958–1962",
+   "year": 1958,
+   "pm": "alexander-frick",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1962–1966",
+   "year": 1962,
+   "pm": "gerard-batliner",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1966–1970",
+   "year": 1966,
+   "pm": "gerard-batliner",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1970–1974",
+   "year": 1970,
+   "pm": "alfred-hilbe",
+   "seats": 15,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    }
+   ]
+  },
+  {
+   "term": "1974–1978",
+   "year": 1974,
+   "pm": "alfred-hilbe",
+   "seats": 15,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    }
+   ]
+  },
+  {
+   "term": "1978–1982",
+   "year": 1978,
+   "pm": "alfred-hilbe",
+   "seats": 15,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    }
+   ]
+  },
+  {
+   "term": "1982–1986",
+   "year": 1982,
+   "pm": "alfred-hilbe",
+   "seats": 15,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    }
+   ]
+  },
+  {
+   "term": "1986–1989",
+   "year": 1986,
+   "pm": "alfred-hilbe",
+   "seats": 15,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    }
+   ]
+  },
+  {
+   "term": "1989–1993",
+   "year": 1989,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    }
+   ]
+  },
+  {
+   "term": "1993–1993",
+   "year": 1993,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "1993–1997",
+   "year": 1993,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "1997–2001",
+   "year": 1997,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "2001–2005",
+   "year": 2001,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2005,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "2009–2013",
+   "year": 2009,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "2013–2017",
+   "year": 2013,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "the-independents",
+     "name": {
+      "en": "The Independents",
+      "de": "Die Unabhängigen"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#e5cf29"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2017,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "the-independents",
+     "name": {
+      "en": "The Independents",
+      "de": "Die Unabhängigen"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#e5cf29"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  },
+  {
+   "term": "2021–2025",
+   "year": 2021,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#009234"
+    },
+    {
+     "id": "democrats-for-liechtenstein",
+     "name": {
+      "en": "Democrats for Liechtenstein",
+      "de": "Demokraten pro Liechtenstein"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#005EA8"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2025,
+   "pm": "alfred-hilbe",
+   "seats": 25,
+   "results": [
+    {
+     "id": "patriotic-union",
+     "name": {
+      "en": "Patriotic Union",
+      "de": "Vaterländische Union"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#d4003d"
+    },
+    {
+     "id": "progressive-citizens-party",
+     "name": {
+      "en": "Progressive Citizens' Party",
+      "de": "Fortschrittliche Bürgerpartei in Liechtenstein"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#12254a"
+    },
+    {
+     "id": "democrats-for-liechtenstein",
+     "name": {
+      "en": "Democrats for Liechtenstein",
+      "de": "Demokraten pro Liechtenstein"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#005EA8"
+    },
+    {
+     "id": "free-list",
+     "name": {
+      "en": "Free List",
+      "de": "Freie Liste"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#009234"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Liechtenstein_general_election"
+  }
+ ],
+ "credits": [
+  "Alfred Hilbe: Walter Wachter, Schaan, CC BY-SA 4.0, via Wikimedia Commons",
+  "Gerard Batliner: Walter Wachter, Schaan, CC BY-SA 4.0, via Wikimedia Commons",
+  "Alexander Frick: Walter Wachter, CC BY-SA 4.0, via Wikimedia Commons"
+ ]
+}

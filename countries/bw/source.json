@@ -1,0 +1,396 @@
+{
+  "code": "bw",
+  "slug": "botswana",
+  "name": {
+    "en": "Botswana"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1965,
+  "wikidata": "Q963",
+  "office": "Q866725",
+  "chamber": {
+    "en": "National Assembly"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "President"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Botswana_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1965,
+      "wiki": "1965 Bechuanaland general election",
+      "date": "1965-03-01",
+      "key": "1965"
+    },
+    {
+      "year": 1969,
+      "wiki": "1969 Botswana general election",
+      "date": "1969-10-18",
+      "key": "1969"
+    },
+    {
+      "year": 1974,
+      "wiki": "1974 Botswana general election",
+      "date": "1974-10-26",
+      "key": "1974"
+    },
+    {
+      "year": 1979,
+      "wiki": "1979 Botswana general election",
+      "date": "1979-10-20",
+      "key": "1979"
+    },
+    {
+      "year": 1984,
+      "wiki": "1984 Botswana general election",
+      "date": "1984-09-08",
+      "key": "1984"
+    },
+    {
+      "year": 1989,
+      "wiki": "1989 Botswana general election",
+      "date": "1989-10-07",
+      "key": "1989"
+    },
+    {
+      "year": 1994,
+      "wiki": "1994 Botswana general election",
+      "date": "1994-10-15",
+      "key": "1994"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Botswana general election",
+      "date": "1999-10-16",
+      "key": "1999"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Botswana general election",
+      "date": "2004-10-30",
+      "key": "2004"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Botswana general election",
+      "date": "2009-10-16",
+      "key": "2009"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Botswana general election",
+      "date": "2014-10-24",
+      "key": "2014"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Botswana general election",
+      "date": "2019-10-23",
+      "key": "2019"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Botswana general election",
+      "date": "2024-10-30",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1966,
+      "date": "1966-09-30",
+      "election": "1965",
+      "pm": "seretse-khama"
+    },
+    {
+      "year": 1969,
+      "date": "1969-10-18",
+      "election": "1969",
+      "pm": "seretse-khama"
+    },
+    {
+      "year": 1974,
+      "date": "1974-10-26",
+      "election": "1974",
+      "pm": "seretse-khama"
+    },
+    {
+      "year": 1979,
+      "date": "1979-10-20",
+      "election": "1979",
+      "pm": "seretse-khama"
+    },
+    {
+      "year": 1980,
+      "date": "1980-07-13",
+      "election": "1979",
+      "pm": "quett-masire"
+    },
+    {
+      "year": 1984,
+      "date": "1984-09-08",
+      "election": "1984",
+      "pm": "quett-masire"
+    },
+    {
+      "year": 1989,
+      "date": "1989-10-07",
+      "election": "1989",
+      "pm": "quett-masire"
+    },
+    {
+      "year": 1994,
+      "date": "1994-10-15",
+      "election": "1994",
+      "pm": "quett-masire"
+    },
+    {
+      "year": 1998,
+      "date": "1998-04-01",
+      "election": "1994",
+      "pm": "festus-mogae"
+    },
+    {
+      "year": 1999,
+      "date": "1999-10-16",
+      "election": "1999",
+      "pm": "festus-mogae"
+    },
+    {
+      "year": 2004,
+      "date": "2004-10-30",
+      "election": "2004",
+      "pm": "festus-mogae"
+    },
+    {
+      "year": 2008,
+      "date": "2008-04-01",
+      "election": "2004",
+      "pm": "seretse-khama-ian-khama"
+    },
+    {
+      "year": 2009,
+      "date": "2009-10-16",
+      "election": "2009",
+      "pm": "seretse-khama-ian-khama"
+    },
+    {
+      "year": 2014,
+      "date": "2014-10-24",
+      "election": "2014",
+      "pm": "seretse-khama-ian-khama"
+    },
+    {
+      "year": 2018,
+      "date": "2018-04-01",
+      "election": "2014",
+      "pm": "mokgweetsi-masisi"
+    },
+    {
+      "year": 2019,
+      "date": "2019-10-23",
+      "election": "2019",
+      "pm": "mokgweetsi-masisi"
+    },
+    {
+      "year": 2024,
+      "date": "2024-11-01",
+      "election": "2024",
+      "pm": "duma-boko"
+    }
+  ],
+  "pms": {
+    "seretse-khama": {
+      "wiki": "Seretse Khama",
+      "wikidata": "Q219962",
+      "image": "Seretse Khama 1977 (2).png",
+      "name": {
+        "en": "Seretse Khama"
+      }
+    },
+    "quett-masire": {
+      "wiki": "Quett Masire",
+      "wikidata": "Q310574",
+      "image": "Masire 1980 (cropped).jpg",
+      "name": {
+        "en": "Quett Masire"
+      }
+    },
+    "festus-mogae": {
+      "wiki": "Festus Mogae",
+      "wikidata": "Q193238",
+      "image": "Festus Mogae 2009-06-23.jpg",
+      "name": {
+        "en": "Festus Mogae"
+      }
+    },
+    "seretse-khama-ian-khama": {
+      "wiki": "Ian Khama",
+      "wikidata": "Q57449",
+      "image": "Ian Khama (2014).jpg",
+      "name": {
+        "en": "Seretse Khama Ian Khama"
+      }
+    },
+    "mokgweetsi-masisi": {
+      "wiki": "Mokgweetsi Masisi",
+      "wikidata": "Q18618891",
+      "image": "Mokgweetsi Masisi May 2023.jpg",
+      "name": {
+        "en": "Mokgweetsi Masisi"
+      }
+    },
+    "duma-boko": {
+      "wiki": "Duma Boko",
+      "wikidata": "Q18618881",
+      "image": "Duma Boko 2025 (cropped).jpg",
+      "name": {
+        "en": "Duma Boko"
+      }
+    }
+  },
+  "parties": {
+    "Botswana Democratic Party": {
+      "key": "botswana-democratic-party",
+      "wikidata": "Q859825",
+      "name": {
+        "en": "Botswana Democratic Party"
+      },
+      "bloc": "centre",
+      "color": "#e61c23"
+    },
+    "Botswana People's Party": {
+      "key": "botswana-people-s-party",
+      "wikidata": "Q4893988",
+      "name": {
+        "en": "Botswana People's Party"
+      },
+      "bloc": "left",
+      "color": "#00CC00"
+    },
+    "Botswana National Front": {
+      "key": "botswana-national-front",
+      "wikidata": "Q2310801",
+      "name": {
+        "en": "Botswana National Front"
+      },
+      "bloc": "centre-left",
+      "color": "#EEB01F"
+    },
+    "Botswana Independence Party": {
+      "key": "botswana-independence-party",
+      "wikidata": "Q390056",
+      "name": {
+        "en": "Botswana Independence Party"
+      },
+      "bloc": "other",
+      "color": "#000099"
+    },
+    "Botswana Congress Party": {
+      "key": "botswana-congress-party",
+      "wikidata": "Q4894021",
+      "name": {
+        "en": "Botswana Congress Party"
+      },
+      "bloc": "centre-left",
+      "color": "#92C947"
+    },
+    "Botswana Alliance Movement": {
+      "key": "botswana-alliance-movement",
+      "wikidata": "Q4893655",
+      "name": {
+        "en": "Botswana Alliance Movement"
+      },
+      "bloc": "centre-left",
+      "color": "#0000CD"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Botswana Movement for Democracy": {
+      "key": "botswana-movement-for-democracy",
+      "wikidata": "Q859682",
+      "name": {
+        "en": "Botswana Movement for Democracy"
+      },
+      "bloc": "centre-left",
+      "color": "#F58924"
+    },
+    "Botswana Patriotic Front": {
+      "key": "botswana-patriotic-front",
+      "wikidata": "Q72976241",
+      "name": {
+        "en": "Botswana Patriotic Front"
+      },
+      "bloc": "centre",
+      "color": "#fece00"
+    },
+    "Alliance for Progressives": {
+      "key": "alliance-for-progressives",
+      "wikidata": "Q56295032",
+      "name": {
+        "en": "Alliance for Progressives"
+      },
+      "bloc": "centre-left",
+      "color": "#662E91"
+    },
+    "Independent politician": {
+      "key": "independent-politician",
+      "wikidata": "Q327591",
+      "name": {
+        "en": "Independent politician"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    }
+  }
+}

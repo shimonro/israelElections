@@ -173,6 +173,13 @@
     "he": "יאיר לפיד"
    },
    "photo": "/countries/il/pm/lapid.jpg"
+  },
+  "eisenkot": {
+   "name": {
+    "en": "Gadi Eisenkot",
+    "he": "גדי איזנקוט"
+   },
+   "photo": "/countries/il/pm/eisenkot.jpg"
   }
  },
  "terms": [
@@ -5040,12 +5047,12 @@
   },
   {
    "term": 26,
-   "government": null,
+   "government": 38,
    "year": 2026,
-   "pm": "netanyahu",
+   "pm": "eisenkot",
    "note": {
-    "en": "Election of 27 Oct 2026. Government not yet formed; President Herzog tasked Gadi Eisenkot on 8 Nov 2026. Netanyahu is caretaker PM",
-    "he": "בחירות 27 באוקטובר 2026. הממשלה טרם הוקמה; הנשיא הרצוג הטיל על גדי איזנקוט את הרכבתה ב-8 בנובמבר 2026. נתניהו ראש ממשלת מעבר"
+    "en": "Election of 27 Oct 2026, with no clear majority for either bloc. Gadi Eisenkot (Yashar) formed the 38th government, which won its confidence vote on 10 Dec 2026",
+    "he": "בחירות 27 באוקטובר 2026, ללא רוב ברור לאף גוש. גדי איזנקוט (ישר!) הקים את הממשלה ה-38, שקיבלה אמון הכנסת ב-10 בדצמבר 2026"
    },
    "seats": 120,
    "results": [
@@ -5163,6 +5170,7 @@
  ],
  "credits": [
   "Naftali Bennett: Avi Ohayon / GPO, CC BY-SA 3.0, via Wikimedia Commons",
-  "Yair Lapid: Avi Ohayon / GPO, CC BY-SA 3.0, via Wikimedia Commons"
+  "Yair Lapid: Avi Ohayon / GPO, CC BY-SA 3.0, via Wikimedia Commons",
+  "Gadi Eisenkot: יהב טרודלר (Yahav Trudler - Yahav Studio), CC BY-SA 3.0, via Wikimedia Commons"
  ]
 }
