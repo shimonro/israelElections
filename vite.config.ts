@@ -1,5 +1,5 @@
 import { execSync } from 'node:child_process'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
@@ -20,5 +20,7 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(version),
     __APP_COMMIT__: JSON.stringify(commit),
+    // The music track is added by hand (public/music); until then the sound button stays disabled.
+    __HAS_MUSIC__: JSON.stringify(existsSync('public/music/times-they-are-a-changin.mp3')),
   },
 })

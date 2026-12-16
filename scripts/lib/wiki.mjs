@@ -1,6 +1,6 @@
 // Small helpers for reading Wikipedia election articles through the MediaWiki API.
 const API = 'https://en.wikipedia.org/w/api.php'
-const HEADERS = { 'User-Agent': 'elections-history-bot/1.0 (https://github.com/shimonro/israelelections)' }
+const HEADERS = { 'User-Agent': 'election-lapser-bot/1.0 (https://github.com/shimonro/election-lapser)' }
 
 export async function api(params, base = API) {
   const url = new URL(base)
@@ -39,6 +39,28 @@ export async function wikitext(title) {
   const page = data.query.pages[0]
   if (page.missing) throw new Error(`No Wikipedia article "${title}"`)
   return { title: page.title, text: page.revisions[0].slots.main.content }
+}
+
+/**
+ * Follows each infobox's "next election" link to the latest election that has happened and has
+ * results, so any election article is enough to find the current one. Returns the title unchanged
+ * when nothing newer qualifies.
+ */
+export async function latestElection(title, today = new Date().toISOString().slice(0, 10)) {
+  let current = (await wikitext(title)).title
+  const seen = new Set([current])
+  for (;;) {
+    const next = electionChain((await wikitext(current)).text).next
+    if (!next || seen.has(next)) return current
+    const page = await wikitext(next).catch(() => null)
+    if (!page) return current
+    const chain = electionChain(page.text)
+    // Upcoming elections have an article and a date but no seats yet.
+    const happened = chain.date && chain.date <= today && electionResults(page.text).rows.some((r) => r.seats > 0)
+    if (!happened) return current
+    current = page.title
+    seen.add(current)
+  }
 }
 
 /** Finds `{{Name ...}}` (name may be a regex alternation) and returns its parameters, splitting only on top-level pipes. */

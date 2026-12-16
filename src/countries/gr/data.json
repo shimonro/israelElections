@@ -1,0 +1,1763 @@
+{
+ "meta": {
+  "code": "gr",
+  "slug": "greece",
+  "name": {
+   "en": "Greece",
+   "el": "Ελλάδα"
+  },
+  "languages": [
+   "en",
+   "el"
+  ],
+  "emblem": "/countries/gr/emblem.png"
+ },
+ "chamber": {
+  "en": "Hellenic Parliament",
+  "el": "Βουλή των Ελλήνων"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "el": "Πρωθυπουργός"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "el": "Ακροαριστερά"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "el": "αριστερά"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "el": "Κεντροαριστερά"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "el": "Κέντρο"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "el": "Κεντροδεξιά"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "el": "Δεξιά"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "el": "Ακροδεξιά"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "konstantinos-karamanlis": {
+   "name": {
+    "en": "Konstantinos Karamanlis",
+    "el": "Κωνσταντίνος Καραμανλής"
+   },
+   "photo": "/countries/gr/pm/konstantinos-karamanlis.jpg"
+  },
+  "georgios-rallis": {
+   "name": {
+    "en": "Georgios Rallis",
+    "el": "Γεώργιος Ράλλης"
+   },
+   "photo": "/countries/gr/pm/georgios-rallis.jpg"
+  },
+  "andreas-papandreou": {
+   "name": {
+    "en": "Andreas Papandreou",
+    "el": "Ανδρέας Παπανδρέου"
+   },
+   "photo": "/countries/gr/pm/andreas-papandreou.png"
+  },
+  "tzannis-tzannetakis": {
+   "name": {
+    "en": "Tzannis Tzannetakis",
+    "el": "Τζαννής Τζαννετάκης"
+   }
+  },
+  "ioannis-grivas": {
+   "name": {
+    "en": "Ioannis Grivas",
+    "el": "Ιωάννης Γρίβας"
+   }
+  },
+  "xenophon-zolotas": {
+   "name": {
+    "en": "Xenophon Zolotas",
+    "el": "Ξενοφών Ζολώτας"
+   },
+   "photo": "/countries/gr/pm/xenophon-zolotas.jpg"
+  },
+  "konstantinos-mitsotakis": {
+   "name": {
+    "en": "Konstantinos Mitsotakis",
+    "el": "Κωνσταντίνος Μητσοτάκης"
+   },
+   "photo": "/countries/gr/pm/konstantinos-mitsotakis.jpg"
+  },
+  "costas-simitis": {
+   "name": {
+    "en": "Costas Simitis",
+    "el": "Κώστας Σημίτης"
+   },
+   "photo": "/countries/gr/pm/costas-simitis.jpg"
+  },
+  "kostas-karamanlis": {
+   "name": {
+    "en": "Kostas Karamanlis",
+    "el": "Κώστας Καραμανλής"
+   },
+   "photo": "/countries/gr/pm/kostas-karamanlis.jpg"
+  },
+  "giorgos-papandreou": {
+   "name": {
+    "en": "Giorgos Papandreou",
+    "el": "Γιώργος Α. Παπανδρέου"
+   },
+   "photo": "/countries/gr/pm/giorgos-papandreou.jpg"
+  },
+  "loukas-papademos": {
+   "name": {
+    "en": "Loukas Papademos",
+    "el": "Λουκάς Παπαδήμος"
+   },
+   "photo": "/countries/gr/pm/loukas-papademos.jpg"
+  },
+  "panagiotis-pikrammenos": {
+   "name": {
+    "en": "Panagiotis Pikrammenos",
+    "el": "Παναγιώτης Πικραμμένος"
+   },
+   "photo": "/countries/gr/pm/panagiotis-pikrammenos.jpg"
+  },
+  "antonis-samaras": {
+   "name": {
+    "en": "Antonis Samaras",
+    "el": "Αντώνης Σαμαράς"
+   },
+   "photo": "/countries/gr/pm/antonis-samaras.jpg"
+  },
+  "alexis-tsipras": {
+   "name": {
+    "en": "Alexis Tsipras",
+    "el": "Αλέξης Τσίπρας"
+   },
+   "photo": "/countries/gr/pm/alexis-tsipras.jpg"
+  },
+  "kyriakos-mitsotakis": {
+   "name": {
+    "en": "Kyriakos Mitsotakis",
+    "el": "Κυριάκος Μητσοτάκης"
+   },
+   "photo": "/countries/gr/pm/kyriakos-mitsotakis.jpg"
+  },
+  "ioannis-sarmas": {
+   "name": {
+    "en": "Ioannis Sarmas",
+    "el": "Ιωάννης Σαρμάς"
+   },
+   "photo": "/countries/gr/pm/ioannis-sarmas.png"
+  }
+ },
+ "terms": [
+  {
+   "term": "1974–1977",
+   "year": 1974,
+   "pm": "konstantinos-karamanlis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 220,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "centre-union-new-forces",
+     "name": {
+      "en": "Centre Union – New Forces",
+      "el": "Ένωσις Κέντρου - Νέες Δυνάμεις"
+     },
+     "seats": 60,
+     "bloc": "centre",
+     "color": "#F15A24"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 12,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "united-left",
+     "name": {
+      "en": "United Left",
+      "el": "Ενωμένη Αριστερά"
+     },
+     "seats": 8,
+     "bloc": "far-left",
+     "color": "#EC1C24"
+    }
+   ]
+  },
+  {
+   "term": "1977–1981",
+   "year": 1977,
+   "pm": "konstantinos-karamanlis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 171,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 93,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "union-of-the-democratic-centre",
+     "name": {
+      "en": "Union of the Democratic Centre",
+      "el": "Ένωση Δημοκρατικού Κέντρου"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#FF7F50"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 11,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "national-alignment",
+     "name": {
+      "en": "National Alignment",
+      "el": "Εθνική Παράταξη"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#2B388F"
+    },
+    {
+     "id": "progress-and-left-forces-alliance",
+     "name": {
+      "en": "Progress and Left Forces Alliance",
+      "el": "Συμμαχία Προοδευτικών και Αριστερών Δυνάμεων"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#C32026"
+    },
+    {
+     "id": "party-of-new-liberals",
+     "name": {
+      "en": "Party of New Liberals",
+      "el": "Κόμμα Νεοφιλελευθέρων"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#F26522"
+    }
+   ]
+  },
+  {
+   "term": "1977–1981",
+   "year": 1980,
+   "pm": "georgios-rallis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 171,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 93,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "union-of-the-democratic-centre",
+     "name": {
+      "en": "Union of the Democratic Centre",
+      "el": "Ένωση Δημοκρατικού Κέντρου"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#FF7F50"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 11,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "national-alignment",
+     "name": {
+      "en": "National Alignment",
+      "el": "Εθνική Παράταξη"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#2B388F"
+    },
+    {
+     "id": "progress-and-left-forces-alliance",
+     "name": {
+      "en": "Progress and Left Forces Alliance",
+      "el": "Συμμαχία Προοδευτικών και Αριστερών Δυνάμεων"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#C32026"
+    },
+    {
+     "id": "party-of-new-liberals",
+     "name": {
+      "en": "Party of New Liberals",
+      "el": "Κόμμα Νεοφιλελευθέρων"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#F26522"
+    }
+   ]
+  },
+  {
+   "term": "1981–1985",
+   "year": 1981,
+   "pm": "andreas-papandreou",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 172,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 115,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 13,
+     "bloc": "far-left",
+     "color": "#e30301"
+    }
+   ]
+  },
+  {
+   "term": "1985–1989",
+   "year": 1985,
+   "pm": "andreas-papandreou",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 161,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 126,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 12,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "communist-party-of-greece-interior",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας Εσωτερικού"
+     },
+     "seats": 1,
+     "bloc": "far-left"
+    }
+   ]
+  },
+  {
+   "term": "1985–1989",
+   "year": 1989,
+   "pm": "tzannis-tzannetakis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 161,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 126,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 12,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "communist-party-of-greece-interior",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας Εσωτερικού"
+     },
+     "seats": 1,
+     "bloc": "far-left"
+    }
+   ]
+  },
+  {
+   "term": "1989–1989",
+   "year": 1989,
+   "pm": "ioannis-grivas",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 145,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "Panhellenic Socialist Movement",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 125,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "coalition-of-the-left-and-progress",
+     "name": {
+      "en": "Coalition of the Left and Progress",
+      "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+     },
+     "seats": 28,
+     "bloc": "far-left"
+    },
+    {
+     "id": "democratic-renewal",
+     "name": {
+      "en": "Democratic Renewal",
+      "el": "Δημοκρατική Ανανέωση"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#007FFF"
+    },
+    {
+     "id": "trust",
+     "name": {
+      "en": "Trust",
+      "el": "Εμπιστοσύνη"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#1DC2E0"
+    }
+   ]
+  },
+  {
+   "term": "1989–1990",
+   "year": 1989,
+   "pm": "xenophon-zolotas",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 148,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 128,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "coalition-of-the-left-and-progress",
+     "name": {
+      "en": "Synaspismos",
+      "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+     },
+     "seats": 21,
+     "bloc": "far-left",
+     "color": "#FFD000"
+    },
+    {
+     "id": "alternative-ecologists",
+     "name": {
+      "en": "Alternative Ecologists",
+      "el": "Οικολόγοι Εναλλακτικοί"
+     },
+     "seats": 1,
+     "bloc": "left"
+    },
+    {
+     "id": "trust",
+     "name": {
+      "en": "Trust",
+      "el": "Εμπιστοσύνη"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#1DC2E0"
+    },
+    {
+     "id": "fate",
+     "name": {
+      "en": "Fate",
+      "el": "Πεπρωμένο"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#B02840"
+    }
+   ]
+  },
+  {
+   "term": "1990–1993",
+   "year": 1990,
+   "pm": "konstantinos-mitsotakis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 150,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 123,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "coalition-of-the-left-and-progress",
+     "name": {
+      "en": "Synaspismos",
+      "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+     },
+     "seats": 19,
+     "bloc": "far-left",
+     "color": "#FFD000"
+    },
+    {
+     "id": "alternative-ecologists",
+     "name": {
+      "en": "Alternative Ecologists",
+      "el": "Οικολόγοι Εναλλακτικοί"
+     },
+     "seats": 1,
+     "bloc": "left"
+    },
+    {
+     "id": "democratic-renewal",
+     "name": {
+      "en": "Democratic Renewal",
+      "el": "Δημοκρατική Ανανέωση"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#007FFF"
+    },
+    {
+     "id": "trust",
+     "name": {
+      "en": "Trust",
+      "el": "Εμπιστοσύνη"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#1DC2E0"
+    },
+    {
+     "id": "independent-coalition-in-the-department-of-samos-cooperation",
+     "name": {
+      "en": "Independent Coalition in the Department of Samos \"Cooperation\""
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "fate",
+     "name": {
+      "en": "Fate",
+      "el": "Πεπρωμένο"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#B02840"
+    },
+    {
+     "id": "kefalonia-and-ithaki-democratic-cooperation-for-social-progress-and-economic-development",
+     "name": {
+      "en": "Kefalonia and Ithaki Democratic Cooperation for Social Progress and Economic Development"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "zakynthos-initiative-for-the-progress-development-simple-proportional-vote",
+     "name": {
+      "en": "Zakynthos Initiative for the Progress-Development Simple Proportional Vote"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "independents-coalition-in-the-department-of-lefkas-democratic-progressive-cooperation",
+     "name": {
+      "en": "Independents Coalition in the Department of Lefkas \"Democratic Progressive Cooperation\""
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1993,
+   "pm": "andreas-papandreou",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 170,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 111,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "political-spring",
+     "name": {
+      "en": "Political Spring",
+      "el": "Πολιτική Άνοιξη"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#252E93"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 9,
+     "bloc": "far-left",
+     "color": "#e30301"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1996,
+   "pm": "costas-simitis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 170,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 111,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "political-spring",
+     "name": {
+      "en": "Political Spring",
+      "el": "Πολιτική Άνοιξη"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#252E93"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 9,
+     "bloc": "far-left",
+     "color": "#e30301"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1996,
+   "pm": "costas-simitis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 162,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 108,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 11,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "coalition-of-the-left-and-progress",
+     "name": {
+      "en": "Synaspismos",
+      "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+     },
+     "seats": 10,
+     "bloc": "far-left",
+     "color": "#FFD000"
+    },
+    {
+     "id": "democratic-social-movement",
+     "name": {
+      "en": "Democratic Social Movement",
+      "el": "Δημοκρατικό Κοινωνικό Κίνημα"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#FF7F00"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2000,
+   "pm": "costas-simitis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 158,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 125,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 11,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "coalition-of-the-left-and-progress",
+     "name": {
+      "en": "Synaspismos",
+      "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#FFD000"
+    }
+   ]
+  },
+  {
+   "term": "2004–2007",
+   "year": 2004,
+   "pm": "kostas-karamanlis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 165,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 117,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 12,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#ee808f"
+    }
+   ]
+  },
+  {
+   "term": "2007–2009",
+   "year": 2007,
+   "pm": "kostas-karamanlis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 152,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 102,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 22,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "popular-orthodox-rally",
+     "name": {
+      "en": "Popular Orthodox Rally",
+      "el": "Λαϊκός Ορθόδοξος Συναγερμός"
+     },
+     "seats": 10,
+     "bloc": "far-right",
+     "color": "#000080"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2009,
+   "pm": "giorgos-papandreou",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 160,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 91,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 21,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "popular-orthodox-rally",
+     "name": {
+      "en": "Popular Orthodox Rally",
+      "el": "Λαϊκός Ορθόδοξος Συναγερμός"
+     },
+     "seats": 15,
+     "bloc": "far-right",
+     "color": "#000080"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#ee808f"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2011,
+   "pm": "loukas-papademos",
+   "seats": 300,
+   "results": [
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 160,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 91,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 21,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "popular-orthodox-rally",
+     "name": {
+      "en": "Popular Orthodox Rally",
+      "el": "Λαϊκός Ορθόδοξος Συναγερμός"
+     },
+     "seats": 15,
+     "bloc": "far-right",
+     "color": "#000080"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#ee808f"
+    }
+   ]
+  },
+  {
+   "term": "2012–2012",
+   "year": 2012,
+   "pm": "panagiotis-pikrammenos",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 108,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 52,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 41,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "independent-greeks",
+     "name": {
+      "en": "Independent Greeks",
+      "el": "Ανεξάρτητοι Έλληνες"
+     },
+     "seats": 33,
+     "bloc": "right",
+     "color": "#38A3E7"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 26,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "golden-dawn",
+     "name": {
+      "en": "Golden Dawn",
+      "el": "Χρυσή Αυγή"
+     },
+     "seats": 21,
+     "bloc": "far-right",
+     "color": "#00022D"
+    },
+    {
+     "id": "democratic-left",
+     "name": {
+      "en": "Democratic Left",
+      "el": "Δημοκρατική Αριστερά"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#FF4100"
+    }
+   ]
+  },
+  {
+   "term": "2012–2015",
+   "year": 2012,
+   "pm": "antonis-samaras",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 129,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 71,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 33,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "independent-greeks",
+     "name": {
+      "en": "Independent Greeks",
+      "el": "Ανεξάρτητοι Έλληνες"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#38A3E7"
+    },
+    {
+     "id": "golden-dawn",
+     "name": {
+      "en": "Golden Dawn",
+      "el": "Χρυσή Αυγή"
+     },
+     "seats": 18,
+     "bloc": "far-right",
+     "color": "#00022D"
+    },
+    {
+     "id": "democratic-left",
+     "name": {
+      "en": "Democratic Left",
+      "el": "Δημοκρατική Αριστερά"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#FF4100"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 12,
+     "bloc": "far-left",
+     "color": "#e30301"
+    }
+   ]
+  },
+  {
+   "term": "2015–2015",
+   "year": 2015,
+   "pm": "alexis-tsipras",
+   "seats": 300,
+   "results": [
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 149,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 76,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "golden-dawn",
+     "name": {
+      "en": "Golden Dawn",
+      "el": "Χρυσή Αυγή"
+     },
+     "seats": 17,
+     "bloc": "far-right",
+     "color": "#00022D"
+    },
+    {
+     "id": "the-river",
+     "name": {
+      "en": "The River",
+      "el": "Το Ποτάμι"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#9C514A"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "independent-greeks",
+     "name": {
+      "en": "Independent Greeks",
+      "el": "Ανεξάρτητοι Έλληνες"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#38A3E7"
+    },
+    {
+     "id": "pasok",
+     "name": {
+      "en": "PASOK",
+      "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+     },
+     "seats": 13,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    }
+   ]
+  },
+  {
+   "term": "2015–2019",
+   "year": 2015,
+   "pm": "alexis-tsipras",
+   "seats": 300,
+   "results": [
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 145,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 75,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "golden-dawn",
+     "name": {
+      "en": "Golden Dawn",
+      "el": "Χρυσή Αυγή"
+     },
+     "seats": 18,
+     "bloc": "far-right",
+     "color": "#00022D"
+    },
+    {
+     "id": "democratic-alignment",
+     "name": {
+      "en": "Democratic Alignment",
+      "el": "Δημοκρατική Συμπαράταξη"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#2D902D"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "the-river",
+     "name": {
+      "en": "The River",
+      "el": "Το Ποτάμι"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#9C514A"
+    },
+    {
+     "id": "independent-greeks",
+     "name": {
+      "en": "Independent Greeks",
+      "el": "Ανεξάρτητοι Έλληνες"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#38A3E7"
+    },
+    {
+     "id": "union-of-centrists",
+     "name": {
+      "en": "Union of Centrists",
+      "el": "Ένωση Κεντρώων"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#fd7f2b"
+    }
+   ]
+  },
+  {
+   "term": "2019–2023",
+   "year": 2019,
+   "pm": "kyriakos-mitsotakis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 158,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 86,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "movement-for-change",
+     "name": {
+      "en": "Movement for Change",
+      "el": "ΠΑΣΟΚ – Κίνημα Αλλαγής"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#179045"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "greek-solution",
+     "name": {
+      "en": "Greek Solution",
+      "el": "Ελληνική Λύση"
+     },
+     "seats": 10,
+     "bloc": "far-right",
+     "color": "#6BB6E6"
+    },
+    {
+     "id": "mera25",
+     "name": {
+      "en": "MeRA25",
+      "el": "Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#EF3F24"
+    }
+   ]
+  },
+  {
+   "term": "2023–2023",
+   "year": 2023,
+   "pm": "ioannis-sarmas",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 146,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 71,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "movement-for-change",
+     "name": {
+      "en": "PASOK – Movement for Change",
+      "el": "ΠΑΣΟΚ – Κίνημα Αλλαγής"
+     },
+     "seats": 41,
+     "bloc": "centre-left",
+     "color": "#01783D"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 26,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "greek-solution",
+     "name": {
+      "en": "Greek Solution",
+      "el": "Ελληνική Λύση"
+     },
+     "seats": 16,
+     "bloc": "far-right",
+     "color": "#6BB6E6"
+    }
+   ]
+  },
+  {
+   "term": "2023–",
+   "year": 2023,
+   "pm": "kyriakos-mitsotakis",
+   "seats": 300,
+   "results": [
+    {
+     "id": "new-democracy",
+     "name": {
+      "en": "New Democracy",
+      "el": "Νέα Δημοκρατία"
+     },
+     "seats": 158,
+     "bloc": "centre-right",
+     "color": "#1b5cc7"
+    },
+    {
+     "id": "syriza",
+     "name": {
+      "en": "Syriza",
+      "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+     },
+     "seats": 47,
+     "bloc": "left",
+     "color": "#ee808f"
+    },
+    {
+     "id": "movement-for-change",
+     "name": {
+      "en": "PASOK – Movement for Change",
+      "el": "ΠΑΣΟΚ – Κίνημα Αλλαγής"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#01783D"
+    },
+    {
+     "id": "communist-party-of-greece",
+     "name": {
+      "en": "Communist Party of Greece",
+      "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+     },
+     "seats": 21,
+     "bloc": "far-left",
+     "color": "#e30301"
+    },
+    {
+     "id": "spartans",
+     "name": {
+      "en": "Spartans",
+      "el": "Σπαρτιάτες"
+     },
+     "seats": 12,
+     "bloc": "far-right",
+     "color": "#E9B460"
+    },
+    {
+     "id": "greek-solution",
+     "name": {
+      "en": "Greek Solution",
+      "el": "Ελληνική Λύση"
+     },
+     "seats": 12,
+     "bloc": "far-right",
+     "color": "#6BB6E6"
+    },
+    {
+     "id": "victory",
+     "name": {
+      "en": "Victory",
+      "el": "Νίκη"
+     },
+     "seats": 10,
+     "bloc": "far-right",
+     "color": "#910048"
+    },
+    {
+     "id": "course-of-freedom",
+     "name": {
+      "en": "Course of Freedom",
+      "el": "Πλεύση Ελευθερίας"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#9F1897"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Konstantinos Karamanlis: Bert Verhoeff for Anefo, CC0, via Wikimedia Commons",
+  "Georgios Rallis: European Communities, CC BY 4.0, via Wikimedia Commons",
+  "Xenophon Zolotas: Christian Lambiotte / European Communities, 1989 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons",
+  "Andreas Papandreou: R. Norman Matheny / distributed by Los Angeles Times Syndicate, Public domain, via Wikimedia Commons",
+  "Konstantinos Mitsotakis: Κωσταντίνος Μητσοτάκης, CC BY-SA 2.0, via Wikimedia Commons",
+  "Costas Simitis: Christian Lambiotte, CC BY 4.0, via Wikimedia Commons",
+  "Kostas Karamanlis: European People's Party, CC BY 2.0, via Wikimedia Commons",
+  "Giorgos Papandreou: Basilis Filis, CC BY-SA 2.0, via Wikimedia Commons",
+  "Loukas Papademos: Λουκάς Παπαδήμος Πρωθυπουργός της Ελλάδας from Greece, CC BY-SA 2.0, via Wikimedia Commons",
+  "Panagiotis Pikrammenos: Αλέξης Τσίπρας Πρωθυπουργός της Ελλάδας from Greece, CC BY-SA 2.0, via Wikimedia Commons",
+  "Antonis Samaras: European People's Party, CC BY 2.0, via Wikimedia Commons",
+  "Alexis Tsipras: EU2017EE Estonian Presidency, CC BY 2.0, via Wikimedia Commons",
+  "Kyriakos Mitsotakis: Yorgos Karahalis, CC BY 4.0, via Wikimedia Commons",
+  "Ioannis Sarmas: Office of Prime Minister of Greece, CC BY 3.0, via Wikimedia Commons"
+ ]
+}

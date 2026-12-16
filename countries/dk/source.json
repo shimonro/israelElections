@@ -1,0 +1,833 @@
+{
+  "code": "dk",
+  "slug": "denmark",
+  "name": {
+    "en": "Denmark",
+    "da": "Danmark"
+  },
+  "languages": [
+    "en",
+    "da"
+  ],
+  "from": 1945,
+  "wikidata": "Q756617",
+  "office": "Q795477",
+  "chamber": {
+    "en": "Folketing",
+    "da": "Folketinget"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "da": "Danmarks statsminister"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "da": "venstreekstremisme"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "da": "centrum-venstre"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "da": "centrisme"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "da": "centrum-højre"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "da": "højreorienteret"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "da": "højreekstremisme"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1953,
+      "wiki": "1953 Danish general election",
+      "date": "1953-09-22",
+      "key": "1953"
+    },
+    {
+      "year": 1957,
+      "wiki": "1957 Danish general election",
+      "date": "1957-05-14",
+      "key": "1957"
+    },
+    {
+      "year": 1960,
+      "wiki": "1960 Danish general election",
+      "date": "1960-11-15",
+      "key": "1960"
+    },
+    {
+      "year": 1964,
+      "wiki": "1964 Danish general election",
+      "date": "1964-09-22",
+      "key": "1964"
+    },
+    {
+      "year": 1966,
+      "wiki": "1966 Danish general election",
+      "date": "1966-11-22",
+      "key": "1966"
+    },
+    {
+      "year": 1968,
+      "wiki": "1968 Danish general election",
+      "date": "1968-01-23",
+      "key": "1968"
+    },
+    {
+      "year": 1971,
+      "wiki": "1971 Danish general election",
+      "date": "1971-09-21",
+      "key": "1971"
+    },
+    {
+      "year": 1973,
+      "wiki": "1973 Danish general election",
+      "date": "1973-12-04",
+      "key": "1973"
+    },
+    {
+      "year": 1975,
+      "wiki": "1975 Danish general election",
+      "date": "1975-01-09",
+      "key": "1975"
+    },
+    {
+      "year": 1977,
+      "wiki": "1977 Danish general election",
+      "date": "1977-02-15",
+      "key": "1977"
+    },
+    {
+      "year": 1979,
+      "wiki": "1979 Danish general election",
+      "date": "1979-10-23",
+      "key": "1979"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 Danish general election",
+      "date": "1981-12-08",
+      "key": "1981"
+    },
+    {
+      "year": 1984,
+      "wiki": "1984 Danish general election",
+      "date": "1984-01-10",
+      "key": "1984"
+    },
+    {
+      "year": 1987,
+      "wiki": "1987 Danish general election",
+      "date": "1987-09-08",
+      "key": "1987"
+    },
+    {
+      "year": 1988,
+      "wiki": "1988 Danish general election",
+      "date": "1988-05-10",
+      "key": "1988"
+    },
+    {
+      "year": 1990,
+      "wiki": "1990 Danish general election",
+      "date": "1990-12-12",
+      "key": "1990"
+    },
+    {
+      "year": 1994,
+      "wiki": "1994 Danish general election",
+      "date": "1994-09-21",
+      "key": "1994"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Danish general election",
+      "date": "1998-03-11",
+      "key": "1998"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Danish general election",
+      "date": "2001-11-20",
+      "key": "2001"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Danish general election",
+      "date": "2005-02-08",
+      "key": "2005"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Danish general election",
+      "date": "2007-11-13",
+      "key": "2007"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Danish general election",
+      "date": "2011-09-15",
+      "key": "2011"
+    },
+    {
+      "year": 2015,
+      "wiki": "2015 Danish general election",
+      "date": "2015-06-18",
+      "key": "2015"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Danish general election",
+      "date": "2019-06-05",
+      "key": "2019"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Danish general election",
+      "date": "2022-11-01",
+      "key": "2022"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Danish general election",
+      "date": "2026-03-24",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1953,
+      "date": "1953-09-30",
+      "election": "1953",
+      "pm": "hans-hedtoft"
+    },
+    {
+      "year": 1955,
+      "date": "1955-02-01",
+      "election": "1953",
+      "pm": "h-c-hansen"
+    },
+    {
+      "year": 1957,
+      "date": "1957-05-14",
+      "election": "1957",
+      "pm": "h-c-hansen"
+    },
+    {
+      "year": 1960,
+      "date": "1960-02-21",
+      "election": "1957",
+      "pm": "viggo-kampmann"
+    },
+    {
+      "year": 1960,
+      "date": "1960-11-15",
+      "election": "1960",
+      "pm": "viggo-kampmann"
+    },
+    {
+      "year": 1962,
+      "date": "1962-09-03",
+      "election": "1960",
+      "pm": "jens-otto-krag"
+    },
+    {
+      "year": 1964,
+      "date": "1964-09-22",
+      "election": "1964",
+      "pm": "jens-otto-krag"
+    },
+    {
+      "year": 1966,
+      "date": "1966-11-22",
+      "election": "1966",
+      "pm": "jens-otto-krag"
+    },
+    {
+      "year": 1968,
+      "date": "1968-02-02",
+      "election": "1968",
+      "pm": "hilmar-baunsgaard"
+    },
+    {
+      "year": 1971,
+      "date": "1971-10-11",
+      "election": "1971",
+      "pm": "jens-otto-krag"
+    },
+    {
+      "year": 1972,
+      "date": "1972-10-05",
+      "election": "1971",
+      "pm": "anker-j-rgensen"
+    },
+    {
+      "year": 1973,
+      "date": "1973-12-19",
+      "election": "1973",
+      "pm": "poul-hartling"
+    },
+    {
+      "year": 1975,
+      "date": "1975-02-13",
+      "election": "1975",
+      "pm": "anker-j-rgensen"
+    },
+    {
+      "year": 1977,
+      "date": "1977-02-15",
+      "election": "1977",
+      "pm": "anker-j-rgensen"
+    },
+    {
+      "year": 1979,
+      "date": "1979-10-23",
+      "election": "1979",
+      "pm": "anker-j-rgensen"
+    },
+    {
+      "year": 1981,
+      "date": "1981-12-08",
+      "election": "1981",
+      "pm": "anker-j-rgensen"
+    },
+    {
+      "year": 1982,
+      "date": "1982-09-10",
+      "election": "1981",
+      "pm": "poul-schluter"
+    },
+    {
+      "year": 1984,
+      "date": "1984-01-10",
+      "election": "1984",
+      "pm": "poul-schluter"
+    },
+    {
+      "year": 1987,
+      "date": "1987-09-08",
+      "election": "1987",
+      "pm": "poul-schluter"
+    },
+    {
+      "year": 1988,
+      "date": "1988-05-10",
+      "election": "1988",
+      "pm": "poul-schluter"
+    },
+    {
+      "year": 1990,
+      "date": "1990-12-12",
+      "election": "1990",
+      "pm": "poul-schluter"
+    },
+    {
+      "year": 1993,
+      "date": "1993-01-25",
+      "election": "1990",
+      "pm": "poul-nyrup-rasmussen"
+    },
+    {
+      "year": 1994,
+      "date": "1994-09-21",
+      "election": "1994",
+      "pm": "poul-nyrup-rasmussen"
+    },
+    {
+      "year": 1998,
+      "date": "1998-03-11",
+      "election": "1998",
+      "pm": "poul-nyrup-rasmussen"
+    },
+    {
+      "year": 2001,
+      "date": "2001-11-27",
+      "election": "2001",
+      "pm": "anders-fogh-rasmussen"
+    },
+    {
+      "year": 2005,
+      "date": "2005-02-08",
+      "election": "2005",
+      "pm": "anders-fogh-rasmussen"
+    },
+    {
+      "year": 2007,
+      "date": "2007-11-13",
+      "election": "2007",
+      "pm": "anders-fogh-rasmussen"
+    },
+    {
+      "year": 2009,
+      "date": "2009-04-05",
+      "election": "2007",
+      "pm": "lars-l-kke-rasmussen"
+    },
+    {
+      "year": 2011,
+      "date": "2011-10-03",
+      "election": "2011",
+      "pm": "helle-thorning-schmidt"
+    },
+    {
+      "year": 2015,
+      "date": "2015-06-28",
+      "election": "2015",
+      "pm": "lars-l-kke-rasmussen"
+    },
+    {
+      "year": 2019,
+      "date": "2019-06-27",
+      "election": "2019",
+      "pm": "mette-frederiksen"
+    },
+    {
+      "year": 2022,
+      "date": "2022-11-01",
+      "election": "2022",
+      "pm": "mette-frederiksen"
+    },
+    {
+      "year": 2026,
+      "date": "2026-03-24",
+      "election": "2026",
+      "pm": "mette-frederiksen"
+    }
+  ],
+  "pms": {
+    "erik-eriksen": {
+      "wiki": "Erik Eriksen",
+      "wikidata": "Q710950",
+      "image": "Erik Eriksen.jpg",
+      "name": {
+        "en": "Erik Eriksen",
+        "da": "Erik Eriksen"
+      }
+    },
+    "hans-hedtoft": {
+      "wiki": "Hans Hedtoft",
+      "wikidata": "Q503087",
+      "image": "Hans hedtoft.jpg",
+      "name": {
+        "en": "Hans Hedtoft",
+        "da": "Hans Hedtoft"
+      }
+    },
+    "h-c-hansen": {
+      "wiki": "H. C. Hansen",
+      "wikidata": "Q721358",
+      "image": "HC Hansen.png",
+      "name": {
+        "en": "H. C. Hansen",
+        "da": "H.C. Hansen"
+      }
+    },
+    "viggo-kampmann": {
+      "wiki": "Viggo Kampmann",
+      "wikidata": "Q918287",
+      "image": "Viggo Kampmann by Elfelt & Co.jpg",
+      "name": {
+        "en": "Viggo Kampmann",
+        "da": "Viggo Kampmann"
+      }
+    },
+    "jens-otto-krag": {
+      "wiki": "Jens Otto Krag",
+      "wikidata": "Q441330",
+      "image": "Jens Otto Krag by Elfelt & Co.jpg",
+      "name": {
+        "en": "Jens Otto Krag",
+        "da": "Jens Otto Krag"
+      }
+    },
+    "hilmar-baunsgaard": {
+      "wiki": "Hilmar Baunsgaard",
+      "wikidata": "Q727237",
+      "image": "Hilmar Baunsgaard by Elfelt & Co.jpg",
+      "name": {
+        "en": "Hilmar Baunsgaard",
+        "da": "Hilmar Baunsgaard"
+      }
+    },
+    "anker-j-rgensen": {
+      "wiki": "Anker Jørgensen",
+      "wikidata": "Q312881",
+      "image": "Anker-jørgensen-cropped.jpg",
+      "name": {
+        "en": "Anker Jørgensen",
+        "da": "Anker Jørgensen"
+      }
+    },
+    "poul-hartling": {
+      "wiki": "Poul Hartling",
+      "wikidata": "Q348901",
+      "image": "Poul Hartling.jpg",
+      "name": {
+        "en": "Poul Hartling",
+        "da": "Poul Hartling"
+      }
+    },
+    "poul-schluter": {
+      "wiki": "Poul Schlüter",
+      "wikidata": "Q327190",
+      "image": "Poul Schluter portrait 2005.jpg",
+      "name": {
+        "en": "Poul Schlüter",
+        "da": "Poul Schlüter"
+      }
+    },
+    "poul-nyrup-rasmussen": {
+      "wiki": "Poul Nyrup Rasmussen",
+      "wikidata": "Q311063",
+      "image": "Poul Nyrup Rasmussen, Danmarks tidigare statsminister, numera EU-parlamentariker, talar vid Nordiska radets session i Stockholm.jpg",
+      "name": {
+        "en": "Poul Nyrup Rasmussen",
+        "da": "Poul Nyrup Rasmussen"
+      }
+    },
+    "anders-fogh-rasmussen": {
+      "wiki": "Anders Fogh Rasmussen",
+      "wikidata": "Q46052",
+      "image": "Anders Fogh Rasmussen by Christian Ursilva.jpg",
+      "name": {
+        "en": "Anders Fogh Rasmussen",
+        "da": "Anders Fogh Rasmussen"
+      }
+    },
+    "lars-l-kke-rasmussen": {
+      "wiki": "Lars Løkke Rasmussen",
+      "wikidata": "Q182397",
+      "image": "Lars Løkke Rasmussen by Christian Ursilva (2025).jpg",
+      "name": {
+        "en": "Lars Løkke Rasmussen",
+        "da": "Lars Løkke Rasmussen"
+      }
+    },
+    "helle-thorning-schmidt": {
+      "wiki": "Helle Thorning-Schmidt",
+      "wikidata": "Q57652",
+      "image": "Helle Thorning-Schmidt at the World Economic Forum in Davos, Switzerland on 17 January 2024 (cropped).jpg",
+      "name": {
+        "en": "Helle Thorning-Schmidt",
+        "da": "Helle Thorning-Schmidt"
+      }
+    },
+    "mette-frederiksen": {
+      "wiki": "Mette Frederiksen",
+      "wikidata": "Q5015",
+      "image": "Mette Frederiksen by Christian Ursilva (2026).jpg",
+      "name": {
+        "en": "Mette Frederiksen",
+        "da": "Mette Frederiksen"
+      }
+    }
+  },
+  "parties": {
+    "Social Democrats (Denmark)": {
+      "key": "social-democrats",
+      "wikidata": "Q212101",
+      "name": {
+        "en": "Social Democrats",
+        "da": "Socialdemokratiet"
+      },
+      "bloc": "centre-left",
+      "color": "#C82518"
+    },
+    "Venstre (Denmark)": {
+      "key": "venstre",
+      "wikidata": "Q217321",
+      "name": {
+        "en": "Venstre",
+        "da": "Venstre"
+      },
+      "bloc": "centre-right",
+      "color": "#01438E"
+    },
+    "Conservative People's Party (Denmark)": {
+      "key": "conservative-people-s-party",
+      "wikidata": "Q902619",
+      "name": {
+        "en": "Conservative People's Party",
+        "da": "Det Konservative Folkeparti"
+      },
+      "bloc": "centre-right",
+      "color": "#6B9249"
+    },
+    "Danish Social Liberal Party": {
+      "key": "danish-social-liberal-party",
+      "wikidata": "Q916161",
+      "name": {
+        "en": "Danish Social Liberal Party",
+        "da": "Radikale Venstre"
+      },
+      "bloc": "centre",
+      "color": "#733280"
+    },
+    "Communist Party of Denmark": {
+      "key": "communist-party-of-denmark",
+      "wikidata": "Q1164324",
+      "name": {
+        "en": "Communist Party of Denmark",
+        "da": "Danmarks Kommunistiske Parti"
+      },
+      "bloc": "far-left",
+      "color": "#A52A2A"
+    },
+    "Justice Party of Denmark": {
+      "key": "justice-party-of-denmark",
+      "wikidata": "Q3771782",
+      "name": {
+        "en": "Justice Party of Denmark",
+        "da": "Retsforbundet"
+      },
+      "bloc": "centre",
+      "color": "#7F3F97"
+    },
+    "Schleswig Party": {
+      "key": "schleswig-party",
+      "wikidata": "Q460139",
+      "name": {
+        "en": "Schleswig Party",
+        "da": "Slesvigsk Parti"
+      },
+      "bloc": "centre",
+      "color": "#F4F410"
+    },
+    "Socialist People's Party (Denmark)": {
+      "key": "socialist-people-s-party",
+      "wikidata": "Q615603",
+      "name": {
+        "en": "Socialist People's Party",
+        "da": "SF"
+      },
+      "bloc": "left",
+      "color": "#eb94d1"
+    },
+    "Independent Party (Denmark)": {
+      "key": "independent-party",
+      "wikidata": "Q1798258",
+      "name": {
+        "en": "Independent Party",
+        "da": "De Uafhængige"
+      },
+      "bloc": "centre-right",
+      "color": "#8091BC"
+    },
+    "Liberal Centre": {
+      "key": "liberal-centre",
+      "wikidata": "Q12324373",
+      "name": {
+        "en": "Liberal Centre",
+        "da": "Liberalt Centrum"
+      },
+      "bloc": "centre",
+      "color": "#00CCA3"
+    },
+    "Left Socialists": {
+      "key": "left-socialists",
+      "wikidata": "Q2569870",
+      "name": {
+        "en": "Left Socialists",
+        "da": "Venstresocialisterne"
+      },
+      "bloc": "far-left",
+      "color": "#E72240"
+    },
+    "Progress Party (Denmark)": {
+      "key": "progress-party",
+      "wikidata": "Q1455237",
+      "name": {
+        "en": "Progress Party",
+        "da": "Fremskridtspartiet"
+      },
+      "bloc": "right",
+      "color": "#FFFF00"
+    },
+    "Centre Democrats (Denmark)": {
+      "key": "centre-democrats",
+      "wikidata": "Q1054386",
+      "name": {
+        "en": "Centre Democrats",
+        "da": "Centrum-Demokraterne"
+      },
+      "bloc": "centre",
+      "color": "#800080"
+    },
+    "Christian Democrats (Denmark)": {
+      "key": "christian-democrats",
+      "wikidata": "Q1789199",
+      "name": {
+        "en": "Christian Democrats",
+        "da": "Kristendemokraterne"
+      },
+      "bloc": "centre",
+      "color": "#53619B"
+    },
+    "Common Course": {
+      "key": "common-course",
+      "wikidata": "Q3355611",
+      "name": {
+        "en": "Common Course",
+        "da": "Fælles Kurs"
+      },
+      "bloc": "far-left",
+      "color": "#AD3801"
+    },
+    "Red–Green Alliance (Denmark)": {
+      "key": "red-green-alliance",
+      "wikidata": "Q25785",
+      "name": {
+        "en": "Red–Green Alliance",
+        "da": "Enhedslisten"
+      },
+      "bloc": "far-left",
+      "color": "#F7660D"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents",
+        "da": "Independent"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Danish People's Party": {
+      "key": "danish-people-s-party",
+      "wikidata": "Q507170",
+      "name": {
+        "en": "Danish People's Party",
+        "da": "Dansk Folkeparti"
+      },
+      "bloc": "right",
+      "color": "#FCD03B"
+    },
+    "Liberal Alliance (Denmark)": {
+      "key": "liberal-alliance",
+      "wikidata": "Q478180",
+      "name": {
+        "en": "Liberal Alliance",
+        "da": "Liberal Alliance"
+      },
+      "bloc": "centre-right",
+      "color": "#3FB2BE"
+    },
+    "The Alternative (Denmark)": {
+      "key": "the-alternative",
+      "wikidata": "Q18042964",
+      "name": {
+        "en": "The Alternative",
+        "da": "Alternativet"
+      },
+      "bloc": "centre-left",
+      "color": "#18942D"
+    },
+    "New Right (Denmark)": {
+      "key": "new-right",
+      "wikidata": "Q23014672",
+      "name": {
+        "en": "New Right",
+        "da": "Nye Borgerlige"
+      },
+      "bloc": "far-right",
+      "color": "#00505B"
+    },
+    "Moderates (Denmark)": {
+      "key": "moderates",
+      "wikidata": "Q107110050",
+      "name": {
+        "en": "Moderates",
+        "da": "Moderaterne"
+      },
+      "bloc": "centre",
+      "color": "#B48CD2"
+    },
+    "Green Left (Denmark)": {
+      "key": "socialist-people-s-party",
+      "wikidata": "Q615603",
+      "name": {
+        "en": "Green Left",
+        "da": "SF"
+      },
+      "bloc": "far-left",
+      "color": "#eb94d1"
+    },
+    "Denmark Democrats": {
+      "key": "denmark-democrats",
+      "wikidata": "Q112677506",
+      "name": {
+        "en": "Denmark Democrats",
+        "da": "Danmarksdemokraterne"
+      },
+      "bloc": "right",
+      "color": "#668DD1"
+    },
+    "Citizens' Party (Denmark)": {
+      "key": "citizens-party",
+      "wikidata": "Q131933143",
+      "name": {
+        "en": "Citizens' Party",
+        "da": "Borgernes Parti"
+      },
+      "bloc": "centre-right",
+      "color": "#2B72FD"
+    }
+  }
+}

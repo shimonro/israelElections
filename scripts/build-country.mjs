@@ -123,6 +123,23 @@ const data = {
     .filter(([key]) => pms[key])
     .map(([key, c]) => `${source.pms[key]?.name?.en ?? key}: ${c.author}, ${c.license}, via Wikimedia Commons`),
 }
+// Wikidata lists every official language, but some have few translated names (Belarusian for
+// Poland, Ndebele for South Africa). Keep a language only when it gives at least 40% of the
+// parties a name different from the English one; the others would show English names under a language switch.
+const named = [...new Map(terms.flatMap((t) => t.results.map((r) => [r.id, r.name]))).values()]
+const keep = source.languages.filter((l) => l === 'en' || named.filter((n) => n[l] && n[l] !== n.en).length >= 0.4 * named.length)
+const dropped = source.languages.filter((l) => !keep.includes(l))
+if (dropped.length) console.log(`note: dropped ${dropped.join(', ')} from languages: too few names are translated`)
+// Names in a language that is not kept (dropped here, or removed from source.languages) go too.
+const strip = (o) => {
+  if (Array.isArray(o)) return o.forEach(strip)
+  if (!o || typeof o !== 'object') return
+  const keys = Object.keys(o)
+  if (keys.length && keys.every((k) => /^[a-z]{2,3}$/.test(k))) for (const k of keys) if (!keep.includes(k)) delete o[k]
+  else Object.values(o).forEach(strip)
+}
+strip(data)
+data.meta.languages = keep
 mkdirSync(`src/countries/${code}`, { recursive: true })
 writeFileSync(`src/countries/${code}/data.json`, JSON.stringify(data, null, 1) + '\n')
 writeFileSync(`src/countries/${code}/meta.json`, JSON.stringify(metaOf(data)) + '\n')

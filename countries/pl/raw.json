@@ -1,0 +1,630 @@
+{
+ "results": {
+  "1991": {
+   "wiki": "1991 Polish parliamentary election",
+   "date": "1991-10-27",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Union",
+     "link": "Democratic Union (Poland)",
+     "seats": 62
+    },
+    {
+     "name": "Democratic Left Alliance",
+     "link": "Democratic Left Alliance (Poland)",
+     "seats": 60
+    },
+    {
+     "name": "Catholic Electoral Action",
+     "link": "Catholic Electoral Action",
+     "seats": 49
+    },
+    {
+     "name": "Centre Civic Alliance",
+     "link": "Centre Civic Alliance",
+     "seats": 44
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 48
+    },
+    {
+     "name": "Confederation of Independent Poland",
+     "link": "Confederation of Independent Poland",
+     "seats": 46
+    },
+    {
+     "name": "Liberal Democratic Congress",
+     "link": "Liberal Democratic Congress",
+     "seats": 37
+    },
+    {
+     "name": "Peasants' Agreement",
+     "link": "Peasants' Agreement",
+     "seats": 28
+    },
+    {
+     "name": "Solidarity",
+     "link": "Solidarity Citizens' Committee",
+     "seats": 27
+    },
+    {
+     "name": "Polish Beer-Lovers' Party",
+     "link": "Polish Beer-Lovers' Party",
+     "seats": 16
+    },
+    {
+     "name": "Christian Democracy",
+     "link": "Christian Democracy (Poland)",
+     "seats": 5
+    },
+    {
+     "name": "Real Politics Union",
+     "link": "Real Politics Union",
+     "seats": 3
+    },
+    {
+     "name": "Labour Solidarity",
+     "link": "Labour Solidarity",
+     "seats": 4
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Alliance of Democrats (Poland)",
+     "seats": 1
+    },
+    {
+     "name": "German Minority Electoral Committee",
+     "link": "German Minority Electoral Committee",
+     "seats": 7
+    },
+    {
+     "name": "Party of Christian Democrats",
+     "link": "Party of Christian Democrats",
+     "seats": 4
+    },
+    {
+     "name": "Party X",
+     "link": "Party X",
+     "seats": 3
+    },
+    {
+     "name": "Democratic-Social Movement",
+     "link": "Democratic-Social Movement (Poland)",
+     "seats": 1
+    },
+    {
+     "name": "Ludowe Porozumienie Wyborcze \"Piast\"",
+     "link": "Ludowe Porozumienie Wyborcze \"Piast\"",
+     "seats": 1,
+     "parts": [
+      "Polish People's Party",
+      "Polish People's Party",
+      "Tarnów Voivodeship"
+     ]
+    },
+    {
+     "name": "Silesian Autonomy Movement",
+     "link": "Silesian Autonomy Movement",
+     "seats": 2
+    },
+    {
+     "name": "Solidarni z Prezydentem",
+     "link": "Catholic Electoral Action",
+     "seats": 1
+    },
+    {
+     "name": "Związek Podhalan &#91;pl&#93;",
+     "link": "Związek Podhalan",
+     "seats": 1
+    },
+    {
+     "name": "Polish Western Union",
+     "link": "Polish Western Union",
+     "seats": 4,
+     "parts": [
+      "Confederation of Independent Poland",
+      "Confederation of Independent Poland"
+     ]
+    },
+    {
+     "name": "Social Democratic Union of Greater Poland &#91;pl&#93;",
+     "link": "Social Democratic Union of Greater Poland",
+     "seats": 1
+    },
+    {
+     "name": "Jedności Ludowej",
+     "link": "Polish People's Party",
+     "seats": 1
+    },
+    {
+     "name": "Orthodox Electoral Committee",
+     "link": "Eugeniusz Czykwin",
+     "seats": 1
+    },
+    {
+     "name": "\"Solidarność 80\" &#91;pl&#93;",
+     "link": "Solidarność 80",
+     "seats": 1
+    },
+    {
+     "name": "Unia Wielkopolan &#91;pl&#93;",
+     "link": "Unia Wielkopolan",
+     "seats": 1
+    },
+    {
+     "name": "Alliance of Women Against the Hardships of Life",
+     "link": "Confederation of Independent Poland",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "1993": {
+   "wiki": "1993 Polish parliamentary election",
+   "date": "1993-09-19",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democracy of the Republic of Poland",
+     "link": "Social Democracy of the Republic of Poland",
+     "seats": 77
+    },
+    {
+     "name": "All-Poland Alliance of Trade Unions",
+     "link": "All-Poland Alliance of Trade Unions",
+     "seats": 25
+    },
+    {
+     "name": "Democratic Union of Women &#91;pl&#93;",
+     "link": "Demokratyczna Unia Kobiet",
+     "seats": 2
+    },
+    {
+     "name": "Polish Socialist Party",
+     "link": "Polish Socialist Party",
+     "seats": 4
+    },
+    {
+     "name": "Polish Socialist Youth Union",
+     "link": "Polish Socialist Youth Union",
+     "seats": 1
+    },
+    {
+     "name": "Independents and others",
+     "link": "Independents and others",
+     "seats": 62
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 132
+    },
+    {
+     "name": "Democratic Union",
+     "link": "Democratic Union (Poland)",
+     "seats": 74
+    },
+    {
+     "name": "Labour Union",
+     "link": "Labour Union (Poland)",
+     "seats": 41
+    },
+    {
+     "name": "Confederation of Independent Poland",
+     "link": "Confederation of Independent Poland",
+     "seats": 11
+    },
+    {
+     "name": "Independents and others",
+     "link": "Independents and others",
+     "seats": 11
+    },
+    {
+     "name": "Nonpartisan Bloc for Support of Reforms",
+     "link": "Nonpartisan Bloc for Support of Reforms",
+     "seats": 16
+    },
+    {
+     "name": "German Minority of Silesian Opole",
+     "link": "German Minority Electoral Committee",
+     "seats": 3
+    },
+    {
+     "name": "Social-Cultural Association of Germans - DFK &#91;pl&#93;",
+     "link": "Towarzystwo Społeczno-Kulturalne Niemców na Śląsku Opolskim",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "1997": {
+   "wiki": "1997 Polish parliamentary election",
+   "date": "1997-09-21",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Solidarity Electoral Action",
+     "link": "Solidarity Electoral Action",
+     "seats": 201
+    },
+    {
+     "name": "Democratic Left Alliance",
+     "link": "Democratic Left Alliance (Poland)",
+     "seats": 164
+    },
+    {
+     "name": "Freedom Union",
+     "link": "Freedom Union (Poland)",
+     "seats": 60
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 27
+    },
+    {
+     "name": "Movement for Reconstruction of Poland",
+     "link": "Movement for Reconstruction of Poland",
+     "seats": 6
+    },
+    {
+     "name": "German Minority Electoral Committee",
+     "link": "German Minority Electoral Committee",
+     "seats": 2
+    }
+   ],
+   "chamber": null
+  },
+  "2001": {
+   "wiki": "2001 Polish parliamentary election",
+   "date": "2001-09-23",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Left Alliance – Labour Union",
+     "link": "Democratic Left Alliance – Labour Union",
+     "seats": 216
+    },
+    {
+     "name": "Civic Platform",
+     "link": "Civic Platform",
+     "seats": 65
+    },
+    {
+     "name": "Self-Defence of the Republic of Poland",
+     "link": "Self-Defence of the Republic of Poland",
+     "seats": 53
+    },
+    {
+     "name": "Law and Justice",
+     "link": "Law and Justice",
+     "seats": 44
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 42
+    },
+    {
+     "name": "League of Polish Families",
+     "link": "League of Polish Families",
+     "seats": 38
+    },
+    {
+     "name": "German Minority",
+     "link": "German Minority Electoral Committee",
+     "seats": 2
+    }
+   ],
+   "chamber": null
+  },
+  "2005": {
+   "wiki": "2005 Polish parliamentary election",
+   "date": "2005-09-25",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Law and Justice",
+     "link": "Law and Justice (Poland)",
+     "seats": 155
+    },
+    {
+     "name": "Civic Platform",
+     "link": "Civic Platform",
+     "seats": 133
+    },
+    {
+     "name": "Self-Defence of the Republic of Poland",
+     "link": "Self-Defence of the Republic of Poland",
+     "seats": 56
+    },
+    {
+     "name": "Democratic Left Alliance",
+     "link": "Democratic Left Alliance (Poland)",
+     "seats": 55
+    },
+    {
+     "name": "League of Polish Families",
+     "link": "League of Polish Families",
+     "seats": 34
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 25
+    },
+    {
+     "name": "German Minority Electoral Committee",
+     "link": "German Minority Electoral Committee",
+     "seats": 2
+    }
+   ],
+   "chamber": null
+  },
+  "2007": {
+   "wiki": "2007 Polish parliamentary election",
+   "date": "2007-10-21",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civic Platform",
+     "link": "Civic Platform",
+     "seats": 209
+    },
+    {
+     "name": "Law and Justice",
+     "link": "Law and Justice (Poland)",
+     "seats": 166
+    },
+    {
+     "name": "Left and Democrats",
+     "link": "Left and Democrats",
+     "seats": 53
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 31
+    },
+    {
+     "name": "German Minority Electoral Committee",
+     "link": "German Minority Electoral Committee",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2011": {
+   "wiki": "2011 Polish parliamentary election",
+   "date": "2011-10-09",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civic Platform",
+     "link": "Civic Platform",
+     "seats": 207
+    },
+    {
+     "name": "Law and Justice",
+     "link": "Law and Justice (Poland)",
+     "seats": 157
+    },
+    {
+     "name": "Palikot's Movement",
+     "link": "Your Movement",
+     "seats": 40
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 28
+    },
+    {
+     "name": "Democratic Left Alliance",
+     "link": "Democratic Left Alliance (Poland)",
+     "seats": 27
+    },
+    {
+     "name": "German Minority Electoral Committee",
+     "link": "German Minority Electoral Committee",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2015": {
+   "wiki": "2015 Polish parliamentary election",
+   "date": "2015-10-25",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "United Right",
+     "link": "United Right (Poland)",
+     "seats": 235
+    },
+    {
+     "name": "Civic Platform",
+     "link": "Civic Platform",
+     "seats": 138
+    },
+    {
+     "name": "Kukiz'15",
+     "link": "Kukiz'15",
+     "seats": 42
+    },
+    {
+     "name": "Modern",
+     "link": "Modern (political party)",
+     "seats": 28
+    },
+    {
+     "name": "Polish People's Party",
+     "link": "Polish People's Party",
+     "seats": 16
+    },
+    {
+     "name": "German Minority Electoral Committee",
+     "link": "German Minority Electoral Committee",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2019": {
+   "wiki": "2019 Polish parliamentary election",
+   "date": "2019-10-13",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Law and Justice",
+     "link": "Law and Justice (Poland)",
+     "seats": 235
+    },
+    {
+     "name": "Civic Coalition",
+     "link": "Civic Coalition (Poland)",
+     "seats": 134
+    },
+    {
+     "name": "The Left",
+     "link": "The Left (Poland)",
+     "seats": 49
+    },
+    {
+     "name": "Polish Coalition",
+     "link": "Polish Coalition",
+     "seats": 30
+    },
+    {
+     "name": "Confederation Liberty and Independence",
+     "link": "Confederation Liberty and Independence",
+     "seats": 11
+    },
+    {
+     "name": "German Minority",
+     "link": "German Minority Electoral Committee",
+     "seats": 1
+    }
+   ],
+   "chamber": null
+  },
+  "2023": {
+   "wiki": "2023 Polish parliamentary election",
+   "date": "2023-10-15",
+   "seats": 460,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "United Right",
+     "link": "United Right (Poland)",
+     "seats": 194
+    },
+    {
+     "name": "Civic Coalition",
+     "link": "Civic Coalition (Poland)",
+     "seats": 157
+    },
+    {
+     "name": "Third Way",
+     "link": "Third Way (Poland)",
+     "seats": 65
+    },
+    {
+     "name": "The Left",
+     "link": "The Left (Poland)",
+     "seats": 26
+    },
+    {
+     "name": "Confederation Liberty and Independence",
+     "link": "Confederation Liberty and Independence",
+     "seats": 18
+    }
+   ],
+   "chamber": null
+  }
+ },
+ "credits": {
+  "hanna-suchocka": {
+   "file": "Hanna Suchocka 2024.jpg",
+   "author": "Adrian Grycuk",
+   "license": "CC BY 3.0 pl"
+  },
+  "jan-olszewski": {
+   "file": "Jan Olszewski(3).JPG",
+   "author": "Paweł Zienowicz Sp5uhe",
+   "license": "Public domain"
+  },
+  "jozef-oleksy": {
+   "file": "Józef Oleksy 2012.jpg",
+   "author": "© European Union - Source : EP",
+   "license": "European Parliament"
+  },
+  "waldemar-pawlak": {
+   "file": "Waldemar Pawlak (2015).jpg",
+   "author": "KG PSP",
+   "license": "CC BY 2.0"
+  },
+  "w-odzimierz-cimoszewicz": {
+   "file": "Włodzimierz Cimoszewicz 2024 (cropped3).jpg",
+   "author": "Konrad Laskowski / MSZ",
+   "license": "CC BY 3.0 pl"
+  },
+  "jerzy-buzek": {
+   "file": "Jerzy Buzek, 2010.JPG",
+   "author": "Euku",
+   "license": "CC BY-SA 3.0"
+  },
+  "leszek-miller": {
+   "file": "Leszek Miller Sejm 2015 02.JPG",
+   "author": "Adrian Grycuk",
+   "license": "CC BY-SA 3.0 pl"
+  },
+  "marek-belka": {
+   "file": "Marek Belka NBP.jpg",
+   "author": "NBP (Publication under CC License with the consent of NBP)",
+   "license": "CC BY-SA 2.0"
+  },
+  "jaros-aw-kaczynski": {
+   "file": "Jarosław Kaczyński, 15 March 2022 (cropped).jpg",
+   "author": "President Of Ukraine from Україна",
+   "license": "Public domain"
+  },
+  "donald-tusk": {
+   "file": "Premier Donald Tusk KPRM.jpg",
+   "author": "The Chancellery of the Prime Minister of the Republic of Poland",
+   "license": "CC BY 3.0 pl"
+  },
+  "kazimierz-marcinkiewicz": {
+   "file": "Radosław Sikorski i Kazimierz Marcinkiewicz (2011) (cropped).jpg",
+   "author": "Platforma Obywatelska RP",
+   "license": "CC BY-SA 2.0"
+  },
+  "ewa-kopacz": {
+   "file": "Ewa Kopacz - Konwencja PO (cropped).jpg",
+   "author": "Platforma Obywatelska RP from Polska",
+   "license": "CC BY-SA 2.0"
+  },
+  "beata-szyd-o": {
+   "file": "Beata Szydło MEP (2024).jpg",
+   "author": "© European Union 2024 - Source : EP",
+   "license": "European Parliament"
+  },
+  "mateusz-morawiecki": {
+   "file": "Mateusz Morawiecki 2023.jpg",
+   "author": "Kancelaria Premiera",
+   "license": "Public domain"
+  }
+ }
+}

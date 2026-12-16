@@ -1,0 +1,579 @@
+{
+  "code": "ee",
+  "slug": "estonia",
+  "name": {
+    "en": "Estonia",
+    "et": "Eesti"
+  },
+  "languages": [
+    "en",
+    "et"
+  ],
+  "from": 1992,
+  "wikidata": "Q191",
+  "office": "Q737115",
+  "chamber": {
+    "en": "Riigikogu",
+    "et": "Riigikogu"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "et": "Eesti peaminister"
+  },
+  "blocs": [
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "et": "vasaktsenter"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "et": "tsentrism"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "et": "Parempoolsus"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2023_Estonian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1992,
+      "wiki": "1992 Estonian parliamentary election",
+      "date": "1992-09-20",
+      "key": "1992"
+    },
+    {
+      "year": 1995,
+      "wiki": "1995 Estonian parliamentary election",
+      "date": "1995-03-05",
+      "key": "1995"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 Estonian parliamentary election",
+      "date": "1999-03-07",
+      "key": "1999"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Estonian parliamentary election",
+      "date": "2003-03-02",
+      "key": "2003"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Estonian parliamentary election",
+      "date": "2007-03-04",
+      "key": "2007"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Estonian parliamentary election",
+      "date": "2011-03-06",
+      "key": "2011"
+    },
+    {
+      "year": 2015,
+      "wiki": "2015 Estonian parliamentary election",
+      "date": "2015-03-01",
+      "key": "2015"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Estonian parliamentary election",
+      "date": "2019-03-03",
+      "key": "2019"
+    },
+    {
+      "year": 2023,
+      "wiki": "2023 Estonian parliamentary election",
+      "date": "2023-03-05",
+      "key": "2023"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1992,
+      "date": "1992-10-21",
+      "election": "1992",
+      "pm": "mart-laar"
+    },
+    {
+      "year": 1994,
+      "date": "1994-11-08",
+      "election": "1992",
+      "pm": "andres-tarand"
+    },
+    {
+      "year": 1995,
+      "date": "1995-04-17",
+      "election": "1995",
+      "pm": "tiit-vahi"
+    },
+    {
+      "year": 1997,
+      "date": "1997-03-17",
+      "election": "1995",
+      "pm": "mart-siimann"
+    },
+    {
+      "year": 1999,
+      "date": "1999-03-25",
+      "election": "1999",
+      "pm": "mart-laar"
+    },
+    {
+      "year": 2002,
+      "date": "2002-01-28",
+      "election": "1999",
+      "pm": "siim-kallas"
+    },
+    {
+      "year": 2003,
+      "date": "2003-04-10",
+      "election": "2003",
+      "pm": "juhan-parts"
+    },
+    {
+      "year": 2005,
+      "date": "2005-04-13",
+      "election": "2003",
+      "pm": "andrus-ansip"
+    },
+    {
+      "year": 2007,
+      "date": "2007-03-04",
+      "election": "2007",
+      "pm": "andrus-ansip"
+    },
+    {
+      "year": 2011,
+      "date": "2011-03-06",
+      "election": "2011",
+      "pm": "andrus-ansip"
+    },
+    {
+      "year": 2014,
+      "date": "2014-03-26",
+      "election": "2011",
+      "pm": "taavi-roivas"
+    },
+    {
+      "year": 2015,
+      "date": "2015-03-01",
+      "election": "2015",
+      "pm": "taavi-roivas"
+    },
+    {
+      "year": 2016,
+      "date": "2016-11-23",
+      "election": "2015",
+      "pm": "juri-ratas"
+    },
+    {
+      "year": 2019,
+      "date": "2019-03-03",
+      "election": "2019",
+      "pm": "juri-ratas"
+    },
+    {
+      "year": 2021,
+      "date": "2021-01-26",
+      "election": "2019",
+      "pm": "kaja-kallas"
+    },
+    {
+      "year": 2023,
+      "date": "2023-03-05",
+      "election": "2023",
+      "pm": "kaja-kallas"
+    },
+    {
+      "year": 2024,
+      "date": "2024-07-22",
+      "election": "2023",
+      "pm": "kristen-michal"
+    }
+  ],
+  "pms": {
+    "mart-laar": {
+      "wiki": "Mart Laar",
+      "wikidata": "Q307473",
+      "image": "Mart Laar.png",
+      "name": {
+        "en": "Mart Laar",
+        "et": "Mart Laar"
+      }
+    },
+    "andres-tarand": {
+      "wiki": "Andres Tarand",
+      "wikidata": "Q463099",
+      "image": "Andres Tarand 12.4.2012.jpg",
+      "name": {
+        "en": "Andres Tarand",
+        "et": "Andres Tarand"
+      }
+    },
+    "tiit-vahi": {
+      "wiki": "Tiit Vähi",
+      "wikidata": "Q725427",
+      "image": "Tiit Vähi, poliitik ja ettevõtja 13.jpg",
+      "name": {
+        "en": "Tiit Vähi",
+        "et": "Tiit Vähi"
+      }
+    },
+    "mart-siimann": {
+      "wiki": "Mart Siimann",
+      "wikidata": "Q470939",
+      "image": "Siimann Mart.IMG 2960.JPG",
+      "name": {
+        "en": "Mart Siimann",
+        "et": "Mart Siimann"
+      }
+    },
+    "siim-kallas": {
+      "wiki": "Siim Kallas",
+      "wikidata": "Q156469",
+      "image": "Kallas EC Portrait 2010.jpg",
+      "name": {
+        "en": "Siim Kallas",
+        "et": "Siim Kallas"
+      }
+    },
+    "juhan-parts": {
+      "wiki": "Juhan Parts",
+      "wikidata": "Q312894",
+      "image": "RK Juhan Parts.jpg",
+      "name": {
+        "en": "Juhan Parts",
+        "et": "Juhan Parts"
+      }
+    },
+    "andrus-ansip": {
+      "wiki": "Andrus Ansip",
+      "wikidata": "Q57640",
+      "image": "Andrus Ansip 2022 (cropped).jpg",
+      "name": {
+        "en": "Andrus Ansip",
+        "et": "Andrus Ansip"
+      }
+    },
+    "taavi-roivas": {
+      "wiki": "Taavi Rõivas",
+      "wikidata": "Q3785077",
+      "image": "RE Taavi Rõivas.jpg",
+      "name": {
+        "en": "Taavi Rõivas",
+        "et": "Taavi Rõivas"
+      }
+    },
+    "juri-ratas": {
+      "wiki": "Jüri Ratas",
+      "wikidata": "Q2621730",
+      "image": "Jüri Ratas 2017-05-25 (cropped).jpg",
+      "name": {
+        "en": "Jüri Ratas",
+        "et": "Jüri Ratas"
+      }
+    },
+    "kaja-kallas": {
+      "wiki": "Kaja Kallas",
+      "wikidata": "Q11869065",
+      "image": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+      "name": {
+        "en": "Kaja Kallas",
+        "et": "Kaja Kallas"
+      }
+    },
+    "kristen-michal": {
+      "wiki": "Kristen Michal",
+      "wikidata": "Q1789192",
+      "image": "Kristen Michal in 2024 (cropped).jpg",
+      "name": {
+        "en": "Kristen Michal",
+        "et": "Kristen Michal"
+      }
+    }
+  },
+  "parties": {
+    "Pro Patria National Coalition Party": {
+      "key": "pro-patria-national-coalition-party",
+      "wikidata": "Q3896837",
+      "name": {
+        "en": "Pro Patria National Coalition Party",
+        "et": "Rahvuslik Koonderakond Isamaa"
+      },
+      "bloc": "centre-right",
+      "color": "#014F9A"
+    },
+    "Safe Home (Estonia)": {
+      "key": "safe-home",
+      "wikidata": "Q1370312",
+      "name": {
+        "en": "Safe Home",
+        "et": "Eesti Koonderakond"
+      },
+      "bloc": "centre",
+      "color": "#FFA500"
+    },
+    "Popular Front of Estonia": {
+      "key": "popular-front-of-estonia",
+      "wikidata": "Q599281",
+      "name": {
+        "en": "Popular Front of Estonia",
+        "et": "Eestimaa Rahvarinne"
+      },
+      "bloc": "centre-left",
+      "color": "#0d4abd"
+    },
+    "Moderates (ESDP–EMK)": {
+      "key": "moderates",
+      "name": {
+        "en": "Moderates"
+      },
+      "bloc": "centre-left"
+    },
+    "Estonian National Independence Party": {
+      "key": "estonian-national-independence-party",
+      "wikidata": "Q2634590",
+      "name": {
+        "en": "Estonian National Independence Party",
+        "et": "Eesti Rahvusliku Sõltumatuse Partei"
+      },
+      "bloc": "right"
+    },
+    "Independent Royalist Party of Estonia": {
+      "key": "independent-royalist-party-of-estonia",
+      "wikidata": "Q42710752",
+      "name": {
+        "en": "Independent Royalist Party of Estonia",
+        "et": "Sõltumatud Kuningriiklased"
+      },
+      "bloc": "other",
+      "color": "#800a80"
+    },
+    "Estonian Citizen": {
+      "key": "estonian-citizen",
+      "name": {
+        "en": "Estonian Citizen"
+      },
+      "bloc": "right"
+    },
+    "Estonian Greens": {
+      "key": "estonian-greens",
+      "wikidata": "Q1295694",
+      "name": {
+        "en": "Estonian Greens",
+        "et": "Erakond Eestimaa Rohelised"
+      },
+      "bloc": "centre-left",
+      "color": "#96C93D"
+    },
+    "Estonian Entrepreneurs' Party": {
+      "key": "estonian-entrepreneurs-party",
+      "name": {
+        "en": "Estonian Entrepreneurs' Party"
+      },
+      "bloc": "centre-right"
+    },
+    "Coalition Party and Country Union": {
+      "key": "coalition-party-and-country-union",
+      "name": {
+        "en": "Coalition Party and Country Union"
+      },
+      "bloc": "centre"
+    },
+    "Estonian Reform Party": {
+      "key": "estonian-reform-party",
+      "wikidata": "Q738947",
+      "name": {
+        "en": "Estonian Reform Party",
+        "et": "Eesti Reformierakond"
+      },
+      "bloc": "centre-right",
+      "color": "#FFE200"
+    },
+    "Estonian Centre Party": {
+      "key": "estonian-centre-party",
+      "wikidata": "Q928652",
+      "name": {
+        "en": "Estonian Centre Party",
+        "et": "Eesti Keskerakond"
+      },
+      "bloc": "centre",
+      "color": "#007557"
+    },
+    "RKEI and ERSP": {
+      "key": "rkei-and-ersp",
+      "name": {
+        "en": "RKEI and ERSP"
+      },
+      "bloc": "right"
+    },
+    "Our Home is Estonia (EÜR–VEE)": {
+      "key": "our-home-is-estonia",
+      "name": {
+        "en": "Our Home is Estonia"
+      },
+      "bloc": "other"
+    },
+    "People's Party of Republicans and Conservatives": {
+      "key": "people-s-party-of-republicans-and-conservatives",
+      "wikidata": "Q3896796",
+      "name": {
+        "en": "People's Party of Republicans and Conservatives",
+        "et": "Vabariiklaste ja Konservatiivide Rahvaerakond"
+      },
+      "bloc": "right"
+    },
+    "Pro Patria Union": {
+      "key": "pro-patria-union",
+      "wikidata": "Q1428217",
+      "name": {
+        "en": "Pro Patria Union",
+        "et": "Isamaaliit"
+      },
+      "bloc": "right",
+      "color": "#014F9A"
+    },
+    "Social Democratic Party (Estonia)": {
+      "key": "social-democratic-party",
+      "wikidata": "Q913551",
+      "name": {
+        "en": "Social Democratic Party",
+        "et": "Sotsiaaldemokraatlik Erakond"
+      },
+      "bloc": "centre-left",
+      "color": "#E10600"
+    },
+    "Estonian Coalition Party": {
+      "key": "safe-home",
+      "wikidata": "Q1370312",
+      "name": {
+        "en": "Estonian Coalition Party",
+        "et": "Eesti Koonderakond"
+      },
+      "bloc": "centre",
+      "color": "#f0953a"
+    },
+    "People's Union of Estonia": {
+      "key": "people-s-union-of-estonia",
+      "wikidata": "Q774470",
+      "name": {
+        "en": "People's Union of Estonia",
+        "et": "Eestimaa Rahvaliit"
+      },
+      "bloc": "centre",
+      "color": "#F5B453"
+    },
+    "Constitution Party (Estonia)": {
+      "key": "constitution-party",
+      "wikidata": "Q652831",
+      "name": {
+        "en": "Constitution Party",
+        "et": "Konstitutsioonierakond"
+      },
+      "bloc": "centre",
+      "color": "#E56509"
+    },
+    "Res Publica Party": {
+      "key": "res-publica-party",
+      "wikidata": "Q1471814",
+      "name": {
+        "en": "Res Publica Party",
+        "et": "Erakond Res Publica"
+      },
+      "bloc": "centre-right",
+      "color": "#04427C"
+    },
+    "Pro Patria and Res Publica Union": {
+      "key": "pro-patria-and-res-publica-union",
+      "wikidata": "Q163347",
+      "name": {
+        "en": "Pro Patria and Res Publica Union",
+        "et": "Erakond Isamaa"
+      },
+      "bloc": "centre-right",
+      "color": "#003096"
+    },
+    "Estonian Free Party": {
+      "key": "estonian-free-party",
+      "wikidata": "Q19276353",
+      "name": {
+        "en": "Estonian Free Party",
+        "et": "Eesti Vabaerakond"
+      },
+      "bloc": "centre-right",
+      "color": "#0086CF"
+    },
+    "Conservative People's Party of Estonia": {
+      "key": "conservative-people-s-party-of-estonia",
+      "wikidata": "Q794028",
+      "name": {
+        "en": "Conservative People's Party of Estonia",
+        "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+      },
+      "bloc": "far-right",
+      "color": "#0063AF"
+    },
+    "Isamaa": {
+      "key": "pro-patria-and-res-publica-union",
+      "wikidata": "Q163347",
+      "name": {
+        "en": "Isamaa",
+        "et": "Erakond Isamaa"
+      },
+      "bloc": "centre-right",
+      "color": "#009CE2"
+    },
+    "Estonia 200": {
+      "key": "estonia-200",
+      "wikidata": "Q56249403",
+      "name": {
+        "en": "Estonia 200",
+        "et": "Erakond Eesti 200"
+      },
+      "bloc": "centre",
+      "color": "#06778D"
+    }
+  }
+}

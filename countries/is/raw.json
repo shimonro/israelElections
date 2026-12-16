@@ -1,0 +1,518 @@
+{
+ "results": {
+  "1991": {
+   "wiki": "1991 Icelandic parliamentary election",
+   "date": "1991-04-20",
+   "seats": 42,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 34
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 15
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Iceland)",
+     "seats": 10
+    },
+    {
+     "name": "People's Alliance",
+     "link": "People's Alliance (Iceland)",
+     "seats": 10
+    },
+    {
+     "name": "Women's List",
+     "link": "Women's List",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "1995": {
+   "wiki": "1995 Icelandic parliamentary election",
+   "date": "1995-04-08",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 25
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 15
+    },
+    {
+     "name": "People's Alliance",
+     "link": "People's Alliance (Iceland)",
+     "seats": 9
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Iceland)",
+     "seats": 7
+    },
+    {
+     "name": "National Awakening",
+     "link": "National Awakening (Iceland)",
+     "seats": 4
+    },
+    {
+     "name": "Women's List",
+     "link": "Women's List",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "1999": {
+   "wiki": "1999 Icelandic parliamentary election",
+   "date": "1999-05-08",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 26
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 17
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 12
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 6
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Iceland)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Icelandic parliamentary election",
+   "date": "2003-05-10",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 22
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 20
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 12
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 5
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Iceland)",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Icelandic parliamentary election",
+   "date": "2007-05-12",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 25
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 18
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 9
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 7
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Iceland)",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2009": {
+   "wiki": "2009 Icelandic parliamentary election",
+   "date": "2009-04-25",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 20
+    },
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 16
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 14
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 9
+    },
+    {
+     "name": "Citizens' Movement",
+     "link": "Citizens' Movement (Iceland)",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Icelandic parliamentary election",
+   "date": "2013-04-27",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 19
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 19
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 9
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 7
+    },
+    {
+     "name": "Bright Future",
+     "link": "Bright Future (Iceland)",
+     "seats": 6
+    },
+    {
+     "name": "Pirate Party",
+     "link": "Pirate Party (Iceland)",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2016": {
+   "wiki": "2016 Icelandic parliamentary election",
+   "date": "2016-10-29",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 21
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 10
+    },
+    {
+     "name": "Pirate Party",
+     "link": "Pirate Party (Iceland)",
+     "seats": 10
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 8
+    },
+    {
+     "name": "Viðreisn",
+     "link": "Viðreisn",
+     "seats": 7
+    },
+    {
+     "name": "Bright Future",
+     "link": "Bright Future (Iceland)",
+     "seats": 4
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Icelandic parliamentary election",
+   "date": "2017-10-28",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 16
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 11
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 7
+    },
+    {
+     "name": "Centre Party",
+     "link": "Centre Party (Iceland)",
+     "seats": 7
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 8
+    },
+    {
+     "name": "Pirate Party",
+     "link": "Pirate Party (Iceland)",
+     "seats": 6
+    },
+    {
+     "name": "People's Party",
+     "link": "People's Party (Iceland)",
+     "seats": 4
+    },
+    {
+     "name": "Viðreisn",
+     "link": "Viðreisn",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Icelandic parliamentary election",
+   "date": "2021-09-25",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 16
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 13
+    },
+    {
+     "name": "Left-Green Movement",
+     "link": "Left-Green Movement",
+     "seats": 8
+    },
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 6
+    },
+    {
+     "name": "People's Party",
+     "link": "People's Party (Iceland)",
+     "seats": 6
+    },
+    {
+     "name": "Pirate Party",
+     "link": "Pirate Party (Iceland)",
+     "seats": 6
+    },
+    {
+     "name": "Viðreisn",
+     "link": "Viðreisn",
+     "seats": 5
+    },
+    {
+     "name": "Centre Party",
+     "link": "Centre Party (Iceland)",
+     "seats": 3
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Icelandic parliamentary election",
+   "date": "2024-11-30",
+   "seats": 63,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democratic Alliance",
+     "link": "Social Democratic Alliance",
+     "seats": 15
+    },
+    {
+     "name": "Independence Party",
+     "link": "Independence Party (Iceland)",
+     "seats": 14
+    },
+    {
+     "name": "Viðreisn",
+     "link": "Viðreisn",
+     "seats": 11
+    },
+    {
+     "name": "People's Party",
+     "link": "People's Party (Iceland)",
+     "seats": 10
+    },
+    {
+     "name": "Centre Party",
+     "link": "Centre Party (Iceland)",
+     "seats": 8
+    },
+    {
+     "name": "Progressive Party",
+     "link": "Progressive Party (Iceland)",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Althing",
+    "text": "Althing"
+   }
+  }
+ },
+ "credits": {
+  "steingrimur-hermannsson": {
+   "file": "Visit of Steingrimur Hermannsson, Icelandic Prime Minister, to the CEC (cropped).jpg",
+   "author": "EC",
+   "license": "CC BY 4.0"
+  },
+  "davi-oddsson": {
+   "file": "Davíð Oddsson 2001.jpg",
+   "author": "Photographer: Christian Lambiotte",
+   "license": "CC BY 4.0"
+  },
+  "halldor-asgrimsson": {
+   "file": "Halldor.jpg",
+   "author": "Magnus Fröderberg",
+   "license": "CC BY 2.5 dk"
+  },
+  "geir-haarde": {
+   "file": "Islands stasminister Geir H. Haarde under presskonferens vid globaliseringsmotet i Riksgransen 2008-04-09.jpg",
+   "author": "Johannes Jansson",
+   "license": "CC BY 2.5 dk"
+  },
+  "johanna-sigur-ardottir": {
+   "file": "Johanna sigurdardottir official portrait.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "sigmundur-davi-gunnlaugsson": {
+   "file": "Sigmundur Davíð Gunnlaugsson 2026.jpg",
+   "author": "Alþingi (photographer unspecified)",
+   "license": "Attribution"
+  },
+  "sigur-ur-ingi-johannsson": {
+   "file": "Sigurður Ingi Jóhannsson 2025.jpg",
+   "author": "Alþingi (no photographer credited)",
+   "license": "Attribution"
+  },
+  "katrin-jakobsdottir": {
+   "file": "Katrín Jakobsdóttir (24539871465) (cropped).jpg",
+   "author": "NordForsk from Norway",
+   "license": "CC BY 2.0"
+  },
+  "kristrun-mjoll-frostadottir": {
+   "file": "NYCW 2026 - Kristrún Frostadóttir 09 (cropped).jpg",
+   "author": "Xuthoria",
+   "license": "CC BY-SA 4.0"
+  },
+  "bjarni-benediktsson": {
+   "file": "Bjarni Benediktsson - 2023 (cropped).jpg",
+   "author": "Lukasz Kobus / European Union, 2023 / EC - Audiovisual Service",
+   "license": "CC BY 4.0"
+  }
+ }
+}

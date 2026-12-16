@@ -1,0 +1,5938 @@
+{
+ "meta": {
+  "code": "jp",
+  "slug": "japan",
+  "name": {
+   "en": "Japan",
+   "ja": "日本"
+  },
+  "languages": [
+   "en",
+   "ja"
+  ],
+  "emblem": "/countries/jp/emblem.png"
+ },
+ "chamber": {
+  "en": "House of Representatives",
+  "ja": "衆議院"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "ja": "内閣総理大臣"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "ja": "左翼"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "ja": "中道左派"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "ja": "中道"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "ja": "中道右派"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "ja": "右翼"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "ja": "極右"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "shigeru-yoshida": {
+   "name": {
+    "en": "Shigeru Yoshida",
+    "ja": "吉田茂"
+   },
+   "photo": "/countries/jp/pm/shigeru-yoshida.jpg"
+  },
+  "tetsu-katayama": {
+   "name": {
+    "en": "Tetsu Katayama",
+    "ja": "片山哲"
+   },
+   "photo": "/countries/jp/pm/tetsu-katayama.jpg"
+  },
+  "hitoshi-ashida": {
+   "name": {
+    "en": "Hitoshi Ashida",
+    "ja": "芦田均"
+   },
+   "photo": "/countries/jp/pm/hitoshi-ashida.jpg"
+  },
+  "ichiro-hatoyama": {
+   "name": {
+    "en": "Ichirō Hatoyama",
+    "ja": "鳩山一郎"
+   },
+   "photo": "/countries/jp/pm/ichiro-hatoyama.jpg"
+  },
+  "tanzan-ishibashi": {
+   "name": {
+    "en": "Tanzan Ishibashi",
+    "ja": "石橋湛山"
+   },
+   "photo": "/countries/jp/pm/tanzan-ishibashi.jpg"
+  },
+  "nobusuke-kishi": {
+   "name": {
+    "en": "Nobusuke Kishi",
+    "ja": "岸信介"
+   },
+   "photo": "/countries/jp/pm/nobusuke-kishi.jpg"
+  },
+  "hayato-ikeda": {
+   "name": {
+    "en": "Hayato Ikeda",
+    "ja": "池田勇人"
+   },
+   "photo": "/countries/jp/pm/hayato-ikeda.jpg"
+  },
+  "eisaku-sato": {
+   "name": {
+    "en": "Eisaku Satō",
+    "ja": "佐藤栄作"
+   },
+   "photo": "/countries/jp/pm/eisaku-sato.jpg"
+  },
+  "kakuei-tanaka": {
+   "name": {
+    "en": "Kakuei Tanaka",
+    "ja": "田中角栄"
+   },
+   "photo": "/countries/jp/pm/kakuei-tanaka.jpg"
+  },
+  "takeo-miki": {
+   "name": {
+    "en": "Takeo Miki",
+    "ja": "三木武夫"
+   },
+   "photo": "/countries/jp/pm/takeo-miki.jpg"
+  },
+  "takeo-fukuda": {
+   "name": {
+    "en": "Takeo Fukuda",
+    "ja": "福田赳夫"
+   },
+   "photo": "/countries/jp/pm/takeo-fukuda.jpg"
+  },
+  "masayoshi-ohira": {
+   "name": {
+    "en": "Masayoshi Ōhira",
+    "ja": "大平正芳"
+   },
+   "photo": "/countries/jp/pm/masayoshi-ohira.jpg"
+  },
+  "masayoshi-ito": {
+   "name": {
+    "en": "Masayoshi Ito",
+    "ja": "伊東正義"
+   },
+   "photo": "/countries/jp/pm/masayoshi-ito.jpg"
+  },
+  "zenko-suzuki": {
+   "name": {
+    "en": "Zenkō Suzuki",
+    "ja": "鈴木善幸"
+   },
+   "photo": "/countries/jp/pm/zenko-suzuki.jpg"
+  },
+  "yasuhiro-nakasone": {
+   "name": {
+    "en": "Yasuhiro Nakasone",
+    "ja": "中曽根康弘"
+   },
+   "photo": "/countries/jp/pm/yasuhiro-nakasone.jpg"
+  },
+  "noboru-takeshita": {
+   "name": {
+    "en": "Noboru Takeshita",
+    "ja": "竹下登"
+   },
+   "photo": "/countries/jp/pm/noboru-takeshita.jpg"
+  },
+  "sosuke-uno": {
+   "name": {
+    "en": "Sōsuke Uno",
+    "ja": "宇野宗佑"
+   },
+   "photo": "/countries/jp/pm/sosuke-uno.jpg"
+  },
+  "toshiki-kaifu": {
+   "name": {
+    "en": "Toshiki Kaifu",
+    "ja": "海部俊樹"
+   },
+   "photo": "/countries/jp/pm/toshiki-kaifu.jpg"
+  },
+  "kiichi-miyazawa": {
+   "name": {
+    "en": "Kiichi Miyazawa",
+    "ja": "宮澤喜一"
+   },
+   "photo": "/countries/jp/pm/kiichi-miyazawa.jpg"
+  },
+  "morihiro-hosokawa": {
+   "name": {
+    "en": "Morihiro Hosokawa",
+    "ja": "細川護熙"
+   },
+   "photo": "/countries/jp/pm/morihiro-hosokawa.jpg"
+  },
+  "tsutomu-hata": {
+   "name": {
+    "en": "Tsutomu Hata",
+    "ja": "羽田孜"
+   },
+   "photo": "/countries/jp/pm/tsutomu-hata.jpg"
+  },
+  "tomiichi-murayama": {
+   "name": {
+    "en": "Tomiichi Murayama",
+    "ja": "村山富市"
+   },
+   "photo": "/countries/jp/pm/tomiichi-murayama.jpg"
+  },
+  "ryutaro-hashimoto": {
+   "name": {
+    "en": "Ryutaro Hashimoto",
+    "ja": "橋本龍太郎"
+   },
+   "photo": "/countries/jp/pm/ryutaro-hashimoto.jpg"
+  },
+  "keizo-obuchi": {
+   "name": {
+    "en": "Keizō Obuchi",
+    "ja": "小渕恵三"
+   },
+   "photo": "/countries/jp/pm/keizo-obuchi.jpg"
+  },
+  "yoshiro-mori": {
+   "name": {
+    "en": "Yoshirō Mori",
+    "ja": "森喜朗"
+   },
+   "photo": "/countries/jp/pm/yoshiro-mori.jpg"
+  },
+  "junichiro-koizumi": {
+   "name": {
+    "en": "Junichiro Koizumi",
+    "ja": "小泉純一郎"
+   },
+   "photo": "/countries/jp/pm/junichiro-koizumi.jpg"
+  },
+  "shinzo-abe": {
+   "name": {
+    "en": "Shinzō Abe",
+    "ja": "安倍晋三"
+   },
+   "photo": "/countries/jp/pm/shinzo-abe.jpg"
+  },
+  "yasuo-fukuda": {
+   "name": {
+    "en": "Yasuo Fukuda",
+    "ja": "福田康夫"
+   },
+   "photo": "/countries/jp/pm/yasuo-fukuda.jpg"
+  },
+  "taro-aso": {
+   "name": {
+    "en": "Tarō Asō",
+    "ja": "麻生太郎"
+   },
+   "photo": "/countries/jp/pm/taro-aso.jpg"
+  },
+  "yukio-hatoyama": {
+   "name": {
+    "en": "Yukio Hatoyama",
+    "ja": "鳩山由紀夫"
+   },
+   "photo": "/countries/jp/pm/yukio-hatoyama.jpg"
+  },
+  "naoto-kan": {
+   "name": {
+    "en": "Naoto Kan",
+    "ja": "菅直人"
+   },
+   "photo": "/countries/jp/pm/naoto-kan.jpg"
+  },
+  "yoshihiko-noda": {
+   "name": {
+    "en": "Yoshihiko Noda",
+    "ja": "野田佳彦"
+   },
+   "photo": "/countries/jp/pm/yoshihiko-noda.jpg"
+  },
+  "yoshihide-suga": {
+   "name": {
+    "en": "Yoshihide Suga",
+    "ja": "菅義偉"
+   },
+   "photo": "/countries/jp/pm/yoshihide-suga.jpg"
+  },
+  "fumio-kishida": {
+   "name": {
+    "en": "Fumio Kishida",
+    "ja": "岸田文雄"
+   },
+   "photo": "/countries/jp/pm/fumio-kishida.jpg"
+  },
+  "shigeru-ishiba": {
+   "name": {
+    "en": "Shigeru Ishiba",
+    "ja": "石破茂"
+   },
+   "photo": "/countries/jp/pm/shigeru-ishiba.jpg"
+  },
+  "sanae-takaichi": {
+   "name": {
+    "en": "Sanae Takaichi",
+    "ja": "高市早苗"
+   },
+   "photo": "/countries/jp/pm/sanae-takaichi.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1946–1947",
+   "year": 1946,
+   "pm": "shigeru-yoshida",
+   "seats": 468,
+   "results": [
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "日本自由党"
+     },
+     "seats": 141,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "japan-progressive-party",
+     "name": {
+      "en": "Japan Progressive Party",
+      "ja": "日本進歩党"
+     },
+     "seats": 94,
+     "bloc": "centre-right",
+     "color": "#F7D00A"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 93,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 81,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 38,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    },
+    {
+     "id": "japan-cooperative-party",
+     "name": {
+      "en": "Japan Cooperative Party",
+      "ja": "日本協同党"
+     },
+     "seats": 14,
+     "bloc": "other",
+     "color": "#8451CF"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1947–1949",
+   "year": 1947,
+   "pm": "tetsu-katayama",
+   "seats": 468,
+   "results": [
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 143,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "日本自由党"
+     },
+     "seats": 131,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 124,
+     "bloc": "centre",
+     "color": "#EC9502"
+    },
+    {
+     "id": "national-cooperative-party",
+     "name": {
+      "en": "National Cooperative Party",
+      "ja": "国民協同党"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#A703DF"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 17,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "japan-farmers-party",
+     "name": {
+      "en": "Japan Farmers Party",
+      "ja": "日本農民党"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#43D961"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1947–1949",
+   "year": 1948,
+   "pm": "hitoshi-ashida",
+   "seats": 468,
+   "results": [
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 143,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "日本自由党"
+     },
+     "seats": 131,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 124,
+     "bloc": "centre",
+     "color": "#EC9502"
+    },
+    {
+     "id": "national-cooperative-party",
+     "name": {
+      "en": "National Cooperative Party",
+      "ja": "国民協同党"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#A703DF"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 17,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "japan-farmers-party",
+     "name": {
+      "en": "Japan Farmers Party",
+      "ja": "日本農民党"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#43D961"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1947–1949",
+   "year": 1948,
+   "pm": "shigeru-yoshida",
+   "seats": 468,
+   "results": [
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 143,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "日本自由党"
+     },
+     "seats": 131,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 124,
+     "bloc": "centre",
+     "color": "#EC9502"
+    },
+    {
+     "id": "national-cooperative-party",
+     "name": {
+      "en": "National Cooperative Party",
+      "ja": "国民協同党"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#A703DF"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 17,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "japan-farmers-party",
+     "name": {
+      "en": "Japan Farmers Party",
+      "ja": "日本農民党"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#43D961"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1949–1952",
+   "year": 1949,
+   "pm": "shigeru-yoshida",
+   "seats": 466,
+   "results": [
+    {
+     "id": "democratic-liberal-party",
+     "name": {
+      "en": "Democratic Liberal Party",
+      "ja": "民主自由党"
+     },
+     "seats": 264,
+     "bloc": "centre-right",
+     "color": "#42A46B"
+    },
+    {
+     "id": "democratic-party",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 69,
+     "bloc": "centre",
+     "color": "#EC9502"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 48,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 35,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 17,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    },
+    {
+     "id": "national-cooperative-party",
+     "name": {
+      "en": "National Cooperative Party",
+      "ja": "国民協同党"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#A703DF"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 7,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    }
+   ]
+  },
+  {
+   "term": "1952–1953",
+   "year": 1952,
+   "pm": "shigeru-yoshida",
+   "seats": 466,
+   "results": [
+    {
+     "id": "liberal-party-japan-1950",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 240,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "kaishinto",
+     "name": {
+      "en": "Kaishintō",
+      "ja": "改進党"
+     },
+     "seats": 85,
+     "bloc": "centre-right",
+     "color": "#0C7E97"
+    },
+    {
+     "id": "right-socialist-party-of-japan",
+     "name": {
+      "en": "Right Socialist Party of Japan",
+      "ja": "社会党右派"
+     },
+     "seats": 57,
+     "bloc": "centre-left",
+     "color": "#EE5807"
+    },
+    {
+     "id": "left-socialist-party-of-japan",
+     "name": {
+      "en": "Left Socialist Party of Japan",
+      "ja": "社会党左派"
+     },
+     "seats": 54,
+     "bloc": "left",
+     "color": "#EC1B27"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 19,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    },
+    {
+     "id": "cooperative-party",
+     "name": {
+      "en": "Cooperative Party"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "japan-democratic-education-political-federation",
+     "name": {
+      "en": "Japan Democratic Education Political Federation"
+     },
+     "seats": 2,
+     "bloc": "other"
+    },
+    {
+     "id": "japan-reconstruction-federation",
+     "name": {
+      "en": "Japan Reconstruction Federation"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "fukuoka-rural-federation",
+     "name": {
+      "en": "Fukuoka Rural Federation"
+     },
+     "seats": 1,
+     "bloc": "other"
+    },
+    {
+     "id": "japan-people-s-party",
+     "name": {
+      "en": "Japan People's Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1953–1955",
+   "year": 1953,
+   "pm": "shigeru-yoshida",
+   "seats": 466,
+   "results": [
+    {
+     "id": "liberal-party-japan-1950",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 199,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "kaishinto",
+     "name": {
+      "en": "Kaishintō",
+      "ja": "改進党"
+     },
+     "seats": 76,
+     "bloc": "centre-right",
+     "color": "#0C7E97"
+    },
+    {
+     "id": "left-socialist-party-of-japan",
+     "name": {
+      "en": "Leftist Socialist Party of Japan",
+      "ja": "社会党左派"
+     },
+     "seats": 72,
+     "bloc": "other",
+     "color": "#EC1B27"
+    },
+    {
+     "id": "right-socialist-party-of-japan",
+     "name": {
+      "en": "Rightist Socialist Party of Japan",
+      "ja": "社会党右派"
+     },
+     "seats": 66,
+     "bloc": "other",
+     "color": "#EE5807"
+    },
+    {
+     "id": "liberal-party-hatoyama",
+     "name": {
+      "en": "Liberal Party–Hatoyama",
+      "ja": "日本自由党"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#8DA405"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "japan-people-s-party",
+     "name": {
+      "en": "Japan People's Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1953–1955",
+   "year": 1954,
+   "pm": "ichiro-hatoyama",
+   "seats": 466,
+   "results": [
+    {
+     "id": "liberal-party-japan-1950",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 199,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "kaishinto",
+     "name": {
+      "en": "Kaishintō",
+      "ja": "改進党"
+     },
+     "seats": 76,
+     "bloc": "centre-right",
+     "color": "#0C7E97"
+    },
+    {
+     "id": "left-socialist-party-of-japan",
+     "name": {
+      "en": "Leftist Socialist Party of Japan",
+      "ja": "社会党左派"
+     },
+     "seats": 72,
+     "bloc": "other",
+     "color": "#EC1B27"
+    },
+    {
+     "id": "right-socialist-party-of-japan",
+     "name": {
+      "en": "Rightist Socialist Party of Japan",
+      "ja": "社会党右派"
+     },
+     "seats": 66,
+     "bloc": "other",
+     "color": "#EE5807"
+    },
+    {
+     "id": "liberal-party-hatoyama",
+     "name": {
+      "en": "Liberal Party–Hatoyama",
+      "ja": "日本自由党"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#8DA405"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "japan-people-s-party",
+     "name": {
+      "en": "Japan People's Party"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1955–1958",
+   "year": 1955,
+   "pm": "ichiro-hatoyama",
+   "seats": 467,
+   "results": [
+    {
+     "id": "democratic-party-japan-1954",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "日本民主党"
+     },
+     "seats": 185,
+     "bloc": "centre-right",
+     "color": "#99AF25"
+    },
+    {
+     "id": "liberal-party-japan-1950",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 112,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "left-socialist-party-of-japan",
+     "name": {
+      "en": "Left Socialist Party of Japan",
+      "ja": "社会党左派"
+     },
+     "seats": 89,
+     "bloc": "left",
+     "color": "#EC1B27"
+    },
+    {
+     "id": "right-socialist-party-of-japan",
+     "name": {
+      "en": "Right Socialist Party of Japan",
+      "ja": "社会党右派"
+     },
+     "seats": 67,
+     "bloc": "centre-left",
+     "color": "#EE5807"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1955–1958",
+   "year": 1956,
+   "pm": "tanzan-ishibashi",
+   "seats": 467,
+   "results": [
+    {
+     "id": "democratic-party-japan-1954",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "日本民主党"
+     },
+     "seats": 185,
+     "bloc": "centre-right",
+     "color": "#99AF25"
+    },
+    {
+     "id": "liberal-party-japan-1950",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 112,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "left-socialist-party-of-japan",
+     "name": {
+      "en": "Left Socialist Party of Japan",
+      "ja": "社会党左派"
+     },
+     "seats": 89,
+     "bloc": "left",
+     "color": "#EC1B27"
+    },
+    {
+     "id": "right-socialist-party-of-japan",
+     "name": {
+      "en": "Right Socialist Party of Japan",
+      "ja": "社会党右派"
+     },
+     "seats": 67,
+     "bloc": "centre-left",
+     "color": "#EE5807"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1955–1958",
+   "year": 1957,
+   "pm": "nobusuke-kishi",
+   "seats": 467,
+   "results": [
+    {
+     "id": "democratic-party-japan-1954",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "日本民主党"
+     },
+     "seats": 185,
+     "bloc": "centre-right",
+     "color": "#99AF25"
+    },
+    {
+     "id": "liberal-party-japan-1950",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 112,
+     "bloc": "centre-right",
+     "color": "#128A45"
+    },
+    {
+     "id": "left-socialist-party-of-japan",
+     "name": {
+      "en": "Left Socialist Party of Japan",
+      "ja": "社会党左派"
+     },
+     "seats": 89,
+     "bloc": "left",
+     "color": "#EC1B27"
+    },
+    {
+     "id": "right-socialist-party-of-japan",
+     "name": {
+      "en": "Right Socialist Party of Japan",
+      "ja": "社会党右派"
+     },
+     "seats": 67,
+     "bloc": "centre-left",
+     "color": "#EE5807"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "labourers-and-farmers-party",
+     "name": {
+      "en": "Labourers and Farmers Party",
+      "ja": "労働者農民党"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#FE7580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1958–1960",
+   "year": 1958,
+   "pm": "nobusuke-kishi",
+   "seats": 467,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 287,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 166,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1958–1960",
+   "year": 1960,
+   "pm": "hayato-ikeda",
+   "seats": 467,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 287,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 166,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1960–1963",
+   "year": 1960,
+   "pm": "hayato-ikeda",
+   "seats": 467,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 296,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 145,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1963–1967",
+   "year": 1963,
+   "pm": "hayato-ikeda",
+   "seats": 467,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 283,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 144,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#CC0099"
+    }
+   ]
+  },
+  {
+   "term": "1963–1967",
+   "year": 1964,
+   "pm": "eisaku-sato",
+   "seats": 467,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 283,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 144,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 23,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#CC0099"
+    }
+   ]
+  },
+  {
+   "term": "1967–1969",
+   "year": 1967,
+   "pm": "eisaku-sato",
+   "seats": 486,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 277,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 140,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 25,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#CC0099"
+    }
+   ]
+  },
+  {
+   "term": "1969–1972",
+   "year": 1969,
+   "pm": "eisaku-sato",
+   "seats": 486,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 288,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 90,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 16,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#CC0099"
+    }
+   ]
+  },
+  {
+   "term": "1969–1972",
+   "year": 1972,
+   "pm": "kakuei-tanaka",
+   "seats": 486,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 288,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 90,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 31,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 16,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#CC0099"
+    }
+   ]
+  },
+  {
+   "term": "1972–1976",
+   "year": 1972,
+   "pm": "kakuei-tanaka",
+   "seats": 491,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 271,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 118,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 38,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 14,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1972–1976",
+   "year": 1974,
+   "pm": "takeo-miki",
+   "seats": 491,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 271,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 118,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 38,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 14,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "other-parties",
+     "name": {
+      "en": "Other parties"
+     },
+     "seats": 2,
+     "bloc": "other",
+     "color": "#DDDDBB"
+    }
+   ]
+  },
+  {
+   "term": "1976–1979",
+   "year": 1976,
+   "pm": "takeo-fukuda",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 249,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 123,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 55,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 17,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    }
+   ]
+  },
+  {
+   "term": "1976–1979",
+   "year": 1978,
+   "pm": "masayoshi-ohira",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 249,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 123,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 55,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 17,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 17,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    }
+   ]
+  },
+  {
+   "term": "1979–1980",
+   "year": 1979,
+   "pm": "masayoshi-ohira",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 248,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 107,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 57,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 39,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 19,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1979–1980",
+   "year": 1980,
+   "pm": "masayoshi-ito",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 248,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 107,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 57,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 39,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 19,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1980–1983",
+   "year": 1980,
+   "pm": "zenko-suzuki",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 284,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 107,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 33,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 29,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1980–1983",
+   "year": 1982,
+   "pm": "yasuhiro-nakasone",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 284,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 107,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 33,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 29,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1983–1986",
+   "year": 1983,
+   "pm": "yasuhiro-nakasone",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 250,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 112,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 58,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 38,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 16,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1986–1990",
+   "year": 1986,
+   "pm": "yasuhiro-nakasone",
+   "seats": 512,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 300,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 85,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 56,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1986–1990",
+   "year": 1987,
+   "pm": "noboru-takeshita",
+   "seats": 512,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 300,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 85,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 56,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1986–1990",
+   "year": 1989,
+   "pm": "sosuke-uno",
+   "seats": 512,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 300,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 85,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 56,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1986–1990",
+   "year": 1989,
+   "pm": "toshiki-kaifu",
+   "seats": 512,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 300,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 85,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 56,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 26,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-liberal-club",
+     "name": {
+      "en": "New Liberal Club",
+      "ja": "新自由クラブ"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#32D0FE"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1990–1993",
+   "year": 1990,
+   "pm": "toshiki-kaifu",
+   "seats": 512,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 275,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 136,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 45,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E5FF00"
+    }
+   ]
+  },
+  {
+   "term": "1990–1993",
+   "year": 1991,
+   "pm": "kiichi-miyazawa",
+   "seats": 512,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 275,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 136,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 45,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 21,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#E5FF00"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1993,
+   "pm": "morihiro-hosokawa",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 223,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 70,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japan-renewal-party",
+     "name": {
+      "en": "Japan Renewal Party",
+      "ja": "新生党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#007CDA"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 51,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japan-new-party",
+     "name": {
+      "en": "Japan New Party",
+      "ja": "日本新党"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#06C4A8"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 30,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 15,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1994,
+   "pm": "tsutomu-hata",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 223,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 70,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japan-renewal-party",
+     "name": {
+      "en": "Japan Renewal Party",
+      "ja": "新生党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#007CDA"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 51,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japan-new-party",
+     "name": {
+      "en": "Japan New Party",
+      "ja": "日本新党"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#06C4A8"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 30,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 15,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1994,
+   "pm": "tomiichi-murayama",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 223,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 70,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japan-renewal-party",
+     "name": {
+      "en": "Japan Renewal Party",
+      "ja": "新生党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#007CDA"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 51,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japan-new-party",
+     "name": {
+      "en": "Japan New Party",
+      "ja": "日本新党"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#06C4A8"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 30,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 15,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1996,
+   "pm": "ryutaro-hashimoto",
+   "seats": 511,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 223,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "japan-socialist-party",
+     "name": {
+      "en": "Japan Socialist Party",
+      "ja": "日本社会党"
+     },
+     "seats": 70,
+     "bloc": "left",
+     "color": "#084195"
+    },
+    {
+     "id": "japan-renewal-party",
+     "name": {
+      "en": "Japan Renewal Party",
+      "ja": "新生党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#007CDA"
+    },
+    {
+     "id": "komeito",
+     "name": {
+      "en": "Kōmeitō",
+      "ja": "公明党"
+     },
+     "seats": 51,
+     "bloc": "centre",
+     "color": "#FAF200"
+    },
+    {
+     "id": "japan-new-party",
+     "name": {
+      "en": "Japan New Party",
+      "ja": "日本新党"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#06C4A8"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 30,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 15,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "democratic-socialist-party",
+     "name": {
+      "en": "Democratic Socialist Party",
+      "ja": "民社党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#ED7000"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "socialist-democratic-federation",
+     "name": {
+      "en": "Socialist Democratic Federation",
+      "ja": "社会民主連合"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FF0000"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1996,
+   "pm": "ryutaro-hashimoto",
+   "seats": 500,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 239,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "new-frontier-party",
+     "name": {
+      "en": "New Frontier Party",
+      "ja": "新進党"
+     },
+     "seats": 156,
+     "bloc": "centre-left",
+     "color": "#E2176A"
+    },
+    {
+     "id": "democratic-party-japan-1996",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 52,
+     "bloc": "centre",
+     "color": "#E60000"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "democratic-reform-party",
+     "name": {
+      "en": "Democratic Reform Party",
+      "ja": "民主改革連合"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#008080"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1998,
+   "pm": "keizo-obuchi",
+   "seats": 500,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 239,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "new-frontier-party",
+     "name": {
+      "en": "New Frontier Party",
+      "ja": "新進党"
+     },
+     "seats": 156,
+     "bloc": "centre-left",
+     "color": "#E2176A"
+    },
+    {
+     "id": "democratic-party-japan-1996",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 52,
+     "bloc": "centre",
+     "color": "#E60000"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "democratic-reform-party",
+     "name": {
+      "en": "Democratic Reform Party",
+      "ja": "民主改革連合"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#008080"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 2000,
+   "pm": "yoshiro-mori",
+   "seats": 500,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 239,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "new-frontier-party",
+     "name": {
+      "en": "New Frontier Party",
+      "ja": "新進党"
+     },
+     "seats": 156,
+     "bloc": "centre-left",
+     "color": "#E2176A"
+    },
+    {
+     "id": "democratic-party-japan-1996",
+     "name": {
+      "en": "Democratic Party",
+      "ja": "民主党"
+     },
+     "seats": 52,
+     "bloc": "centre",
+     "color": "#E60000"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 26,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-party-sakigake",
+     "name": {
+      "en": "New Party Sakigake",
+      "ja": "新党さきがけ"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#006FDA"
+    },
+    {
+     "id": "democratic-reform-party",
+     "name": {
+      "en": "Democratic Reform Party",
+      "ja": "民主改革連合"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#008080"
+    }
+   ]
+  },
+  {
+   "term": "2000–2003",
+   "year": 2000,
+   "pm": "yoshiro-mori",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 233,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 127,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "liberal-party-japan-1998",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#000099"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 20,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 15,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-conservative-party",
+     "name": {
+      "en": "New Conservative Party",
+      "ja": "保守新党"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#2D6BA1"
+    },
+    {
+     "id": "independent-association",
+     "name": {
+      "en": "Independent Association",
+      "ja": "無所属の会"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#B0B0B0"
+    },
+    {
+     "id": "liberal-league",
+     "name": {
+      "en": "Liberal League",
+      "ja": "自由連合"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FFDF00"
+    }
+   ]
+  },
+  {
+   "term": "2000–2003",
+   "year": 2001,
+   "pm": "junichiro-koizumi",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 233,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 127,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "liberal-party-japan-1998",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 22,
+     "bloc": "centre-left",
+     "color": "#000099"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 20,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 15,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "new-conservative-party",
+     "name": {
+      "en": "New Conservative Party",
+      "ja": "保守新党"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#2D6BA1"
+    },
+    {
+     "id": "independent-association",
+     "name": {
+      "en": "Independent Association",
+      "ja": "無所属の会"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#B0B0B0"
+    },
+    {
+     "id": "liberal-league",
+     "name": {
+      "en": "Liberal League",
+      "ja": "自由連合"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FFDF00"
+    }
+   ]
+  },
+  {
+   "term": "2003–2005",
+   "year": 2003,
+   "pm": "junichiro-koizumi",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 237,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 177,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 34,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japan Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "new-conservative-party",
+     "name": {
+      "en": "New Conservative Party",
+      "ja": "保守新党"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#2D6BA1"
+    },
+    {
+     "id": "independent-association",
+     "name": {
+      "en": "Independent Association",
+      "ja": "無所属の会"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#B0B0B0"
+    },
+    {
+     "id": "liberal-league",
+     "name": {
+      "en": "Liberal League",
+      "ja": "自由連合"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FFDF00"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2005,
+   "pm": "junichiro-koizumi",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 296,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 113,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 18,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2006,
+   "pm": "shinzo-abe",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 296,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 113,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 18,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2007,
+   "pm": "yasuo-fukuda",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 296,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 113,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 18,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2005–2009",
+   "year": 2008,
+   "pm": "taro-aso",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 296,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 113,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 18,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2009,
+   "pm": "yukio-hatoyama",
+   "seats": 480,
+   "results": [
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 308,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 119,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 21,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "your-party",
+     "name": {
+      "en": "Your Party",
+      "ja": "みんなの党"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#EC0A4D"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2010,
+   "pm": "naoto-kan",
+   "seats": 480,
+   "results": [
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 308,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 119,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 21,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "your-party",
+     "name": {
+      "en": "Your Party",
+      "ja": "みんなの党"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#EC0A4D"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2009–2012",
+   "year": 2011,
+   "pm": "yoshihiko-noda",
+   "seats": 480,
+   "results": [
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 308,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 119,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 21,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 6,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "your-party",
+     "name": {
+      "en": "Your Party",
+      "ja": "みんなの党"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#EC0A4D"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    },
+    {
+     "id": "new-party-nippon",
+     "name": {
+      "en": "New Party Nippon",
+      "ja": "新党日本"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#ED1B23"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    }
+   ]
+  },
+  {
+   "term": "2012–2014",
+   "year": 2012,
+   "pm": "shinzo-abe",
+   "seats": 480,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 294,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 57,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "japan-restoration-party",
+     "name": {
+      "en": "Japan Restoration Party",
+      "ja": "日本維新の会"
+     },
+     "seats": 54,
+     "bloc": "right",
+     "color": "#B9CF41"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 31,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "your-party",
+     "name": {
+      "en": "Your Party",
+      "ja": "みんなの党"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#EC0A4D"
+    },
+    {
+     "id": "tomorrow-party-of-japan",
+     "name": {
+      "en": "Tomorrow Party of Japan",
+      "ja": "日本未来の党"
+     },
+     "seats": 9,
+     "bloc": "other",
+     "color": "#01A552"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 5,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "new-party-daichi",
+     "name": {
+      "en": "New Party Daichi",
+      "ja": "新党大地"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "people-s-new-party",
+     "name": {
+      "en": "People's New Party",
+      "ja": "国民新党"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#FFA500"
+    }
+   ]
+  },
+  {
+   "term": "2014–2017",
+   "year": 2014,
+   "pm": "shinzo-abe",
+   "seats": 475,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 291,
+     "bloc": "right",
+     "color": "#3CA324"
+    },
+    {
+     "id": "democratic-party-of-japan",
+     "name": {
+      "en": "Democratic Party of Japan",
+      "ja": "民主党"
+     },
+     "seats": 73,
+     "bloc": "centre",
+     "color": "#CE2029"
+    },
+    {
+     "id": "japan-innovation-party",
+     "name": {
+      "en": "Japan Innovation Party",
+      "ja": "維新の党"
+     },
+     "seats": 41,
+     "bloc": "centre",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 35,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "party-for-japanese-kokoro",
+     "name": {
+      "en": "Party for Japanese Kokoro",
+      "ja": "日本のこころ"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#EC7820"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    },
+    {
+     "id": "liberal-party-japan-2016",
+     "name": {
+      "en": "Liberal Party",
+      "ja": "自由党"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#0950A0"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2017,
+   "pm": "shinzo-abe",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 284,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "kibo-no-to",
+     "name": {
+      "en": "Kibō no Tō",
+      "ja": "希望の党"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#0891B2"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 22,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 12,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Nippon Ishin no Kai",
+      "ja": "日本維新の会"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2020,
+   "pm": "yoshihide-suga",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 284,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "kibo-no-to",
+     "name": {
+      "en": "Kibō no Tō",
+      "ja": "希望の党"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#0891B2"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 22,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 12,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Nippon Ishin no Kai",
+      "ja": "日本維新の会"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2021,
+   "pm": "fumio-kishida",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 284,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "kibo-no-to",
+     "name": {
+      "en": "Kibō no Tō",
+      "ja": "希望の党"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#0891B2"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 22,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 12,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Nippon Ishin no Kai",
+      "ja": "日本維新の会"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2021–2024",
+   "year": 2021,
+   "pm": "fumio-kishida",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 259,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 96,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Nippon Ishin no Kai",
+      "ja": "日本維新の会"
+     },
+     "seats": 41,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 32,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "democratic-party-for-the-people",
+     "name": {
+      "en": "Democratic Party For the People",
+      "ja": "国民民主党"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#FFBA00"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "reiwa-shinsengumi",
+     "name": {
+      "en": "Reiwa Shinsengumi",
+      "ja": "いのちの党"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#ED008C"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2021–2024",
+   "year": 2024,
+   "pm": "shigeru-ishiba",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 259,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 96,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Nippon Ishin no Kai",
+      "ja": "日本維新の会"
+     },
+     "seats": 41,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 32,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "democratic-party-for-the-people",
+     "name": {
+      "en": "Democratic Party For the People",
+      "ja": "国民民主党"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#FFBA00"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "reiwa-shinsengumi",
+     "name": {
+      "en": "Reiwa Shinsengumi",
+      "ja": "いのちの党"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#ED008C"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2024–2026",
+   "year": 2024,
+   "pm": "shigeru-ishiba",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 191,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 148,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Japan Innovation Party",
+      "ja": "日本維新の会"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "democratic-party-for-the-people",
+     "name": {
+      "en": "Democratic Party For the People",
+      "ja": "国民民主党"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#FFBA00"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "reiwa-shinsengumi",
+     "name": {
+      "en": "Reiwa Shinsengumi",
+      "ja": "いのちの党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#ED008C"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "sanseito",
+     "name": {
+      "en": "Sanseitō",
+      "ja": "参政党"
+     },
+     "seats": 3,
+     "bloc": "far-right",
+     "color": "#EE7300"
+    },
+    {
+     "id": "conservative-party-of-japan",
+     "name": {
+      "en": "Conservative Party of Japan",
+      "ja": "日本保守党"
+     },
+     "seats": 3,
+     "bloc": "far-right",
+     "color": "#0A82DC"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2024–2026",
+   "year": 2025,
+   "pm": "sanae-takaichi",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 191,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "constitutional-democratic-party-of-japan",
+     "name": {
+      "en": "Constitutional Democratic Party of Japan",
+      "ja": "立憲民主党"
+     },
+     "seats": 148,
+     "bloc": "centre-left",
+     "color": "#004098"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Japan Innovation Party",
+      "ja": "日本維新の会"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "democratic-party-for-the-people",
+     "name": {
+      "en": "Democratic Party For the People",
+      "ja": "国民民主党"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#FFBA00"
+    },
+    {
+     "id": "komeito-2",
+     "name": {
+      "en": "Komeito",
+      "ja": "公明党"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#F95580"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 12,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "reiwa-shinsengumi",
+     "name": {
+      "en": "Reiwa Shinsengumi",
+      "ja": "いのちの党"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#ED008C"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 8,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "sanseito",
+     "name": {
+      "en": "Sanseitō",
+      "ja": "参政党"
+     },
+     "seats": 3,
+     "bloc": "far-right",
+     "color": "#EE7300"
+    },
+    {
+     "id": "conservative-party-of-japan",
+     "name": {
+      "en": "Conservative Party of Japan",
+      "ja": "日本保守党"
+     },
+     "seats": 3,
+     "bloc": "far-right",
+     "color": "#0A82DC"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "ja": "社会民主党"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#3D9BE7"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "sanae-takaichi",
+   "seats": 465,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "ja": "自由民主党"
+     },
+     "seats": 316,
+     "bloc": "right",
+     "color": "#D7003A"
+    },
+    {
+     "id": "centrist-reform-alliance",
+     "name": {
+      "en": "Centrist Reform Alliance",
+      "ja": "中道改革連合"
+     },
+     "seats": 49,
+     "bloc": "centre",
+     "color": "#0073bd"
+    },
+    {
+     "id": "nippon-ishin-no-kai",
+     "name": {
+      "en": "Japan Innovation Party",
+      "ja": "日本維新の会"
+     },
+     "seats": 36,
+     "bloc": "centre-right",
+     "color": "#B8CE43"
+    },
+    {
+     "id": "democratic-party-for-the-people",
+     "name": {
+      "en": "Democratic Party For the People",
+      "ja": "国民民主党"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#FFBA00"
+    },
+    {
+     "id": "sanseito",
+     "name": {
+      "en": "Sanseitō",
+      "ja": "参政党"
+     },
+     "seats": 15,
+     "bloc": "far-right",
+     "color": "#EE7300"
+    },
+    {
+     "id": "team-mirai",
+     "name": {
+      "en": "Team Mirai",
+      "ja": "チームみらい"
+     },
+     "seats": 11,
+     "bloc": "other",
+     "color": "#84E6D5"
+    },
+    {
+     "id": "japanese-communist-party",
+     "name": {
+      "en": "Japanese Communist Party",
+      "ja": "日本共産党"
+     },
+     "seats": 4,
+     "bloc": "left",
+     "color": "#CC0099"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "ja": "インディペンデント"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    },
+    {
+     "id": "reiwa-shinsengumi",
+     "name": {
+      "en": "Reiwa Shinsengumi",
+      "ja": "いのちの党"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#ED008C"
+    },
+    {
+     "id": "tax-cuts-japan-and-yukoku-alliance",
+     "name": {
+      "en": "Tax Cuts Japan and Yukoku Alliance",
+      "ja": "減税日本・ゆうこく連合"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#18378A"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Japanese_general_election"
+  }
+ ],
+ "credits": [
+  "Hitoshi Ashida: 憲政資料室, Public domain, via Wikimedia Commons",
+  "Tetsu Katayama: Japan National Diet Library, Public domain, via Wikimedia Commons",
+  "Shigeru Yoshida: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+  "Tanzan Ishibashi: 首相官邸, Public domain, via Wikimedia Commons",
+  "Ichirō Hatoyama: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+  "Eisaku Satō: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Nobusuke Kishi: 外務省, CC BY 4.0, via Wikimedia Commons",
+  "Hayato Ikeda: Robert LeRoy Knudsen, Public domain, via Wikimedia Commons",
+  "Kakuei Tanaka: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Takeo Fukuda: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Takeo Miki: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Masayoshi Ōhira: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Masayoshi Ito: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+  "Zenkō Suzuki: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Sōsuke Uno: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Yasuhiro Nakasone: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Noboru Takeshita: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Toshiki Kaifu: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Morihiro Hosokawa: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Tsutomu Hata: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Kiichi Miyazawa: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Tomiichi Murayama: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Ryutaro Hashimoto: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Keizō Obuchi: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Yoshirō Mori: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Shinzō Abe: Prime Minister of Japan Official, CC BY 4.0, via Wikimedia Commons",
+  "Tarō Asō: Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0, via Wikimedia Commons",
+  "Junichiro Koizumi: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Yasuo Fukuda: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Yukio Hatoyama: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Yoshihiko Noda: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Naoto Kan: Cabinet Public Affairs Office, Cabinet Secretariat, CC BY 4.0, via Wikimedia Commons",
+  "Yoshihide Suga: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Fumio Kishida: 内閣官房内閣広報室, CC BY 4.0, via Wikimedia Commons",
+  "Sanae Takaichi: Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office, CC BY 4.0, via Wikimedia Commons",
+  "Shigeru Ishiba: Cabinet Public Relations Office of the Cabinet Secretariat, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

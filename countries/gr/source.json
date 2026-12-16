@@ -1,0 +1,883 @@
+{
+  "code": "gr",
+  "slug": "greece",
+  "name": {
+    "en": "Greece",
+    "el": "Ελλάδα"
+  },
+  "languages": [
+    "en",
+    "el"
+  ],
+  "from": 1974,
+  "wikidata": "Q41",
+  "office": "Q4377230",
+  "chamber": {
+    "en": "Hellenic Parliament",
+    "el": "Βουλή των Ελλήνων"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "el": "Πρωθυπουργός"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "el": "Ακροαριστερά"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "el": "αριστερά"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "el": "Κεντροαριστερά"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "el": "Κέντρο"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "el": "Κεντροδεξιά"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "el": "Δεξιά"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "el": "Ακροδεξιά"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/June_2023_Greek_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1974,
+      "wiki": "1974 Greek parliamentary election",
+      "date": "1974-11-17",
+      "key": "1974"
+    },
+    {
+      "year": 1977,
+      "wiki": "1977 Greek parliamentary election",
+      "date": "1977-11-20",
+      "key": "1977"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 Greek parliamentary election",
+      "date": "1981-10-18",
+      "key": "1981"
+    },
+    {
+      "year": 1985,
+      "wiki": "1985 Greek parliamentary election",
+      "date": "1985-06-02",
+      "key": "1985"
+    },
+    {
+      "year": 1989,
+      "wiki": "June 1989 Greek parliamentary election",
+      "date": "1989-06-18",
+      "key": "1989"
+    },
+    {
+      "year": 1989,
+      "wiki": "November 1989 Greek parliamentary election",
+      "date": "1989-11-05",
+      "key": "1989-2"
+    },
+    {
+      "year": 1990,
+      "wiki": "1990 Greek parliamentary election",
+      "date": "1990-04-08",
+      "key": "1990"
+    },
+    {
+      "year": 1993,
+      "wiki": "1993 Greek parliamentary election",
+      "date": "1993-10-10",
+      "key": "1993"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Greek parliamentary election",
+      "date": "1996-09-22",
+      "key": "1996"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Greek parliamentary election",
+      "date": "2000-04-09",
+      "key": "2000"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Greek parliamentary election",
+      "date": "2004-03-07",
+      "key": "2004"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Greek parliamentary election",
+      "date": "2007-09-16",
+      "key": "2007"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Greek parliamentary election",
+      "date": "2009-10-04",
+      "key": "2009"
+    },
+    {
+      "year": 2012,
+      "wiki": "May 2012 Greek parliamentary election",
+      "date": "2012-05-06",
+      "key": "2012"
+    },
+    {
+      "year": 2012,
+      "wiki": "June 2012 Greek parliamentary election",
+      "date": "2012-06-17",
+      "key": "2012-2"
+    },
+    {
+      "year": 2015,
+      "wiki": "January 2015 Greek parliamentary election",
+      "date": "2015-01-25",
+      "key": "2015"
+    },
+    {
+      "year": 2015,
+      "wiki": "September 2015 Greek parliamentary election",
+      "date": "2015-09-20",
+      "key": "2015-2"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Greek parliamentary election",
+      "date": "2019-07-07",
+      "key": "2019"
+    },
+    {
+      "year": 2023,
+      "wiki": "May 2023 Greek parliamentary election",
+      "date": "2023-05-21",
+      "key": "2023"
+    },
+    {
+      "year": 2023,
+      "wiki": "June 2023 Greek parliamentary election",
+      "date": "2023-06-25",
+      "key": "2023-2"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1974,
+      "date": "1974-11-17",
+      "election": "1974",
+      "pm": "konstantinos-karamanlis"
+    },
+    {
+      "year": 1977,
+      "date": "1977-11-20",
+      "election": "1977",
+      "pm": "konstantinos-karamanlis"
+    },
+    {
+      "year": 1980,
+      "date": "1980-05-10",
+      "election": "1977",
+      "pm": "georgios-rallis"
+    },
+    {
+      "year": 1981,
+      "date": "1981-10-21",
+      "election": "1981",
+      "pm": "andreas-papandreou"
+    },
+    {
+      "year": 1985,
+      "date": "1985-06-02",
+      "election": "1985",
+      "pm": "andreas-papandreou"
+    },
+    {
+      "year": 1989,
+      "date": "1989-06-02",
+      "election": "1985",
+      "pm": "tzannis-tzannetakis"
+    },
+    {
+      "year": 1989,
+      "date": "1989-10-12",
+      "election": "1989",
+      "pm": "ioannis-grivas"
+    },
+    {
+      "year": 1989,
+      "date": "1989-11-23",
+      "election": "1989-2",
+      "pm": "xenophon-zolotas"
+    },
+    {
+      "year": 1990,
+      "date": "1990-04-11",
+      "election": "1990",
+      "pm": "konstantinos-mitsotakis"
+    },
+    {
+      "year": 1993,
+      "date": "1993-10-13",
+      "election": "1993",
+      "pm": "andreas-papandreou"
+    },
+    {
+      "year": 1996,
+      "date": "1996-01-22",
+      "election": "1993",
+      "pm": "costas-simitis"
+    },
+    {
+      "year": 1996,
+      "date": "1996-09-22",
+      "election": "1996",
+      "pm": "costas-simitis"
+    },
+    {
+      "year": 2000,
+      "date": "2000-04-09",
+      "election": "2000",
+      "pm": "costas-simitis"
+    },
+    {
+      "year": 2004,
+      "date": "2004-03-10",
+      "election": "2004",
+      "pm": "kostas-karamanlis"
+    },
+    {
+      "year": 2007,
+      "date": "2007-09-16",
+      "election": "2007",
+      "pm": "kostas-karamanlis"
+    },
+    {
+      "year": 2009,
+      "date": "2009-10-06",
+      "election": "2009",
+      "pm": "giorgos-papandreou"
+    },
+    {
+      "year": 2011,
+      "date": "2011-11-11",
+      "election": "2009",
+      "pm": "loukas-papademos"
+    },
+    {
+      "year": 2012,
+      "date": "2012-05-16",
+      "election": "2012",
+      "pm": "panagiotis-pikrammenos"
+    },
+    {
+      "year": 2012,
+      "date": "2012-06-20",
+      "election": "2012-2",
+      "pm": "antonis-samaras"
+    },
+    {
+      "year": 2015,
+      "date": "2015-01-26",
+      "election": "2015",
+      "pm": "alexis-tsipras"
+    },
+    {
+      "year": 2015,
+      "date": "2015-09-20",
+      "election": "2015-2",
+      "pm": "alexis-tsipras"
+    },
+    {
+      "year": 2019,
+      "date": "2019-07-08",
+      "election": "2019",
+      "pm": "kyriakos-mitsotakis"
+    },
+    {
+      "year": 2023,
+      "date": "2023-05-25",
+      "election": "2023",
+      "pm": "ioannis-sarmas"
+    },
+    {
+      "year": 2023,
+      "date": "2023-06-26",
+      "election": "2023-2",
+      "pm": "kyriakos-mitsotakis"
+    }
+  ],
+  "pms": {
+    "konstantinos-karamanlis": {
+      "wiki": "Konstantinos Karamanlis",
+      "wikidata": "Q156806",
+      "image": "Bezoek premier Karamanlis van Griekenland Van Agt in gesprek met Karamanlis, Bestanddeelnr 929-6548 (cropped).jpg",
+      "name": {
+        "en": "Konstantinos Karamanlis",
+        "el": "Κωνσταντίνος Καραμανλής"
+      }
+    },
+    "georgios-rallis": {
+      "wiki": "Georgios Rallis",
+      "wikidata": "Q252657",
+      "image": "Георгиос Раллис в Люксембурге (29-06-1981).jpg",
+      "name": {
+        "en": "Georgios Rallis",
+        "el": "Γεώργιος Ράλλης"
+      }
+    },
+    "andreas-papandreou": {
+      "wiki": "Andreas Papandreou",
+      "wikidata": "Q219256",
+      "image": "1981 Press Photo Andreas Papandreou (3x4 cropped).png",
+      "name": {
+        "en": "Andreas Papandreou",
+        "el": "Ανδρέας Παπανδρέου"
+      }
+    },
+    "tzannis-tzannetakis": {
+      "wiki": "Tzannis Tzannetakis",
+      "wikidata": "Q316235",
+      "name": {
+        "en": "Tzannis Tzannetakis",
+        "el": "Τζαννής Τζαννετάκης"
+      }
+    },
+    "ioannis-grivas": {
+      "wiki": "Ioannis Grivas",
+      "wikidata": "Q455676",
+      "name": {
+        "en": "Ioannis Grivas",
+        "el": "Ιωάννης Γρίβας"
+      }
+    },
+    "xenophon-zolotas": {
+      "wiki": "Xenophon Zolotas",
+      "wikidata": "Q318009",
+      "image": "Xenophón Zolótas - 1989 (cropped).jpg",
+      "name": {
+        "en": "Xenophon Zolotas",
+        "el": "Ξενοφών Ζολώτας"
+      }
+    },
+    "konstantinos-mitsotakis": {
+      "wiki": "Konstantinos Mitsotakis",
+      "wikidata": "Q312013",
+      "image": "Mitsotakis 1992.jpg",
+      "name": {
+        "en": "Konstantinos Mitsotakis",
+        "el": "Κωνσταντίνος Μητσοτάκης"
+      }
+    },
+    "costas-simitis": {
+      "wiki": "Costas Simitis",
+      "wikidata": "Q155390",
+      "image": "Visit of Constantin Simitis, Greek Prime Minister, to the EC (P-009889 00-1).jpg",
+      "name": {
+        "en": "Costas Simitis",
+        "el": "Κώστας Σημίτης"
+      }
+    },
+    "kostas-karamanlis": {
+      "wiki": "Kostas Karamanlis",
+      "wikidata": "Q188978",
+      "image": "Karamanlis (3) (cropped).jpg",
+      "name": {
+        "en": "Kostas Karamanlis",
+        "el": "Κώστας Καραμανλής"
+      }
+    },
+    "giorgos-papandreou": {
+      "wiki": "George Papandreou",
+      "wikidata": "Q151917",
+      "image": "George Papandreou May 2011 (cropped).jpg",
+      "name": {
+        "en": "Giorgos Papandreou",
+        "el": "Γιώργος Α. Παπανδρέου"
+      }
+    },
+    "loukas-papademos": {
+      "wiki": "Lucas Papademos",
+      "wikidata": "Q164281",
+      "image": "LucasPapademos.jpg",
+      "name": {
+        "en": "Loukas Papademos",
+        "el": "Λουκάς Παπαδήμος"
+      }
+    },
+    "panagiotis-pikrammenos": {
+      "wiki": "Panayiotis Pikrammenos",
+      "wikidata": "Q318492",
+      "image": "Panagiotis Pikrammenos 2012-05-16.jpg",
+      "name": {
+        "en": "Panagiotis Pikrammenos",
+        "el": "Παναγιώτης Πικραμμένος"
+      }
+    },
+    "antonis-samaras": {
+      "wiki": "Antonis Samaras",
+      "wikidata": "Q57806",
+      "image": "Antonis Samaras 2014 (cropped).jpg",
+      "name": {
+        "en": "Antonis Samaras",
+        "el": "Αντώνης Σαμαράς"
+      }
+    },
+    "alexis-tsipras": {
+      "wiki": "Alexis Tsipras",
+      "wikidata": "Q312015",
+      "image": "Alexis Tsipras, prime minister of Greece.jpg",
+      "name": {
+        "en": "Alexis Tsipras",
+        "el": "Αλέξης Τσίπρας"
+      }
+    },
+    "kyriakos-mitsotakis": {
+      "wiki": "Kyriakos Mitsotakis",
+      "wikidata": "Q552751",
+      "image": "Kyriakos Mitsotakis 2026.jpg",
+      "name": {
+        "en": "Kyriakos Mitsotakis",
+        "el": "Κυριάκος Μητσοτάκης"
+      }
+    },
+    "ioannis-sarmas": {
+      "wiki": "Ioannis Sarmas",
+      "wikidata": "Q118402778",
+      "image": "Ioannis Sarmas - 02 (12-06-2023) (cropped).png",
+      "name": {
+        "en": "Ioannis Sarmas",
+        "el": "Ιωάννης Σαρμάς"
+      }
+    }
+  },
+  "parties": {
+    "New Democracy (Greece)": {
+      "key": "new-democracy",
+      "wikidata": "Q223153",
+      "name": {
+        "en": "New Democracy",
+        "el": "Νέα Δημοκρατία"
+      },
+      "bloc": "centre-right",
+      "color": "#1b5cc7"
+    },
+    "Centre Union – New Forces": {
+      "key": "centre-union-new-forces",
+      "wikidata": "Q3565847",
+      "name": {
+        "en": "Centre Union – New Forces",
+        "el": "Ένωσις Κέντρου - Νέες Δυνάμεις"
+      },
+      "bloc": "centre",
+      "color": "#F15A24"
+    },
+    "PASOK": {
+      "key": "pasok",
+      "wikidata": "Q203934",
+      "name": {
+        "en": "PASOK",
+        "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+      },
+      "bloc": "centre-left",
+      "color": "#2D902D"
+    },
+    "United Left (Greece)": {
+      "key": "united-left",
+      "wikidata": "Q3565922",
+      "name": {
+        "en": "United Left",
+        "el": "Ενωμένη Αριστερά"
+      },
+      "bloc": "far-left",
+      "color": "#EC1C24"
+    },
+    "Union of the Democratic Centre (Greece)": {
+      "key": "union-of-the-democratic-centre",
+      "wikidata": "Q3565854",
+      "name": {
+        "en": "Union of the Democratic Centre",
+        "el": "Ένωση Δημοκρατικού Κέντρου"
+      },
+      "bloc": "centre-left",
+      "color": "#FF7F50"
+    },
+    "Communist Party of Greece": {
+      "key": "communist-party-of-greece",
+      "wikidata": "Q192406",
+      "name": {
+        "en": "Communist Party of Greece",
+        "el": "Κομμουνιστικό Κόμμα Ελλάδας"
+      },
+      "bloc": "far-left",
+      "color": "#e30301"
+    },
+    "National Alignment": {
+      "key": "national-alignment",
+      "wikidata": "Q3563369",
+      "name": {
+        "en": "National Alignment",
+        "el": "Εθνική Παράταξη"
+      },
+      "bloc": "right",
+      "color": "#2B388F"
+    },
+    "Progress and Left Forces Alliance": {
+      "key": "progress-and-left-forces-alliance",
+      "wikidata": "Q266688",
+      "name": {
+        "en": "Progress and Left Forces Alliance",
+        "el": "Συμμαχία Προοδευτικών και Αριστερών Δυνάμεων"
+      },
+      "bloc": "left",
+      "color": "#C32026"
+    },
+    "Party of New Liberals": {
+      "key": "party-of-new-liberals",
+      "wikidata": "Q3561226",
+      "name": {
+        "en": "Party of New Liberals",
+        "el": "Κόμμα Νεοφιλελευθέρων"
+      },
+      "bloc": "centre-right",
+      "color": "#F26522"
+    },
+    "Communist Party of Greece (Interior)": {
+      "key": "communist-party-of-greece-interior",
+      "wikidata": "Q3565932",
+      "name": {
+        "en": "Communist Party of Greece",
+        "el": "Κομμουνιστικό Κόμμα Ελλάδας Εσωτερικού"
+      },
+      "bloc": "far-left"
+    },
+    "Panhellenic Socialist Movement": {
+      "key": "pasok",
+      "wikidata": "Q203934",
+      "name": {
+        "en": "Panhellenic Socialist Movement",
+        "el": "Πανελλήνιο Σοσιαλιστικό Κίνημα"
+      },
+      "bloc": "centre-left",
+      "color": "#2D902D"
+    },
+    "Coalition of the Left and Progress": {
+      "key": "coalition-of-the-left-and-progress",
+      "wikidata": "Q219573",
+      "name": {
+        "en": "Coalition of the Left and Progress",
+        "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+      },
+      "bloc": "far-left"
+    },
+    "Democratic Renewal": {
+      "key": "democratic-renewal",
+      "wikidata": "Q3555896",
+      "name": {
+        "en": "Democratic Renewal",
+        "el": "Δημοκρατική Ανανέωση"
+      },
+      "bloc": "centre-right",
+      "color": "#007FFF"
+    },
+    "Trust (Greek political party)": {
+      "key": "trust",
+      "wikidata": "Q16996304",
+      "name": {
+        "en": "Trust",
+        "el": "Εμπιστοσύνη"
+      },
+      "bloc": "other",
+      "color": "#1DC2E0"
+    },
+    "Synaspismos": {
+      "key": "coalition-of-the-left-and-progress",
+      "wikidata": "Q219573",
+      "name": {
+        "en": "Synaspismos",
+        "el": "Συνασπισμός της Αριστεράς, των Κινημάτων και της Οικολογίας"
+      },
+      "bloc": "far-left",
+      "color": "#FFD000"
+    },
+    "Alternative Ecologists": {
+      "key": "alternative-ecologists",
+      "wikidata": "Q3563454",
+      "name": {
+        "en": "Alternative Ecologists",
+        "el": "Οικολόγοι Εναλλακτικοί"
+      },
+      "bloc": "left"
+    },
+    "Independent Coalition in the Department of Samos \"Cooperation\"": {
+      "key": "independent-coalition-in-the-department-of-samos-cooperation",
+      "name": {
+        "en": "Independent Coalition in the Department of Samos \"Cooperation\""
+      },
+      "bloc": "other"
+    },
+    "Fate (political party)": {
+      "key": "fate",
+      "wikidata": "Q16975771",
+      "name": {
+        "en": "Fate",
+        "el": "Πεπρωμένο"
+      },
+      "bloc": "other",
+      "color": "#B02840"
+    },
+    "Kefalonia and Ithaki Democratic Cooperation for Social Progress and Economic Development": {
+      "key": "kefalonia-and-ithaki-democratic-cooperation-for-social-progress-and-economic-development",
+      "name": {
+        "en": "Kefalonia and Ithaki Democratic Cooperation for Social Progress and Economic Development"
+      },
+      "bloc": "other"
+    },
+    "Zakynthos Initiative for the Progress-Development Simple Proportional Vote": {
+      "key": "zakynthos-initiative-for-the-progress-development-simple-proportional-vote",
+      "name": {
+        "en": "Zakynthos Initiative for the Progress-Development Simple Proportional Vote"
+      },
+      "bloc": "other"
+    },
+    "Independents Coalition in the Department of Lefkas \"Democratic Progressive Cooperation\"": {
+      "key": "independents-coalition-in-the-department-of-lefkas-democratic-progressive-cooperation",
+      "name": {
+        "en": "Independents Coalition in the Department of Lefkas \"Democratic Progressive Cooperation\""
+      },
+      "bloc": "other"
+    },
+    "Political Spring": {
+      "key": "political-spring",
+      "wikidata": "Q2064301",
+      "name": {
+        "en": "Political Spring",
+        "el": "Πολιτική Άνοιξη"
+      },
+      "bloc": "centre-right",
+      "color": "#252E93"
+    },
+    "Democratic Social Movement": {
+      "key": "democratic-social-movement",
+      "wikidata": "Q1226100",
+      "name": {
+        "en": "Democratic Social Movement",
+        "el": "Δημοκρατικό Κοινωνικό Κίνημα"
+      },
+      "bloc": "centre-left",
+      "color": "#FF7F00"
+    },
+    "Syriza": {
+      "key": "syriza",
+      "wikidata": "Q222897",
+      "name": {
+        "en": "Syriza",
+        "el": "Συνασπισμός Ριζοσπαστικής Αριστεράς - Προοδευτική Συμμαχία"
+      },
+      "bloc": "left",
+      "color": "#ee808f"
+    },
+    "Popular Orthodox Rally": {
+      "key": "popular-orthodox-rally",
+      "wikidata": "Q226085",
+      "name": {
+        "en": "Popular Orthodox Rally",
+        "el": "Λαϊκός Ορθόδοξος Συναγερμός"
+      },
+      "bloc": "far-right",
+      "color": "#000080"
+    },
+    "Independent Greeks": {
+      "key": "independent-greeks",
+      "wikidata": "Q529666",
+      "name": {
+        "en": "Independent Greeks",
+        "el": "Ανεξάρτητοι Έλληνες"
+      },
+      "bloc": "right",
+      "color": "#38A3E7"
+    },
+    "Golden Dawn (Greece)": {
+      "key": "golden-dawn",
+      "wikidata": "Q82256",
+      "name": {
+        "en": "Golden Dawn",
+        "el": "Χρυσή Αυγή"
+      },
+      "bloc": "far-right",
+      "color": "#00022D"
+    },
+    "Democratic Left (Greece)": {
+      "key": "democratic-left",
+      "wikidata": "Q1128823",
+      "name": {
+        "en": "Democratic Left",
+        "el": "Δημοκρατική Αριστερά"
+      },
+      "bloc": "centre-left",
+      "color": "#FF4100"
+    },
+    "The River (Greece)": {
+      "key": "the-river",
+      "wikidata": "Q15920068",
+      "name": {
+        "en": "The River",
+        "el": "Το Ποτάμι"
+      },
+      "bloc": "centre",
+      "color": "#9C514A"
+    },
+    "Movement for Change (Greece)": {
+      "key": "movement-for-change",
+      "wikidata": "Q46505372",
+      "name": {
+        "en": "Movement for Change",
+        "el": "ΠΑΣΟΚ – Κίνημα Αλλαγής"
+      },
+      "bloc": "centre-left",
+      "color": "#179045"
+    },
+    "Greek Solution": {
+      "key": "greek-solution",
+      "wikidata": "Q50736163",
+      "name": {
+        "en": "Greek Solution",
+        "el": "Ελληνική Λύση"
+      },
+      "bloc": "far-right",
+      "color": "#6BB6E6"
+    },
+    "MeRA25": {
+      "key": "mera25",
+      "wikidata": "Q61046702",
+      "name": {
+        "en": "MeRA25",
+        "el": "Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής"
+      },
+      "bloc": "left",
+      "color": "#EF3F24"
+    },
+    "PASOK – Movement for Change": {
+      "key": "movement-for-change",
+      "wikidata": "Q46505372",
+      "name": {
+        "en": "PASOK – Movement for Change",
+        "el": "ΠΑΣΟΚ – Κίνημα Αλλαγής"
+      },
+      "bloc": "centre-left",
+      "color": "#01783D"
+    },
+    "Democratic Alignment (2015)": {
+      "key": "democratic-alignment",
+      "wikidata": "Q21075797",
+      "name": {
+        "en": "Democratic Alignment",
+        "el": "Δημοκρατική Συμπαράταξη"
+      },
+      "bloc": "centre-left",
+      "color": "#2D902D"
+    },
+    "Union of Centrists": {
+      "key": "union-of-centrists",
+      "wikidata": "Q3567209",
+      "name": {
+        "en": "Union of Centrists",
+        "el": "Ένωση Κεντρώων"
+      },
+      "bloc": "centre",
+      "color": "#fd7f2b"
+    },
+    "Spartans (Greek political party)": {
+      "key": "spartans",
+      "wikidata": "Q119458066",
+      "name": {
+        "en": "Spartans",
+        "el": "Σπαρτιάτες"
+      },
+      "bloc": "far-right",
+      "color": "#E9B460"
+    },
+    "Victory (Greek political party)": {
+      "key": "victory",
+      "wikidata": "Q118559247",
+      "name": {
+        "en": "Victory",
+        "el": "Νίκη"
+      },
+      "bloc": "far-right",
+      "color": "#910048"
+    },
+    "Course of Freedom": {
+      "key": "course-of-freedom",
+      "wikidata": "Q24204945",
+      "name": {
+        "en": "Course of Freedom",
+        "el": "Πλεύση Ελευθερίας"
+      },
+      "bloc": "left",
+      "color": "#9F1897"
+    }
+  }
+}

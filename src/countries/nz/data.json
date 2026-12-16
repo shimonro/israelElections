@@ -1,0 +1,1941 @@
+{
+ "meta": {
+  "code": "nz",
+  "slug": "new-zealand",
+  "name": {
+   "en": "New Zealand",
+   "mi": "Aotearoa"
+  },
+  "languages": [
+   "en"
+  ],
+  "emblem": "/countries/nz/emblem.png"
+ },
+ "chamber": {
+  "en": "House of Representatives"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "mi": "Te Pirimia o Aotearoa"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "peter-fraser": {
+   "name": {
+    "en": "Peter Fraser",
+    "mi": "Pereiha"
+   },
+   "photo": "/countries/nz/pm/peter-fraser.jpg"
+  },
+  "sidney-holland": {
+   "name": {
+    "en": "Sidney Holland"
+   },
+   "photo": "/countries/nz/pm/sidney-holland.jpg"
+  },
+  "keith-holyoake": {
+   "name": {
+    "en": "Keith Holyoake"
+   },
+   "photo": "/countries/nz/pm/keith-holyoake.jpg"
+  },
+  "walter-nash": {
+   "name": {
+    "en": "Walter Nash",
+    "mi": "Walter Nash"
+   },
+   "photo": "/countries/nz/pm/walter-nash.jpg"
+  },
+  "jack-marshall": {
+   "name": {
+    "en": "Jack Marshall",
+    "mi": "Jack Marshall"
+   },
+   "photo": "/countries/nz/pm/jack-marshall.jpg"
+  },
+  "norman-kirk": {
+   "name": {
+    "en": "Norman Kirk",
+    "mi": "Norman Kirk"
+   },
+   "photo": "/countries/nz/pm/norman-kirk.jpg"
+  },
+  "bill-rowling": {
+   "name": {
+    "en": "Bill Rowling"
+   },
+   "photo": "/countries/nz/pm/bill-rowling.jpg"
+  },
+  "robert-muldoon": {
+   "name": {
+    "en": "Robert Muldoon",
+    "mi": "Robert Muldoon"
+   },
+   "photo": "/countries/nz/pm/robert-muldoon.jpg"
+  },
+  "david-lange": {
+   "name": {
+    "en": "David Lange",
+    "mi": "David Lange"
+   },
+   "photo": "/countries/nz/pm/david-lange.jpg"
+  },
+  "geoffrey-palmer": {
+   "name": {
+    "en": "Geoffrey Palmer",
+    "mi": "Geoffrey Palmer"
+   },
+   "photo": "/countries/nz/pm/geoffrey-palmer.jpg"
+  },
+  "mike-moore": {
+   "name": {
+    "en": "Mike Moore",
+    "mi": "Mike Moore"
+   },
+   "photo": "/countries/nz/pm/mike-moore.jpg"
+  },
+  "jim-bolger": {
+   "name": {
+    "en": "Jim Bolger",
+    "mi": "Jim Bolger"
+   },
+   "photo": "/countries/nz/pm/jim-bolger.jpg"
+  },
+  "jenny-shipley": {
+   "name": {
+    "en": "Jenny Shipley",
+    "mi": "Jenny Shipley"
+   },
+   "photo": "/countries/nz/pm/jenny-shipley.jpg"
+  },
+  "helen-clark": {
+   "name": {
+    "en": "Helen Clark",
+    "mi": "Helen Clark"
+   },
+   "photo": "/countries/nz/pm/helen-clark.jpg"
+  },
+  "john-key": {
+   "name": {
+    "en": "John Key",
+    "mi": "John Key"
+   },
+   "photo": "/countries/nz/pm/john-key.jpg"
+  },
+  "bill-english": {
+   "name": {
+    "en": "Bill English",
+    "mi": "Bill English"
+   },
+   "photo": "/countries/nz/pm/bill-english.jpg"
+  },
+  "jacinda-ardern": {
+   "name": {
+    "en": "Jacinda Ardern",
+    "mi": "Jacinda Ardern"
+   },
+   "photo": "/countries/nz/pm/jacinda-ardern.jpg"
+  },
+  "chris-hipkins": {
+   "name": {
+    "en": "Chris Hipkins",
+    "mi": "Chris Hipkins"
+   },
+   "photo": "/countries/nz/pm/chris-hipkins.jpg"
+  },
+  "christopher-luxon": {
+   "name": {
+    "en": "Christopher Luxon",
+    "mi": "Christopher Luxon"
+   },
+   "photo": "/countries/nz/pm/christopher-luxon.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1946–1949",
+   "year": 1946,
+   "pm": "peter-fraser",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 42,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1949–1951",
+   "year": 1949,
+   "pm": "peter-fraser",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1949–1951",
+   "year": 1949,
+   "pm": "sidney-holland",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1951–1954",
+   "year": 1951,
+   "pm": "sidney-holland",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 30,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1954–1957",
+   "year": 1954,
+   "pm": "sidney-holland",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1954–1957",
+   "year": 1957,
+   "pm": "keith-holyoake",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1957–1960",
+   "year": 1957,
+   "pm": "walter-nash",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 41,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 39,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1960–1963",
+   "year": 1960,
+   "pm": "keith-holyoake",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1963–1966",
+   "year": 1963,
+   "pm": "keith-holyoake",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1966–1969",
+   "year": 1966,
+   "pm": "keith-holyoake",
+   "seats": 80,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 44,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 35,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "social-credit-party",
+     "name": {
+      "en": "Social Credit Party"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#CBE800"
+    }
+   ]
+  },
+  {
+   "term": "1969–1972",
+   "year": 1969,
+   "pm": "keith-holyoake",
+   "seats": 84,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 39,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1969–1972",
+   "year": 1972,
+   "pm": "jack-marshall",
+   "seats": 84,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 39,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1972–1975",
+   "year": 1972,
+   "pm": "norman-kirk",
+   "seats": 87,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 32,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1972–1975",
+   "year": 1974,
+   "pm": "bill-rowling",
+   "seats": 87,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 32,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1975–1978",
+   "year": 1975,
+   "pm": "robert-muldoon",
+   "seats": 87,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 55,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    }
+   ]
+  },
+  {
+   "term": "1978–1981",
+   "year": 1978,
+   "pm": "robert-muldoon",
+   "seats": 92,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 51,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 40,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "social-credit-party",
+     "name": {
+      "en": "Social Credit Party"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#CBE800"
+    }
+   ]
+  },
+  {
+   "term": "1981–1984",
+   "year": 1981,
+   "pm": "robert-muldoon",
+   "seats": 92,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 47,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 43,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "social-credit-party",
+     "name": {
+      "en": "Social Credit Party"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#CBE800"
+    }
+   ]
+  },
+  {
+   "term": "1984–1987",
+   "year": 1984,
+   "pm": "david-lange",
+   "seats": 95,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 56,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 37,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "social-credit-party",
+     "name": {
+      "en": "Social Credit Party"
+     },
+     "seats": 2,
+     "bloc": "centre",
+     "color": "#CBE800"
+    }
+   ]
+  },
+  {
+   "term": "1987–1990",
+   "year": 1987,
+   "pm": "david-lange",
+   "seats": 97,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 57,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1987–1990",
+   "year": 1989,
+   "pm": "geoffrey-palmer",
+   "seats": 97,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 57,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1987–1990",
+   "year": 1990,
+   "pm": "mike-moore",
+   "seats": 97,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 57,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    }
+   ]
+  },
+  {
+   "term": "1990–1993",
+   "year": 1990,
+   "pm": "jim-bolger",
+   "seats": 97,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 67,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "newlabour-party",
+     "name": {
+      "en": "NewLabour Party"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#FF4040"
+    }
+   ]
+  },
+  {
+   "term": "1993–1996",
+   "year": 1993,
+   "pm": "jim-bolger",
+   "seats": 99,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 50,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 45,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "alliance",
+     "name": {
+      "en": "Alliance"
+     },
+     "seats": 2,
+     "bloc": "left",
+     "color": "#33CC66"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 2,
+     "bloc": "right",
+     "color": "#000000"
+    }
+   ]
+  },
+  {
+   "term": "1996–1999",
+   "year": 1996,
+   "pm": "jim-bolger",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 44,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 37,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "alliance",
+     "name": {
+      "en": "Alliance"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#33CC66"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "united-new-zealand",
+     "name": {
+      "en": "United New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#663377"
+    }
+   ]
+  },
+  {
+   "term": "1996–1999",
+   "year": 1997,
+   "pm": "jenny-shipley",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 44,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 37,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 17,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "alliance",
+     "name": {
+      "en": "Alliance"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#33CC66"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "united-new-zealand",
+     "name": {
+      "en": "United New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#663377"
+    }
+   ]
+  },
+  {
+   "term": "1999–2002",
+   "year": 1999,
+   "pm": "helen-clark",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 49,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 39,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "alliance",
+     "name": {
+      "en": "Alliance"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#33CC66"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "united-new-zealand",
+     "name": {
+      "en": "United New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#663377"
+    }
+   ]
+  },
+  {
+   "term": "2002–2005",
+   "year": 2002,
+   "pm": "helen-clark",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "united-future-new-zealand",
+     "name": {
+      "en": "United Future New Zealand"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#501557"
+    },
+    {
+     "id": "new-zealand-progressive-party",
+     "name": {
+      "en": "New Zealand Progressive Party"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#9E9E9E"
+    }
+   ]
+  },
+  {
+   "term": "2005–2008",
+   "year": 2005,
+   "pm": "helen-clark",
+   "seats": 121,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 50,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 48,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    },
+    {
+     "id": "united-future-new-zealand",
+     "name": {
+      "en": "United Future New Zealand"
+     },
+     "seats": 3,
+     "bloc": "centre",
+     "color": "#501557"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "new-zealand-progressive-party",
+     "name": {
+      "en": "New Zealand Progressive Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#9E9E9E"
+    }
+   ]
+  },
+  {
+   "term": "2008–2011",
+   "year": 2008,
+   "pm": "john-key",
+   "seats": 122,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 58,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 43,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    },
+    {
+     "id": "new-zealand-progressive-party",
+     "name": {
+      "en": "New Zealand Progressive Party"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#9E9E9E"
+    },
+    {
+     "id": "united-future-new-zealand",
+     "name": {
+      "en": "United Future New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#501557"
+    }
+   ]
+  },
+  {
+   "term": "2011–2014",
+   "year": 2011,
+   "pm": "john-key",
+   "seats": 121,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 59,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    },
+    {
+     "id": "mana-party",
+     "name": {
+      "en": "Mana Party"
+     },
+     "seats": 1,
+     "bloc": "left",
+     "color": "#770808"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "united-future-new-zealand",
+     "name": {
+      "en": "United Future"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#501557"
+    }
+   ]
+  },
+  {
+   "term": "2014–2017",
+   "year": 2014,
+   "pm": "john-key",
+   "seats": 121,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 60,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "united-future-new-zealand",
+     "name": {
+      "en": "United Future"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#501557"
+    }
+   ]
+  },
+  {
+   "term": "2014–2017",
+   "year": 2016,
+   "pm": "bill-english",
+   "seats": 121,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 60,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 32,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "united-future-new-zealand",
+     "name": {
+      "en": "United Future"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#501557"
+    }
+   ]
+  },
+  {
+   "term": "2017–2020",
+   "year": 2017,
+   "pm": "jacinda-ardern",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 56,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 46,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 9,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 1,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2020,
+   "pm": "jacinda-ardern",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    }
+   ]
+  },
+  {
+   "term": "2020–2023",
+   "year": 2023,
+   "pm": "chris-hipkins",
+   "seats": 120,
+   "results": [
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Māori Party",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 2,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    }
+   ]
+  },
+  {
+   "term": "2023–2026",
+   "year": 2023,
+   "pm": "christopher-luxon",
+   "seats": 123,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 48,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 34,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 8,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Te Pāti Māori",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 1,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "christopher-luxon",
+   "seats": 130,
+   "results": [
+    {
+     "id": "new-zealand-national-party",
+     "name": {
+      "en": "New Zealand National Party",
+      "mi": "Rōpū Nāhinara o Aotearoa"
+     },
+     "seats": 40,
+     "bloc": "centre-right",
+     "color": "#00529F"
+    },
+    {
+     "id": "new-zealand-labour-party",
+     "name": {
+      "en": "New Zealand Labour Party",
+      "mi": "Rōpū Reipa o Aotearoa"
+     },
+     "seats": 36,
+     "bloc": "centre-left",
+     "color": "#D82A20"
+    },
+    {
+     "id": "green-party-of-aotearoa-new-zealand",
+     "name": {
+      "en": "Green Party of Aotearoa New Zealand",
+      "mi": "Rōpū Kākāriki o Aotearoa"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#098137"
+    },
+    {
+     "id": "act-new-zealand",
+     "name": {
+      "en": "ACT New Zealand"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#FDE401"
+    },
+    {
+     "id": "new-zealand-first",
+     "name": {
+      "en": "New Zealand First",
+      "mi": "Aotearoa Tuatahi"
+     },
+     "seats": 12,
+     "bloc": "right",
+     "color": "#000000"
+    },
+    {
+     "id": "opportunity-party",
+     "name": {
+      "en": "Opportunity Party"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#00B9BC"
+    },
+    {
+     "id": "maori-party",
+     "name": {
+      "en": "Te Pāti Māori",
+      "mi": "Tōrangapū Māori"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#B2001A"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+  }
+ ],
+ "credits": [
+  "Peter Fraser: U.S. Office of War Information, Public domain, via Wikimedia Commons",
+  "Keith Holyoake: Szilas, Public domain, via Wikimedia Commons",
+  "Walter Nash: Geoffrey Perry, Public domain, via Wikimedia Commons",
+  "Sidney Holland: Gordon Burt, Public domain, via Wikimedia Commons",
+  "Jack Marshall: Archives New Zealand, CC BY 2.0, via Wikimedia Commons",
+  "Norman Kirk: Unknown photographer, Public domain, via Wikimedia Commons",
+  "Bill Rowling: Archives New Zealand, CC BY 2.0, via Wikimedia Commons",
+  "Robert Muldoon: McCready_Muldoon_Shaw_1969.jpg: Courtesy of Horowhenua Historical Society inc, Levin, New Zealand derivative work: SimonLyall (talk), CC BY-SA 3.0, via Wikimedia Commons",
+  "David Lange: Courtesy of Horowhenua Historical Society inc, Levin, New Zealand, CC BY-SA 3.0, via Wikimedia Commons",
+  "Geoffrey Palmer: Governor-General of New Zealand, CC BY 4.0, via Wikimedia Commons",
+  "Mike Moore: The original uploader was Southerncrossnz at English Wikipedia., Public domain, via Wikimedia Commons",
+  "Jenny Shipley: New Zealand Ministry for Women, CC BY-SA 4.0, via Wikimedia Commons",
+  "Jim Bolger: Daniel Van Kessel, cropped by uploader, CC BY-SA 3.0, via Wikimedia Commons",
+  "Helen Clark: Global Commission on Drug Policy, CC BY-SA 4.0, via Wikimedia Commons",
+  "John Key: US Embassy NZ, CC BY 4.0, via Wikimedia Commons",
+  "Bill English: Flickr user New Zealand Tertiary Education Union., CC BY-SA 2.0, via Wikimedia Commons",
+  "Jacinda Ardern: New Zealand Government, Office of the Governor-General, CC BY 4.0, via Wikimedia Commons",
+  "Christopher Luxon: The Office of the Governor-General of New Zealand, CC0, via Wikimedia Commons",
+  "Chris Hipkins: New Zealand Labour Party., CC BY-SA 4.0, via Wikimedia Commons"
+ ]
+}

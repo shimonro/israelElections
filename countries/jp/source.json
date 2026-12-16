@@ -1,0 +1,1623 @@
+{
+  "code": "jp",
+  "slug": "japan",
+  "name": {
+    "en": "Japan",
+    "ja": "日本"
+  },
+  "languages": [
+    "en",
+    "ja"
+  ],
+  "from": 1946,
+  "wikidata": "Q17",
+  "office": "Q274948",
+  "chamber": {
+    "en": "House of Representatives",
+    "ja": "衆議院"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "ja": "内閣総理大臣"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "ja": "左翼"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "ja": "中道左派"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "ja": "中道"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "ja": "中道右派"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "ja": "右翼"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "ja": "極右"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Japanese_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1946,
+      "wiki": "1946 Japanese general election",
+      "date": "1946-04-10",
+      "key": "1946"
+    },
+    {
+      "year": 1947,
+      "wiki": "1947 Japanese general election",
+      "date": "1947-04-25",
+      "key": "1947"
+    },
+    {
+      "year": 1949,
+      "wiki": "1949 Japanese general election",
+      "date": "1949-01-23",
+      "key": "1949"
+    },
+    {
+      "year": 1952,
+      "wiki": "1952 Japanese general election",
+      "date": "1952-10-01",
+      "key": "1952"
+    },
+    {
+      "year": 1953,
+      "wiki": "1953 Japanese general election",
+      "date": "1953-04-19",
+      "key": "1953"
+    },
+    {
+      "year": 1955,
+      "wiki": "1955 Japanese general election",
+      "date": "1955-02-27",
+      "key": "1955"
+    },
+    {
+      "year": 1958,
+      "wiki": "1958 Japanese general election",
+      "date": "1958-05-22",
+      "key": "1958"
+    },
+    {
+      "year": 1960,
+      "wiki": "1960 Japanese general election",
+      "date": "1960-11-20",
+      "key": "1960"
+    },
+    {
+      "year": 1963,
+      "wiki": "1963 Japanese general election",
+      "date": "1963-11-21",
+      "key": "1963"
+    },
+    {
+      "year": 1967,
+      "wiki": "1967 Japanese general election",
+      "date": "1967-01-29",
+      "key": "1967"
+    },
+    {
+      "year": 1969,
+      "wiki": "1969 Japanese general election",
+      "date": "1969-12-27",
+      "key": "1969"
+    },
+    {
+      "year": 1972,
+      "wiki": "1972 Japanese general election",
+      "date": "1972-12-10",
+      "key": "1972"
+    },
+    {
+      "year": 1976,
+      "wiki": "1976 Japanese general election",
+      "date": "1976-12-05",
+      "key": "1976"
+    },
+    {
+      "year": 1979,
+      "wiki": "1979 Japanese general election",
+      "date": "1979-10-07",
+      "key": "1979"
+    },
+    {
+      "year": 1980,
+      "wiki": "1980 Japanese general election",
+      "date": "1980-06-22",
+      "key": "1980"
+    },
+    {
+      "year": 1983,
+      "wiki": "1983 Japanese general election",
+      "date": "1983-12-18",
+      "key": "1983"
+    },
+    {
+      "year": 1986,
+      "wiki": "1986 Japanese general election",
+      "date": "1986-07-06",
+      "key": "1986"
+    },
+    {
+      "year": 1990,
+      "wiki": "1990 Japanese general election",
+      "date": "1990-02-18",
+      "key": "1990"
+    },
+    {
+      "year": 1993,
+      "wiki": "1993 Japanese general election",
+      "date": "1993-07-18",
+      "key": "1993"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Japanese general election",
+      "date": "1996-10-20",
+      "key": "1996"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Japanese general election",
+      "date": "2000-06-25",
+      "key": "2000"
+    },
+    {
+      "year": 2003,
+      "wiki": "2003 Japanese general election",
+      "date": "2003-11-09",
+      "key": "2003"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Japanese general election",
+      "date": "2005-09-11",
+      "key": "2005"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 Japanese general election",
+      "date": "2009-08-30",
+      "key": "2009"
+    },
+    {
+      "year": 2012,
+      "wiki": "2012 Japanese general election",
+      "date": "2012-12-16",
+      "key": "2012"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Japanese general election",
+      "date": "2014-12-14",
+      "key": "2014"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Japanese general election",
+      "date": "2017-10-22",
+      "key": "2017"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Japanese general election",
+      "date": "2021-10-31",
+      "key": "2021"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 Japanese general election",
+      "date": "2024-10-27",
+      "key": "2024"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Japanese general election",
+      "date": "2026-02-08",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1946,
+      "date": "1946-05-22",
+      "election": "1946",
+      "pm": "shigeru-yoshida"
+    },
+    {
+      "year": 1947,
+      "date": "1947-05-24",
+      "election": "1947",
+      "pm": "tetsu-katayama"
+    },
+    {
+      "year": 1948,
+      "date": "1948-03-10",
+      "election": "1947",
+      "pm": "hitoshi-ashida"
+    },
+    {
+      "year": 1948,
+      "date": "1948-10-15",
+      "election": "1947",
+      "pm": "shigeru-yoshida"
+    },
+    {
+      "year": 1949,
+      "date": "1949-01-23",
+      "election": "1949",
+      "pm": "shigeru-yoshida"
+    },
+    {
+      "year": 1952,
+      "date": "1952-10-01",
+      "election": "1952",
+      "pm": "shigeru-yoshida"
+    },
+    {
+      "year": 1953,
+      "date": "1953-04-19",
+      "election": "1953",
+      "pm": "shigeru-yoshida"
+    },
+    {
+      "year": 1954,
+      "date": "1954-12-10",
+      "election": "1953",
+      "pm": "ichiro-hatoyama"
+    },
+    {
+      "year": 1955,
+      "date": "1955-02-27",
+      "election": "1955",
+      "pm": "ichiro-hatoyama"
+    },
+    {
+      "year": 1956,
+      "date": "1956-12-23",
+      "election": "1955",
+      "pm": "tanzan-ishibashi"
+    },
+    {
+      "year": 1957,
+      "date": "1957-02-25",
+      "election": "1955",
+      "pm": "nobusuke-kishi"
+    },
+    {
+      "year": 1958,
+      "date": "1958-05-22",
+      "election": "1958",
+      "pm": "nobusuke-kishi"
+    },
+    {
+      "year": 1960,
+      "date": "1960-07-19",
+      "election": "1958",
+      "pm": "hayato-ikeda"
+    },
+    {
+      "year": 1960,
+      "date": "1960-11-20",
+      "election": "1960",
+      "pm": "hayato-ikeda"
+    },
+    {
+      "year": 1963,
+      "date": "1963-11-21",
+      "election": "1963",
+      "pm": "hayato-ikeda"
+    },
+    {
+      "year": 1964,
+      "date": "1964-11-09",
+      "election": "1963",
+      "pm": "eisaku-sato"
+    },
+    {
+      "year": 1967,
+      "date": "1967-01-29",
+      "election": "1967",
+      "pm": "eisaku-sato"
+    },
+    {
+      "year": 1969,
+      "date": "1969-12-27",
+      "election": "1969",
+      "pm": "eisaku-sato"
+    },
+    {
+      "year": 1972,
+      "date": "1972-07-07",
+      "election": "1969",
+      "pm": "kakuei-tanaka"
+    },
+    {
+      "year": 1972,
+      "date": "1972-12-10",
+      "election": "1972",
+      "pm": "kakuei-tanaka"
+    },
+    {
+      "year": 1974,
+      "date": "1974-12-09",
+      "election": "1972",
+      "pm": "takeo-miki"
+    },
+    {
+      "year": 1976,
+      "date": "1976-12-24",
+      "election": "1976",
+      "pm": "takeo-fukuda"
+    },
+    {
+      "year": 1978,
+      "date": "1978-12-07",
+      "election": "1976",
+      "pm": "masayoshi-ohira"
+    },
+    {
+      "year": 1979,
+      "date": "1979-10-07",
+      "election": "1979",
+      "pm": "masayoshi-ohira"
+    },
+    {
+      "year": 1980,
+      "date": "1980-06-12",
+      "election": "1979",
+      "pm": "masayoshi-ito"
+    },
+    {
+      "year": 1980,
+      "date": "1980-07-17",
+      "election": "1980",
+      "pm": "zenko-suzuki"
+    },
+    {
+      "year": 1982,
+      "date": "1982-11-27",
+      "election": "1980",
+      "pm": "yasuhiro-nakasone"
+    },
+    {
+      "year": 1983,
+      "date": "1983-12-18",
+      "election": "1983",
+      "pm": "yasuhiro-nakasone"
+    },
+    {
+      "year": 1986,
+      "date": "1986-07-06",
+      "election": "1986",
+      "pm": "yasuhiro-nakasone"
+    },
+    {
+      "year": 1987,
+      "date": "1987-11-06",
+      "election": "1986",
+      "pm": "noboru-takeshita"
+    },
+    {
+      "year": 1989,
+      "date": "1989-06-03",
+      "election": "1986",
+      "pm": "sosuke-uno"
+    },
+    {
+      "year": 1989,
+      "date": "1989-08-10",
+      "election": "1986",
+      "pm": "toshiki-kaifu"
+    },
+    {
+      "year": 1990,
+      "date": "1990-02-18",
+      "election": "1990",
+      "pm": "toshiki-kaifu"
+    },
+    {
+      "year": 1991,
+      "date": "1991-11-05",
+      "election": "1990",
+      "pm": "kiichi-miyazawa"
+    },
+    {
+      "year": 1993,
+      "date": "1993-08-09",
+      "election": "1993",
+      "pm": "morihiro-hosokawa"
+    },
+    {
+      "year": 1994,
+      "date": "1994-04-28",
+      "election": "1993",
+      "pm": "tsutomu-hata"
+    },
+    {
+      "year": 1994,
+      "date": "1994-06-30",
+      "election": "1993",
+      "pm": "tomiichi-murayama"
+    },
+    {
+      "year": 1996,
+      "date": "1996-01-11",
+      "election": "1993",
+      "pm": "ryutaro-hashimoto"
+    },
+    {
+      "year": 1996,
+      "date": "1996-10-20",
+      "election": "1996",
+      "pm": "ryutaro-hashimoto"
+    },
+    {
+      "year": 1998,
+      "date": "1998-07-30",
+      "election": "1996",
+      "pm": "keizo-obuchi"
+    },
+    {
+      "year": 2000,
+      "date": "2000-04-05",
+      "election": "1996",
+      "pm": "yoshiro-mori"
+    },
+    {
+      "year": 2000,
+      "date": "2000-06-25",
+      "election": "2000",
+      "pm": "yoshiro-mori"
+    },
+    {
+      "year": 2001,
+      "date": "2001-04-26",
+      "election": "2000",
+      "pm": "junichiro-koizumi"
+    },
+    {
+      "year": 2003,
+      "date": "2003-11-09",
+      "election": "2003",
+      "pm": "junichiro-koizumi"
+    },
+    {
+      "year": 2005,
+      "date": "2005-09-11",
+      "election": "2005",
+      "pm": "junichiro-koizumi"
+    },
+    {
+      "year": 2006,
+      "date": "2006-09-26",
+      "election": "2005",
+      "pm": "shinzo-abe"
+    },
+    {
+      "year": 2007,
+      "date": "2007-09-26",
+      "election": "2005",
+      "pm": "yasuo-fukuda"
+    },
+    {
+      "year": 2008,
+      "date": "2008-09-24",
+      "election": "2005",
+      "pm": "taro-aso"
+    },
+    {
+      "year": 2009,
+      "date": "2009-09-16",
+      "election": "2009",
+      "pm": "yukio-hatoyama"
+    },
+    {
+      "year": 2010,
+      "date": "2010-06-08",
+      "election": "2009",
+      "pm": "naoto-kan"
+    },
+    {
+      "year": 2011,
+      "date": "2011-09-02",
+      "election": "2009",
+      "pm": "yoshihiko-noda"
+    },
+    {
+      "year": 2012,
+      "date": "2012-12-26",
+      "election": "2012",
+      "pm": "shinzo-abe"
+    },
+    {
+      "year": 2014,
+      "date": "2014-12-14",
+      "election": "2014",
+      "pm": "shinzo-abe"
+    },
+    {
+      "year": 2017,
+      "date": "2017-10-22",
+      "election": "2017",
+      "pm": "shinzo-abe"
+    },
+    {
+      "year": 2020,
+      "date": "2020-09-16",
+      "election": "2017",
+      "pm": "yoshihide-suga"
+    },
+    {
+      "year": 2021,
+      "date": "2021-10-04",
+      "election": "2017",
+      "pm": "fumio-kishida"
+    },
+    {
+      "year": 2021,
+      "date": "2021-10-31",
+      "election": "2021",
+      "pm": "fumio-kishida"
+    },
+    {
+      "year": 2024,
+      "date": "2024-10-01",
+      "election": "2021",
+      "pm": "shigeru-ishiba"
+    },
+    {
+      "year": 2024,
+      "date": "2024-10-27",
+      "election": "2024",
+      "pm": "shigeru-ishiba"
+    },
+    {
+      "year": 2025,
+      "date": "2025-10-21",
+      "election": "2024",
+      "pm": "sanae-takaichi"
+    },
+    {
+      "year": 2026,
+      "date": "2026-02-08",
+      "election": "2026",
+      "pm": "sanae-takaichi"
+    }
+  ],
+  "pms": {
+    "kijuro-shidehara": {
+      "wiki": "Kijūrō Shidehara",
+      "wikidata": "Q335191",
+      "image": "Kijuro shidehara.jpg",
+      "name": {
+        "en": "Kijūrō Shidehara",
+        "ja": "幣原喜重郎"
+      }
+    },
+    "shigeru-yoshida": {
+      "wiki": "Shigeru Yoshida",
+      "wikidata": "Q301804",
+      "image": "Shigeru Yoshida suit.jpg",
+      "name": {
+        "en": "Shigeru Yoshida",
+        "ja": "吉田茂"
+      }
+    },
+    "tetsu-katayama": {
+      "wiki": "Tetsu Katayama",
+      "wikidata": "Q335194",
+      "image": "片山哲 (cropped).jpg",
+      "name": {
+        "en": "Tetsu Katayama",
+        "ja": "片山哲"
+      }
+    },
+    "hitoshi-ashida": {
+      "wiki": "Hitoshi Ashida",
+      "wikidata": "Q315725",
+      "image": "Hitoshi Ashida.jpg",
+      "name": {
+        "en": "Hitoshi Ashida",
+        "ja": "芦田均"
+      }
+    },
+    "ichiro-hatoyama": {
+      "wiki": "Ichirō Hatoyama",
+      "wikidata": "Q333589",
+      "image": "Hatoyama Ichirō.jpg",
+      "name": {
+        "en": "Ichirō Hatoyama",
+        "ja": "鳩山一郎"
+      }
+    },
+    "tanzan-ishibashi": {
+      "wiki": "Tanzan Ishibashi",
+      "wikidata": "Q351656",
+      "image": "Tanzan Ishibashi.jpg",
+      "name": {
+        "en": "Tanzan Ishibashi",
+        "ja": "石橋湛山"
+      }
+    },
+    "nobusuke-kishi": {
+      "wiki": "Nobusuke Kishi",
+      "wikidata": "Q315572",
+      "image": "Nobusuke Kishi portrait.jpg",
+      "name": {
+        "en": "Nobusuke Kishi",
+        "ja": "岸信介"
+      }
+    },
+    "hayato-ikeda": {
+      "wiki": "Hayato Ikeda",
+      "wikidata": "Q299142",
+      "image": "JFKWHP-KN-C18157 in Hayato Ikeda (cropped).jpg",
+      "name": {
+        "en": "Hayato Ikeda",
+        "ja": "池田勇人"
+      }
+    },
+    "eisaku-sato": {
+      "wiki": "Eisaku Satō",
+      "wikidata": "Q179871",
+      "image": "Eisaku Sato 19641109.jpg",
+      "name": {
+        "en": "Eisaku Satō",
+        "ja": "佐藤栄作"
+      }
+    },
+    "kakuei-tanaka": {
+      "wiki": "Kakuei Tanaka",
+      "wikidata": "Q297644",
+      "image": "Kakuei Tanaka 19720707.jpg",
+      "name": {
+        "en": "Kakuei Tanaka",
+        "ja": "田中角栄"
+      }
+    },
+    "takeo-miki": {
+      "wiki": "Takeo Miki",
+      "wikidata": "Q317675",
+      "image": "Takeo Miki 19741209.jpg",
+      "name": {
+        "en": "Takeo Miki",
+        "ja": "三木武夫"
+      }
+    },
+    "takeo-fukuda": {
+      "wiki": "Takeo Fukuda",
+      "wikidata": "Q315584",
+      "image": "Takeo Fukuda 19761224.jpg",
+      "name": {
+        "en": "Takeo Fukuda",
+        "ja": "福田赳夫"
+      }
+    },
+    "masayoshi-ohira": {
+      "wiki": "Masayoshi Ōhira",
+      "wikidata": "Q315568",
+      "image": "Masayoshi Ohira 19790120.jpg",
+      "name": {
+        "en": "Masayoshi Ōhira",
+        "ja": "大平正芳"
+      }
+    },
+    "masayoshi-ito": {
+      "wiki": "Masayoshi Ito",
+      "wikidata": "Q744989",
+      "image": "Masayoshi Ito in June, 1980 (cropped).jpg",
+      "name": {
+        "en": "Masayoshi Ito",
+        "ja": "伊東正義"
+      }
+    },
+    "zenko-suzuki": {
+      "wiki": "Zenkō Suzuki",
+      "wikidata": "Q315551",
+      "image": "Zenkō Suzuki 19800717.jpg",
+      "name": {
+        "en": "Zenkō Suzuki",
+        "ja": "鈴木善幸"
+      }
+    },
+    "yasuhiro-nakasone": {
+      "wiki": "Yasuhiro Nakasone",
+      "wikidata": "Q250828",
+      "image": "Yasuhiro Nakasone 19821127.jpg",
+      "name": {
+        "en": "Yasuhiro Nakasone",
+        "ja": "中曽根康弘"
+      }
+    },
+    "noboru-takeshita": {
+      "wiki": "Noboru Takeshita",
+      "wikidata": "Q315561",
+      "image": "Noboru Takeshita 19871106.jpg",
+      "name": {
+        "en": "Noboru Takeshita",
+        "ja": "竹下登"
+      }
+    },
+    "sosuke-uno": {
+      "wiki": "Sōsuke Uno",
+      "wikidata": "Q315591",
+      "image": "Sosuke Uno 19890603.jpg",
+      "name": {
+        "en": "Sōsuke Uno",
+        "ja": "宇野宗佑"
+      }
+    },
+    "toshiki-kaifu": {
+      "wiki": "Toshiki Kaifu",
+      "wikidata": "Q315579",
+      "image": "Toshiki Kaifu 19890810.jpg",
+      "name": {
+        "en": "Toshiki Kaifu",
+        "ja": "海部俊樹"
+      }
+    },
+    "kiichi-miyazawa": {
+      "wiki": "Kiichi Miyazawa",
+      "wikidata": "Q315565",
+      "image": "Kiichi Miyazawa cropped 1 Kiichi Miyazawa 19911105.jpg",
+      "name": {
+        "en": "Kiichi Miyazawa",
+        "ja": "宮澤喜一"
+      }
+    },
+    "morihiro-hosokawa": {
+      "wiki": "Morihiro Hosokawa",
+      "wikidata": "Q315555",
+      "image": "Morihiro Hosokawa 19930809.jpg",
+      "name": {
+        "en": "Morihiro Hosokawa",
+        "ja": "細川護熙"
+      }
+    },
+    "tsutomu-hata": {
+      "wiki": "Tsutomu Hata",
+      "wikidata": "Q315720",
+      "image": "Tsutomu Hata 19940428.jpg",
+      "name": {
+        "en": "Tsutomu Hata",
+        "ja": "羽田孜"
+      }
+    },
+    "tomiichi-murayama": {
+      "wiki": "Tomiichi Murayama",
+      "wikidata": "Q310126",
+      "image": "Tomiichi Murayama 19940630.jpg",
+      "name": {
+        "en": "Tomiichi Murayama",
+        "ja": "村山富市"
+      }
+    },
+    "ryutaro-hashimoto": {
+      "wiki": "Ryutaro Hashimoto",
+      "wikidata": "Q309374",
+      "image": "Ryutaro Hashimoto 19960111.jpg",
+      "name": {
+        "en": "Ryutaro Hashimoto",
+        "ja": "橋本龍太郎"
+      }
+    },
+    "keizo-obuchi": {
+      "wiki": "Keizō Obuchi",
+      "wikidata": "Q313339",
+      "image": "Keizo Obuchi 19980730.jpg",
+      "name": {
+        "en": "Keizō Obuchi",
+        "ja": "小渕恵三"
+      }
+    },
+    "yoshiro-mori": {
+      "wiki": "Yoshirō Mori",
+      "wikidata": "Q233499",
+      "image": "Yoshiro Mori 20000405.jpg",
+      "name": {
+        "en": "Yoshirō Mori",
+        "ja": "森喜朗"
+      }
+    },
+    "junichiro-koizumi": {
+      "wiki": "Junichiro Koizumi",
+      "wikidata": "Q130852",
+      "image": "Junichiro Koizumi 20010426.jpg",
+      "name": {
+        "en": "Junichiro Koizumi",
+        "ja": "小泉純一郎"
+      }
+    },
+    "shinzo-abe": {
+      "wiki": "Shinzo Abe",
+      "wikidata": "Q132345",
+      "image": "Shinzō Abe 20120501.jpg",
+      "name": {
+        "en": "Shinzō Abe",
+        "ja": "安倍晋三"
+      }
+    },
+    "yasuo-fukuda": {
+      "wiki": "Yasuo Fukuda",
+      "wikidata": "Q101137",
+      "image": "Yasuo Fukuda 200709.jpg",
+      "name": {
+        "en": "Yasuo Fukuda",
+        "ja": "福田康夫"
+      }
+    },
+    "taro-aso": {
+      "wiki": "Tarō Asō",
+      "wikidata": "Q132596",
+      "image": "Tarō Asō 20170920 A.jpg",
+      "name": {
+        "en": "Tarō Asō",
+        "ja": "麻生太郎"
+      }
+    },
+    "yukio-hatoyama": {
+      "wiki": "Yukio Hatoyama",
+      "wikidata": "Q131077",
+      "image": "Yukio Hatoyama 20070824.jpg",
+      "name": {
+        "en": "Yukio Hatoyama",
+        "ja": "鳩山由紀夫"
+      }
+    },
+    "naoto-kan": {
+      "wiki": "Naoto Kan",
+      "wikidata": "Q47846",
+      "image": "Naoto Kan 20071221.jpg",
+      "name": {
+        "en": "Naoto Kan",
+        "ja": "菅直人"
+      }
+    },
+    "yoshihiko-noda": {
+      "wiki": "Yoshihiko Noda",
+      "wikidata": "Q57647",
+      "image": "Yoshihiko Noda 20110902.jpg",
+      "name": {
+        "en": "Yoshihiko Noda",
+        "ja": "野田佳彦"
+      }
+    },
+    "yoshihide-suga": {
+      "wiki": "Yoshihide Suga",
+      "wikidata": "Q122465",
+      "image": "Yoshihide Suga 20200924.jpg",
+      "name": {
+        "en": "Yoshihide Suga",
+        "ja": "菅義偉"
+      }
+    },
+    "fumio-kishida": {
+      "wiki": "Fumio Kishida",
+      "wikidata": "Q359480",
+      "image": "Fumio Kishida 20211005 (cropped).jpg",
+      "name": {
+        "en": "Fumio Kishida",
+        "ja": "岸田文雄"
+      }
+    },
+    "shigeru-ishiba": {
+      "wiki": "Shigeru Ishiba",
+      "wikidata": "Q1335527",
+      "image": "Ishiba Shigeru 20241001 (cropped).jpg",
+      "name": {
+        "en": "Shigeru Ishiba",
+        "ja": "石破茂"
+      }
+    },
+    "sanae-takaichi": {
+      "wiki": "Sanae Takaichi",
+      "wikidata": "Q1705028",
+      "image": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+      "name": {
+        "en": "Sanae Takaichi",
+        "ja": "高市早苗"
+      }
+    }
+  },
+  "parties": {
+    "Liberal Party (Japan, 1945)": {
+      "key": "liberal-party",
+      "wikidata": "Q838626",
+      "name": {
+        "en": "Liberal Party",
+        "ja": "日本自由党"
+      },
+      "bloc": "centre-right",
+      "color": "#128A45"
+    },
+    "Japan Progressive Party": {
+      "key": "japan-progressive-party",
+      "wikidata": "Q4379874",
+      "name": {
+        "en": "Japan Progressive Party",
+        "ja": "日本進歩党"
+      },
+      "bloc": "centre-right",
+      "color": "#F7D00A"
+    },
+    "Japan Socialist Party": {
+      "key": "japan-socialist-party",
+      "wikidata": "Q1144146",
+      "name": {
+        "en": "Japan Socialist Party",
+        "ja": "日本社会党"
+      },
+      "bloc": "left",
+      "color": "#084195"
+    },
+    "Japanese Communist Party": {
+      "key": "japanese-communist-party",
+      "wikidata": "Q641600",
+      "name": {
+        "en": "Japanese Communist Party",
+        "ja": "日本共産党"
+      },
+      "bloc": "left",
+      "color": "#CC0099"
+    },
+    "Japan Cooperative Party (1945–46)": {
+      "key": "japan-cooperative-party",
+      "wikidata": "Q11086291",
+      "name": {
+        "en": "Japan Cooperative Party",
+        "ja": "日本協同党"
+      },
+      "bloc": "other",
+      "color": "#8451CF"
+    },
+    "Other parties": {
+      "key": "other-parties",
+      "name": {
+        "en": "Other parties"
+      },
+      "bloc": "other",
+      "color": "#DDDDBB"
+    },
+    "Independents": {
+      "key": "independents",
+      "wikidata": "Q1223303",
+      "name": {
+        "en": "Independents",
+        "ja": "インディペンデント"
+      },
+      "bloc": "other",
+      "color": "#DCDCDC"
+    },
+    "Democratic Party (Japan, 1947)": {
+      "key": "democratic-party",
+      "wikidata": "Q571956",
+      "name": {
+        "en": "Democratic Party",
+        "ja": "民主党"
+      },
+      "bloc": "centre",
+      "color": "#EC9502"
+    },
+    "National Cooperative Party": {
+      "key": "national-cooperative-party",
+      "wikidata": "Q11421102",
+      "name": {
+        "en": "National Cooperative Party",
+        "ja": "国民協同党"
+      },
+      "bloc": "centre-left",
+      "color": "#A703DF"
+    },
+    "Japan Farmers Party (1947–1949)": {
+      "key": "japan-farmers-party",
+      "wikidata": "Q11509217",
+      "name": {
+        "en": "Japan Farmers Party",
+        "ja": "日本農民党"
+      },
+      "bloc": "other",
+      "color": "#43D961"
+    },
+    "Democratic Liberal Party (Japan)": {
+      "key": "democratic-liberal-party",
+      "wikidata": "Q6444302",
+      "name": {
+        "en": "Democratic Liberal Party",
+        "ja": "民主自由党"
+      },
+      "bloc": "centre-right",
+      "color": "#42A46B"
+    },
+    "Labourers and Farmers Party": {
+      "key": "labourers-and-farmers-party",
+      "wikidata": "Q11399885",
+      "name": {
+        "en": "Labourers and Farmers Party",
+        "ja": "労働者農民党"
+      },
+      "bloc": "far-left",
+      "color": "#FE7580"
+    },
+    "Liberal Party (Japan, 1950)": {
+      "key": "liberal-party-japan-1950",
+      "wikidata": "Q4981144",
+      "name": {
+        "en": "Liberal Party",
+        "ja": "自由党"
+      },
+      "bloc": "centre-right",
+      "color": "#128A45"
+    },
+    "Kaishintō": {
+      "key": "kaishinto",
+      "wikidata": "Q11498880",
+      "name": {
+        "en": "Kaishintō",
+        "ja": "改進党"
+      },
+      "bloc": "centre-right",
+      "color": "#0C7E97"
+    },
+    "Right Socialist Party of Japan": {
+      "key": "right-socialist-party-of-japan",
+      "wikidata": "Q7333752",
+      "name": {
+        "en": "Right Socialist Party of Japan",
+        "ja": "社会党右派"
+      },
+      "bloc": "centre-left",
+      "color": "#EE5807"
+    },
+    "Left Socialist Party of Japan": {
+      "key": "left-socialist-party-of-japan",
+      "wikidata": "Q6517040",
+      "name": {
+        "en": "Left Socialist Party of Japan",
+        "ja": "社会党左派"
+      },
+      "bloc": "left",
+      "color": "#EC1B27"
+    },
+    "Cooperative Party (Japan)": {
+      "key": "cooperative-party",
+      "name": {
+        "en": "Cooperative Party"
+      },
+      "bloc": "other"
+    },
+    "Japan Reconstruction Federation": {
+      "key": "japan-reconstruction-federation",
+      "name": {
+        "en": "Japan Reconstruction Federation"
+      },
+      "bloc": "other"
+    },
+    "Japan Democratic Education Political Federation": {
+      "key": "japan-democratic-education-political-federation",
+      "name": {
+        "en": "Japan Democratic Education Political Federation"
+      },
+      "bloc": "other"
+    },
+    "Fukuoka Rural Federation": {
+      "key": "fukuoka-rural-federation",
+      "name": {
+        "en": "Fukuoka Rural Federation"
+      },
+      "bloc": "other"
+    },
+    "Japan People's Party": {
+      "key": "japan-people-s-party",
+      "name": {
+        "en": "Japan People's Party"
+      },
+      "bloc": "other"
+    },
+    "Rightist Socialist Party of Japan": {
+      "key": "right-socialist-party-of-japan",
+      "wikidata": "Q7333752",
+      "name": {
+        "en": "Rightist Socialist Party of Japan",
+        "ja": "社会党右派"
+      },
+      "bloc": "other",
+      "color": "#EE5807"
+    },
+    "Leftist Socialist Party of Japan": {
+      "key": "left-socialist-party-of-japan",
+      "wikidata": "Q6517040",
+      "name": {
+        "en": "Leftist Socialist Party of Japan",
+        "ja": "社会党左派"
+      },
+      "bloc": "other",
+      "color": "#EC1B27"
+    },
+    "Liberal Party–Hatoyama": {
+      "key": "liberal-party-hatoyama",
+      "wikidata": "Q23777615",
+      "name": {
+        "en": "Liberal Party–Hatoyama",
+        "ja": "日本自由党"
+      },
+      "bloc": "centre-right",
+      "color": "#8DA405"
+    },
+    "Democratic Party (Japan, 1954)": {
+      "key": "democratic-party-japan-1954",
+      "wikidata": "Q1424871",
+      "name": {
+        "en": "Democratic Party",
+        "ja": "日本民主党"
+      },
+      "bloc": "centre-right",
+      "color": "#99AF25"
+    },
+    "Liberal Democratic Party (Japan, pre-2017)": {
+      "key": "liberal-democratic-party",
+      "wikidata": "Q232595",
+      "name": {
+        "en": "Liberal Democratic Party",
+        "ja": "自由民主党"
+      },
+      "bloc": "right",
+      "color": "#3CA324"
+    },
+    "Democratic Socialist Party (Japan)": {
+      "key": "democratic-socialist-party",
+      "wikidata": "Q1111267",
+      "name": {
+        "en": "Democratic Socialist Party",
+        "ja": "民社党"
+      },
+      "bloc": "centre-left",
+      "color": "#ED7000"
+    },
+    "Kōmeitō (1962–1998)": {
+      "key": "komeito",
+      "wikidata": "Q10314595",
+      "name": {
+        "en": "Kōmeitō",
+        "ja": "公明党"
+      },
+      "bloc": "centre",
+      "color": "#FAF200"
+    },
+    "New Liberal Club": {
+      "key": "new-liberal-club",
+      "wikidata": "Q1049247",
+      "name": {
+        "en": "New Liberal Club",
+        "ja": "新自由クラブ"
+      },
+      "bloc": "centre-right",
+      "color": "#32D0FE"
+    },
+    "Socialist Democratic Federation (Japan)": {
+      "key": "socialist-democratic-federation",
+      "wikidata": "Q3092168",
+      "name": {
+        "en": "Socialist Democratic Federation",
+        "ja": "社会民主連合"
+      },
+      "bloc": "centre-left",
+      "color": "#FF0000"
+    },
+    "Progressive Party (Japan, 1987)": {
+      "key": "progressive-party",
+      "name": {
+        "en": "Progressive Party"
+      },
+      "bloc": "other",
+      "color": "#E5FF00"
+    },
+    "Japan Renewal Party": {
+      "key": "japan-renewal-party",
+      "wikidata": "Q60169",
+      "name": {
+        "en": "Japan Renewal Party",
+        "ja": "新生党"
+      },
+      "bloc": "centre-left",
+      "color": "#007CDA"
+    },
+    "Japan New Party": {
+      "key": "japan-new-party",
+      "wikidata": "Q1403968",
+      "name": {
+        "en": "Japan New Party",
+        "ja": "日本新党"
+      },
+      "bloc": "centre-right",
+      "color": "#06C4A8"
+    },
+    "New Party Sakigake": {
+      "key": "new-party-sakigake",
+      "wikidata": "Q130700",
+      "name": {
+        "en": "New Party Sakigake",
+        "ja": "新党さきがけ"
+      },
+      "bloc": "centre-right",
+      "color": "#006FDA"
+    },
+    "New Frontier Party (Japan)": {
+      "key": "new-frontier-party",
+      "wikidata": "Q1979567",
+      "name": {
+        "en": "New Frontier Party",
+        "ja": "新進党"
+      },
+      "bloc": "centre-left",
+      "color": "#E2176A"
+    },
+    "Democratic Party (Japan, 1996)": {
+      "key": "democratic-party-japan-1996",
+      "wikidata": "Q5255717",
+      "name": {
+        "en": "Democratic Party",
+        "ja": "民主党"
+      },
+      "bloc": "centre",
+      "color": "#E60000"
+    },
+    "Social Democratic Party (Japan)": {
+      "key": "social-democratic-party",
+      "wikidata": "Q835109",
+      "name": {
+        "en": "Social Democratic Party",
+        "ja": "社会民主党"
+      },
+      "bloc": "centre-left",
+      "color": "#3D9BE7"
+    },
+    "Democratic Reform Party (Japan, 1989)": {
+      "key": "democratic-reform-party",
+      "wikidata": "Q11547855",
+      "name": {
+        "en": "Democratic Reform Party",
+        "ja": "民主改革連合"
+      },
+      "bloc": "other",
+      "color": "#008080"
+    },
+    "Democratic Party of Japan": {
+      "key": "democratic-party-of-japan",
+      "wikidata": "Q200314",
+      "name": {
+        "en": "Democratic Party of Japan",
+        "ja": "民主党"
+      },
+      "bloc": "centre",
+      "color": "#CE2029"
+    },
+    "Komeito": {
+      "key": "komeito-2",
+      "wikidata": "Q1061354",
+      "name": {
+        "en": "Komeito",
+        "ja": "公明党"
+      },
+      "bloc": "centre",
+      "color": "#F95580"
+    },
+    "Liberal Party (Japan, 1998)": {
+      "key": "liberal-party-japan-1998",
+      "wikidata": "Q60588",
+      "name": {
+        "en": "Liberal Party",
+        "ja": "自由党"
+      },
+      "bloc": "centre-left",
+      "color": "#000099"
+    },
+    "Liberal League (Japan)": {
+      "key": "liberal-league",
+      "wikidata": "Q6148229",
+      "name": {
+        "en": "Liberal League",
+        "ja": "自由連合"
+      },
+      "bloc": "centre-right",
+      "color": "#FFDF00"
+    },
+    "New Conservative Party (Japan)": {
+      "key": "new-conservative-party",
+      "wikidata": "Q1807627",
+      "name": {
+        "en": "New Conservative Party",
+        "ja": "保守新党"
+      },
+      "bloc": "centre-right",
+      "color": "#2D6BA1"
+    },
+    "Independent Association (Japan)": {
+      "key": "independent-association",
+      "wikidata": "Q11567376",
+      "name": {
+        "en": "Independent Association",
+        "ja": "無所属の会"
+      },
+      "bloc": "other",
+      "color": "#B0B0B0"
+    },
+    "Japan Communist Party": {
+      "key": "japanese-communist-party",
+      "wikidata": "Q641600",
+      "name": {
+        "en": "Japan Communist Party",
+        "ja": "日本共産党"
+      },
+      "bloc": "left",
+      "color": "#CC0099"
+    },
+    "New Party Nippon": {
+      "key": "new-party-nippon",
+      "wikidata": "Q60658",
+      "name": {
+        "en": "New Party Nippon",
+        "ja": "新党日本"
+      },
+      "bloc": "centre",
+      "color": "#ED1B23"
+    },
+    "People's New Party": {
+      "key": "people-s-new-party",
+      "wikidata": "Q241325",
+      "name": {
+        "en": "People's New Party",
+        "ja": "国民新党"
+      },
+      "bloc": "centre-left",
+      "color": "#FFA500"
+    },
+    "New Party Daichi": {
+      "key": "new-party-daichi",
+      "wikidata": "Q1247614",
+      "name": {
+        "en": "New Party Daichi",
+        "ja": "新党大地"
+      },
+      "bloc": "centre-right",
+      "color": "#008000"
+    },
+    "Your Party (Japan)": {
+      "key": "your-party",
+      "wikidata": "Q1355093",
+      "name": {
+        "en": "Your Party",
+        "ja": "みんなの党"
+      },
+      "bloc": "right",
+      "color": "#EC0A4D"
+    },
+    "Japan Restoration Party": {
+      "key": "japan-restoration-party",
+      "wikidata": "Q1027055",
+      "name": {
+        "en": "Japan Restoration Party",
+        "ja": "日本維新の会"
+      },
+      "bloc": "right",
+      "color": "#B9CF41"
+    },
+    "Tomorrow Party of Japan": {
+      "key": "tomorrow-party-of-japan",
+      "wikidata": "Q194683",
+      "name": {
+        "en": "Tomorrow Party of Japan",
+        "ja": "日本未来の党"
+      },
+      "bloc": "other",
+      "color": "#01A552"
+    },
+    "Japan Innovation Party (2014–2016)": {
+      "key": "japan-innovation-party",
+      "wikidata": "Q18116909",
+      "name": {
+        "en": "Japan Innovation Party",
+        "ja": "維新の党"
+      },
+      "bloc": "centre",
+      "color": "#B8CE43"
+    },
+    "Party for Japanese Kokoro": {
+      "key": "party-for-japanese-kokoro",
+      "wikidata": "Q17488856",
+      "name": {
+        "en": "Party for Japanese Kokoro",
+        "ja": "日本のこころ"
+      },
+      "bloc": "right",
+      "color": "#EC7820"
+    },
+    "Liberal Party (Japan, 2016)": {
+      "key": "liberal-party-japan-2016",
+      "wikidata": "Q2164308",
+      "name": {
+        "en": "Liberal Party",
+        "ja": "自由党"
+      },
+      "bloc": "centre-left",
+      "color": "#0950A0"
+    },
+    "Liberal Democratic Party (Japan)": {
+      "key": "liberal-democratic-party",
+      "wikidata": "Q232595",
+      "name": {
+        "en": "Liberal Democratic Party",
+        "ja": "自由民主党"
+      },
+      "bloc": "right",
+      "color": "#D7003A"
+    },
+    "Constitutional Democratic Party of Japan": {
+      "key": "constitutional-democratic-party-of-japan",
+      "wikidata": "Q99233271",
+      "name": {
+        "en": "Constitutional Democratic Party of Japan",
+        "ja": "立憲民主党"
+      },
+      "bloc": "centre-left",
+      "color": "#004098"
+    },
+    "Kibō no Tō": {
+      "key": "kibo-no-to",
+      "wikidata": "Q41040535",
+      "name": {
+        "en": "Kibō no Tō",
+        "ja": "希望の党"
+      },
+      "bloc": "centre-right",
+      "color": "#0891B2"
+    },
+    "Nippon Ishin no Kai": {
+      "key": "nippon-ishin-no-kai",
+      "wikidata": "Q21499745",
+      "name": {
+        "en": "Nippon Ishin no Kai",
+        "ja": "日本維新の会"
+      },
+      "bloc": "centre-right",
+      "color": "#B8CE43"
+    },
+    "Democratic Party For the People": {
+      "key": "democratic-party-for-the-people",
+      "wikidata": "Q99527550",
+      "name": {
+        "en": "Democratic Party For the People",
+        "ja": "国民民主党"
+      },
+      "bloc": "centre",
+      "color": "#FFBA00"
+    },
+    "Reiwa Shinsengumi": {
+      "key": "reiwa-shinsengumi",
+      "wikidata": "Q64405573",
+      "name": {
+        "en": "Reiwa Shinsengumi",
+        "ja": "いのちの党"
+      },
+      "bloc": "left",
+      "color": "#ED008C"
+    },
+    "Japan Innovation Party": {
+      "key": "nippon-ishin-no-kai",
+      "wikidata": "Q21499745",
+      "name": {
+        "en": "Japan Innovation Party",
+        "ja": "日本維新の会"
+      },
+      "bloc": "centre-right",
+      "color": "#B8CE43"
+    },
+    "Sanseitō": {
+      "key": "sanseito",
+      "wikidata": "Q113009668",
+      "name": {
+        "en": "Sanseitō",
+        "ja": "参政党"
+      },
+      "bloc": "far-right",
+      "color": "#EE7300"
+    },
+    "Conservative Party of Japan": {
+      "key": "conservative-party-of-japan",
+      "wikidata": "Q122639399",
+      "name": {
+        "en": "Conservative Party of Japan",
+        "ja": "日本保守党"
+      },
+      "bloc": "far-right",
+      "color": "#0A82DC"
+    },
+    "Centrist Reform Alliance": {
+      "key": "centrist-reform-alliance",
+      "wikidata": "Q137787102",
+      "name": {
+        "en": "Centrist Reform Alliance",
+        "ja": "中道改革連合"
+      },
+      "bloc": "centre",
+      "color": "#0073bd"
+    },
+    "Team Mirai": {
+      "key": "team-mirai",
+      "wikidata": "Q134414127",
+      "name": {
+        "en": "Team Mirai",
+        "ja": "チームみらい"
+      },
+      "bloc": "other",
+      "color": "#84E6D5"
+    },
+    "Tax Cuts Japan and Yukoku Alliance": {
+      "key": "tax-cuts-japan-and-yukoku-alliance",
+      "wikidata": "Q137873854",
+      "name": {
+        "en": "Tax Cuts Japan and Yukoku Alliance",
+        "ja": "減税日本・ゆうこく連合"
+      },
+      "bloc": "other",
+      "color": "#18378A"
+    }
+  }
+}

@@ -7,18 +7,18 @@ The scripts build both files from two sources:
 - **Wikipedia**: every election article has an infobox that links to the previous election, and an `{{Election results}}` table with seats per party.
 - **Wikidata**: the country's languages, its head of government and every holder of that office with their photos, the coat of arms, and each party's native name, colour and political alignment.
 
-A country works with these scripts when its election articles use `{{Election results}}`. That holds for Germany, the US House, the Nordic countries, Austria, the Netherlands, Portugal and Hungary. The UK, Spain, Italy, Ireland, Australia and Canada don't (their tables are hand-made wikitables, or the infobox leaves out seats), so they need hand-written data.
+A country works with these scripts when its election articles use `{{Election results}}` and it has a single head of government. That holds for most parliamentary democracies, such as Germany, the US House, the Nordic countries, Japan, New Zealand and South Africa. The UK, Spain, Italy, Ireland, Australia and Canada don't (their tables are hand-made wikitables, or the infobox leaves out seats), and Switzerland has no head of government (its Federal Council presidency rotates every year), so they need hand-written data. Bicameral histories can double-count seats (Iceland before 1991); start `--from` after them.
 
 ## Steps
 
-1. **Fetch.** Pass the latest election's English Wikipedia article and the first year to include:
+1. **Fetch.** Pass any election's English Wikipedia article and the first year to include; the infobox's "next election" links are followed to the latest election that has results:
 
    ```sh
    npm run country:fetch -- nl "2025 Dutch general election" --from 1946
    ```
 
    This walks back through the elections and writes `countries/nl/source.json` (yours to edit) and `countries/nl/raw.json` (the parsed results; don't edit). Then it fills in everything it can:
-   - the country's name, official languages (up to three, `--lang` to override) and chamber;
+   - the country's name, official languages (up to three, `--lang` to override) and chamber. A kingdom with no language of its own (Denmark) is replaced by the country its legislature belongs to;
    - one government per election plus one per change of head of government, from Wikidata's office holders;
    - the heads of government, with photos from Wikidata, or failing that a free Commons lead image from their article in one of the country's languages;
    - every party with its native name, colour and bloc. The bloc comes from the party's Wikidata alignment (`centre-left`, `far-right`…), or else from its ideology, or for a joint list from its members' average.
@@ -26,7 +26,7 @@ A country works with these scripts when its election articles use `{{Election re
    It prints a warning for everything it could not settle, such as a party with no alignment (put in bloc `other`) or a leader with no free photo.
 
 2. **Review `countries/<code>/source.json`.** Fix the warnings and check the judgment calls:
-   - `languages`: check them; Wikidata sometimes lists a minority language as official (Finnish for Sweden).
+   - `languages`: check them; Wikidata sometimes lists a minority language as official (Finnish for Sweden). The build drops a language that names under 40% of the parties differently from English.
    - `parties`: set `bloc` for each party left in `other`, and check the big parties' blocs. Use `blocByYear` for a party that moved bloc. Several entries with one `key` merge into one party (a party that renamed); entries that share a Wikidata item get one key automatically.
    - `blocs`: the standard left-to-right scale is filled in. Replace it for a country with its own blocs (Israel's Arab, religious…), or override colours (the US uses blue for the Democrats' bloc and red for the Republicans').
    - `termLabel`, `termStart`: set `termStart` to a number to number parliaments (the Bundestag from 1, Congress from 80); otherwise terms show as years (`2021–2025`).
@@ -65,6 +65,8 @@ If the interface should also be translated into the new language, add its string
 
 `data.json` can also be written by hand, as Israel's is (it has Hebrew names and notes that Wikipedia does not provide). After editing it, run `npm run country:meta -- <code>` to refresh `meta.json`.
 
-## A new election
+## Updating the data
 
-Run `npm run country:fetch -- <code> "<new election article>"`. It re-walks the chain and keeps your edits. If `governments` was generated, delete it to generate the new ones; otherwise add the new government by hand. Then build.
+`npm run data:update` does the following for every country built from Wikipedia: it finds elections held since the last run, re-reads all results, appends the governments that began since (names you wrote by hand stay), rebuilds, and stamps `src/updated.json`, the date the landing page shows. `npm run data:update -- de nl` updates only those. It ends with the list of parties and problems that need a human look. The repo skill `.agents/skills/updating-election-data` walks through the review. Israel's hand-curated data and Hungary (`autoUpdate: false` in its `source.json`) are updated by hand.
+
+To add one election to a single country, run `npm run country:fetch -- <code> "<its article>"` and build.

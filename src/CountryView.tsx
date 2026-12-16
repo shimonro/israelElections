@@ -4,10 +4,11 @@ import HistoryChart from './HistoryChart'
 import { RTL, termSlugs, tr } from './data'
 import type { Country, Term } from './data'
 import { languageName, ui } from './i18n'
+import { Link } from './nav'
+import { SoundButton } from './sound'
 
 const STEP_MS = 2400
 const SPEEDS = [0.5, 1, 2, 4]
-const SONG_ID = '90WD_ats6eE'
 
 const governmentText = (g: Term['government'], lang: string) =>
   g === null || g === undefined ? null : typeof g === 'object' ? tr(g, lang) : String(g)
@@ -37,11 +38,10 @@ export default function CountryView({ country }: { country: Country }) {
   const indexFromHash = useCallback(() => Math.max(0, slugs.indexOf(location.hash.slice(1))), [slugs])
 
   const [index, setIndex] = useState(indexFromHash)
-  const [playing, setPlaying] = useState(false)
-  const [started, setStarted] = useState(false)
+  // Starts playing at once, unless the visitor asks their device for less motion.
+  const [playing, setPlaying] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches)
   const [speed, setSpeed] = useState(1)
   const [lang, setLang] = useState(() => meta.languages.find((l) => navigator.language.startsWith(l)) ?? 'en')
-  const [music, setMusic] = useState(false)
   // Brief ▶ / ❚❚ shown after a tap toggles playback on a touch screen; `n` restarts its animation.
   const [flash, setFlash] = useState<{ playing: boolean; n: number } | null>(null)
   const touch = useMemo(() => matchMedia('(pointer: coarse)').matches, [])
@@ -78,7 +78,7 @@ export default function CountryView({ country }: { country: Country }) {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!started || e.target instanceof HTMLInputElement || e.target instanceof HTMLButtonElement) return
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLButtonElement) return
       const dir = RTL.has(lang) ? -1 : 1
       if (e.key === ' ') setPlaying((p) => !p)
       else if (e.key === 'ArrowRight') step(dir)
@@ -90,7 +90,7 @@ export default function CountryView({ country }: { country: Country }) {
     }
     addEventListener('keydown', onKey)
     return () => removeEventListener('keydown', onKey)
-  }, [started, lang, step, last])
+  }, [lang, step, last])
 
   useEffect(() => {
     if (!flash) return
@@ -100,17 +100,12 @@ export default function CountryView({ country }: { country: Country }) {
 
   // A tap anywhere but a control pauses or resumes. Scrolling cancels the pointer, so it never counts.
   const onTap = (e: React.PointerEvent) => {
-    if (!started || e.pointerType !== 'touch') return
-    if ((e.target as Element).closest('button, a, input, select, label, summary, iframe, .player, .ticks')) return
+    if (e.pointerType !== 'touch') return
+    if ((e.target as Element).closest('button, a, input, select, label, summary, .ticks')) return
     setPlaying(!playing)
     setFlash({ playing: !playing, n: (flash?.n ?? 0) + 1 })
   }
 
-  const start = (withMusic: boolean) => {
-    setStarted(true)
-    setPlaying(true)
-    setMusic(withMusic)
-  }
   // Position on the timeline track, matching the range input's thumb travel (thumb is 16px wide).
   const pos = (i: number) => `calc(8px + (100% - 16px) * ${i / Math.max(1, last)})`
   const nextLang = meta.languages[(meta.languages.indexOf(lang) + 1) % meta.languages.length]
@@ -128,9 +123,9 @@ export default function CountryView({ country }: { country: Country }) {
           </div>
         </div>
         <nav className="controls" aria-label="Playback">
-          <a className="button" href="/">
+          <Link className="button" href="/">
             ← {s.allCountries}
-          </a>
+          </Link>
           <button className="primary" onClick={() => setPlaying(!playing)} aria-pressed={playing}>
             {playing ? `❚❚ ${s.pause}` : `▶ ${s.play}`}
           </button>
@@ -144,9 +139,7 @@ export default function CountryView({ country }: { country: Country }) {
               ))}
             </select>
           </label>
-          <button onClick={() => setMusic(!music)} aria-pressed={music} title={s.music}>
-            {music ? '♫' : '♪'} {s.music}
-          </button>
+          <SoundButton lang={lang} />
           {meta.languages.length > 1 && (
             <button onClick={() => setLang(nextLang)} lang={nextLang}>
               {languageName(nextLang)}
@@ -255,41 +248,6 @@ export default function CountryView({ country }: { country: Country }) {
       {flash && (
         <div key={flash.n} className="tap-flash" aria-hidden>
           {flash.playing ? '▶' : '❚❚'}
-        </div>
-      )}
-
-      {music && (
-        <aside className="player">
-          <div>
-            <small>{s.nowPlaying}</small>
-            <strong dir="ltr">Bob Dylan — The Times They Are A-Changin'</strong>
-          </div>
-          <iframe
-            src={`https://www.youtube-nocookie.com/embed/${SONG_ID}?autoplay=1&loop=1&playlist=${SONG_ID}&rel=0`}
-            title="Bob Dylan — The Times They Are A-Changin' (Official Audio)"
-            allow="autoplay; encrypted-media"
-            referrerPolicy="strict-origin-when-cross-origin"
-          />
-          <button onClick={() => setMusic(false)} aria-label={s.close}>
-            ✕
-          </button>
-        </aside>
-      )}
-
-      {!started && (
-        <div className="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title">
-          <div className="intro-card">
-            {meta.emblem && <img src={meta.emblem} alt="" height="79" />}
-            <h2 id="intro-title">{tr(meta.name, lang)}</h2>
-            <p>{s.intro(terms[0].year, terms[last].year, terms[last].seats)}</p>
-            <p className="song">♫ “The Times They Are A-Changin’” — Bob Dylan</p>
-            <button className="primary big" onClick={() => start(true)} autoFocus>
-              ▶ {s.start}
-            </button>
-            <button className="link" onClick={() => start(false)}>
-              {s.silent}
-            </button>
-          </div>
         </div>
       )}
     </div>

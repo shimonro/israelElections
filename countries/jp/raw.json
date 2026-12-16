@@ -1,0 +1,1786 @@
+{
+ "results": {
+  "1946": {
+   "wiki": "1946 Japanese general election",
+   "date": "1946-04-10",
+   "seats": 468,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Japan, 1945)",
+     "seats": 141
+    },
+    {
+     "name": "Japan Progressive Party",
+     "link": "Japan Progressive Party",
+     "seats": 94
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 93
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 5
+    },
+    {
+     "name": "Japan Cooperative Party",
+     "link": "Japan Cooperative Party (1945–46)",
+     "seats": 14
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 38
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 81
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Japan)",
+    "text": "House of Representatives"
+   }
+  },
+  "1947": {
+   "wiki": "1947 Japanese general election",
+   "date": "1947-04-25",
+   "seats": 468,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Japan, 1945)",
+     "seats": 131
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 143
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Japan, 1947)",
+     "seats": 124
+    },
+    {
+     "name": "National Cooperative Party",
+     "link": "National Cooperative Party",
+     "seats": 31
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 4
+    },
+    {
+     "name": "Japan Farmers Party",
+     "link": "Japan Farmers Party (1947–1949)",
+     "seats": 4
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 17
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1949": {
+   "wiki": "1949 Japanese general election",
+   "date": "1949-01-23",
+   "seats": 466,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Liberal Party",
+     "link": "Democratic Liberal Party (Japan)",
+     "seats": 264
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Japan, 1947)",
+     "seats": 69
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 48
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 35
+    },
+    {
+     "name": "National Cooperative Party",
+     "link": "National Cooperative Party",
+     "seats": 14
+    },
+    {
+     "name": "Labourers and Farmers Party",
+     "link": "Labourers and Farmers Party",
+     "seats": 7
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 17
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1952": {
+   "wiki": "1952 Japanese general election",
+   "date": "1952-10-01",
+   "seats": 466,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Japan, 1950)",
+     "seats": 240
+    },
+    {
+     "name": "Kaishintō",
+     "link": "Kaishintō",
+     "seats": 85
+    },
+    {
+     "name": "Right Socialist Party of Japan",
+     "link": "Right Socialist Party of Japan",
+     "seats": 57
+    },
+    {
+     "name": "Left Socialist Party of Japan",
+     "link": "Left Socialist Party of Japan",
+     "seats": 54
+    },
+    {
+     "name": "Cooperative Party &#91;ja&#93;",
+     "link": "Cooperative Party (Japan)",
+     "seats": 2
+    },
+    {
+     "name": "Labourers and Farmers Party",
+     "link": "Labourers and Farmers Party",
+     "seats": 4
+    },
+    {
+     "name": "Japan Reconstruction Federation &#91;ja&#93;",
+     "link": "Japan Reconstruction Federation",
+     "seats": 1
+    },
+    {
+     "name": "Japan Teachers Political Federation &#91;ja&#93;",
+     "link": "Japan Democratic Education Political Federation",
+     "seats": 2
+    },
+    {
+     "name": "Fukuoka Rural Federation",
+     "link": "Fukuoka Rural Federation",
+     "seats": 1
+    },
+    {
+     "name": "Japan People's Party &#91;ja&#93;",
+     "link": "Japan People's Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 19
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1953": {
+   "wiki": "1953 Japanese general election",
+   "date": "1953-04-19",
+   "seats": 466,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Japan, 1950)",
+     "seats": 199
+    },
+    {
+     "name": "Kaishintō",
+     "link": "Kaishintō",
+     "seats": 76
+    },
+    {
+     "name": "Rightist Socialist Party of Japan",
+     "link": "Rightist Socialist Party of Japan",
+     "seats": 66
+    },
+    {
+     "name": "Leftist Socialist Party of Japan",
+     "link": "Leftist Socialist Party of Japan",
+     "seats": 72
+    },
+    {
+     "name": "Liberal Party–Hatoyama",
+     "link": "Liberal Party–Hatoyama",
+     "seats": 35
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 1
+    },
+    {
+     "name": "Labourers and Farmers Party",
+     "link": "Labourers and Farmers Party",
+     "seats": 5
+    },
+    {
+     "name": "Japan People's Party",
+     "link": "Japan People's Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1955": {
+   "wiki": "1955 Japanese general election",
+   "date": "1955-02-27",
+   "seats": 467,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Japan, 1954)",
+     "seats": 185
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Japan, 1950)",
+     "seats": 112
+    },
+    {
+     "name": "Left Socialist Party of Japan",
+     "link": "Left Socialist Party of Japan",
+     "seats": 89
+    },
+    {
+     "name": "Right Socialist Party of Japan",
+     "link": "Right Socialist Party of Japan",
+     "seats": 67
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 2
+    },
+    {
+     "name": "Labourers and Farmers Party",
+     "link": "Labourers and Farmers Party",
+     "seats": 4
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1958": {
+   "wiki": "1958 Japanese general election",
+   "date": "1958-05-22",
+   "seats": 467,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 287
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 166
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 1
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1960": {
+   "wiki": "1960 Japanese general election",
+   "date": "1960-11-20",
+   "seats": 467,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 296
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 145
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 17
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 3
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1963": {
+   "wiki": "1963 Japanese general election",
+   "date": "1963-11-21",
+   "seats": 467,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 283
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 144
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 23
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 5
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1967": {
+   "wiki": "1967 Japanese general election",
+   "date": "1967-01-29",
+   "seats": 486,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 277
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 140
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 30
+    },
+    {
+     "name": "Komeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 25
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 5
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1969": {
+   "wiki": "1969 Japanese general election",
+   "date": "1969-12-27",
+   "seats": 486,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 288
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 90
+    },
+    {
+     "name": "Komeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 47
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 31
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 14
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 16
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1972": {
+   "wiki": "1972 Japanese general election",
+   "date": "1972-12-10",
+   "seats": 491,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 271
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 118
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 38
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 29
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 19
+    },
+    {
+     "name": "Other parties",
+     "link": "Other parties",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 14
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Japan)",
+    "text": "House of Representatives"
+   }
+  },
+  "1976": {
+   "wiki": "1976 Japanese general election",
+   "date": "1976-12-05",
+   "seats": 511,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 249
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 123
+    },
+    {
+     "name": "Komeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 55
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 17
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 29
+    },
+    {
+     "name": "New Liberal Club",
+     "link": "New Liberal Club",
+     "seats": 17
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 21
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Japan)",
+    "text": "House of Representatives"
+   }
+  },
+  "1979": {
+   "wiki": "1979 Japanese general election",
+   "date": "1979-10-07",
+   "seats": 511,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 248
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 107
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 39
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 57
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 35
+    },
+    {
+     "name": "New Liberal Club",
+     "link": "New Liberal Club",
+     "seats": 4
+    },
+    {
+     "name": "Socialist Democratic Federation",
+     "link": "Socialist Democratic Federation (Japan)",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 19
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1980": {
+   "wiki": "1980 Japanese general election",
+   "date": "1980-06-22",
+   "seats": 511,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 284
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 107
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 29
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 33
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 32
+    },
+    {
+     "name": "New Liberal Club",
+     "link": "New Liberal Club",
+     "seats": 12
+    },
+    {
+     "name": "Socialist Democratic Federation",
+     "link": "Socialist Democratic Federation (Japan)",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1983": {
+   "wiki": "1983 Japanese general election",
+   "date": "1983-12-18",
+   "seats": 511,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 250
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 112
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 58
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 26
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 38
+    },
+    {
+     "name": "New Liberal Club",
+     "link": "New Liberal Club",
+     "seats": 8
+    },
+    {
+     "name": "Socialist Democratic Federation",
+     "link": "Socialist Democratic Federation (Japan)",
+     "seats": 3
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 16
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1986": {
+   "wiki": "1986 Japanese general election",
+   "date": "1986-07-06",
+   "seats": 512,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 300
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 85
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 26
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 56
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 26
+    },
+    {
+     "name": "New Liberal Club",
+     "link": "New Liberal Club",
+     "seats": 6
+    },
+    {
+     "name": "Socialist Democratic Federation",
+     "link": "Socialist Democratic Federation (Japan)",
+     "seats": 4
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1990": {
+   "wiki": "1990 Japanese general election",
+   "date": "1990-02-18",
+   "seats": 512,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 275
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 136
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 45
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 16
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 14
+    },
+    {
+     "name": "Socialist Democratic Federation",
+     "link": "Socialist Democratic Federation (Japan)",
+     "seats": 4
+    },
+    {
+     "name": "Progressive Party &#91;ja&#93;",
+     "link": "Progressive Party (Japan, 1987)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 21
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1993": {
+   "wiki": "1993 Japanese general election",
+   "date": "1993-07-18",
+   "seats": 511,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 223
+    },
+    {
+     "name": "Japan Socialist Party",
+     "link": "Japan Socialist Party",
+     "seats": 70
+    },
+    {
+     "name": "Japan Renewal Party",
+     "link": "Japan Renewal Party",
+     "seats": 55
+    },
+    {
+     "name": "Kōmeitō",
+     "link": "Kōmeitō (1962–1998)",
+     "seats": 51
+    },
+    {
+     "name": "Japan New Party",
+     "link": "Japan New Party",
+     "seats": 35
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 15
+    },
+    {
+     "name": "Democratic Socialist Party",
+     "link": "Democratic Socialist Party (Japan)",
+     "seats": 15
+    },
+    {
+     "name": "New Party Sakigake",
+     "link": "New Party Sakigake",
+     "seats": 13
+    },
+    {
+     "name": "Socialist Democratic Federation",
+     "link": "Socialist Democratic Federation (Japan)",
+     "seats": 4
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "1996": {
+   "wiki": "1996 Japanese general election",
+   "date": "1996-10-20",
+   "seats": 500,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 239
+    },
+    {
+     "name": "New Frontier Party",
+     "link": "New Frontier Party (Japan)",
+     "seats": 156
+    },
+    {
+     "name": "Democratic Party",
+     "link": "Democratic Party (Japan, 1996)",
+     "seats": 52
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 26
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 15
+    },
+    {
+     "name": "New Party Sakigake",
+     "link": "New Party Sakigake",
+     "seats": 2
+    },
+    {
+     "name": "Democratic Reform Party",
+     "link": "Democratic Reform Party (Japan, 1989)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2000": {
+   "wiki": "2000 Japanese general election",
+   "date": "2000-06-25",
+   "seats": 480,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 233
+    },
+    {
+     "name": "Democratic Party of Japan",
+     "link": "Democratic Party of Japan",
+     "seats": 127
+    },
+    {
+     "name": "New Komeito Party",
+     "link": "Komeito",
+     "seats": 31
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 20
+    },
+    {
+     "name": "Liberal Party",
+     "link": "Liberal Party (Japan, 1998)",
+     "seats": 22
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 19
+    },
+    {
+     "name": "Liberal League",
+     "link": "Liberal League (Japan)",
+     "seats": 1
+    },
+    {
+     "name": "New Conservative Party",
+     "link": "New Conservative Party (Japan)",
+     "seats": 7
+    },
+    {
+     "name": "Independent Association",
+     "link": "Independent Association (Japan)",
+     "seats": 5
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 15
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Japanese general election",
+   "date": "2003-11-09",
+   "seats": 480,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party of Japan",
+     "link": "Democratic Party of Japan",
+     "seats": 177
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 237
+    },
+    {
+     "name": "New Komeito Party",
+     "link": "Komeito",
+     "seats": 34
+    },
+    {
+     "name": "Japan Communist Party",
+     "link": "Japan Communist Party",
+     "seats": 9
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 6
+    },
+    {
+     "name": "New Conservative Party",
+     "link": "New Conservative Party (Japan)",
+     "seats": 4
+    },
+    {
+     "name": "Independent Association",
+     "link": "Independent Association (Japan)",
+     "seats": 1
+    },
+    {
+     "name": "Liberal League",
+     "link": "Liberal League (Japan)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 11
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives of Japan"
+   }
+  },
+  "2005": {
+   "wiki": "2005 Japanese general election",
+   "date": "2005-09-11",
+   "seats": 480,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 296
+    },
+    {
+     "name": "Democratic Party of Japan",
+     "link": "Democratic Party of Japan",
+     "seats": 113
+    },
+    {
+     "name": "New Komeito Party",
+     "link": "Komeito",
+     "seats": 31
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 9
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 7
+    },
+    {
+     "name": "New Party Nippon",
+     "link": "New Party Nippon",
+     "seats": 1
+    },
+    {
+     "name": "People's New Party",
+     "link": "People's New Party",
+     "seats": 4
+    },
+    {
+     "name": "New Party Daichi",
+     "link": "New Party Daichi",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 18
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2009": {
+   "wiki": "2009 Japanese general election",
+   "date": "2009-08-30",
+   "seats": 480,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Democratic Party of Japan",
+     "link": "Democratic Party of Japan",
+     "seats": 308
+    },
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 119
+    },
+    {
+     "name": "New Komeito Party",
+     "link": "Komeito",
+     "seats": 21
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 9
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 7
+    },
+    {
+     "name": "Your Party",
+     "link": "Your Party (Japan)",
+     "seats": 5
+    },
+    {
+     "name": "People's New Party",
+     "link": "People's New Party",
+     "seats": 3
+    },
+    {
+     "name": "New Party Nippon",
+     "link": "New Party Nippon",
+     "seats": 1
+    },
+    {
+     "name": "New Party Daichi",
+     "link": "New Party Daichi",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2012": {
+   "wiki": "2012 Japanese general election",
+   "date": "2012-12-16",
+   "seats": 480,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 294
+    },
+    {
+     "name": "Japan Restoration Party",
+     "link": "Japan Restoration Party",
+     "seats": 54
+    },
+    {
+     "name": "Democratic Party of Japan",
+     "link": "Democratic Party of Japan",
+     "seats": 57
+    },
+    {
+     "name": "New Komeito Party",
+     "link": "Komeito",
+     "seats": 31
+    },
+    {
+     "name": "Your Party",
+     "link": "Your Party (Japan)",
+     "seats": 18
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 8
+    },
+    {
+     "name": "Tomorrow Party of Japan",
+     "link": "Tomorrow Party of Japan",
+     "seats": 9
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 2
+    },
+    {
+     "name": "New Party Daichi",
+     "link": "New Party Daichi",
+     "seats": 1
+    },
+    {
+     "name": "People's New Party",
+     "link": "People's New Party",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Japan)",
+    "text": "House of Representatives"
+   }
+  },
+  "2014": {
+   "wiki": "2014 Japanese general election",
+   "date": "2014-12-14",
+   "seats": 475,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan, pre-2017)",
+     "seats": 291
+    },
+    {
+     "name": "Democratic Party of Japan",
+     "link": "Democratic Party of Japan",
+     "seats": 73
+    },
+    {
+     "name": "Japan Innovation Party",
+     "link": "Japan Innovation Party (2014–2016)",
+     "seats": 41
+    },
+    {
+     "name": "Komeito",
+     "link": "Komeito",
+     "seats": 35
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 21
+    },
+    {
+     "name": "Party for Future Generations",
+     "link": "Party for Japanese Kokoro",
+     "seats": 2
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 2
+    },
+    {
+     "name": "People's Life Party",
+     "link": "Liberal Party (Japan, 2016)",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Japanese general election",
+   "date": "2017-10-22",
+   "seats": 465,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan)",
+     "seats": 284
+    },
+    {
+     "name": "Constitutional Democratic Party of Japan",
+     "link": "Constitutional Democratic Party of Japan",
+     "seats": 55
+    },
+    {
+     "name": "Kibō no Tō",
+     "link": "Kibō no Tō",
+     "seats": 50
+    },
+    {
+     "name": "Komeito",
+     "link": "Komeito",
+     "seats": 29
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 12
+    },
+    {
+     "name": "Nippon Ishin no Kai",
+     "link": "Nippon Ishin no Kai",
+     "seats": 11
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 2
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 22
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Japanese general election",
+   "date": "2021-10-31",
+   "seats": 465,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan)",
+     "seats": 259
+    },
+    {
+     "name": "Constitutional Democratic Party of Japan",
+     "link": "Constitutional Democratic Party of Japan",
+     "seats": 96
+    },
+    {
+     "name": "Nippon Ishin no Kai",
+     "link": "Nippon Ishin no Kai",
+     "seats": 41
+    },
+    {
+     "name": "Komeito",
+     "link": "Komeito",
+     "seats": 32
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 10
+    },
+    {
+     "name": "Democratic Party For the People",
+     "link": "Democratic Party For the People",
+     "seats": 11
+    },
+    {
+     "name": "Reiwa Shinsengumi",
+     "link": "Reiwa Shinsengumi",
+     "seats": 3
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives of Japan",
+    "text": "House of Representatives"
+   }
+  },
+  "2024": {
+   "wiki": "2024 Japanese general election",
+   "date": "2024-10-27",
+   "seats": 465,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan)",
+     "seats": 191
+    },
+    {
+     "name": "Constitutional Democratic Party of Japan",
+     "link": "Constitutional Democratic Party of Japan",
+     "seats": 148
+    },
+    {
+     "name": "Japan Innovation Party",
+     "link": "Japan Innovation Party",
+     "seats": 38
+    },
+    {
+     "name": "Democratic Party For the People",
+     "link": "Democratic Party For the People",
+     "seats": 28
+    },
+    {
+     "name": "Komeito",
+     "link": "Komeito",
+     "seats": 24
+    },
+    {
+     "name": "Reiwa Shinsengumi",
+     "link": "Reiwa Shinsengumi",
+     "seats": 9
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 8
+    },
+    {
+     "name": "Sanseitō",
+     "link": "Sanseitō",
+     "seats": 3
+    },
+    {
+     "name": "Conservative Party of Japan",
+     "link": "Conservative Party of Japan",
+     "seats": 3
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Japan)",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Japan)",
+    "text": "House of Representatives"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Japanese general election",
+   "date": "2026-02-08",
+   "seats": 465,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Japan)",
+     "seats": 316
+    },
+    {
+     "name": "Centrist Reform Alliance",
+     "link": "Centrist Reform Alliance",
+     "seats": 49
+    },
+    {
+     "name": "Democratic Party For the People",
+     "link": "Democratic Party For the People",
+     "seats": 28
+    },
+    {
+     "name": "Japan Innovation Party",
+     "link": "Japan Innovation Party",
+     "seats": 36
+    },
+    {
+     "name": "Sanseitō",
+     "link": "Sanseitō",
+     "seats": 15
+    },
+    {
+     "name": "Team Mirai",
+     "link": "Team Mirai",
+     "seats": 11
+    },
+    {
+     "name": "Japanese Communist Party",
+     "link": "Japanese Communist Party",
+     "seats": 4
+    },
+    {
+     "name": "Reiwa Shinsengumi",
+     "link": "Reiwa Shinsengumi",
+     "seats": 1
+    },
+    {
+     "name": "Tax Cuts Japan and Yukoku Alliance",
+     "link": "Tax Cuts Japan and Yukoku Alliance",
+     "seats": 1
+    },
+    {
+     "name": "Independents",
+     "link": "Independents",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "House of Representatives (Japan)",
+    "text": "House of Representatives"
+   }
+  }
+ },
+ "credits": {
+  "hitoshi-ashida": {
+   "file": "Hitoshi Ashida.jpg",
+   "author": "憲政資料室",
+   "license": "Public domain"
+  },
+  "kijuro-shidehara": {
+   "file": "Kijuro shidehara.jpg",
+   "author": "Shidehara Peace Foundation",
+   "license": "Public domain"
+  },
+  "tetsu-katayama": {
+   "file": "片山哲 (cropped).jpg",
+   "author": "Japan National Diet Library",
+   "license": "Public domain"
+  },
+  "shigeru-yoshida": {
+   "file": "Shigeru Yoshida suit.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "tanzan-ishibashi": {
+   "file": "Tanzan Ishibashi.jpg",
+   "author": "首相官邸",
+   "license": "Public domain"
+  },
+  "ichiro-hatoyama": {
+   "file": "Hatoyama Ichirō.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "eisaku-sato": {
+   "file": "Eisaku Sato 19641109.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "nobusuke-kishi": {
+   "file": "Nobusuke Kishi portrait.jpg",
+   "author": "外務省",
+   "license": "CC BY 4.0"
+  },
+  "hayato-ikeda": {
+   "file": "JFKWHP-KN-C18157 in Hayato Ikeda (cropped).jpg",
+   "author": "Robert LeRoy Knudsen",
+   "license": "Public domain"
+  },
+  "kakuei-tanaka": {
+   "file": "Kakuei Tanaka 19720707.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "takeo-fukuda": {
+   "file": "Takeo Fukuda 19761224.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "takeo-miki": {
+   "file": "Takeo Miki 19741209.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "masayoshi-ohira": {
+   "file": "Masayoshi Ohira 19790120.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "masayoshi-ito": {
+   "file": "Masayoshi Ito in June, 1980 (cropped).jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "Public domain"
+  },
+  "zenko-suzuki": {
+   "file": "Zenkō Suzuki 19800717.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "sosuke-uno": {
+   "file": "Sosuke Uno 19890603.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "yasuhiro-nakasone": {
+   "file": "Yasuhiro Nakasone 19821127.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "noboru-takeshita": {
+   "file": "Noboru Takeshita 19871106.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "toshiki-kaifu": {
+   "file": "Toshiki Kaifu 19890810.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "morihiro-hosokawa": {
+   "file": "Morihiro Hosokawa 19930809.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "tsutomu-hata": {
+   "file": "Tsutomu Hata 19940428.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "kiichi-miyazawa": {
+   "file": "Kiichi Miyazawa cropped 1 Kiichi Miyazawa 19911105.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "tomiichi-murayama": {
+   "file": "Tomiichi Murayama 19940630.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "ryutaro-hashimoto": {
+   "file": "Ryutaro Hashimoto 19960111.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "keizo-obuchi": {
+   "file": "Keizo Obuchi 19980730.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "yoshiro-mori": {
+   "file": "Yoshiro Mori 20000405.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "shinzo-abe": {
+   "file": "Shinzō Abe 20120501.jpg",
+   "author": "Prime Minister of Japan Official",
+   "license": "CC BY 4.0"
+  },
+  "taro-aso": {
+   "file": "Tarō Asō 20170920 A.jpg",
+   "author": "Cabinet Public Relations Office of the Cabinet Secretariat",
+   "license": "CC BY 4.0"
+  },
+  "junichiro-koizumi": {
+   "file": "Junichiro Koizumi 20010426.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "yasuo-fukuda": {
+   "file": "Yasuo Fukuda 200709.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "yukio-hatoyama": {
+   "file": "Yukio Hatoyama 20070824.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "yoshihiko-noda": {
+   "file": "Yoshihiko Noda 20110902.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "naoto-kan": {
+   "file": "Naoto Kan 20071221.jpg",
+   "author": "Cabinet Public Affairs Office, Cabinet Secretariat",
+   "license": "CC BY 4.0"
+  },
+  "yoshihide-suga": {
+   "file": "Yoshihide Suga 20200924.jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "fumio-kishida": {
+   "file": "Fumio Kishida 20211005 (cropped).jpg",
+   "author": "内閣官房内閣広報室",
+   "license": "CC BY 4.0"
+  },
+  "sanae-takaichi": {
+   "file": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+   "author": "Immediate source: MOFA/Japanese Embassy to South Africa, probable source: Cabinet Public Affairs Office",
+   "license": "CC BY 4.0"
+  },
+  "shigeru-ishiba": {
+   "file": "Ishiba Shigeru 20241001 (cropped).jpg",
+   "author": "Cabinet Public Relations Office of the Cabinet Secretariat",
+   "license": "CC BY 4.0"
+  }
+ }
+}

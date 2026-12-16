@@ -1,0 +1,469 @@
+{
+ "results": {
+  "1992": {
+   "wiki": "1992 Estonian parliamentary election",
+   "date": "1992-09-20",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Fatherland Bloc",
+     "link": "Pro Patria National Coalition Party",
+     "seats": 29
+    },
+    {
+     "name": "Safe Home",
+     "link": "Safe Home (Estonia)",
+     "seats": 17
+    },
+    {
+     "name": "Popular Front of Estonia",
+     "link": "Popular Front of Estonia",
+     "seats": 15
+    },
+    {
+     "name": "Moderates (ESDP–EMK)",
+     "link": "Moderates (ESDP–EMK)",
+     "seats": 12,
+     "parts": [
+      "Social Democratic Party (Estonia)",
+      "Estonian Rural Centre Party"
+     ]
+    },
+    {
+     "name": "Estonian National Independence Party",
+     "link": "Estonian National Independence Party",
+     "seats": 10
+    },
+    {
+     "name": "Independent Royalist Party",
+     "link": "Independent Royalist Party of Estonia",
+     "seats": 8
+    },
+    {
+     "name": "Estonian Citizen",
+     "link": "Estonian Citizen",
+     "seats": 8
+    },
+    {
+     "name": "Greens",
+     "link": "Estonian Greens",
+     "seats": 1
+    },
+    {
+     "name": "Estonian Entrepreneurs' Party",
+     "link": "Estonian Entrepreneurs' Party",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "1995": {
+   "wiki": "1995 Estonian parliamentary election",
+   "date": "1995-03-05",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Coalition Party and Country Union",
+     "link": "Coalition Party and Country Union",
+     "seats": 41,
+     "parts": [
+      "Estonian Coalition Party",
+      "People's Union of Estonia"
+     ]
+    },
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 19
+    },
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 16
+    },
+    {
+     "name": "RKEI and ERSP",
+     "link": "RKEI and ERSP",
+     "seats": 8,
+     "parts": [
+      "Pro Patria National Coalition Party",
+      "Estonian National Independence Party"
+     ]
+    },
+    {
+     "name": "Moderates (ESDP–EMK)",
+     "link": "Moderates (ESDP–EMK)",
+     "seats": 6,
+     "parts": [
+      "Social Democratic Party (Estonia)",
+      "Estonian Rural Centre Party"
+     ]
+    },
+    {
+     "name": "Our Home is Estonia (EÜR–VEE)",
+     "link": "Our Home is Estonia (EÜR–VEE)",
+     "seats": 6,
+     "parts": [
+      "Constitution Party (Estonia)",
+      "Russian Party in Estonia"
+     ]
+    },
+    {
+     "name": "The Right Wingers",
+     "link": "People's Party of Republicans and Conservatives",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "1999": {
+   "wiki": "1999 Estonian parliamentary election",
+   "date": "1999-03-07",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 28
+    },
+    {
+     "name": "Pro Patria Union",
+     "link": "Pro Patria Union",
+     "seats": 18
+    },
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 18
+    },
+    {
+     "name": "Moderates",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 17
+    },
+    {
+     "name": "Estonian Coalition Party",
+     "link": "Estonian Coalition Party",
+     "seats": 7
+    },
+    {
+     "name": "Estonian Country People's Union",
+     "link": "People's Union of Estonia",
+     "seats": 7
+    },
+    {
+     "name": "Estonian United People's Party",
+     "link": "Constitution Party (Estonia)",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "2003": {
+   "wiki": "2003 Estonian parliamentary election",
+   "date": "2003-03-02",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 28
+    },
+    {
+     "name": "Res Publica Party",
+     "link": "Res Publica Party",
+     "seats": 28
+    },
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 19
+    },
+    {
+     "name": "People's Union of Estonia",
+     "link": "People's Union of Estonia",
+     "seats": 13
+    },
+    {
+     "name": "Pro Patria Union",
+     "link": "Pro Patria Union",
+     "seats": 7
+    },
+    {
+     "name": "Moderate People's Party",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Estonian parliamentary election",
+   "date": "2007-03-04",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 31
+    },
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 29
+    },
+    {
+     "name": "Pro Patria and Res Publica Union",
+     "link": "Pro Patria and Res Publica Union",
+     "seats": 19
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 10
+    },
+    {
+     "name": "Estonian Greens",
+     "link": "Estonian Greens",
+     "seats": 6
+    },
+    {
+     "name": "People's Union of Estonia",
+     "link": "People's Union of Estonia",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "2011": {
+   "wiki": "2011 Estonian parliamentary election",
+   "date": "2011-03-06",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 33
+    },
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 26
+    },
+    {
+     "name": "Pro Patria and Res Publica Union",
+     "link": "Pro Patria and Res Publica Union",
+     "seats": 23
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 19
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "2015": {
+   "wiki": "2015 Estonian parliamentary election",
+   "date": "2015-03-01",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 30
+    },
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 27
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 15
+    },
+    {
+     "name": "Pro Patria and Res Publica Union",
+     "link": "Pro Patria and Res Publica Union",
+     "seats": 14
+    },
+    {
+     "name": "Estonian Free Party",
+     "link": "Estonian Free Party",
+     "seats": 8
+    },
+    {
+     "name": "Conservative People's Party",
+     "link": "Conservative People's Party of Estonia",
+     "seats": 7
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "2019": {
+   "wiki": "2019 Estonian parliamentary election",
+   "date": "2019-03-03",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 34
+    },
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 26
+    },
+    {
+     "name": "Conservative People's Party of Estonia",
+     "link": "Conservative People's Party of Estonia",
+     "seats": 19
+    },
+    {
+     "name": "Isamaa",
+     "link": "Isamaa",
+     "seats": 12
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  },
+  "2023": {
+   "wiki": "2023 Estonian parliamentary election",
+   "date": "2023-03-05",
+   "seats": 101,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Estonian Reform Party",
+     "link": "Estonian Reform Party",
+     "seats": 37
+    },
+    {
+     "name": "Conservative People's Party of Estonia",
+     "link": "Conservative People's Party of Estonia",
+     "seats": 17
+    },
+    {
+     "name": "Estonian Centre Party",
+     "link": "Estonian Centre Party",
+     "seats": 16
+    },
+    {
+     "name": "Estonia 200",
+     "link": "Estonia 200",
+     "seats": 14
+    },
+    {
+     "name": "Social Democratic Party",
+     "link": "Social Democratic Party (Estonia)",
+     "seats": 9
+    },
+    {
+     "name": "Isamaa",
+     "link": "Isamaa",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "Riigikogu",
+    "text": "Riigikogu"
+   }
+  }
+ },
+ "credits": {
+  "mart-laar": {
+   "file": "Mart Laar.png",
+   "author": "Kaupo Kikkas",
+   "license": "CC BY 3.0"
+  },
+  "andres-tarand": {
+   "file": "Andres Tarand 12.4.2012.jpg",
+   "author": "Tiit Made",
+   "license": "CC BY-SA 3.0"
+  },
+  "mart-siimann": {
+   "file": "Siimann Mart.IMG 2960.JPG",
+   "author": "Avjoska",
+   "license": "CC BY 3.0"
+  },
+  "tiit-vahi": {
+   "file": "Tiit Vähi, poliitik ja ettevõtja 13.jpg",
+   "author": "Jaan Künnap",
+   "license": "CC BY-SA 4.0"
+  },
+  "siim-kallas": {
+   "file": "Kallas EC Portrait 2010.jpg",
+   "author": "Georges Boulougouris",
+   "license": "CC BY 4.0"
+  },
+  "juhan-parts": {
+   "file": "RK Juhan Parts.jpg",
+   "author": "Erik Peinar",
+   "license": "CC BY-SA 4.0"
+  },
+  "andrus-ansip": {
+   "file": "Andrus Ansip 2022 (cropped).jpg",
+   "author": "Sillerkiil",
+   "license": "CC BY-SA 4.0"
+  },
+  "taavi-roivas": {
+   "file": "RE Taavi Rõivas.jpg",
+   "author": "Albert Truuväärt",
+   "license": "CC BY 3.0"
+  },
+  "juri-ratas": {
+   "file": "Jüri Ratas 2017-05-25 (cropped).jpg",
+   "author": "2017 Estonian Presidency of the Council of the European Union",
+   "license": "CC BY 2.0"
+  },
+  "kristen-michal": {
+   "file": "Kristen Michal in 2024 (cropped).jpg",
+   "author": "FinnishGovernment",
+   "license": "CC BY 2.0"
+  },
+  "kaja-kallas": {
+   "file": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+   "author": "Aurore Martignoni / European Union",
+   "license": "CC BY 4.0"
+  }
+ }
+}

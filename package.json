@@ -1,6 +1,6 @@
 {
-  "name": "israel-elections-history",
-  "version": "2.2.0",
+  "name": "election-lapser",
+  "version": "2.3.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -13,7 +13,8 @@
     "test": "vitest run",
     "country:fetch": "node scripts/fetch-country.mjs",
     "country:build": "node scripts/build-country.mjs",
-    "country:meta": "node scripts/write-meta.mjs"
+    "country:meta": "node scripts/write-meta.mjs",
+    "data:update": "node scripts/update-data.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

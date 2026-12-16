@@ -1,0 +1,598 @@
+{
+ "results": {
+  "1990": {
+   "wiki": "1990 Slovenian parliamentary election",
+   "date": "1990-04-08",
+   "seats": 80,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Party of Democratic Renewal",
+     "link": "League of Communists of Slovenia – Party of Democratic Renewal",
+     "seats": 14
+    },
+    {
+     "name": "Alliance of Socialist Youth of Slovenia",
+     "link": "Liberal Democratic Party (Slovenia)",
+     "seats": 12
+    },
+    {
+     "name": "Slovene Christian Democrats",
+     "link": "Slovene Christian Democrats",
+     "seats": 11
+    },
+    {
+     "name": "Slovenian Peasant Union",
+     "link": "Slovenian People's Party",
+     "seats": 11
+    },
+    {
+     "name": "Slovenian Democratic Union",
+     "link": "Slovenian Democratic Union",
+     "seats": 8
+    },
+    {
+     "name": "Greens of Slovenia",
+     "link": "Greens of Slovenia",
+     "seats": 8
+    },
+    {
+     "name": "Social Democratic Party of Slovenia",
+     "link": "Slovenian Democratic Party",
+     "seats": 6
+    },
+    {
+     "name": "Socialist Alliance of Slovenia",
+     "link": "Socialist Party of Slovenia",
+     "seats": 5
+    },
+    {
+     "name": "Slovenian Crafts Entrepreneurship Party",
+     "link": "Slovenian Crafts Entrepreneurship Party",
+     "seats": 3
+    }
+   ],
+   "chamber": null
+  },
+  "1992": {
+   "wiki": "1992 Slovenian parliamentary election",
+   "date": "1992-12-06",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democratic Party",
+     "link": "Liberal Democratic Party (Slovenia)",
+     "seats": 22
+    },
+    {
+     "name": "Slovene Christian Democrats",
+     "link": "Slovene Christian Democrats",
+     "seats": 15
+    },
+    {
+     "name": "United List",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 14
+    },
+    {
+     "name": "Slovenian National Party",
+     "link": "Slovenian National Party",
+     "seats": 12
+    },
+    {
+     "name": "Slovenian People's Party",
+     "link": "Slovenian People's Party",
+     "seats": 10
+    },
+    {
+     "name": "Democratic Party of Slovenia",
+     "link": "Democratic Party of Slovenia",
+     "seats": 6
+    },
+    {
+     "name": "Greens of Slovenia",
+     "link": "Greens of Slovenia",
+     "seats": 5
+    },
+    {
+     "name": "Social Democratic Party of Slovenia",
+     "link": "Slovenian Democratic Party",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "1996": {
+   "wiki": "1996 Slovenian parliamentary election",
+   "date": "1996-11-10",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democracy of Slovenia",
+     "link": "Liberal Democracy of Slovenia",
+     "seats": 25
+    },
+    {
+     "name": "Slovenian People's Party",
+     "link": "Slovenian People's Party",
+     "seats": 19
+    },
+    {
+     "name": "Social Democratic Party of Slovenia",
+     "link": "Slovenian Democratic Party",
+     "seats": 16
+    },
+    {
+     "name": "Slovene Christian Democrats",
+     "link": "Slovene Christian Democrats",
+     "seats": 10
+    },
+    {
+     "name": "United List of Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 9
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 5
+    },
+    {
+     "name": "Slovenian National Party",
+     "link": "Slovenian National Party",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2000": {
+   "wiki": "2000 Slovenian parliamentary election",
+   "date": "2000-10-15",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Liberal Democracy of Slovenia",
+     "link": "Liberal Democracy of Slovenia",
+     "seats": 34
+    },
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 14
+    },
+    {
+     "name": "United List of Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 11
+    },
+    {
+     "name": "Slovenian People's Party–Slovene Christian Democrats",
+     "link": "Slovenian People's Party–Slovene Christian Democrats",
+     "seats": 9,
+     "parts": [
+      "Slovenian People's Party",
+      "Slovene Christian Democrats"
+     ]
+    },
+    {
+     "name": "New Slovenia",
+     "link": "New Slovenia",
+     "seats": 8
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 4
+    },
+    {
+     "name": "Slovenian National Party",
+     "link": "Slovenian National Party",
+     "seats": 4
+    },
+    {
+     "name": "Youth Party of Slovenia",
+     "link": "Youth Party – European Greens",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2004": {
+   "wiki": "2004 Slovenian parliamentary election",
+   "date": "2004-10-03",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 29
+    },
+    {
+     "name": "Liberal Democracy of Slovenia",
+     "link": "Liberal Democracy of Slovenia",
+     "seats": 23
+    },
+    {
+     "name": "United List of Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 10
+    },
+    {
+     "name": "New Slovenia – Christian People's Party",
+     "link": "New Slovenia",
+     "seats": 9
+    },
+    {
+     "name": "Slovenian People's Party",
+     "link": "Slovenian People's Party",
+     "seats": 7
+    },
+    {
+     "name": "Slovenian National Party",
+     "link": "Slovenian National Party",
+     "seats": 6
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2008": {
+   "wiki": "2008 Slovenian parliamentary election",
+   "date": "2008-09-21",
+   "seats": 88,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 29
+    },
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 28
+    },
+    {
+     "name": "Zares",
+     "link": "Zares",
+     "seats": 9
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 7
+    },
+    {
+     "name": "Slovenian National Party",
+     "link": "Slovenian National Party",
+     "seats": 5
+    },
+    {
+     "name": "Slovenian People's Party–Youth Party",
+     "link": "Slovenian People's Party–Youth Party",
+     "seats": 5,
+     "parts": [
+      "Slovenian People's Party",
+      "Youth Party – European Greens"
+     ]
+    },
+    {
+     "name": "Liberal Democracy of Slovenia",
+     "link": "Liberal Democracy of Slovenia",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2011": {
+   "wiki": "2011 Slovenian parliamentary election",
+   "date": "2011-12-04",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Zoran Janković's List – Positive Slovenia",
+     "link": "Positive Slovenia",
+     "seats": 28
+    },
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 26
+    },
+    {
+     "name": "Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 10
+    },
+    {
+     "name": "Gregor Virant's Civic List",
+     "link": "Civic List (Slovenia)",
+     "seats": 8
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 6
+    },
+    {
+     "name": "Slovenian People's Party",
+     "link": "Slovenian People's Party",
+     "seats": 6
+    },
+    {
+     "name": "New Slovenia – Christian People's Party",
+     "link": "New Slovenia",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2014": {
+   "wiki": "2014 Slovenian parliamentary election",
+   "date": "2014-07-13",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Modern Centre Party",
+     "link": "Modern Centre Party",
+     "seats": 36
+    },
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 21
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 10
+    },
+    {
+     "name": "Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 6
+    },
+    {
+     "name": "United Left",
+     "link": "United Left (Slovenia)",
+     "seats": 6
+    },
+    {
+     "name": "New Slovenia",
+     "link": "New Slovenia",
+     "seats": 5
+    },
+    {
+     "name": "Alliance of Alenka Bratušek",
+     "link": "Party of Alenka Bratušek",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2018": {
+   "wiki": "2018 Slovenian parliamentary election",
+   "date": "2018-06-03",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 25
+    },
+    {
+     "name": "List of Marjan Šarec",
+     "link": "List of Marjan Šarec",
+     "seats": 13
+    },
+    {
+     "name": "Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 10
+    },
+    {
+     "name": "Modern Centre Party",
+     "link": "Modern Centre Party",
+     "seats": 10
+    },
+    {
+     "name": "The Left",
+     "link": "The Left (Slovenia)",
+     "seats": 9
+    },
+    {
+     "name": "New Slovenia – Christian Democrats",
+     "link": "New Slovenia",
+     "seats": 7
+    },
+    {
+     "name": "Party of Alenka Bratušek",
+     "link": "Party of Alenka Bratušek",
+     "seats": 5
+    },
+    {
+     "name": "Democratic Party of Pensioners of Slovenia",
+     "link": "Democratic Party of Pensioners of Slovenia",
+     "seats": 5
+    },
+    {
+     "name": "Slovenian National Party",
+     "link": "Slovenian National Party",
+     "seats": 4
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2022": {
+   "wiki": "2022 Slovenian parliamentary election",
+   "date": "2022-04-24",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Freedom Movement",
+     "link": "Freedom Movement (Slovenia)",
+     "seats": 41
+    },
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 27
+    },
+    {
+     "name": "New Slovenia – Christian Democrats",
+     "link": "New Slovenia",
+     "seats": 8
+    },
+    {
+     "name": "Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 7
+    },
+    {
+     "name": "The Left",
+     "link": "The Left (Slovenia)",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  },
+  "2026": {
+   "wiki": "2026 Slovenian parliamentary election",
+   "date": "2026-03-22",
+   "seats": 90,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Freedom Movement",
+     "link": "Freedom Movement (Slovenia)",
+     "seats": 29
+    },
+    {
+     "name": "Slovenian Democratic Party",
+     "link": "Slovenian Democratic Party",
+     "seats": 28
+    },
+    {
+     "name": "Skupaj v Akcijo",
+     "link": "Skupaj v Akcijo",
+     "seats": 9
+    },
+    {
+     "name": "Social Democrats",
+     "link": "Social Democrats (Slovenia)",
+     "seats": 6
+    },
+    {
+     "name": "Democrats",
+     "link": "Democrats. of Anže Logar",
+     "seats": 6
+    },
+    {
+     "name": "Levica and Vesna",
+     "link": "Levica and Vesna",
+     "seats": 5
+    },
+    {
+     "name": "Resni.ca",
+     "link": "Resni.ca",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "National Assembly (Slovenia)",
+    "text": "National Assembly"
+   }
+  }
+ },
+ "credits": {
+  "anton-rop": {
+   "file": "Anton Rop (53709940606) (cropped).jpg",
+   "author": "Vlada Republike Slovenije from Ljubljana, Slovenia",
+   "license": "Public domain"
+  },
+  "andrej-bajuk": {
+   "file": "Andrej Bajuk.jpg",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY 3.0"
+  },
+  "janez-drnovsek": {
+   "file": "Janez Drnovsek.jpg",
+   "author": "World Economic Forum from Cologny, Switzerland",
+   "license": "CC BY-SA 2.0"
+  },
+  "lojze-peterle": {
+   "file": "Lojze Peterle 2024.jpg",
+   "author": "gov.si",
+   "license": "Public domain"
+  },
+  "janez-jansa": {
+   "file": "Janez Janša official portrait 2026 (cropped 3).jpg",
+   "author": "Vlada Republike Slovenije",
+   "license": "Public domain"
+  },
+  "alenka-bratusek": {
+   "file": "Srečanje z županjami in župani na Brdu - 5. 6. 2023 - Alenka Bratušek.jpg",
+   "author": "Vlada Republike Slovenije",
+   "license": "Public domain"
+  },
+  "borut-pahor": {
+   "file": "Novinarska konferenca predsednika republike Boruta Pahorja.jpg",
+   "author": "Nebojša Tejić",
+   "license": "Public domain"
+  },
+  "miro-cerar": {
+   "file": "Miro Cerar 2018.jpg",
+   "author": "EU2018BG Bulgarian Presidency",
+   "license": "CC BY 2.0"
+  },
+  "marjan-sarec": {
+   "file": "Marjan Šarec - 52113669487 (cropped).jpg",
+   "author": "gov.si",
+   "license": "Public domain"
+  },
+  "robert-golob": {
+   "file": "Izjava predsednika vlade o (55052776117) (cropped).jpg",
+   "author": "Vlada Republike Slovenije from Ljubljana, Slovenia",
+   "license": "Public domain"
+  }
+ }
+}

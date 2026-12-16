@@ -1,0 +1,527 @@
+{
+ "results": {
+  "1990": {
+   "wiki": "1990 Czech National Council election",
+   "date": "1990-06-08",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civic Forum",
+     "link": "Civic Forum",
+     "seats": 124
+    },
+    {
+     "name": "Communist Party of Czechoslovakia",
+     "link": "Communist Party of Czechoslovakia",
+     "seats": 33
+    },
+    {
+     "name": "Movement for Autonomous Democracy–Party for Moravia and Silesia",
+     "link": "Movement for Autonomous Democracy–Party for Moravia and Silesia",
+     "seats": 23
+    },
+    {
+     "name": "Christian and Democratic Union",
+     "link": "Christian and Democratic Union",
+     "seats": 20
+    }
+   ],
+   "chamber": {
+    "link": "Czech National Council",
+    "text": "Czech National Council"
+   }
+  },
+  "1992": {
+   "wiki": "1992 Czech National Council election",
+   "date": "1992-06-05",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civic Democratic Party–Christian Democratic Party",
+     "link": "Civic Democratic Party–Christian Democratic Party",
+     "seats": 76,
+     "parts": [
+      "Civic Democratic Party (Czech Republic)",
+      "Christian Democratic Party (Czech Republic)"
+     ]
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 35
+    },
+    {
+     "name": "Czechoslovak Social Democracy",
+     "link": "Czech Social Democratic Party",
+     "seats": 16
+    },
+    {
+     "name": "Liberal-Social Union",
+     "link": "Liberal-Social Union",
+     "seats": 16
+    },
+    {
+     "name": "KDU-ČSL",
+     "link": "KDU-ČSL",
+     "seats": 15
+    },
+    {
+     "name": "Rally for the Republic – Republican Party of Czechoslovakia",
+     "link": "Rally for the Republic – Republican Party of Czechoslovakia",
+     "seats": 14
+    },
+    {
+     "name": "Civic Democratic Alliance",
+     "link": "Civic Democratic Alliance",
+     "seats": 14
+    },
+    {
+     "name": "Movement for Autonomous Democracy–Party for Moravia and Silesia",
+     "link": "Movement for Autonomous Democracy–Party for Moravia and Silesia",
+     "seats": 14
+    }
+   ],
+   "chamber": {
+    "link": "Czech National Council",
+    "text": "Czech National Council"
+   }
+  },
+  "1996": {
+   "wiki": "1996 Czech parliamentary election",
+   "date": "1996-06-01",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 68
+    },
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 61
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 22
+    },
+    {
+     "name": "KDU-ČSL",
+     "link": "KDU-ČSL",
+     "seats": 18
+    },
+    {
+     "name": "SPR-RSČ",
+     "link": "Rally for the Republic – Republican Party of Czechoslovakia",
+     "seats": 18
+    },
+    {
+     "name": "Civic Democratic Alliance",
+     "link": "Civic Democratic Alliance",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "1998": {
+   "wiki": "1998 Czech parliamentary election",
+   "date": "1998-06-19",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 74
+    },
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 63
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 24
+    },
+    {
+     "name": "KDU-ČSL",
+     "link": "KDU-ČSL",
+     "seats": 20
+    },
+    {
+     "name": "Freedom Union",
+     "link": "Freedom Union – Democratic Union",
+     "seats": 19
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2002": {
+   "wiki": "2002 Czech parliamentary election",
+   "date": "2002-06-14",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 70
+    },
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 58
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 41
+    },
+    {
+     "name": "Four-Coalition (KDU-ČSL, US–DEU)",
+     "link": "Four-Coalition (KDU-ČSL, US–DEU)",
+     "seats": 31,
+     "parts": [
+      "Four-Coalition",
+      "KDU-ČSL",
+      "Freedom Union – Democratic Union"
+     ]
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2006": {
+   "wiki": "2006 Czech parliamentary election",
+   "date": "2006-06-02",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 81
+    },
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 74
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 26
+    },
+    {
+     "name": "KDU-ČSL",
+     "link": "KDU-ČSL",
+     "seats": 13
+    },
+    {
+     "name": "Green Party",
+     "link": "Green Party (Czech Republic)",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2010": {
+   "wiki": "2010 Czech parliamentary election",
+   "date": "2010-05-28",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 56
+    },
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 53
+    },
+    {
+     "name": "TOP 09",
+     "link": "TOP 09",
+     "seats": 41
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 26
+    },
+    {
+     "name": "Public Affairs",
+     "link": "Public Affairs (political party)",
+     "seats": 24
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2013": {
+   "wiki": "2013 Czech parliamentary election",
+   "date": "2013-10-25",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 50
+    },
+    {
+     "name": "ANO 2011",
+     "link": "ANO (political party)",
+     "seats": 47
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 33
+    },
+    {
+     "name": "TOP 09",
+     "link": "TOP 09",
+     "seats": 26
+    },
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 16
+    },
+    {
+     "name": "Dawn of Direct Democracy",
+     "link": "Dawn – National Coalition",
+     "seats": 14
+    },
+    {
+     "name": "KDU-ČSL",
+     "link": "KDU-ČSL",
+     "seats": 14
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Parliament of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2017": {
+   "wiki": "2017 Czech parliamentary election",
+   "date": "2017-10-20",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "ANO",
+     "link": "ANO (political party)",
+     "seats": 78
+    },
+    {
+     "name": "Civic Democratic Party",
+     "link": "Civic Democratic Party (Czech Republic)",
+     "seats": 25
+    },
+    {
+     "name": "Czech Pirate Party",
+     "link": "Czech Pirate Party",
+     "seats": 22
+    },
+    {
+     "name": "Freedom and Direct Democracy",
+     "link": "Freedom and Direct Democracy",
+     "seats": 22
+    },
+    {
+     "name": "Communist Party of Bohemia and Moravia",
+     "link": "Communist Party of Bohemia and Moravia",
+     "seats": 15
+    },
+    {
+     "name": "Czech Social Democratic Party",
+     "link": "Czech Social Democratic Party",
+     "seats": 15
+    },
+    {
+     "name": "KDU-ČSL",
+     "link": "KDU-ČSL",
+     "seats": 10
+    },
+    {
+     "name": "TOP 09",
+     "link": "TOP 09",
+     "seats": 7
+    },
+    {
+     "name": "Mayors and Independents",
+     "link": "Mayors and Independents",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2021": {
+   "wiki": "2021 Czech parliamentary election",
+   "date": "2021-10-08",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Spolu",
+     "link": "Spolu (Czech Republic)",
+     "seats": 71
+    },
+    {
+     "name": "ANO",
+     "link": "ANO (political party)",
+     "seats": 72
+    },
+    {
+     "name": "Pirates and Mayors",
+     "link": "Pirates and Mayors",
+     "seats": 37
+    },
+    {
+     "name": "Freedom and Direct Democracy",
+     "link": "Freedom and Direct Democracy",
+     "seats": 20
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  },
+  "2025": {
+   "wiki": "2025 Czech parliamentary election",
+   "date": "2025-10-03",
+   "seats": 200,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "ANO 2011",
+     "link": "ANO 2011",
+     "seats": 80
+    },
+    {
+     "name": "SPOLU",
+     "link": "Spolu",
+     "seats": 52
+    },
+    {
+     "name": "Mayors and Independents",
+     "link": "Mayors and Independents",
+     "seats": 22
+    },
+    {
+     "name": "Czech Pirate Party",
+     "link": "Czech Pirate Party",
+     "seats": 18
+    },
+    {
+     "name": "Freedom and Direct Democracy",
+     "link": "Freedom and Direct Democracy",
+     "seats": 15
+    },
+    {
+     "name": "Motorists for Themselves",
+     "link": "Motorists for Themselves",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "Chamber of Deputies of the Czech Republic",
+    "text": "Chamber of Deputies"
+   }
+  }
+ },
+ "credits": {
+  "vladimir-spidla": {
+   "file": "Vladimír Špidla 2015.JPG",
+   "author": "David Sedlecký",
+   "license": "CC BY-SA 4.0"
+  },
+  "josef-tosovsky": {
+   "file": "Josef Tošovský, Czech Prime Minister.jpeg",
+   "author": "Jean-Michel Clajot",
+   "license": "CC BY 4.0"
+  },
+  "vaclav-klaus": {
+   "file": "Václav Klaus (2022).jpg",
+   "author": "Jindřich Nosek (NoJin)",
+   "license": "CC BY 4.0"
+  },
+  "milos-zeman": {
+   "file": "Miloš Zeman 2022.jpg",
+   "author": "Haim Zach",
+   "license": "CC BY-SA 3.0"
+  },
+  "jiri-paroubek": {
+   "file": "Jiří Paroubek.JPG",
+   "author": "David Sedlecký",
+   "license": "CC BY-SA 3.0"
+  },
+  "stanislav-gross": {
+   "file": "Stanislav Gross 2004 (cropped).jpg",
+   "author": "Christian Lambiotte - European Commission",
+   "license": "CC BY 4.0"
+  },
+  "jan-fischer": {
+   "file": "Jan Fischer 2009 (cropped).jpg",
+   "author": "Georges Boulougouris - European Commission",
+   "license": "CC BY 4.0"
+  },
+  "mirek-topolanek": {
+   "file": "Mirek Topolanek.jpg",
+   "author": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.)",
+   "license": "CC BY-SA 2.5"
+  },
+  "petr-necas": {
+   "file": "Petr Nečas - O2067168633.jpg",
+   "author": "www.prezydent.pl",
+   "license": "CC BY-SA 3.0"
+  },
+  "jiri-rusnok": {
+   "file": "Rusnok Jiří 2013.JPG",
+   "author": "David Sedlecký",
+   "license": "CC BY-SA 3.0"
+  },
+  "bohuslav-sobotka": {
+   "file": "Tallinn Digital Summit. Arrivals Bohuslav Sobotka (23536638518) (cropped).jpg",
+   "author": "EU2017EE Estonian Presidency",
+   "license": "CC BY 2.0"
+  },
+  "andrej-babis": {
+   "file": "Andrej Babiš 2025 (cropped).jpg",
+   "author": "Vox España",
+   "license": "CC0"
+  },
+  "petr-fiala": {
+   "file": "Czechia PM Petr Fiala 2025 portrait.jpg",
+   "author": "Number 10",
+   "license": "OGL 3"
+  }
+ }
+}

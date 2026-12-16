@@ -1,0 +1,1007 @@
+{
+ "results": {
+  "1946": {
+   "wiki": "1946 New Zealand general election",
+   "date": "1946-11-27",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 42
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 38
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "New Zealand Parliament"
+   }
+  },
+  "1949": {
+   "wiki": "1949 New Zealand general election",
+   "date": "1949-01-01",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 46
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 34
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "New Zealand Parliament"
+   }
+  },
+  "1951": {
+   "wiki": "1951 New Zealand general election",
+   "date": "1951-09-01",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 50
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 30
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "New Zealand Parliament"
+   }
+  },
+  "1954": {
+   "wiki": "1954 New Zealand general election",
+   "date": "1954-11-13",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 45
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 35
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1957": {
+   "wiki": "1957 New Zealand general election",
+   "date": "1957-11-30",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 41
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 39
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "New Zealand Parliament"
+   }
+  },
+  "1960": {
+   "wiki": "1960 New Zealand general election",
+   "date": "1960-11-26",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 46
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 34
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "New Zealand Parliament"
+   }
+  },
+  "1963": {
+   "wiki": "1963 New Zealand general election",
+   "date": "1963-11-30",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 45
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 35
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "New Zealand Parliament"
+   }
+  },
+  "1966": {
+   "wiki": "1966 New Zealand general election",
+   "date": "1966-11-26",
+   "seats": 80,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 44
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 35
+    },
+    {
+     "name": "Social Credit Party (New Zealand)",
+     "link": "Social Credit Party (New Zealand)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1969": {
+   "wiki": "1969 New Zealand general election",
+   "date": "1969-11-29",
+   "seats": 84,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 45
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 39
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1972": {
+   "wiki": "1972 New Zealand general election",
+   "date": "1972-11-25",
+   "seats": 87,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 55
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 32
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1975": {
+   "wiki": "1975 New Zealand general election",
+   "date": "1975-11-29",
+   "seats": 87,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 55
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 32
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1978": {
+   "wiki": "1978 New Zealand general election",
+   "date": "1978-11-25",
+   "seats": 92,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 51
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 40
+    },
+    {
+     "name": "Social Credit Party (New Zealand)",
+     "link": "Social Credit Party (New Zealand)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1981": {
+   "wiki": "1981 New Zealand general election",
+   "date": "1981-11-28",
+   "seats": 92,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 47
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 43
+    },
+    {
+     "name": "Social Credit Party (New Zealand)",
+     "link": "Social Credit Party (New Zealand)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1984": {
+   "wiki": "1984 New Zealand general election",
+   "date": "1984-07-14",
+   "seats": 95,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 56
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 37
+    },
+    {
+     "name": "Social Credit Party (New Zealand)",
+     "link": "Social Credit Party (New Zealand)",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand Parliament",
+    "text": "Parliament"
+   }
+  },
+  "1987": {
+   "wiki": "1987 New Zealand general election",
+   "date": "1987-08-15",
+   "seats": 97,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 57
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 40
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1990": {
+   "wiki": "1990 New Zealand general election",
+   "date": "1990-10-27",
+   "seats": 97,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 67
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 29
+    },
+    {
+     "name": "NewLabour",
+     "link": "NewLabour Party (New Zealand)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1993": {
+   "wiki": "1993 New Zealand general election",
+   "date": "1993-11-06",
+   "seats": 99,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 50
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 45
+    },
+    {
+     "name": "Alliance (New Zealand political party)",
+     "link": "Alliance (New Zealand political party)",
+     "seats": 2
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1996": {
+   "wiki": "1996 New Zealand general election",
+   "date": "1996-10-12",
+   "seats": 120,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 44
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 37
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 17
+    },
+    {
+     "name": "Alliance (New Zealand political party)",
+     "link": "Alliance (New Zealand political party)",
+     "seats": 13
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 8
+    },
+    {
+     "name": "United New Zealand",
+     "link": "United New Zealand",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "1999": {
+   "wiki": "1999 New Zealand general election",
+   "date": "1999-11-27",
+   "seats": 120,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 49
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 39
+    },
+    {
+     "name": "Alliance (New Zealand political party)",
+     "link": "Alliance (New Zealand political party)",
+     "seats": 10
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 9
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 7
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 5
+    },
+    {
+     "name": "United New Zealand",
+     "link": "United New Zealand",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2002": {
+   "wiki": "2002 New Zealand general election",
+   "date": "2002-07-27",
+   "seats": 120,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 52
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 27
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 13
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 9
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 9
+    },
+    {
+     "name": "United Future New Zealand",
+     "link": "United Future New Zealand",
+     "seats": 8
+    },
+    {
+     "name": "New Zealand Progressive Party",
+     "link": "New Zealand Progressive Party",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2005": {
+   "wiki": "2005 New Zealand general election",
+   "date": "2005-09-17",
+   "seats": 121,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 50
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 48
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 7
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 6
+    },
+    {
+     "name": "Māori Party",
+     "link": "Māori Party",
+     "seats": 4
+    },
+    {
+     "name": "United Future New Zealand",
+     "link": "United Future New Zealand",
+     "seats": 3
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 2
+    },
+    {
+     "name": "New Zealand Progressive Party",
+     "link": "New Zealand Progressive Party",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2008": {
+   "wiki": "2008 New Zealand general election",
+   "date": "2008-11-08",
+   "seats": 122,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 58
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 43
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 9
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 5
+    },
+    {
+     "name": "Māori Party",
+     "link": "Māori Party",
+     "seats": 5
+    },
+    {
+     "name": "New Zealand Progressive Party",
+     "link": "New Zealand Progressive Party",
+     "seats": 1
+    },
+    {
+     "name": "United Future New Zealand",
+     "link": "United Future New Zealand",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2011": {
+   "wiki": "2011 New Zealand general election",
+   "date": "2011-11-26",
+   "seats": 121,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 59
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 34
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 14
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 8
+    },
+    {
+     "name": "Māori Party",
+     "link": "Māori Party",
+     "seats": 3
+    },
+    {
+     "name": "Mana Party (New Zealand)",
+     "link": "Mana Party (New Zealand)",
+     "seats": 1
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 1
+    },
+    {
+     "name": "United Future",
+     "link": "United Future",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2014": {
+   "wiki": "2014 New Zealand general election",
+   "date": "2014-09-20",
+   "seats": 121,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 60
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 32
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 14
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 11
+    },
+    {
+     "name": "Māori Party",
+     "link": "Māori Party",
+     "seats": 2
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 1
+    },
+    {
+     "name": "United Future",
+     "link": "United Future",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2017": {
+   "wiki": "2017 New Zealand general election",
+   "date": "2017-09-23",
+   "seats": 120,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 56
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 46
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 9
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 8
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2020": {
+   "wiki": "2020 New Zealand general election",
+   "date": "2020-10-17",
+   "seats": 120,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 65
+    },
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 33
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 10
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 10
+    },
+    {
+     "name": "Māori Party",
+     "link": "Māori Party",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2023": {
+   "wiki": "2023 New Zealand general election",
+   "date": "2023-10-14",
+   "seats": 123,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 48
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 34
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 15
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 11
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 8
+    },
+    {
+     "name": "Te Pāti Māori",
+     "link": "Te Pāti Māori",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  },
+  "2026": {
+   "wiki": "2026 New Zealand general election",
+   "date": "2026-11-07",
+   "seats": 130,
+   "table": "Infobox election",
+   "rows": [
+    {
+     "name": "New Zealand National Party",
+     "link": "New Zealand National Party",
+     "seats": 40
+    },
+    {
+     "name": "New Zealand Labour Party",
+     "link": "New Zealand Labour Party",
+     "seats": 36
+    },
+    {
+     "name": "Green Party of Aotearoa New Zealand",
+     "link": "Green Party of Aotearoa New Zealand",
+     "seats": 17
+    },
+    {
+     "name": "ACT New Zealand",
+     "link": "ACT New Zealand",
+     "seats": 13
+    },
+    {
+     "name": "New Zealand First",
+     "link": "New Zealand First",
+     "seats": 12
+    },
+    {
+     "name": "Opportunity Party (New Zealand)",
+     "link": "Opportunity Party (New Zealand)",
+     "seats": 7
+    },
+    {
+     "name": "Te Pāti Māori",
+     "link": "Te Pāti Māori",
+     "seats": 5
+    }
+   ],
+   "chamber": {
+    "link": "New Zealand House of Representatives",
+    "text": "House of Representatives"
+   }
+  }
+ },
+ "credits": {
+  "peter-fraser": {
+   "file": "Peter Fraser.jpg",
+   "author": "U.S. Office of War Information",
+   "license": "Public domain"
+  },
+  "keith-holyoake": {
+   "file": "Statue of Keith Holyoake, Wellington, 2016-01-25.jpg",
+   "author": "Szilas",
+   "license": "Public domain"
+  },
+  "walter-nash": {
+   "file": "Walter Nash Portrait.jpg",
+   "author": "Geoffrey Perry",
+   "license": "Public domain"
+  },
+  "sidney-holland": {
+   "file": "Sidney George Holland (1953).jpg",
+   "author": "Gordon Burt",
+   "license": "Public domain"
+  },
+  "jack-marshall": {
+   "file": "Jack Marshall, 1972.jpg",
+   "author": "Archives New Zealand",
+   "license": "CC BY 2.0"
+  },
+  "norman-kirk": {
+   "file": "Norman Kirk, crop.jpg",
+   "author": "Unknown photographer",
+   "license": "Public domain"
+  },
+  "bill-rowling": {
+   "file": "Bill Rowling, 1974 (crop).jpg",
+   "author": "Archives New Zealand",
+   "license": "CC BY 2.0"
+  },
+  "robert-muldoon": {
+   "file": "Muldoon 26 June 1969.jpg",
+   "author": "McCready_Muldoon_Shaw_1969.jpg: Courtesy of Horowhenua Historical Society inc, Levin, New Zealand derivative work: SimonLyall (talk)",
+   "license": "CC BY-SA 3.0"
+  },
+  "david-lange": {
+   "file": "David Lange (cropped).jpg",
+   "author": "Courtesy of Horowhenua Historical Society inc, Levin, New Zealand",
+   "license": "CC BY-SA 3.0"
+  },
+  "geoffrey-palmer": {
+   "file": "Geoffrey Palmer, 2020.jpg",
+   "author": "Governor-General of New Zealand",
+   "license": "CC BY 4.0"
+  },
+  "mike-moore": {
+   "file": "Mike Moore.jpg",
+   "author": "The original uploader was Southerncrossnz at English Wikipedia.",
+   "license": "Public domain"
+  },
+  "jenny-shipley": {
+   "file": "Jenny Shipley 2013 (crop).jpg",
+   "author": "New Zealand Ministry for Women",
+   "license": "CC BY-SA 4.0"
+  },
+  "jim-bolger": {
+   "file": "Jim Bolger at press conference cropped.jpg",
+   "author": "Daniel Van Kessel, cropped by uploader",
+   "license": "CC BY-SA 3.0"
+  },
+  "helen-clark": {
+   "file": "Helen Clark official photo (cropped).jpg",
+   "author": "Global Commission on Drug Policy",
+   "license": "CC BY-SA 4.0"
+  },
+  "john-key": {
+   "file": "John Key February 2015.jpg",
+   "author": "US Embassy NZ",
+   "license": "CC BY 4.0"
+  },
+  "bill-english": {
+   "file": "Bill English September 2016.jpg",
+   "author": "Flickr user New Zealand Tertiary Education Union.",
+   "license": "CC BY-SA 2.0"
+  },
+  "jacinda-ardern": {
+   "file": "Jacinda Ardern - Waitangi 2022 (cropped).jpg",
+   "author": "New Zealand Government, Office of the Governor-General",
+   "license": "CC BY 4.0"
+  },
+  "christopher-luxon": {
+   "file": "Christopher Luxon 2025 (mid cropped).jpg",
+   "author": "The Office of the Governor-General of New Zealand",
+   "license": "CC0"
+  },
+  "chris-hipkins": {
+   "file": "Chris Hipkins NZ Labour (cropped).jpg",
+   "author": "New Zealand Labour Party.",
+   "license": "CC BY-SA 4.0"
+  }
+ }
+}

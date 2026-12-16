@@ -1,0 +1,891 @@
+{
+ "results": {
+  "1974": {
+   "wiki": "1974 Greek parliamentary election",
+   "date": "1974-11-17",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 220
+    },
+    {
+     "name": "Centre Union – New Forces",
+     "link": "Centre Union – New Forces",
+     "seats": 60
+    },
+    {
+     "name": "Panhellenic Socialist Movement",
+     "link": "PASOK",
+     "seats": 12
+    },
+    {
+     "name": "United Left",
+     "link": "United Left (Greece)",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1977": {
+   "wiki": "1977 Greek parliamentary election",
+   "date": "1977-11-20",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 171
+    },
+    {
+     "name": "Panhellenic Socialist Movement",
+     "link": "PASOK",
+     "seats": 93
+    },
+    {
+     "name": "Union of the Democratic Centre",
+     "link": "Union of the Democratic Centre (Greece)",
+     "seats": 16
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 11
+    },
+    {
+     "name": "National Alignment",
+     "link": "National Alignment",
+     "seats": 5
+    },
+    {
+     "name": "Progress and Left Forces Alliance",
+     "link": "Progress and Left Forces Alliance",
+     "seats": 2
+    },
+    {
+     "name": "Party of New Liberals",
+     "link": "Party of New Liberals",
+     "seats": 2
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1981": {
+   "wiki": "1981 Greek parliamentary election",
+   "date": "1981-10-18",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 172
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 115
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1985": {
+   "wiki": "1985 Greek parliamentary election",
+   "date": "1985-06-02",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 161
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 126
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 12
+    },
+    {
+     "name": "Communist Party of Greece (Interior)",
+     "link": "Communist Party of Greece (Interior)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1989": {
+   "wiki": "June 1989 Greek parliamentary election",
+   "date": "1989-06-18",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 145
+    },
+    {
+     "name": "Panhellenic Socialist Movement",
+     "link": "Panhellenic Socialist Movement",
+     "seats": 125
+    },
+    {
+     "name": "Coalition of the Left and Progress",
+     "link": "Coalition of the Left and Progress",
+     "seats": 28
+    },
+    {
+     "name": "Democratic Renewal",
+     "link": "Democratic Renewal",
+     "seats": 1
+    },
+    {
+     "name": "Trust",
+     "link": "Trust (Greek political party)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1990": {
+   "wiki": "1990 Greek parliamentary election",
+   "date": "1990-04-08",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 150
+    },
+    {
+     "name": "Panhellenic Socialist Movement",
+     "link": "PASOK",
+     "seats": 123
+    },
+    {
+     "name": "Coalition of the Left and Progress",
+     "link": "Synaspismos",
+     "seats": 19
+    },
+    {
+     "name": "Alternative Ecologists",
+     "link": "Alternative Ecologists",
+     "seats": 1
+    },
+    {
+     "name": "Democratic Renewal",
+     "link": "Democratic Renewal",
+     "seats": 1
+    },
+    {
+     "name": "Trust",
+     "link": "Trust (Greek political party)",
+     "seats": 1
+    },
+    {
+     "name": "Independent Coalition in the Department of Samos \"Cooperation\"",
+     "link": "Independent Coalition in the Department of Samos \"Cooperation\"",
+     "seats": 1
+    },
+    {
+     "name": "Fate",
+     "link": "Fate (political party)",
+     "seats": 1
+    },
+    {
+     "name": "Kefalonia and Ithaki Democratic Cooperation for Social Progress and Economic Development",
+     "link": "Kefalonia and Ithaki Democratic Cooperation for Social Progress and Economic Development",
+     "seats": 1
+    },
+    {
+     "name": "Zakynthos Initiative for the Progress-Development Simple Proportional Vote",
+     "link": "Zakynthos Initiative for the Progress-Development Simple Proportional Vote",
+     "seats": 1
+    },
+    {
+     "name": "Independents Coalition in the Department of Lefkas \"Democratic Progressive Cooperation\"",
+     "link": "Independents Coalition in the Department of Lefkas \"Democratic Progressive Cooperation\"",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1993": {
+   "wiki": "1993 Greek parliamentary election",
+   "date": "1993-10-10",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Panhellenic Socialist Movement",
+     "link": "PASOK",
+     "seats": 170
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 111
+    },
+    {
+     "name": "Political Spring",
+     "link": "Political Spring",
+     "seats": 10
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1996": {
+   "wiki": "1996 Greek parliamentary election",
+   "date": "1996-09-22",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 162
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 108
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 11
+    },
+    {
+     "name": "Synaspismos",
+     "link": "Synaspismos",
+     "seats": 10
+    },
+    {
+     "name": "Democratic Social Movement",
+     "link": "Democratic Social Movement",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2000": {
+   "wiki": "2000 Greek parliamentary election",
+   "date": "2000-04-09",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 158
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 125
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 11
+    },
+    {
+     "name": "Synaspismos",
+     "link": "Synaspismos",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2004": {
+   "wiki": "2004 Greek parliamentary election",
+   "date": "2004-03-07",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 165
+    },
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 117
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 12
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 6
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2007": {
+   "wiki": "2007 Greek parliamentary election",
+   "date": "2007-09-16",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 152
+    },
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 102
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 22
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 14
+    },
+    {
+     "name": "Popular Orthodox Rally",
+     "link": "Popular Orthodox Rally",
+     "seats": 10
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2009": {
+   "wiki": "2009 Greek parliamentary election",
+   "date": "2009-10-04",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 160
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 91
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 21
+    },
+    {
+     "name": "Popular Orthodox Rally",
+     "link": "Popular Orthodox Rally",
+     "seats": 15
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2012": {
+   "wiki": "May 2012 Greek parliamentary election",
+   "date": "2012-05-06",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 108
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 52
+    },
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 41
+    },
+    {
+     "name": "Independent Greeks",
+     "link": "Independent Greeks",
+     "seats": 33
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 26
+    },
+    {
+     "name": "Popular Association–Golden Dawn",
+     "link": "Golden Dawn (Greece)",
+     "seats": 21
+    },
+    {
+     "name": "Democratic Left",
+     "link": "Democratic Left (Greece)",
+     "seats": 19
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2015": {
+   "wiki": "January 2015 Greek parliamentary election",
+   "date": "2015-01-25",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 149
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 76
+    },
+    {
+     "name": "Popular Association–Golden Dawn",
+     "link": "Golden Dawn (Greece)",
+     "seats": 17
+    },
+    {
+     "name": "The River",
+     "link": "The River (Greece)",
+     "seats": 17
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 15
+    },
+    {
+     "name": "Independent Greeks",
+     "link": "Independent Greeks",
+     "seats": 13
+    },
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 13
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2019": {
+   "wiki": "2019 Greek parliamentary election",
+   "date": "2019-07-07",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 158
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 86
+    },
+    {
+     "name": "Movement for Change",
+     "link": "Movement for Change (Greece)",
+     "seats": 22
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 15
+    },
+    {
+     "name": "Greek Solution",
+     "link": "Greek Solution",
+     "seats": 10
+    },
+    {
+     "name": "MeRA25",
+     "link": "MeRA25",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2023": {
+   "wiki": "May 2023 Greek parliamentary election",
+   "date": "2023-05-21",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 146
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 71
+    },
+    {
+     "name": "PASOK – Movement for Change",
+     "link": "PASOK – Movement for Change",
+     "seats": 41
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 26
+    },
+    {
+     "name": "Greek Solution",
+     "link": "Greek Solution",
+     "seats": 16
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "1989-2": {
+   "wiki": "November 1989 Greek parliamentary election",
+   "date": "1989-11-05",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 148
+    },
+    {
+     "name": "Panhellenic Socialist Movement",
+     "link": "PASOK",
+     "seats": 128
+    },
+    {
+     "name": "Coalition of the Left and Progress",
+     "link": "Synaspismos",
+     "seats": 21
+    },
+    {
+     "name": "Alternative Ecologists",
+     "link": "Alternative Ecologists",
+     "seats": 1
+    },
+    {
+     "name": "Trust",
+     "link": "Trust (Greek political party)",
+     "seats": 1
+    },
+    {
+     "name": "Fate",
+     "link": "Fate (political party)",
+     "seats": 1
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2012-2": {
+   "wiki": "June 2012 Greek parliamentary election",
+   "date": "2012-06-17",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 129
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 71
+    },
+    {
+     "name": "PASOK",
+     "link": "PASOK",
+     "seats": 33
+    },
+    {
+     "name": "Independent Greeks",
+     "link": "Independent Greeks",
+     "seats": 20
+    },
+    {
+     "name": "Golden Dawn",
+     "link": "Golden Dawn (Greece)",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Left",
+     "link": "Democratic Left (Greece)",
+     "seats": 17
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 12
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2015-2": {
+   "wiki": "September 2015 Greek parliamentary election",
+   "date": "2015-09-20",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 145
+    },
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 75
+    },
+    {
+     "name": "Golden Dawn",
+     "link": "Golden Dawn (Greece)",
+     "seats": 18
+    },
+    {
+     "name": "Democratic Alignment",
+     "link": "Democratic Alignment (2015)",
+     "seats": 17
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 15
+    },
+    {
+     "name": "The River",
+     "link": "The River (Greece)",
+     "seats": 11
+    },
+    {
+     "name": "Independent Greeks",
+     "link": "Independent Greeks",
+     "seats": 10
+    },
+    {
+     "name": "Union of Centrists",
+     "link": "Union of Centrists",
+     "seats": 9
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  },
+  "2023-2": {
+   "wiki": "June 2023 Greek parliamentary election",
+   "date": "2023-06-25",
+   "seats": 300,
+   "table": "Election results",
+   "rows": [
+    {
+     "name": "New Democracy",
+     "link": "New Democracy (Greece)",
+     "seats": 158
+    },
+    {
+     "name": "Syriza",
+     "link": "Syriza",
+     "seats": 47
+    },
+    {
+     "name": "PASOK – Movement for Change",
+     "link": "PASOK – Movement for Change",
+     "seats": 32
+    },
+    {
+     "name": "Communist Party of Greece",
+     "link": "Communist Party of Greece",
+     "seats": 21
+    },
+    {
+     "name": "Spartans",
+     "link": "Spartans (Greek political party)",
+     "seats": 12
+    },
+    {
+     "name": "Greek Solution",
+     "link": "Greek Solution",
+     "seats": 12
+    },
+    {
+     "name": "Victory",
+     "link": "Victory (Greek political party)",
+     "seats": 10
+    },
+    {
+     "name": "Course of Freedom",
+     "link": "Course of Freedom",
+     "seats": 8
+    }
+   ],
+   "chamber": {
+    "link": "Hellenic Parliament",
+    "text": "Hellenic Parliament"
+   }
+  }
+ },
+ "credits": {
+  "konstantinos-karamanlis": {
+   "file": "Bezoek premier Karamanlis van Griekenland Van Agt in gesprek met Karamanlis, Bestanddeelnr 929-6548 (cropped).jpg",
+   "author": "Bert Verhoeff for Anefo",
+   "license": "CC0"
+  },
+  "georgios-rallis": {
+   "file": "Георгиос Раллис в Люксембурге (29-06-1981).jpg",
+   "author": "European Communities",
+   "license": "CC BY 4.0"
+  },
+  "xenophon-zolotas": {
+   "file": "Xenophón Zolótas - 1989 (cropped).jpg",
+   "author": "Christian Lambiotte / European Communities, 1989 / EC - Audiovisual Service",
+   "license": "CC BY 4.0"
+  },
+  "andreas-papandreou": {
+   "file": "1981 Press Photo Andreas Papandreou (3x4 cropped).png",
+   "author": "R. Norman Matheny / distributed by Los Angeles Times Syndicate",
+   "license": "Public domain"
+  },
+  "konstantinos-mitsotakis": {
+   "file": "Mitsotakis 1992.jpg",
+   "author": "Κωσταντίνος Μητσοτάκης",
+   "license": "CC BY-SA 2.0"
+  },
+  "costas-simitis": {
+   "file": "Visit of Constantin Simitis, Greek Prime Minister, to the EC (P-009889 00-1).jpg",
+   "author": "Christian Lambiotte",
+   "license": "CC BY 4.0"
+  },
+  "kostas-karamanlis": {
+   "file": "Karamanlis (3) (cropped).jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  },
+  "giorgos-papandreou": {
+   "file": "George Papandreou May 2011 (cropped).jpg",
+   "author": "Basilis Filis",
+   "license": "CC BY-SA 2.0"
+  },
+  "loukas-papademos": {
+   "file": "LucasPapademos.jpg",
+   "author": "Λουκάς Παπαδήμος Πρωθυπουργός της Ελλάδας from Greece",
+   "license": "CC BY-SA 2.0"
+  },
+  "panagiotis-pikrammenos": {
+   "file": "Panagiotis Pikrammenos 2012-05-16.jpg",
+   "author": "Αλέξης Τσίπρας Πρωθυπουργός της Ελλάδας from Greece",
+   "license": "CC BY-SA 2.0"
+  },
+  "antonis-samaras": {
+   "file": "Antonis Samaras 2014 (cropped).jpg",
+   "author": "European People's Party",
+   "license": "CC BY 2.0"
+  },
+  "alexis-tsipras": {
+   "file": "Alexis Tsipras, prime minister of Greece.jpg",
+   "author": "EU2017EE Estonian Presidency",
+   "license": "CC BY 2.0"
+  },
+  "kyriakos-mitsotakis": {
+   "file": "Kyriakos Mitsotakis 2026.jpg",
+   "author": "Yorgos Karahalis",
+   "license": "CC BY 4.0"
+  },
+  "ioannis-sarmas": {
+   "file": "Ioannis Sarmas - 02 (12-06-2023) (cropped).png",
+   "author": "Office of Prime Minister of Greece",
+   "license": "CC BY 3.0"
+  }
+ }
+}

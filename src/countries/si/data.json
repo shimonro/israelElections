@@ -1,0 +1,1618 @@
+{
+ "meta": {
+  "code": "si",
+  "slug": "slovenia",
+  "name": {
+   "en": "Slovenia",
+   "sl": "Slovenija"
+  },
+  "languages": [
+   "en",
+   "sl"
+  ],
+  "emblem": "/countries/si/emblem.png"
+ },
+ "chamber": {
+  "en": "National Assembly",
+  "sl": "Državni zbor Republike Slovenije"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "sl": "predsednik Vlade Republike Slovenije"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "sl": "politična levica"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "sl": "leva sredina"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "sl": "centrizem"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "sl": "desna sredina"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "sl": "politična desnica"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "lojze-peterle": {
+   "name": {
+    "en": "Lojze Peterle",
+    "sl": "Lojze Peterle"
+   },
+   "photo": "/countries/si/pm/lojze-peterle.jpg"
+  },
+  "janez-drnovsek": {
+   "name": {
+    "en": "Janez Drnovšek",
+    "sl": "Janez Drnovšek"
+   },
+   "photo": "/countries/si/pm/janez-drnovsek.jpg"
+  },
+  "andrej-bajuk": {
+   "name": {
+    "en": "Andrej Bajuk",
+    "sl": "Andrej Bajuk"
+   },
+   "photo": "/countries/si/pm/andrej-bajuk.jpg"
+  },
+  "anton-rop": {
+   "name": {
+    "en": "Anton Rop",
+    "sl": "Anton Rop"
+   },
+   "photo": "/countries/si/pm/anton-rop.jpg"
+  },
+  "janez-jansa": {
+   "name": {
+    "en": "Janez Janša",
+    "sl": "Janez Janša"
+   },
+   "photo": "/countries/si/pm/janez-jansa.jpg"
+  },
+  "borut-pahor": {
+   "name": {
+    "en": "Borut Pahor",
+    "sl": "Borut Pahor"
+   },
+   "photo": "/countries/si/pm/borut-pahor.jpg"
+  },
+  "alenka-bratusek": {
+   "name": {
+    "en": "Alenka Bratušek",
+    "sl": "Alenka Bratušek"
+   },
+   "photo": "/countries/si/pm/alenka-bratusek.jpg"
+  },
+  "miro-cerar": {
+   "name": {
+    "en": "Miro Cerar",
+    "sl": "Miro Cerar"
+   },
+   "photo": "/countries/si/pm/miro-cerar.jpg"
+  },
+  "marjan-sarec": {
+   "name": {
+    "en": "Marjan Šarec",
+    "sl": "Marjan Šarec"
+   },
+   "photo": "/countries/si/pm/marjan-sarec.jpg"
+  },
+  "robert-golob": {
+   "name": {
+    "en": "Robert Golob",
+    "sl": "Robert Golob"
+   },
+   "photo": "/countries/si/pm/robert-golob.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1990–1992",
+   "year": 1990,
+   "pm": "lojze-peterle",
+   "seats": 80,
+   "results": [
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "League of Communists of Slovenia – Party of Democratic Renewal",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#0060C7"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#139BEA"
+    },
+    {
+     "id": "slovene-christian-democrats",
+     "name": {
+      "en": "Slovene Christian Democrats",
+      "sl": "Slovenski krščanski demokrati"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "slovenian-democratic-union",
+     "name": {
+      "en": "Slovenian Democratic Union",
+      "sl": "Slovenska demokratična zveza"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#00008B"
+    },
+    {
+     "id": "greens-of-slovenia",
+     "name": {
+      "en": "Greens of Slovenia",
+      "sl": "Zeleni Slovenije"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#179E1E"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "socialist-party-of-slovenia",
+     "name": {
+      "en": "Socialist Party of Slovenia",
+      "sl": "Socialistična stranka Slovenije"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "slovenian-crafts-entrepreneurship-party",
+     "name": {
+      "en": "Slovenian Crafts Entrepreneurship Party"
+     },
+     "seats": 3,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1990–1992",
+   "year": 1992,
+   "pm": "janez-drnovsek",
+   "seats": 80,
+   "results": [
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "League of Communists of Slovenia – Party of Democratic Renewal",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#0060C7"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#139BEA"
+    },
+    {
+     "id": "slovene-christian-democrats",
+     "name": {
+      "en": "Slovene Christian Democrats",
+      "sl": "Slovenski krščanski demokrati"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 11,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "slovenian-democratic-union",
+     "name": {
+      "en": "Slovenian Democratic Union",
+      "sl": "Slovenska demokratična zveza"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#00008B"
+    },
+    {
+     "id": "greens-of-slovenia",
+     "name": {
+      "en": "Greens of Slovenia",
+      "sl": "Zeleni Slovenije"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#179E1E"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "socialist-party-of-slovenia",
+     "name": {
+      "en": "Socialist Party of Slovenia",
+      "sl": "Socialistična stranka Slovenije"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#CC0000"
+    },
+    {
+     "id": "slovenian-crafts-entrepreneurship-party",
+     "name": {
+      "en": "Slovenian Crafts Entrepreneurship Party"
+     },
+     "seats": 3,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "janez-drnovsek",
+   "seats": 90,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democratic Party",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 22,
+     "bloc": "centre",
+     "color": "#139BEA"
+    },
+    {
+     "id": "slovene-christian-democrats",
+     "name": {
+      "en": "Slovene Christian Democrats",
+      "sl": "Slovenski krščanski demokrati"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 12,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "democratic-party-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Slovenia",
+      "sl": "Demokratska stranka Slovenije"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#3300B2"
+    },
+    {
+     "id": "greens-of-slovenia",
+     "name": {
+      "en": "Greens of Slovenia",
+      "sl": "Zeleni Slovenije"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#179E1E"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 1996,
+   "pm": "janez-drnovsek",
+   "seats": 90,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democracy of Slovenia",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 25,
+     "bloc": "centre",
+     "color": "#00BBF0"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "slovene-christian-democrats",
+     "name": {
+      "en": "Slovene Christian Democrats",
+      "sl": "Slovenski krščanski demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1996–2000",
+   "year": 2000,
+   "pm": "andrej-bajuk",
+   "seats": 90,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democracy of Slovenia",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 25,
+     "bloc": "centre",
+     "color": "#00BBF0"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "slovene-christian-democrats",
+     "name": {
+      "en": "Slovene Christian Democrats",
+      "sl": "Slovenski krščanski demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#008000"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2000,
+   "pm": "janez-drnovsek",
+   "seats": 90,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democracy of Slovenia",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 34,
+     "bloc": "centre",
+     "color": "#00BBF0"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "slovenian-people-s-party-slovene-christian-democrats",
+     "name": {
+      "en": "Slovenian People's Party–Slovene Christian Democrats"
+     },
+     "seats": 9,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "youth-party-european-greens",
+     "name": {
+      "en": "Youth Party – European Greens",
+      "sl": "Stranka mladih - Zeleni Evrope"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#9ACD32"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2000–2004",
+   "year": 2002,
+   "pm": "anton-rop",
+   "seats": 90,
+   "results": [
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democracy of Slovenia",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 34,
+     "bloc": "centre",
+     "color": "#00BBF0"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "slovenian-people-s-party-slovene-christian-democrats",
+     "name": {
+      "en": "Slovenian People's Party–Slovene Christian Democrats"
+     },
+     "seats": 9,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "youth-party-european-greens",
+     "name": {
+      "en": "Youth Party – European Greens",
+      "sl": "Stranka mladih - Zeleni Evrope"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#9ACD32"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2004–2008",
+   "year": 2004,
+   "pm": "janez-jansa",
+   "seats": 90,
+   "results": [
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 29,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democracy of Slovenia",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 23,
+     "bloc": "centre",
+     "color": "#00BBF0"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2008–2011",
+   "year": 2008,
+   "pm": "borut-pahor",
+   "seats": 88,
+   "results": [
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 28,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "zares",
+     "name": {
+      "en": "Zares",
+      "sl": "Zares"
+     },
+     "seats": 9,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "slovenian-people-s-party-youth-party",
+     "name": {
+      "en": "Slovenian People's Party–Youth Party"
+     },
+     "seats": 5,
+     "bloc": "centre"
+    },
+    {
+     "id": "liberal-democratic-party",
+     "name": {
+      "en": "Liberal Democracy of Slovenia",
+      "sl": "Liberalna demokracija Slovenije"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#00BBF0"
+    }
+   ]
+  },
+  {
+   "term": "2011–2014",
+   "year": 2012,
+   "pm": "janez-jansa",
+   "seats": 90,
+   "results": [
+    {
+     "id": "positive-slovenia",
+     "name": {
+      "en": "Positive Slovenia",
+      "sl": "Pozitivna Slovenija"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#93C572"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 26,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "civic-list",
+     "name": {
+      "en": "Civic List",
+      "sl": "Državljanska lista"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#0067A5"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2011–2014",
+   "year": 2013,
+   "pm": "alenka-bratusek",
+   "seats": 90,
+   "results": [
+    {
+     "id": "positive-slovenia",
+     "name": {
+      "en": "Positive Slovenia",
+      "sl": "Pozitivna Slovenija"
+     },
+     "seats": 28,
+     "bloc": "centre-left",
+     "color": "#93C572"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 26,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "civic-list",
+     "name": {
+      "en": "Civic List",
+      "sl": "Državljanska lista"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#0067A5"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-people-s-party",
+     "name": {
+      "en": "Slovenian People's Party",
+      "sl": "Slovenska ljudska stranka"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#83be60"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2014–2018",
+   "year": 2014,
+   "pm": "miro-cerar",
+   "seats": 90,
+   "results": [
+    {
+     "id": "modern-centre-party",
+     "name": {
+      "en": "Modern Centre Party",
+      "sl": "Stranka modernega centra"
+     },
+     "seats": 36,
+     "bloc": "centre",
+     "color": "#000099"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 21,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "united-left",
+     "name": {
+      "en": "United Left",
+      "sl": "Združena levica"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#ff3732"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "party-of-alenka-bratusek",
+     "name": {
+      "en": "Party of Alenka Bratušek",
+      "sl": "Stranka Alenke Bratušek"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#00a9e1"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2018,
+   "pm": "marjan-sarec",
+   "seats": 90,
+   "results": [
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 25,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "list-of-marjan-sarec",
+     "name": {
+      "en": "List of Marjan Šarec",
+      "sl": "Lista Marjana Šarca"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#005AAB"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "modern-centre-party",
+     "name": {
+      "en": "Modern Centre Party",
+      "sl": "Stranka modernega centra"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#000099"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "sl": "Levica"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#e82c25"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "party-of-alenka-bratusek",
+     "name": {
+      "en": "Party of Alenka Bratušek",
+      "sl": "Stranka Alenke Bratušek"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#00a9e1"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2018–2022",
+   "year": 2020,
+   "pm": "janez-jansa",
+   "seats": 90,
+   "results": [
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 25,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "list-of-marjan-sarec",
+     "name": {
+      "en": "List of Marjan Šarec",
+      "sl": "Lista Marjana Šarca"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#005AAB"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "modern-centre-party",
+     "name": {
+      "en": "Modern Centre Party",
+      "sl": "Stranka modernega centra"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#000099"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "sl": "Levica"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#e82c25"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "party-of-alenka-bratusek",
+     "name": {
+      "en": "Party of Alenka Bratušek",
+      "sl": "Stranka Alenke Bratušek"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#00a9e1"
+    },
+    {
+     "id": "democratic-party-of-pensioners-of-slovenia",
+     "name": {
+      "en": "Democratic Party of Pensioners of Slovenia",
+      "sl": "Demokratična stranka upokojencev Slovenije"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#8DC63F"
+    },
+    {
+     "id": "slovenian-national-party",
+     "name": {
+      "en": "Slovenian National Party",
+      "sl": "Slovenska nacionalna stranka"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#fee520"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2022,
+   "pm": "robert-golob",
+   "seats": 90,
+   "results": [
+    {
+     "id": "freedom-movement",
+     "name": {
+      "en": "Freedom Movement",
+      "sl": "Gibanje Svoboda"
+     },
+     "seats": 41,
+     "bloc": "centre-left",
+     "color": "#00569d"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 27,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "new-slovenia",
+     "name": {
+      "en": "New Slovenia",
+      "sl": "Nova Slovenija"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#009AC7"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "the-left",
+     "name": {
+      "en": "The Left",
+      "sl": "Levica"
+     },
+     "seats": 5,
+     "bloc": "left",
+     "color": "#e82c25"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "janez-jansa",
+   "seats": 90,
+   "results": [
+    {
+     "id": "freedom-movement",
+     "name": {
+      "en": "Freedom Movement",
+      "sl": "Gibanje Svoboda"
+     },
+     "seats": 29,
+     "bloc": "centre-left",
+     "color": "#00569d"
+    },
+    {
+     "id": "slovenian-democratic-party",
+     "name": {
+      "en": "Slovenian Democratic Party",
+      "sl": "Slovenska demokratska stranka"
+     },
+     "seats": 28,
+     "bloc": "right",
+     "color": "#FCDC00"
+    },
+    {
+     "id": "skupaj-v-akcijo",
+     "name": {
+      "en": "Skupaj v Akcijo",
+      "sl": "Koalicija NSi, SLS in Fokusa"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#1DACD6"
+    },
+    {
+     "id": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+     "name": {
+      "en": "Social Democrats",
+      "sl": "Socialni demokrati"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E3000F"
+    },
+    {
+     "id": "democrats-of-anze-logar",
+     "name": {
+      "en": "Democrats. of Anže Logar",
+      "sl": "Demokrati"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#09115E"
+    },
+    {
+     "id": "levica-and-vesna",
+     "name": {
+      "en": "Levica and Vesna",
+      "sl": "Koalicija Levice in Vesne"
+     },
+     "seats": 5,
+     "bloc": "left"
+    },
+    {
+     "id": "resni-ca",
+     "name": {
+      "en": "Resni.ca",
+      "sl": "Resni.ca"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#7C5199"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 2,
+     "bloc": "other"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Anton Rop: Vlada Republike Slovenije from Ljubljana, Slovenia, Public domain, via Wikimedia Commons",
+  "Andrej Bajuk: Unknown authorUnknown author, CC BY 3.0, via Wikimedia Commons",
+  "Janez Drnovšek: World Economic Forum from Cologny, Switzerland, CC BY-SA 2.0, via Wikimedia Commons",
+  "Lojze Peterle: gov.si, Public domain, via Wikimedia Commons",
+  "Janez Janša: Vlada Republike Slovenije, Public domain, via Wikimedia Commons",
+  "Alenka Bratušek: Vlada Republike Slovenije, Public domain, via Wikimedia Commons",
+  "Borut Pahor: Nebojša Tejić, Public domain, via Wikimedia Commons",
+  "Miro Cerar: EU2018BG Bulgarian Presidency, CC BY 2.0, via Wikimedia Commons",
+  "Marjan Šarec: gov.si, Public domain, via Wikimedia Commons",
+  "Robert Golob: Vlada Republike Slovenije from Ljubljana, Slovenia, Public domain, via Wikimedia Commons"
+ ]
+}

@@ -1,0 +1,599 @@
+{
+  "code": "za",
+  "slug": "south-africa",
+  "name": {
+    "en": "South Africa",
+    "af": "Suid-Afrika",
+    "nr": "Isewula Afrika"
+  },
+  "languages": [
+    "en"
+  ],
+  "from": 1994,
+  "wikidata": "Q258",
+  "office": "Q273884",
+  "chamber": {
+    "en": "National Assembly",
+    "af": "Nasionale Vergadering van Suid-Afrika",
+    "nr": "Nasionale Vergadering van Suid-Afrika"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "President",
+    "af": "President"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "af": "Links (politiek)"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "af": "sentrisme"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "af": "regs"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_South_African_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1994,
+      "wiki": "1994 South African general election",
+      "date": "1994-04-26",
+      "key": "1994"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 South African general election",
+      "date": "1999-06-02",
+      "key": "1999"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 South African general election",
+      "date": "2004-04-14",
+      "key": "2004"
+    },
+    {
+      "year": 2009,
+      "wiki": "2009 South African general election",
+      "date": "2009-04-22",
+      "key": "2009"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 South African general election",
+      "date": "2014-05-07",
+      "key": "2014"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 South African general election",
+      "date": "2019-05-08",
+      "key": "2019"
+    },
+    {
+      "year": 2024,
+      "wiki": "2024 South African general election",
+      "date": "2024-05-29",
+      "key": "2024"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1994,
+      "date": "1994-05-10",
+      "election": "1994",
+      "pm": "nelson-mandela"
+    },
+    {
+      "year": 1999,
+      "date": "1999-06-14",
+      "election": "1999",
+      "pm": "thabo-mbeki"
+    },
+    {
+      "year": 2004,
+      "date": "2004-04-14",
+      "election": "2004",
+      "pm": "thabo-mbeki"
+    },
+    {
+      "year": 2008,
+      "date": "2008-09-25",
+      "election": "2004",
+      "pm": "kgalema-motlanthe"
+    },
+    {
+      "year": 2009,
+      "date": "2009-05-09",
+      "election": "2009",
+      "pm": "jacob-zuma"
+    },
+    {
+      "year": 2014,
+      "date": "2014-05-07",
+      "election": "2014",
+      "pm": "jacob-zuma"
+    },
+    {
+      "year": 2018,
+      "date": "2018-02-15",
+      "election": "2014",
+      "pm": "cyril-ramaphosa"
+    },
+    {
+      "year": 2019,
+      "date": "2019-05-08",
+      "election": "2019",
+      "pm": "cyril-ramaphosa"
+    },
+    {
+      "year": 2024,
+      "date": "2024-05-29",
+      "election": "2024",
+      "pm": "cyril-ramaphosa"
+    }
+  ],
+  "pms": {
+    "nelson-mandela": {
+      "wiki": "Nelson Mandela",
+      "wikidata": "Q8023",
+      "image": "Nelson Mandela 1994.jpg",
+      "name": {
+        "en": "Nelson Mandela",
+        "af": "Nelson Mandela",
+        "nr": "Nelson Mandela"
+      }
+    },
+    "thabo-mbeki": {
+      "wiki": "Thabo Mbeki",
+      "wikidata": "Q101547",
+      "image": "SthAfrica.ThaboMbeki.01.jpg",
+      "name": {
+        "en": "Thabo Mbeki",
+        "af": "Thabo Mbeki",
+        "nr": "Thabo Mbeki"
+      }
+    },
+    "kgalema-motlanthe": {
+      "wiki": "Kgalema Motlanthe",
+      "wikidata": "Q152327",
+      "image": "Kgalema Motlanthe at the 12th AU Summit (cropped).jpg",
+      "name": {
+        "en": "Kgalema Motlanthe",
+        "af": "Kgalema Motlanthe",
+        "nr": "Kgalema Motlante"
+      }
+    },
+    "jacob-zuma": {
+      "wiki": "Jacob Zuma",
+      "wikidata": "Q57282",
+      "image": "Russian President Vladimir Putin alongside South African President Jacob Zuma (cropped).jpg",
+      "name": {
+        "en": "Jacob Zuma",
+        "af": "Jacob Zuma",
+        "nr": "Jacob Zuma"
+      }
+    },
+    "cyril-ramaphosa": {
+      "wiki": "Cyril Ramaphosa",
+      "wikidata": "Q1148669",
+      "image": "21.11.2025 – Presidente da República da África do Sul, Cyril Ramaphosa (54938010569) (cropped).jpg",
+      "name": {
+        "en": "Cyril Ramaphosa",
+        "af": "Cyril Ramaphosa",
+        "nr": "Cyril Ramaphosa"
+      }
+    }
+  },
+  "parties": {
+    "African National Congress": {
+      "key": "african-national-congress",
+      "wikidata": "Q83162",
+      "name": {
+        "en": "African National Congress",
+        "af": "African National Congress",
+        "nr": "African National Congress"
+      },
+      "bloc": "centre-left",
+      "color": "#006600"
+    },
+    "National Party (South Africa)": {
+      "key": "national-party",
+      "wikidata": "Q740718",
+      "name": {
+        "en": "National Party",
+        "af": "Nasionale Party",
+        "nr": "Nasionale Party"
+      },
+      "bloc": "centre-right",
+      "color": "#FF9933"
+    },
+    "Inkatha Freedom Party": {
+      "key": "inkatha-freedom-party",
+      "wikidata": "Q654444",
+      "name": {
+        "en": "Inkatha Freedom Party",
+        "af": "Inkatha-Vryheidsparty",
+        "nr": "Inkatha-Vryheidsparty"
+      },
+      "bloc": "centre-right",
+      "color": "#FF0000"
+    },
+    "Freedom Front Plus": {
+      "key": "freedom-front-plus",
+      "wikidata": "Q510163",
+      "name": {
+        "en": "Freedom Front Plus",
+        "af": "Vryheidsfront Plus",
+        "nr": "Vryheidsfront Plus"
+      },
+      "bloc": "right",
+      "color": "#FF6600"
+    },
+    "Democratic Party (South Africa)": {
+      "key": "democratic-party",
+      "wikidata": "Q780158",
+      "name": {
+        "en": "Democratic Party",
+        "af": "Demokratiese Party",
+        "nr": "Demokratiese Party"
+      },
+      "bloc": "centre",
+      "color": "#6699CC"
+    },
+    "Pan Africanist Congress of Azania": {
+      "key": "pan-africanist-congress-of-azania",
+      "wikidata": "Q775460",
+      "name": {
+        "en": "Pan Africanist Congress of Azania",
+        "af": "Pan Africanist Congress of Azania",
+        "nr": "Pan Africanist Congress of Azania"
+      },
+      "bloc": "left",
+      "color": "#008718"
+    },
+    "African Christian Democratic Party": {
+      "key": "african-christian-democratic-party",
+      "wikidata": "Q268613",
+      "name": {
+        "en": "African Christian Democratic Party",
+        "af": "Afrika Christen Demokratiese Party",
+        "nr": "Afrika Christen Demokratiese Party"
+      },
+      "bloc": "right",
+      "color": "#ba0c2f"
+    },
+    "New National Party (South Africa)": {
+      "key": "new-national-party",
+      "wikidata": "Q1751732",
+      "name": {
+        "en": "New National Party",
+        "af": "Nuwe Nasionale Party",
+        "nr": "Nuwe Nasionale Party"
+      },
+      "bloc": "centre-right",
+      "color": "#ff9933"
+    },
+    "United Democratic Movement": {
+      "key": "united-democratic-movement",
+      "wikidata": "Q1788070",
+      "name": {
+        "en": "United Democratic Movement",
+        "af": "United Democratic Movement",
+        "nr": "United Democratic Movement"
+      },
+      "bloc": "centre-left",
+      "color": "#FFB300"
+    },
+    "United Christian Democratic Party": {
+      "key": "united-christian-democratic-party",
+      "wikidata": "Q1788065",
+      "name": {
+        "en": "United Christian Democratic Party",
+        "af": "United Christian Democratic Party",
+        "nr": "United Christian Democratic Party"
+      },
+      "bloc": "centre-right",
+      "color": "#77A32E"
+    },
+    "Federal Alliance (South Africa)": {
+      "key": "federal-alliance",
+      "wikidata": "Q821076",
+      "name": {
+        "en": "Federal Alliance",
+        "af": "Federale Alliansie",
+        "nr": "Federale Alliansie"
+      },
+      "bloc": "right",
+      "color": "#1B75BC"
+    },
+    "Minority Front": {
+      "key": "minority-front",
+      "wikidata": "Q599295",
+      "name": {
+        "en": "Minority Front",
+        "af": "Minority Front",
+        "nr": "Minority Front"
+      },
+      "bloc": "other",
+      "color": "#EC1D25"
+    },
+    "Afrikaner Eenheidsbeweging": {
+      "key": "afrikaner-eenheidsbeweging",
+      "wikidata": "Q13034198",
+      "name": {
+        "en": "Afrikaner Eenheidsbeweging",
+        "af": "Afrikaner Eenheidsbeweging",
+        "nr": "Afrikaner Eenheidsbeweging"
+      },
+      "bloc": "far-right",
+      "color": "#004577"
+    },
+    "Azanian People's Organisation": {
+      "key": "azanian-people-s-organisation",
+      "wikidata": "Q793572",
+      "name": {
+        "en": "Azanian People's Organisation",
+        "af": "Azanian People's Organisation",
+        "nr": "Azanian People's Organisation"
+      },
+      "bloc": "left",
+      "color": "#FDB400"
+    },
+    "Democratic Alliance (South Africa)": {
+      "key": "democratic-alliance",
+      "wikidata": "Q761877",
+      "name": {
+        "en": "Democratic Alliance",
+        "af": "Demokratiese Alliansie",
+        "nr": "Demokratiese Alliansie"
+      },
+      "bloc": "centre-right",
+      "color": "#005BA6"
+    },
+    "Independent Democrats": {
+      "key": "independent-democrats",
+      "wikidata": "Q256561",
+      "name": {
+        "en": "Independent Democrats",
+        "af": "Onafhanklike Demokrate",
+        "nr": "Onafhanklike Demokrate"
+      },
+      "bloc": "centre",
+      "color": "#ef8321"
+    },
+    "Congress of the People (South African political party)": {
+      "key": "congress-of-the-people",
+      "wikidata": "Q1125988",
+      "name": {
+        "en": "Congress of the People",
+        "af": "Congress of the People",
+        "nr": "Congress of the People"
+      },
+      "bloc": "centre-left",
+      "color": "#FFCA08"
+    },
+    "African People's Convention": {
+      "key": "african-people-s-convention",
+      "wikidata": "Q384266",
+      "name": {
+        "en": "African People's Convention",
+        "af": "African People's Convention",
+        "nr": "African People's Convention"
+      },
+      "bloc": "left",
+      "color": "#046D2A"
+    },
+    "Economic Freedom Fighters": {
+      "key": "economic-freedom-fighters",
+      "wikidata": "Q15613585",
+      "name": {
+        "en": "Economic Freedom Fighters",
+        "af": "Ekonomiese Vryheidsvegters",
+        "nr": "Economic Freedom Fighters"
+      },
+      "bloc": "far-left",
+      "color": "#852A2A"
+    },
+    "National Freedom Party": {
+      "key": "national-freedom-party",
+      "wikidata": "Q6972795",
+      "name": {
+        "en": "National Freedom Party",
+        "af": "Nasionale Vryheidsparty",
+        "nr": "National Freedom Party"
+      },
+      "bloc": "centre-right",
+      "color": "#FF8040"
+    },
+    "African Independent Congress": {
+      "key": "african-independent-congress",
+      "wikidata": "Q4689795",
+      "name": {
+        "en": "African Independent Congress",
+        "af": "African Independent Congress",
+        "nr": "African Independent Congress"
+      },
+      "bloc": "centre-left",
+      "color": "#ffb543"
+    },
+    "Agang South Africa": {
+      "key": "agang-south-africa",
+      "wikidata": "Q4969082",
+      "name": {
+        "en": "Agang South Africa",
+        "af": "Agang",
+        "nr": "Agang"
+      },
+      "bloc": "centre-left",
+      "color": "#008752"
+    },
+    "African Transformation Movement": {
+      "key": "african-transformation-movement",
+      "wikidata": "Q60789314",
+      "name": {
+        "en": "African Transformation Movement",
+        "af": "African Transformation Movement",
+        "nr": "African Transformation Movement"
+      },
+      "bloc": "right",
+      "color": "#00ADEE"
+    },
+    "Good (political party)": {
+      "key": "good",
+      "wikidata": "Q60786798",
+      "name": {
+        "en": "Good",
+        "af": "GOOD",
+        "nr": "GOOD"
+      },
+      "bloc": "centre-left",
+      "color": "#F36900"
+    },
+    "Al Jama-ah": {
+      "key": "al-jama-ah",
+      "wikidata": "Q4704110",
+      "name": {
+        "en": "Al Jama-ah",
+        "af": "Al Jama-ah",
+        "nr": "Al Jama-ah"
+      },
+      "bloc": "other",
+      "color": "#1c9069"
+    },
+    "uMkhonto weSizwe (political party)": {
+      "key": "umkhonto-wesizwe",
+      "wikidata": "Q124037974",
+      "name": {
+        "en": "uMkhonto weSizwe",
+        "af": "Umkhonto we Sizwe",
+        "nr": "Umkhonto we Sizwe"
+      },
+      "bloc": "left",
+      "color": "#56AA48"
+    },
+    "Patriotic Alliance": {
+      "key": "patriotic-alliance",
+      "wikidata": "Q15980906",
+      "name": {
+        "en": "Patriotic Alliance",
+        "af": "Patriotic Alliance",
+        "nr": "Patriotic Alliance"
+      },
+      "bloc": "centre-left",
+      "color": "#388F35"
+    },
+    "ActionSA": {
+      "key": "actionsa",
+      "wikidata": "Q99263962",
+      "name": {
+        "en": "ActionSA",
+        "af": "ActionSA",
+        "nr": "ActionSA"
+      },
+      "bloc": "centre-right",
+      "color": "#05B615"
+    },
+    "Rise Mzansi": {
+      "key": "rise-mzansi",
+      "wikidata": "Q122149537",
+      "name": {
+        "en": "Rise Mzansi",
+        "af": "RISE Mzansi",
+        "nr": "RISE Mzansi"
+      },
+      "bloc": "centre-left",
+      "color": "#0336D8"
+    },
+    "Build One South Africa": {
+      "key": "build-one-south-africa",
+      "wikidata": "Q114565966",
+      "name": {
+        "en": "Build One South Africa",
+        "af": "Build One South Africa",
+        "nr": "Build One South Africa"
+      },
+      "bloc": "centre-right",
+      "color": "#E7B04A"
+    },
+    "National Coloured Congress": {
+      "key": "national-coloured-congress",
+      "wikidata": "Q109426832",
+      "name": {
+        "en": "National Coloured Congress",
+        "af": "National Coloured Congress",
+        "nr": "National Coloured Congress"
+      },
+      "bloc": "centre-left",
+      "color": "#161616"
+    },
+    "United Africans Transformation": {
+      "key": "united-africans-transformation",
+      "wikidata": "Q125626848",
+      "name": {
+        "en": "United Africans Transformation",
+        "af": "United Africans Transformation",
+        "nr": "United Africans Transformation"
+      },
+      "bloc": "other",
+      "color": "#363362"
+    }
+  }
+}

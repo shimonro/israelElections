@@ -1,0 +1,1230 @@
+{
+ "meta": {
+  "code": "is",
+  "slug": "iceland",
+  "name": {
+   "en": "Iceland",
+   "is": "Ísland"
+  },
+  "languages": [
+   "en",
+   "is"
+  ],
+  "emblem": "/countries/is/emblem.png"
+ },
+ "chamber": {
+  "en": "Althing",
+  "is": "Alþingi"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "is": "Forsætisráðherra Íslands"
+ },
+ "blocs": [
+  {
+   "key": "left",
+   "name": {
+    "en": "Left",
+    "is": "Vinstristefna"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "davi-oddsson": {
+   "name": {
+    "en": "Davíð Oddsson",
+    "is": "Davíð Oddsson"
+   },
+   "photo": "/countries/is/pm/davi-oddsson.jpg"
+  },
+  "halldor-asgrimsson": {
+   "name": {
+    "en": "Halldór Ásgrímsson",
+    "is": "Halldór Ásgrímsson"
+   },
+   "photo": "/countries/is/pm/halldor-asgrimsson.jpg"
+  },
+  "geir-haarde": {
+   "name": {
+    "en": "Geir Haarde",
+    "is": "Geir H. Haarde"
+   },
+   "photo": "/countries/is/pm/geir-haarde.jpg"
+  },
+  "johanna-sigur-ardottir": {
+   "name": {
+    "en": "Jóhanna Sigurðardóttir",
+    "is": "Jóhanna Sigurðardóttir"
+   },
+   "photo": "/countries/is/pm/johanna-sigur-ardottir.jpg"
+  },
+  "sigmundur-davi-gunnlaugsson": {
+   "name": {
+    "en": "Sigmundur Davíð Gunnlaugsson",
+    "is": "Sigmundur Davíð Gunnlaugsson"
+   },
+   "photo": "/countries/is/pm/sigmundur-davi-gunnlaugsson.jpg"
+  },
+  "sigur-ur-ingi-johannsson": {
+   "name": {
+    "en": "Sigurður Ingi Jóhannsson",
+    "is": "Sigurður Ingi Jóhannsson"
+   },
+   "photo": "/countries/is/pm/sigur-ur-ingi-johannsson.jpg"
+  },
+  "bjarni-benediktsson": {
+   "name": {
+    "en": "Bjarni Benediktsson",
+    "is": "Bjarni Benediktsson"
+   },
+   "photo": "/countries/is/pm/bjarni-benediktsson.jpg"
+  },
+  "katrin-jakobsdottir": {
+   "name": {
+    "en": "Katrín Jakobsdóttir",
+    "is": "Katrín Jakobsdóttir"
+   },
+   "photo": "/countries/is/pm/katrin-jakobsdottir.jpg"
+  },
+  "kristrun-mjoll-frostadottir": {
+   "name": {
+    "en": "Kristrún Mjöll Frostadóttir",
+    "is": "Kristrún Mjöll Frostadóttir"
+   },
+   "photo": "/countries/is/pm/kristrun-mjoll-frostadottir.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1991–1995",
+   "year": 1991,
+   "pm": "davi-oddsson",
+   "seats": 75,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "is": "Alþýðuflokkurinn"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "people-s-alliance",
+     "name": {
+      "en": "People's Alliance",
+      "is": "Alþýðubandalagið"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#597f5a"
+    },
+    {
+     "id": "women-s-list",
+     "name": {
+      "en": "Women's List",
+      "is": "Kvennalistinn"
+     },
+     "seats": 6,
+     "bloc": "left",
+     "color": "#B60096"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1995,
+   "pm": "davi-oddsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "people-s-alliance",
+     "name": {
+      "en": "People's Alliance",
+      "is": "Alþýðubandalagið"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#597f5a"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "is": "Alþýðuflokkurinn"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#AA0000"
+    },
+    {
+     "id": "national-awakening",
+     "name": {
+      "en": "National Awakening",
+      "is": "Þjóðvaki"
+     },
+     "seats": 4,
+     "bloc": "centre-left",
+     "color": "#D6AB72"
+    },
+    {
+     "id": "women-s-list",
+     "name": {
+      "en": "Women's List",
+      "is": "Kvennalistinn"
+     },
+     "seats": 3,
+     "bloc": "left",
+     "color": "#B60096"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 1999,
+   "pm": "davi-oddsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "is": "Frjálslyndi flokkurinn"
+     },
+     "seats": 2,
+     "bloc": "centre-right",
+     "color": "#406899"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2003,
+   "pm": "davi-oddsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "is": "Frjálslyndi flokkurinn"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#406899"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2004,
+   "pm": "halldor-asgrimsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "is": "Frjálslyndi flokkurinn"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#406899"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2006,
+   "pm": "geir-haarde",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 12,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "is": "Frjálslyndi flokkurinn"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#406899"
+    }
+   ]
+  },
+  {
+   "term": "2007–2009",
+   "year": 2007,
+   "pm": "geir-haarde",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 18,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "is": "Frjálslyndi flokkurinn"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#406899"
+    }
+   ]
+  },
+  {
+   "term": "2007–2009",
+   "year": 2009,
+   "pm": "johanna-sigur-ardottir",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 18,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "liberal-party",
+     "name": {
+      "en": "Liberal Party",
+      "is": "Frjálslyndi flokkurinn"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#406899"
+    }
+   ]
+  },
+  {
+   "term": "2009–2013",
+   "year": 2009,
+   "pm": "johanna-sigur-ardottir",
+   "seats": 63,
+   "results": [
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 20,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 14,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "citizens-movement",
+     "name": {
+      "en": "Citizens' Movement",
+      "is": "Borgarahreyfingin"
+     },
+     "seats": 4,
+     "bloc": "other",
+     "color": "#FF8C00"
+    }
+   ]
+  },
+  {
+   "term": "2013–2016",
+   "year": 2013,
+   "pm": "sigmundur-davi-gunnlaugsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 19,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "bright-future",
+     "name": {
+      "en": "Bright Future",
+      "is": "Björt framtíð"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#92278f"
+    },
+    {
+     "id": "pirate-party",
+     "name": {
+      "en": "Pirate Party",
+      "is": "Píratar"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#976DFF"
+    }
+   ]
+  },
+  {
+   "term": "2013–2016",
+   "year": 2016,
+   "pm": "sigur-ur-ingi-johannsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 19,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "bright-future",
+     "name": {
+      "en": "Bright Future",
+      "is": "Björt framtíð"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#92278f"
+    },
+    {
+     "id": "pirate-party",
+     "name": {
+      "en": "Pirate Party",
+      "is": "Píratar"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#976DFF"
+    }
+   ]
+  },
+  {
+   "term": "2016–2017",
+   "year": 2017,
+   "pm": "bjarni-benediktsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "pirate-party",
+     "name": {
+      "en": "Pirate Party",
+      "is": "Píratar"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#976DFF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "vi-reisn",
+     "name": {
+      "en": "Viðreisn",
+      "is": "Viðreisn"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#FF7D14"
+    },
+    {
+     "id": "bright-future",
+     "name": {
+      "en": "Bright Future",
+      "is": "Björt framtíð"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#92278f"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 3,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2017,
+   "pm": "katrin-jakobsdottir",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 11,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 7,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "centre-party",
+     "name": {
+      "en": "Centre Party",
+      "is": "Miðflokkurinn (Ísland)"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#141f6e"
+    },
+    {
+     "id": "pirate-party",
+     "name": {
+      "en": "Pirate Party",
+      "is": "Píratar"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#976DFF"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "is": "Flokkur Fólksins"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FFCA3E"
+    },
+    {
+     "id": "vi-reisn",
+     "name": {
+      "en": "Viðreisn",
+      "is": "Viðreisn"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#FF7D14"
+    }
+   ]
+  },
+  {
+   "term": "2021–2024",
+   "year": 2021,
+   "pm": "katrin-jakobsdottir",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "is": "Flokkur Fólksins"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFCA3E"
+    },
+    {
+     "id": "pirate-party",
+     "name": {
+      "en": "Pirate Party",
+      "is": "Píratar"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#976DFF"
+    },
+    {
+     "id": "vi-reisn",
+     "name": {
+      "en": "Viðreisn",
+      "is": "Viðreisn"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF7D14"
+    },
+    {
+     "id": "centre-party",
+     "name": {
+      "en": "Centre Party",
+      "is": "Miðflokkurinn (Ísland)"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#141f6e"
+    }
+   ]
+  },
+  {
+   "term": "2021–2024",
+   "year": 2024,
+   "pm": "bjarni-benediktsson",
+   "seats": 63,
+   "results": [
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#9acd66"
+    },
+    {
+     "id": "left-green-movement",
+     "name": {
+      "en": "Left-Green Movement",
+      "is": "Vinstrihreyfingin – grænt framboð"
+     },
+     "seats": 8,
+     "bloc": "centre-left",
+     "color": "#00B878"
+    },
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "is": "Flokkur Fólksins"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#FFCA3E"
+    },
+    {
+     "id": "pirate-party",
+     "name": {
+      "en": "Pirate Party",
+      "is": "Píratar"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#976DFF"
+    },
+    {
+     "id": "vi-reisn",
+     "name": {
+      "en": "Viðreisn",
+      "is": "Viðreisn"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#FF7D14"
+    },
+    {
+     "id": "centre-party",
+     "name": {
+      "en": "Centre Party",
+      "is": "Miðflokkurinn (Ísland)"
+     },
+     "seats": 3,
+     "bloc": "centre-right",
+     "color": "#141f6e"
+    }
+   ]
+  },
+  {
+   "term": "2024–",
+   "year": 2024,
+   "pm": "kristrun-mjoll-frostadottir",
+   "seats": 63,
+   "results": [
+    {
+     "id": "social-democratic-alliance",
+     "name": {
+      "en": "Social Democratic Alliance",
+      "is": "Samfylkingin"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#ED1400"
+    },
+    {
+     "id": "independence-party",
+     "name": {
+      "en": "Independence Party",
+      "is": "Sjálfstæðisflokkurinn"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#00ADEF"
+    },
+    {
+     "id": "vi-reisn",
+     "name": {
+      "en": "Viðreisn",
+      "is": "Viðreisn"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#FF7D14"
+    },
+    {
+     "id": "people-s-party",
+     "name": {
+      "en": "People's Party",
+      "is": "Flokkur Fólksins"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#FFCA3E"
+    },
+    {
+     "id": "centre-party",
+     "name": {
+      "en": "Centre Party",
+      "is": "Miðflokkurinn (Ísland)"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#141f6e"
+    },
+    {
+     "id": "progressive-party",
+     "name": {
+      "en": "Progressive Party",
+      "is": "Framsóknarflokkurinn"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#9acd66"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2024_Icelandic_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Davíð Oddsson: Photographer: Christian Lambiotte, CC BY 4.0, via Wikimedia Commons",
+  "Halldór Ásgrímsson: Magnus Fröderberg, CC BY 2.5 dk, via Wikimedia Commons",
+  "Geir Haarde: Johannes Jansson, CC BY 2.5 dk, via Wikimedia Commons",
+  "Jóhanna Sigurðardóttir: Unknown authorUnknown author, Public domain, via Wikimedia Commons",
+  "Sigmundur Davíð Gunnlaugsson: Alþingi (photographer unspecified), Attribution, via Wikimedia Commons",
+  "Sigurður Ingi Jóhannsson: Alþingi (no photographer credited), Attribution, via Wikimedia Commons",
+  "Katrín Jakobsdóttir: NordForsk from Norway, CC BY 2.0, via Wikimedia Commons",
+  "Kristrún Mjöll Frostadóttir: Xuthoria, CC BY-SA 4.0, via Wikimedia Commons",
+  "Bjarni Benediktsson: Lukasz Kobus / European Union, 2023 / EC - Audiovisual Service, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

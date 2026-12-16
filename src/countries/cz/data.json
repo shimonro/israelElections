@@ -1,0 +1,1147 @@
+{
+ "meta": {
+  "code": "cz",
+  "slug": "czech-republic",
+  "name": {
+   "en": "Czech Republic",
+   "cs": "Česko"
+  },
+  "languages": [
+   "en",
+   "cs"
+  ],
+  "emblem": "/countries/cz/emblem.png"
+ },
+ "chamber": {
+  "en": "Chamber of Deputies",
+  "cs": "Poslanecká sněmovna Parlamentu České republiky"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "cs": "předseda vlády České republiky"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "cs": "krajní levice"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "cs": "středolevice"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "cs": "politický střed"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "cs": "středopravice"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "cs": "pravice"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "cs": "krajní pravice"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "vaclav-klaus": {
+   "name": {
+    "en": "Václav Klaus",
+    "cs": "Václav Klaus"
+   },
+   "photo": "/countries/cz/pm/vaclav-klaus.jpg"
+  },
+  "josef-tosovsky": {
+   "name": {
+    "en": "Josef Tošovský",
+    "cs": "Josef Tošovský"
+   },
+   "photo": "/countries/cz/pm/josef-tosovsky.jpg"
+  },
+  "milos-zeman": {
+   "name": {
+    "en": "Miloš Zeman",
+    "cs": "Miloš Zeman"
+   },
+   "photo": "/countries/cz/pm/milos-zeman.jpg"
+  },
+  "vladimir-spidla": {
+   "name": {
+    "en": "Vladimír Špidla",
+    "cs": "Vladimír Špidla"
+   },
+   "photo": "/countries/cz/pm/vladimir-spidla.jpg"
+  },
+  "stanislav-gross": {
+   "name": {
+    "en": "Stanislav Gross",
+    "cs": "Stanislav Gross"
+   },
+   "photo": "/countries/cz/pm/stanislav-gross.jpg"
+  },
+  "jiri-paroubek": {
+   "name": {
+    "en": "Jiří Paroubek",
+    "cs": "Jiří Paroubek"
+   },
+   "photo": "/countries/cz/pm/jiri-paroubek.jpg"
+  },
+  "mirek-topolanek": {
+   "name": {
+    "en": "Mirek Topolánek",
+    "cs": "Mirek Topolánek"
+   },
+   "photo": "/countries/cz/pm/mirek-topolanek.jpg"
+  },
+  "jan-fischer": {
+   "name": {
+    "en": "Jan Fischer",
+    "cs": "Jan Fischer"
+   },
+   "photo": "/countries/cz/pm/jan-fischer.jpg"
+  },
+  "petr-necas": {
+   "name": {
+    "en": "Petr Nečas",
+    "cs": "Petr Nečas"
+   },
+   "photo": "/countries/cz/pm/petr-necas.jpg"
+  },
+  "jiri-rusnok": {
+   "name": {
+    "en": "Jiří Rusnok",
+    "cs": "Jiří Rusnok"
+   },
+   "photo": "/countries/cz/pm/jiri-rusnok.jpg"
+  },
+  "bohuslav-sobotka": {
+   "name": {
+    "en": "Bohuslav Sobotka",
+    "cs": "Bohuslav Sobotka"
+   },
+   "photo": "/countries/cz/pm/bohuslav-sobotka.jpg"
+  },
+  "andrej-babis": {
+   "name": {
+    "en": "Andrej Babiš",
+    "cs": "Andrej Babiš"
+   },
+   "photo": "/countries/cz/pm/andrej-babis.jpg"
+  },
+  "petr-fiala": {
+   "name": {
+    "en": "Petr Fiala",
+    "cs": "Petr Fiala"
+   },
+   "photo": "/countries/cz/pm/petr-fiala.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1996",
+   "year": 1992,
+   "pm": "vaclav-klaus",
+   "seats": 200,
+   "results": [
+    {
+     "id": "civic-democratic-party-christian-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party–Christian Democratic Party"
+     },
+     "seats": 76,
+     "bloc": "centre-right"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 35,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 16,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "liberal-social-union",
+     "name": {
+      "en": "Liberal-Social Union",
+      "cs": "Liberálně sociální unie"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#50C878"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "rally-for-the-republic-republican-party-of-czechoslovakia",
+     "name": {
+      "en": "Rally for the Republic – Republican Party of Czechoslovakia",
+      "cs": "Sdružení pro republiku – Republikánská strana Československa"
+     },
+     "seats": 14,
+     "bloc": "far-right",
+     "color": "#3E3E3E"
+    },
+    {
+     "id": "civic-democratic-alliance",
+     "name": {
+      "en": "Civic Democratic Alliance",
+      "cs": "Občanská demokratická aliance"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#7FA6CB"
+    },
+    {
+     "id": "movement-for-autonomous-democracy-party-for-moravia-and-silesia",
+     "name": {
+      "en": "Movement for Autonomous Democracy–Party for Moravia and Silesia",
+      "cs": "Hnutí za samosprávnou demokracii – Společnost pro Moravu a Slezsko"
+     },
+     "seats": 14,
+     "bloc": "other",
+     "color": "#FF9999"
+    }
+   ]
+  },
+  {
+   "term": "1996–1998",
+   "year": 1996,
+   "pm": "vaclav-klaus",
+   "seats": 200,
+   "results": [
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 68,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 61,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 22,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "rally-for-the-republic-republican-party-of-czechoslovakia",
+     "name": {
+      "en": "Rally for the Republic – Republican Party of Czechoslovakia",
+      "cs": "Sdružení pro republiku – Republikánská strana Československa"
+     },
+     "seats": 18,
+     "bloc": "far-right",
+     "color": "#3E3E3E"
+    },
+    {
+     "id": "civic-democratic-alliance",
+     "name": {
+      "en": "Civic Democratic Alliance",
+      "cs": "Občanská demokratická aliance"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#7FA6CB"
+    }
+   ]
+  },
+  {
+   "term": "1996–1998",
+   "year": 1997,
+   "pm": "josef-tosovsky",
+   "seats": 200,
+   "results": [
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 68,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 61,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 22,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "rally-for-the-republic-republican-party-of-czechoslovakia",
+     "name": {
+      "en": "Rally for the Republic – Republican Party of Czechoslovakia",
+      "cs": "Sdružení pro republiku – Republikánská strana Československa"
+     },
+     "seats": 18,
+     "bloc": "far-right",
+     "color": "#3E3E3E"
+    },
+    {
+     "id": "civic-democratic-alliance",
+     "name": {
+      "en": "Civic Democratic Alliance",
+      "cs": "Občanská demokratická aliance"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#7FA6CB"
+    }
+   ]
+  },
+  {
+   "term": "1998–2002",
+   "year": 1998,
+   "pm": "milos-zeman",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 63,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 24,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "freedom-union-democratic-union",
+     "name": {
+      "en": "Freedom Union – Democratic Union",
+      "cs": "Unie svobody – Demokratická unie"
+     },
+     "seats": 19,
+     "bloc": "centre",
+     "color": "#228b22"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2002,
+   "pm": "vladimir-spidla",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 58,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 41,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "four-coalition",
+     "name": {
+      "en": "Four-Coalition"
+     },
+     "seats": 31,
+     "bloc": "centre"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2004,
+   "pm": "stanislav-gross",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 58,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 41,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "four-coalition",
+     "name": {
+      "en": "Four-Coalition"
+     },
+     "seats": 31,
+     "bloc": "centre"
+    }
+   ]
+  },
+  {
+   "term": "2002–2006",
+   "year": 2005,
+   "pm": "jiri-paroubek",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 58,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 41,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "four-coalition",
+     "name": {
+      "en": "Four-Coalition"
+     },
+     "seats": 31,
+     "bloc": "centre"
+    }
+   ]
+  },
+  {
+   "term": "2006–2010",
+   "year": 2006,
+   "pm": "mirek-topolanek",
+   "seats": 200,
+   "results": [
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 81,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 26,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "cs": "Strana zelených"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#00AD43"
+    }
+   ]
+  },
+  {
+   "term": "2006–2010",
+   "year": 2009,
+   "pm": "jan-fischer",
+   "seats": 200,
+   "results": [
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 81,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 26,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "green-party",
+     "name": {
+      "en": "Green Party",
+      "cs": "Strana zelených"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#00AD43"
+    }
+   ]
+  },
+  {
+   "term": "2010–2013",
+   "year": 2010,
+   "pm": "petr-necas",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 56,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 53,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "top-09",
+     "name": {
+      "en": "TOP 09",
+      "cs": "TOP 09"
+     },
+     "seats": 41,
+     "bloc": "centre-right",
+     "color": "#993366"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 26,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "public-affairs",
+     "name": {
+      "en": "Public Affairs",
+      "cs": "Věci veřejné"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#00B0F0"
+    }
+   ]
+  },
+  {
+   "term": "2010–2013",
+   "year": 2013,
+   "pm": "jiri-rusnok",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 56,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 53,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "top-09",
+     "name": {
+      "en": "TOP 09",
+      "cs": "TOP 09"
+     },
+     "seats": 41,
+     "bloc": "centre-right",
+     "color": "#993366"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 26,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "public-affairs",
+     "name": {
+      "en": "Public Affairs",
+      "cs": "Věci veřejné"
+     },
+     "seats": 24,
+     "bloc": "centre",
+     "color": "#00B0F0"
+    }
+   ]
+  },
+  {
+   "term": "2013–2017",
+   "year": 2014,
+   "pm": "bohuslav-sobotka",
+   "seats": 200,
+   "results": [
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 50,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "ano",
+     "name": {
+      "en": "ANO",
+      "cs": "ANO 2011"
+     },
+     "seats": 47,
+     "bloc": "centre",
+     "color": "#261060"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 33,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "top-09",
+     "name": {
+      "en": "TOP 09",
+      "cs": "TOP 09"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#993366"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "dawn-national-coalition",
+     "name": {
+      "en": "Dawn – National Coalition",
+      "cs": "Úsvit – Národní koalice"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#004071"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    }
+   ]
+  },
+  {
+   "term": "2017–2021",
+   "year": 2017,
+   "pm": "andrej-babis",
+   "seats": 200,
+   "results": [
+    {
+     "id": "ano",
+     "name": {
+      "en": "ANO",
+      "cs": "ANO 2011"
+     },
+     "seats": 78,
+     "bloc": "centre",
+     "color": "#261060"
+    },
+    {
+     "id": "civic-democratic-party",
+     "name": {
+      "en": "Civic Democratic Party",
+      "cs": "Občanská demokratická strana"
+     },
+     "seats": 25,
+     "bloc": "centre-right",
+     "color": "#034EA2"
+    },
+    {
+     "id": "czech-pirate-party",
+     "name": {
+      "en": "Czech Pirate Party",
+      "cs": "Česká pirátská strana"
+     },
+     "seats": 22,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "freedom-and-direct-democracy",
+     "name": {
+      "en": "Freedom and Direct Democracy",
+      "cs": "Svoboda a přímá demokracie"
+     },
+     "seats": 22,
+     "bloc": "far-right",
+     "color": "#004C82"
+    },
+    {
+     "id": "communist-party-of-bohemia-and-moravia",
+     "name": {
+      "en": "Communist Party of Bohemia and Moravia",
+      "cs": "Komunistická strana Čech a Moravy"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#C10506"
+    },
+    {
+     "id": "czech-social-democratic-party",
+     "name": {
+      "en": "Czech Social Democratic Party",
+      "cs": "Sociální demokracie"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#ED5700"
+    },
+    {
+     "id": "kdu-csl",
+     "name": {
+      "en": "KDU-ČSL",
+      "cs": "KDU-ČSL"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#FFDC00"
+    },
+    {
+     "id": "top-09",
+     "name": {
+      "en": "TOP 09",
+      "cs": "TOP 09"
+     },
+     "seats": 7,
+     "bloc": "centre-right",
+     "color": "#993366"
+    },
+    {
+     "id": "mayors-and-independents",
+     "name": {
+      "en": "Mayors and Independents",
+      "cs": "Starostové a nezávislí"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#CD0F69"
+    }
+   ]
+  },
+  {
+   "term": "2021–2025",
+   "year": 2021,
+   "pm": "petr-fiala",
+   "seats": 200,
+   "results": [
+    {
+     "id": "ano",
+     "name": {
+      "en": "ANO",
+      "cs": "ANO 2011"
+     },
+     "seats": 72,
+     "bloc": "centre",
+     "color": "#261060"
+    },
+    {
+     "id": "spolu",
+     "name": {
+      "en": "Spolu",
+      "cs": "SPOLU"
+     },
+     "seats": 71,
+     "bloc": "centre-right",
+     "color": "#37349D"
+    },
+    {
+     "id": "pirates-and-mayors",
+     "name": {
+      "en": "Pirates and Mayors",
+      "cs": "Piráti a Starostové"
+     },
+     "seats": 37,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "freedom-and-direct-democracy",
+     "name": {
+      "en": "Freedom and Direct Democracy",
+      "cs": "Svoboda a přímá demokracie"
+     },
+     "seats": 20,
+     "bloc": "far-right",
+     "color": "#004C82"
+    }
+   ]
+  },
+  {
+   "term": "2025–",
+   "year": 2025,
+   "pm": "andrej-babis",
+   "seats": 200,
+   "results": [
+    {
+     "id": "ano",
+     "name": {
+      "en": "ANO 2011",
+      "cs": "ANO 2011"
+     },
+     "seats": 80,
+     "bloc": "centre",
+     "color": "#261060"
+    },
+    {
+     "id": "spolu",
+     "name": {
+      "en": "Spolu",
+      "cs": "SPOLU"
+     },
+     "seats": 52,
+     "bloc": "centre-right",
+     "color": "#37349D"
+    },
+    {
+     "id": "mayors-and-independents",
+     "name": {
+      "en": "Mayors and Independents",
+      "cs": "Starostové a nezávislí"
+     },
+     "seats": 22,
+     "bloc": "centre",
+     "color": "#CD0F69"
+    },
+    {
+     "id": "czech-pirate-party",
+     "name": {
+      "en": "Czech Pirate Party",
+      "cs": "Česká pirátská strana"
+     },
+     "seats": 18,
+     "bloc": "centre",
+     "color": "#000000"
+    },
+    {
+     "id": "freedom-and-direct-democracy",
+     "name": {
+      "en": "Freedom and Direct Democracy",
+      "cs": "Svoboda a přímá demokracie"
+     },
+     "seats": 15,
+     "bloc": "far-right",
+     "color": "#004C82"
+    },
+    {
+     "id": "motorists-for-themselves",
+     "name": {
+      "en": "Motorists for Themselves",
+      "cs": "Motoristé sobě"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#009ee3"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Vladimír Špidla: David Sedlecký, CC BY-SA 4.0, via Wikimedia Commons",
+  "Josef Tošovský: Jean-Michel Clajot, CC BY 4.0, via Wikimedia Commons",
+  "Václav Klaus: Jindřich Nosek (NoJin), CC BY 4.0, via Wikimedia Commons",
+  "Miloš Zeman: Haim Zach, CC BY-SA 3.0, via Wikimedia Commons",
+  "Jiří Paroubek: David Sedlecký, CC BY-SA 3.0, via Wikimedia Commons",
+  "Stanislav Gross: Christian Lambiotte - European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Jan Fischer: Georges Boulougouris - European Commission, CC BY 4.0, via Wikimedia Commons",
+  "Mirek Topolánek: che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.), CC BY-SA 2.5, via Wikimedia Commons",
+  "Petr Nečas: www.prezydent.pl, CC BY-SA 3.0, via Wikimedia Commons",
+  "Jiří Rusnok: David Sedlecký, CC BY-SA 3.0, via Wikimedia Commons",
+  "Bohuslav Sobotka: EU2017EE Estonian Presidency, CC BY 2.0, via Wikimedia Commons",
+  "Andrej Babiš: Vox España, CC0, via Wikimedia Commons",
+  "Petr Fiala: Number 10, OGL 3, via Wikimedia Commons"
+ ]
+}

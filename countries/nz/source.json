@@ -1,0 +1,796 @@
+{
+  "code": "nz",
+  "slug": "new-zealand",
+  "name": {
+    "en": "New Zealand",
+    "mi": "Aotearoa"
+  },
+  "languages": [
+    "en",
+    "mi"
+  ],
+  "from": 1946,
+  "wikidata": "Q664",
+  "office": "Q1071117",
+  "chamber": {
+    "en": "House of Representatives"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "mi": "Te Pirimia o Aotearoa"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1946,
+      "wiki": "1946 New Zealand general election",
+      "date": "1946-11-27",
+      "key": "1946"
+    },
+    {
+      "year": 1949,
+      "wiki": "1949 New Zealand general election",
+      "date": "1949-01-01",
+      "key": "1949"
+    },
+    {
+      "year": 1951,
+      "wiki": "1951 New Zealand general election",
+      "date": "1951-09-01",
+      "key": "1951"
+    },
+    {
+      "year": 1954,
+      "wiki": "1954 New Zealand general election",
+      "date": "1954-11-13",
+      "key": "1954"
+    },
+    {
+      "year": 1957,
+      "wiki": "1957 New Zealand general election",
+      "date": "1957-11-30",
+      "key": "1957"
+    },
+    {
+      "year": 1960,
+      "wiki": "1960 New Zealand general election",
+      "date": "1960-11-26",
+      "key": "1960"
+    },
+    {
+      "year": 1963,
+      "wiki": "1963 New Zealand general election",
+      "date": "1963-11-30",
+      "key": "1963"
+    },
+    {
+      "year": 1966,
+      "wiki": "1966 New Zealand general election",
+      "date": "1966-11-26",
+      "key": "1966"
+    },
+    {
+      "year": 1969,
+      "wiki": "1969 New Zealand general election",
+      "date": "1969-11-29",
+      "key": "1969"
+    },
+    {
+      "year": 1972,
+      "wiki": "1972 New Zealand general election",
+      "date": "1972-11-25",
+      "key": "1972"
+    },
+    {
+      "year": 1975,
+      "wiki": "1975 New Zealand general election",
+      "date": "1975-11-29",
+      "key": "1975"
+    },
+    {
+      "year": 1978,
+      "wiki": "1978 New Zealand general election",
+      "date": "1978-11-25",
+      "key": "1978"
+    },
+    {
+      "year": 1981,
+      "wiki": "1981 New Zealand general election",
+      "date": "1981-11-28",
+      "key": "1981"
+    },
+    {
+      "year": 1984,
+      "wiki": "1984 New Zealand general election",
+      "date": "1984-07-14",
+      "key": "1984"
+    },
+    {
+      "year": 1987,
+      "wiki": "1987 New Zealand general election",
+      "date": "1987-08-15",
+      "key": "1987"
+    },
+    {
+      "year": 1990,
+      "wiki": "1990 New Zealand general election",
+      "date": "1990-10-27",
+      "key": "1990"
+    },
+    {
+      "year": 1993,
+      "wiki": "1993 New Zealand general election",
+      "date": "1993-11-06",
+      "key": "1993"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 New Zealand general election",
+      "date": "1996-10-12",
+      "key": "1996"
+    },
+    {
+      "year": 1999,
+      "wiki": "1999 New Zealand general election",
+      "date": "1999-11-27",
+      "key": "1999"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 New Zealand general election",
+      "date": "2002-07-27",
+      "key": "2002"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 New Zealand general election",
+      "date": "2005-09-17",
+      "key": "2005"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 New Zealand general election",
+      "date": "2008-11-08",
+      "key": "2008"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 New Zealand general election",
+      "date": "2011-11-26",
+      "key": "2011"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 New Zealand general election",
+      "date": "2014-09-20",
+      "key": "2014"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 New Zealand general election",
+      "date": "2017-09-23",
+      "key": "2017"
+    },
+    {
+      "year": 2020,
+      "wiki": "2020 New Zealand general election",
+      "date": "2020-10-17",
+      "key": "2020"
+    },
+    {
+      "year": 2023,
+      "wiki": "2023 New Zealand general election",
+      "date": "2023-10-14",
+      "key": "2023"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 New Zealand general election",
+      "date": "2026-11-07",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1946,
+      "date": "1946-11-27",
+      "election": "1946",
+      "pm": "peter-fraser"
+    },
+    {
+      "year": 1949,
+      "date": "1949-01-01",
+      "election": "1949",
+      "pm": "peter-fraser"
+    },
+    {
+      "year": 1949,
+      "date": "1949-12-13",
+      "election": "1949",
+      "pm": "sidney-holland"
+    },
+    {
+      "year": 1951,
+      "date": "1951-09-01",
+      "election": "1951",
+      "pm": "sidney-holland"
+    },
+    {
+      "year": 1954,
+      "date": "1954-11-13",
+      "election": "1954",
+      "pm": "sidney-holland"
+    },
+    {
+      "year": 1957,
+      "date": "1957-09-20",
+      "election": "1954",
+      "pm": "keith-holyoake"
+    },
+    {
+      "year": 1957,
+      "date": "1957-12-12",
+      "election": "1957",
+      "pm": "walter-nash"
+    },
+    {
+      "year": 1960,
+      "date": "1960-12-12",
+      "election": "1960",
+      "pm": "keith-holyoake"
+    },
+    {
+      "year": 1963,
+      "date": "1963-11-30",
+      "election": "1963",
+      "pm": "keith-holyoake"
+    },
+    {
+      "year": 1966,
+      "date": "1966-11-26",
+      "election": "1966",
+      "pm": "keith-holyoake"
+    },
+    {
+      "year": 1969,
+      "date": "1969-11-29",
+      "election": "1969",
+      "pm": "keith-holyoake"
+    },
+    {
+      "year": 1972,
+      "date": "1972-02-07",
+      "election": "1969",
+      "pm": "jack-marshall"
+    },
+    {
+      "year": 1972,
+      "date": "1972-12-08",
+      "election": "1972",
+      "pm": "norman-kirk"
+    },
+    {
+      "year": 1974,
+      "date": "1974-09-06",
+      "election": "1972",
+      "pm": "bill-rowling"
+    },
+    {
+      "year": 1975,
+      "date": "1975-12-12",
+      "election": "1975",
+      "pm": "robert-muldoon"
+    },
+    {
+      "year": 1978,
+      "date": "1978-11-25",
+      "election": "1978",
+      "pm": "robert-muldoon"
+    },
+    {
+      "year": 1981,
+      "date": "1981-11-28",
+      "election": "1981",
+      "pm": "robert-muldoon"
+    },
+    {
+      "year": 1984,
+      "date": "1984-07-26",
+      "election": "1984",
+      "pm": "david-lange"
+    },
+    {
+      "year": 1987,
+      "date": "1987-08-15",
+      "election": "1987",
+      "pm": "david-lange"
+    },
+    {
+      "year": 1989,
+      "date": "1989-08-08",
+      "election": "1987",
+      "pm": "geoffrey-palmer"
+    },
+    {
+      "year": 1990,
+      "date": "1990-09-04",
+      "election": "1987",
+      "pm": "mike-moore"
+    },
+    {
+      "year": 1990,
+      "date": "1990-11-02",
+      "election": "1990",
+      "pm": "jim-bolger"
+    },
+    {
+      "year": 1993,
+      "date": "1993-11-06",
+      "election": "1993",
+      "pm": "jim-bolger"
+    },
+    {
+      "year": 1996,
+      "date": "1996-10-12",
+      "election": "1996",
+      "pm": "jim-bolger"
+    },
+    {
+      "year": 1997,
+      "date": "1997-12-08",
+      "election": "1996",
+      "pm": "jenny-shipley"
+    },
+    {
+      "year": 1999,
+      "date": "1999-12-10",
+      "election": "1999",
+      "pm": "helen-clark"
+    },
+    {
+      "year": 2002,
+      "date": "2002-07-27",
+      "election": "2002",
+      "pm": "helen-clark"
+    },
+    {
+      "year": 2005,
+      "date": "2005-09-17",
+      "election": "2005",
+      "pm": "helen-clark"
+    },
+    {
+      "year": 2008,
+      "date": "2008-11-19",
+      "election": "2008",
+      "pm": "john-key"
+    },
+    {
+      "year": 2011,
+      "date": "2011-11-26",
+      "election": "2011",
+      "pm": "john-key"
+    },
+    {
+      "year": 2014,
+      "date": "2014-09-20",
+      "election": "2014",
+      "pm": "john-key"
+    },
+    {
+      "year": 2016,
+      "date": "2016-12-12",
+      "election": "2014",
+      "pm": "bill-english"
+    },
+    {
+      "year": 2017,
+      "date": "2017-10-26",
+      "election": "2017",
+      "pm": "jacinda-ardern"
+    },
+    {
+      "year": 2020,
+      "date": "2020-10-17",
+      "election": "2020",
+      "pm": "jacinda-ardern"
+    },
+    {
+      "year": 2023,
+      "date": "2023-01-25",
+      "election": "2020",
+      "pm": "chris-hipkins"
+    },
+    {
+      "year": 2023,
+      "date": "2023-11-27",
+      "election": "2023",
+      "pm": "christopher-luxon"
+    },
+    {
+      "year": 2026,
+      "date": "2026-11-07",
+      "election": "2026",
+      "pm": "christopher-luxon"
+    }
+  ],
+  "pms": {
+    "peter-fraser": {
+      "wiki": "Peter Fraser",
+      "wikidata": "Q1400226",
+      "image": "Peter Fraser.jpg",
+      "name": {
+        "en": "Peter Fraser",
+        "mi": "Pereiha"
+      }
+    },
+    "sidney-holland": {
+      "wiki": "Sidney Holland",
+      "wikidata": "Q1390488",
+      "image": "Sidney George Holland (1953).jpg",
+      "name": {
+        "en": "Sidney Holland"
+      }
+    },
+    "keith-holyoake": {
+      "wiki": "Keith Holyoake",
+      "wikidata": "Q637012",
+      "image": "Statue of Keith Holyoake, Wellington, 2016-01-25.jpg",
+      "name": {
+        "en": "Keith Holyoake"
+      }
+    },
+    "walter-nash": {
+      "wiki": "Walter Nash",
+      "wikidata": "Q721770",
+      "image": "Walter Nash Portrait.jpg",
+      "name": {
+        "en": "Walter Nash",
+        "mi": "Walter Nash"
+      }
+    },
+    "jack-marshall": {
+      "wiki": "Jack Marshall",
+      "wikidata": "Q284733",
+      "image": "Jack Marshall, 1972.jpg",
+      "name": {
+        "en": "Jack Marshall",
+        "mi": "Jack Marshall"
+      }
+    },
+    "norman-kirk": {
+      "wiki": "Norman Kirk",
+      "wikidata": "Q1237120",
+      "image": "Norman Kirk, crop.jpg",
+      "name": {
+        "en": "Norman Kirk",
+        "mi": "Norman Kirk"
+      }
+    },
+    "bill-rowling": {
+      "wiki": "Bill Rowling",
+      "wikidata": "Q862430",
+      "image": "Bill Rowling, 1974 (crop).jpg",
+      "name": {
+        "en": "Bill Rowling"
+      }
+    },
+    "robert-muldoon": {
+      "wiki": "Robert Muldoon",
+      "wikidata": "Q737739",
+      "image": "Muldoon 26 June 1969.jpg",
+      "name": {
+        "en": "Robert Muldoon",
+        "mi": "Robert Muldoon"
+      }
+    },
+    "david-lange": {
+      "wiki": "David Lange",
+      "wikidata": "Q367589",
+      "image": "David Lange (cropped).jpg",
+      "name": {
+        "en": "David Lange",
+        "mi": "David Lange"
+      }
+    },
+    "geoffrey-palmer": {
+      "wiki": "Geoffrey Palmer (New Zealand politician)",
+      "wikidata": "Q1385100",
+      "image": "Geoffrey Palmer, 2020.jpg",
+      "name": {
+        "en": "Geoffrey Palmer",
+        "mi": "Geoffrey Palmer"
+      }
+    },
+    "mike-moore": {
+      "wiki": "Mike Moore (New Zealand politician)",
+      "wikidata": "Q558647",
+      "image": "Mike Moore.jpg",
+      "name": {
+        "en": "Mike Moore",
+        "mi": "Mike Moore"
+      }
+    },
+    "jim-bolger": {
+      "wiki": "Jim Bolger",
+      "wikidata": "Q139785",
+      "image": "Jim Bolger at press conference cropped.jpg",
+      "name": {
+        "en": "Jim Bolger",
+        "mi": "Jim Bolger"
+      }
+    },
+    "jenny-shipley": {
+      "wiki": "Jenny Shipley",
+      "wikidata": "Q235996",
+      "image": "Jenny Shipley 2013 (crop).jpg",
+      "name": {
+        "en": "Jenny Shipley",
+        "mi": "Jenny Shipley"
+      }
+    },
+    "helen-clark": {
+      "wiki": "Helen Clark",
+      "wikidata": "Q180383",
+      "image": "Helen Clark official photo (cropped).jpg",
+      "name": {
+        "en": "Helen Clark",
+        "mi": "Helen Clark"
+      }
+    },
+    "john-key": {
+      "wiki": "John Key",
+      "wikidata": "Q57783",
+      "image": "John Key February 2015.jpg",
+      "name": {
+        "en": "John Key",
+        "mi": "John Key"
+      }
+    },
+    "bill-english": {
+      "wiki": "Bill English",
+      "wikidata": "Q4384608",
+      "image": "Bill English September 2016.jpg",
+      "name": {
+        "en": "Bill English",
+        "mi": "Bill English"
+      }
+    },
+    "jacinda-ardern": {
+      "wiki": "Jacinda Ardern",
+      "wikidata": "Q3606816",
+      "image": "Jacinda Ardern - Waitangi 2022 (cropped).jpg",
+      "name": {
+        "en": "Jacinda Ardern",
+        "mi": "Jacinda Ardern"
+      }
+    },
+    "chris-hipkins": {
+      "wiki": "Chris Hipkins",
+      "wikidata": "Q5106890",
+      "image": "Chris Hipkins NZ Labour (cropped).jpg",
+      "name": {
+        "en": "Chris Hipkins",
+        "mi": "Chris Hipkins"
+      }
+    },
+    "christopher-luxon": {
+      "wiki": "Christopher Luxon",
+      "wikidata": "Q74370310",
+      "image": "Christopher Luxon 2025 (mid cropped).jpg",
+      "name": {
+        "en": "Christopher Luxon",
+        "mi": "Christopher Luxon"
+      }
+    }
+  },
+  "parties": {
+    "New Zealand Labour Party": {
+      "key": "new-zealand-labour-party",
+      "wikidata": "Q1048192",
+      "name": {
+        "en": "New Zealand Labour Party",
+        "mi": "Rōpū Reipa o Aotearoa"
+      },
+      "bloc": "centre-left",
+      "color": "#D82A20"
+    },
+    "New Zealand National Party": {
+      "key": "new-zealand-national-party",
+      "wikidata": "Q204716",
+      "name": {
+        "en": "New Zealand National Party",
+        "mi": "Rōpū Nāhinara o Aotearoa"
+      },
+      "bloc": "centre-right",
+      "color": "#00529F"
+    },
+    "Social Credit Party (New Zealand)": {
+      "key": "social-credit-party",
+      "wikidata": "Q7550492",
+      "name": {
+        "en": "Social Credit Party"
+      },
+      "bloc": "centre",
+      "color": "#CBE800"
+    },
+    "NewLabour Party (New Zealand)": {
+      "key": "newlabour-party",
+      "wikidata": "Q7005121",
+      "name": {
+        "en": "NewLabour Party"
+      },
+      "bloc": "left",
+      "color": "#FF4040"
+    },
+    "Alliance (New Zealand political party)": {
+      "key": "alliance",
+      "wikidata": "Q4732275",
+      "name": {
+        "en": "Alliance"
+      },
+      "bloc": "left",
+      "color": "#33CC66"
+    },
+    "New Zealand First": {
+      "key": "new-zealand-first",
+      "wikidata": "Q180059",
+      "name": {
+        "en": "New Zealand First",
+        "mi": "Aotearoa Tuatahi"
+      },
+      "bloc": "right",
+      "color": "#000000"
+    },
+    "ACT New Zealand": {
+      "key": "act-new-zealand",
+      "wikidata": "Q288838",
+      "name": {
+        "en": "ACT New Zealand"
+      },
+      "bloc": "centre-right",
+      "color": "#FDE401"
+    },
+    "United New Zealand": {
+      "key": "united-new-zealand",
+      "wikidata": "Q17067589",
+      "name": {
+        "en": "United New Zealand"
+      },
+      "bloc": "centre",
+      "color": "#663377"
+    },
+    "Green Party of Aotearoa New Zealand": {
+      "key": "green-party-of-aotearoa-new-zealand",
+      "wikidata": "Q1327761",
+      "name": {
+        "en": "Green Party of Aotearoa New Zealand",
+        "mi": "Rōpū Kākāriki o Aotearoa"
+      },
+      "bloc": "centre-left",
+      "color": "#098137"
+    },
+    "United Future New Zealand": {
+      "key": "united-future-new-zealand",
+      "wikidata": "Q211656",
+      "name": {
+        "en": "United Future New Zealand"
+      },
+      "bloc": "centre",
+      "color": "#501557"
+    },
+    "New Zealand Progressive Party": {
+      "key": "new-zealand-progressive-party",
+      "wikidata": "Q1071444",
+      "name": {
+        "en": "New Zealand Progressive Party"
+      },
+      "bloc": "centre-left",
+      "color": "#9E9E9E"
+    },
+    "Māori Party": {
+      "key": "maori-party",
+      "wikidata": "Q1375170",
+      "name": {
+        "en": "Māori Party",
+        "mi": "Tōrangapū Māori"
+      },
+      "bloc": "centre-left",
+      "color": "#B2001A"
+    },
+    "Mana Party (New Zealand)": {
+      "key": "mana-party",
+      "wikidata": "Q1888545",
+      "name": {
+        "en": "Mana Party"
+      },
+      "bloc": "left",
+      "color": "#770808"
+    },
+    "United Future": {
+      "key": "united-future-new-zealand",
+      "wikidata": "Q211656",
+      "name": {
+        "en": "United Future"
+      },
+      "bloc": "centre",
+      "color": "#501557"
+    },
+    "Te Pāti Māori": {
+      "key": "maori-party",
+      "wikidata": "Q1375170",
+      "name": {
+        "en": "Te Pāti Māori",
+        "mi": "Tōrangapū Māori"
+      },
+      "bloc": "centre-left",
+      "color": "#B2001A"
+    },
+    "Opportunity Party (New Zealand)": {
+      "key": "opportunity-party",
+      "wikidata": "Q28181034",
+      "name": {
+        "en": "Opportunity Party"
+      },
+      "bloc": "centre",
+      "color": "#00B9BC"
+    }
+  }
+}

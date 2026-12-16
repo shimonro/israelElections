@@ -1,0 +1,640 @@
+{
+  "code": "cz",
+  "slug": "czech-republic",
+  "name": {
+    "en": "Czech Republic",
+    "cs": "Česko"
+  },
+  "languages": [
+    "en",
+    "cs"
+  ],
+  "from": 1990,
+  "wikidata": "Q213",
+  "office": "Q3409229",
+  "chamber": {
+    "en": "Chamber of Deputies",
+    "cs": "Poslanecká sněmovna Parlamentu České republiky"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "cs": "předseda vlády České republiky"
+  },
+  "blocs": [
+    {
+      "key": "far-left",
+      "name": {
+        "en": "Far-left",
+        "cs": "krajní levice"
+      },
+      "hue": 340,
+      "color": "#9f1239"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "cs": "středolevice"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "cs": "politický střed"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "cs": "středopravice"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "cs": "pravice"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "cs": "krajní pravice"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1990,
+      "wiki": "1990 Czech National Council election",
+      "date": "1990-06-08",
+      "key": "1990"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 Czech National Council election",
+      "date": "1992-06-05",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Czech parliamentary election",
+      "date": "1996-06-01",
+      "key": "1996"
+    },
+    {
+      "year": 1998,
+      "wiki": "1998 Czech parliamentary election",
+      "date": "1998-06-19",
+      "key": "1998"
+    },
+    {
+      "year": 2002,
+      "wiki": "2002 Czech parliamentary election",
+      "date": "2002-06-14",
+      "key": "2002"
+    },
+    {
+      "year": 2006,
+      "wiki": "2006 Czech parliamentary election",
+      "date": "2006-06-02",
+      "key": "2006"
+    },
+    {
+      "year": 2010,
+      "wiki": "2010 Czech parliamentary election",
+      "date": "2010-05-28",
+      "key": "2010"
+    },
+    {
+      "year": 2013,
+      "wiki": "2013 Czech parliamentary election",
+      "date": "2013-10-25",
+      "key": "2013"
+    },
+    {
+      "year": 2017,
+      "wiki": "2017 Czech parliamentary election",
+      "date": "2017-10-20",
+      "key": "2017"
+    },
+    {
+      "year": 2021,
+      "wiki": "2021 Czech parliamentary election",
+      "date": "2021-10-08",
+      "key": "2021"
+    },
+    {
+      "year": 2025,
+      "wiki": "2025 Czech parliamentary election",
+      "date": "2025-10-03",
+      "key": "2025"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1992,
+      "date": "1992-07-02",
+      "election": "1992",
+      "pm": "vaclav-klaus"
+    },
+    {
+      "year": 1996,
+      "date": "1996-06-01",
+      "election": "1996",
+      "pm": "vaclav-klaus"
+    },
+    {
+      "year": 1997,
+      "date": "1997-12-17",
+      "election": "1996",
+      "pm": "josef-tosovsky"
+    },
+    {
+      "year": 1998,
+      "date": "1998-07-17",
+      "election": "1998",
+      "pm": "milos-zeman"
+    },
+    {
+      "year": 2002,
+      "date": "2002-07-15",
+      "election": "2002",
+      "pm": "vladimir-spidla"
+    },
+    {
+      "year": 2004,
+      "date": "2004-08-04",
+      "election": "2002",
+      "pm": "stanislav-gross"
+    },
+    {
+      "year": 2005,
+      "date": "2005-04-25",
+      "election": "2002",
+      "pm": "jiri-paroubek"
+    },
+    {
+      "year": 2006,
+      "date": "2006-08-16",
+      "election": "2006",
+      "pm": "mirek-topolanek"
+    },
+    {
+      "year": 2009,
+      "date": "2009-04-09",
+      "election": "2006",
+      "pm": "jan-fischer"
+    },
+    {
+      "year": 2010,
+      "date": "2010-06-28",
+      "election": "2010",
+      "pm": "petr-necas"
+    },
+    {
+      "year": 2013,
+      "date": "2013-06-25",
+      "election": "2010",
+      "pm": "jiri-rusnok"
+    },
+    {
+      "year": 2014,
+      "date": "2014-01-17",
+      "election": "2013",
+      "pm": "bohuslav-sobotka"
+    },
+    {
+      "year": 2017,
+      "date": "2017-12-06",
+      "election": "2017",
+      "pm": "andrej-babis"
+    },
+    {
+      "year": 2021,
+      "date": "2021-12-17",
+      "election": "2021",
+      "pm": "petr-fiala"
+    },
+    {
+      "year": 2025,
+      "date": "2025-12-09",
+      "election": "2025",
+      "pm": "andrej-babis"
+    }
+  ],
+  "pms": {
+    "vaclav-klaus": {
+      "wiki": "Václav Klaus",
+      "wikidata": "Q57434",
+      "image": "Václav Klaus (2022).jpg",
+      "name": {
+        "en": "Václav Klaus",
+        "cs": "Václav Klaus"
+      }
+    },
+    "josef-tosovsky": {
+      "wiki": "Josef Tošovský",
+      "wikidata": "Q548786",
+      "image": "Josef Tošovský, Czech Prime Minister.jpeg",
+      "name": {
+        "en": "Josef Tošovský",
+        "cs": "Josef Tošovský"
+      }
+    },
+    "milos-zeman": {
+      "wiki": "Miloš Zeman",
+      "wikidata": "Q29032",
+      "image": "Miloš Zeman 2022.jpg",
+      "name": {
+        "en": "Miloš Zeman",
+        "cs": "Miloš Zeman"
+      }
+    },
+    "vladimir-spidla": {
+      "wiki": "Vladimír Špidla",
+      "wikidata": "Q32777",
+      "image": "Vladimír Špidla 2015.JPG",
+      "name": {
+        "en": "Vladimír Špidla",
+        "cs": "Vladimír Špidla"
+      }
+    },
+    "stanislav-gross": {
+      "wiki": "Stanislav Gross",
+      "wikidata": "Q348896",
+      "image": "Stanislav Gross 2004 (cropped).jpg",
+      "name": {
+        "en": "Stanislav Gross",
+        "cs": "Stanislav Gross"
+      }
+    },
+    "jiri-paroubek": {
+      "wiki": "Jiří Paroubek",
+      "wikidata": "Q161671",
+      "image": "Jiří Paroubek.JPG",
+      "name": {
+        "en": "Jiří Paroubek",
+        "cs": "Jiří Paroubek"
+      }
+    },
+    "mirek-topolanek": {
+      "wiki": "Mirek Topolánek",
+      "wikidata": "Q155880",
+      "image": "Mirek Topolanek.jpg",
+      "name": {
+        "en": "Mirek Topolánek",
+        "cs": "Mirek Topolánek"
+      }
+    },
+    "jan-fischer": {
+      "wiki": "Jan Fischer (politician)",
+      "wikidata": "Q193675",
+      "image": "Jan Fischer 2009 (cropped).jpg",
+      "name": {
+        "en": "Jan Fischer",
+        "cs": "Jan Fischer"
+      }
+    },
+    "petr-necas": {
+      "wiki": "Petr Nečas",
+      "wikidata": "Q35786",
+      "image": "Petr Nečas - O2067168633.jpg",
+      "name": {
+        "en": "Petr Nečas",
+        "cs": "Petr Nečas"
+      }
+    },
+    "jiri-rusnok": {
+      "wiki": "Jiří Rusnok",
+      "wikidata": "Q12025475",
+      "image": "Rusnok Jiří 2013.JPG",
+      "name": {
+        "en": "Jiří Rusnok",
+        "cs": "Jiří Rusnok"
+      }
+    },
+    "bohuslav-sobotka": {
+      "wiki": "Bohuslav Sobotka",
+      "wikidata": "Q890971",
+      "image": "Tallinn Digital Summit. Arrivals Bohuslav Sobotka (23536638518) (cropped).jpg",
+      "name": {
+        "en": "Bohuslav Sobotka",
+        "cs": "Bohuslav Sobotka"
+      }
+    },
+    "andrej-babis": {
+      "wiki": "Andrej Babiš",
+      "wikidata": "Q10819807",
+      "image": "Andrej Babiš 2025 (cropped).jpg",
+      "name": {
+        "en": "Andrej Babiš",
+        "cs": "Andrej Babiš"
+      }
+    },
+    "petr-fiala": {
+      "wiki": "Petr Fiala",
+      "wikidata": "Q3377548",
+      "image": "Czechia PM Petr Fiala 2025 portrait.jpg",
+      "name": {
+        "en": "Petr Fiala",
+        "cs": "Petr Fiala"
+      }
+    }
+  },
+  "parties": {
+    "Civic Forum": {
+      "key": "civic-forum",
+      "wikidata": "Q1755236",
+      "name": {
+        "en": "Civic Forum",
+        "cs": "Občanské fórum"
+      },
+      "bloc": "other",
+      "color": "#386bA5"
+    },
+    "Communist Party of Czechoslovakia": {
+      "key": "communist-party-of-czechoslovakia",
+      "wikidata": "Q727724",
+      "name": {
+        "en": "Communist Party of Czechoslovakia",
+        "cs": "Komunistická strana Československa"
+      },
+      "bloc": "far-left",
+      "color": "#DC241F"
+    },
+    "Movement for Autonomous Democracy–Party for Moravia and Silesia": {
+      "key": "movement-for-autonomous-democracy-party-for-moravia-and-silesia",
+      "wikidata": "Q2597822",
+      "name": {
+        "en": "Movement for Autonomous Democracy–Party for Moravia and Silesia",
+        "cs": "Hnutí za samosprávnou demokracii – Společnost pro Moravu a Slezsko"
+      },
+      "bloc": "other",
+      "color": "#FF9999"
+    },
+    "Christian and Democratic Union": {
+      "key": "christian-and-democratic-union",
+      "wikidata": "Q16972531",
+      "name": {
+        "en": "Christian and Democratic Union",
+        "cs": "Křesťanská a demokratická unie"
+      },
+      "bloc": "other",
+      "color": "#FFCB03"
+    },
+    "Civic Democratic Party–Christian Democratic Party": {
+      "key": "civic-democratic-party-christian-democratic-party",
+      "name": {
+        "en": "Civic Democratic Party–Christian Democratic Party"
+      },
+      "bloc": "centre-right"
+    },
+    "Communist Party of Bohemia and Moravia": {
+      "key": "communist-party-of-bohemia-and-moravia",
+      "wikidata": "Q913567",
+      "name": {
+        "en": "Communist Party of Bohemia and Moravia",
+        "cs": "Komunistická strana Čech a Moravy"
+      },
+      "bloc": "far-left",
+      "color": "#C10506"
+    },
+    "Czech Social Democratic Party": {
+      "key": "czech-social-democratic-party",
+      "wikidata": "Q341148",
+      "name": {
+        "en": "Czech Social Democratic Party",
+        "cs": "Sociální demokracie"
+      },
+      "bloc": "centre-left",
+      "color": "#ED5700"
+    },
+    "Liberal-Social Union": {
+      "key": "liberal-social-union",
+      "wikidata": "Q12033327",
+      "name": {
+        "en": "Liberal-Social Union",
+        "cs": "Liberálně sociální unie"
+      },
+      "bloc": "centre",
+      "color": "#50C878"
+    },
+    "KDU-ČSL": {
+      "key": "kdu-csl",
+      "wikidata": "Q1142687",
+      "name": {
+        "en": "KDU-ČSL",
+        "cs": "KDU-ČSL"
+      },
+      "bloc": "centre",
+      "color": "#FFDC00"
+    },
+    "Rally for the Republic – Republican Party of Czechoslovakia": {
+      "key": "rally-for-the-republic-republican-party-of-czechoslovakia",
+      "wikidata": "Q2655581",
+      "name": {
+        "en": "Rally for the Republic – Republican Party of Czechoslovakia",
+        "cs": "Sdružení pro republiku – Republikánská strana Československa"
+      },
+      "bloc": "far-right",
+      "color": "#3E3E3E"
+    },
+    "Civic Democratic Alliance": {
+      "key": "civic-democratic-alliance",
+      "wikidata": "Q1807830",
+      "name": {
+        "en": "Civic Democratic Alliance",
+        "cs": "Občanská demokratická aliance"
+      },
+      "bloc": "right",
+      "color": "#7FA6CB"
+    },
+    "Civic Democratic Party (Czech Republic)": {
+      "key": "civic-democratic-party",
+      "wikidata": "Q828099",
+      "name": {
+        "en": "Civic Democratic Party",
+        "cs": "Občanská demokratická strana"
+      },
+      "bloc": "centre-right",
+      "color": "#034EA2"
+    },
+    "Freedom Union – Democratic Union": {
+      "key": "freedom-union-democratic-union",
+      "wikidata": "Q2296356",
+      "name": {
+        "en": "Freedom Union – Democratic Union",
+        "cs": "Unie svobody – Demokratická unie"
+      },
+      "bloc": "centre",
+      "color": "#228b22"
+    },
+    "Four-Coalition (KDU-ČSL, US–DEU)": {
+      "key": "four-coalition",
+      "name": {
+        "en": "Four-Coalition"
+      },
+      "bloc": "centre"
+    },
+    "Green Party (Czech Republic)": {
+      "key": "green-party",
+      "wikidata": "Q631218",
+      "name": {
+        "en": "Green Party",
+        "cs": "Strana zelených"
+      },
+      "bloc": "centre-left",
+      "color": "#00AD43"
+    },
+    "TOP 09": {
+      "key": "top-09",
+      "wikidata": "Q651129",
+      "name": {
+        "en": "TOP 09",
+        "cs": "TOP 09"
+      },
+      "bloc": "centre-right",
+      "color": "#993366"
+    },
+    "Public Affairs (political party)": {
+      "key": "public-affairs",
+      "wikidata": "Q1784683",
+      "name": {
+        "en": "Public Affairs",
+        "cs": "Věci veřejné"
+      },
+      "bloc": "centre",
+      "color": "#00B0F0"
+    },
+    "ANO (political party)": {
+      "key": "ano",
+      "wikidata": "Q10728124",
+      "name": {
+        "en": "ANO",
+        "cs": "ANO 2011"
+      },
+      "bloc": "centre",
+      "color": "#261060"
+    },
+    "Dawn – National Coalition": {
+      "key": "dawn-national-coalition",
+      "wikidata": "Q14923603",
+      "name": {
+        "en": "Dawn – National Coalition",
+        "cs": "Úsvit – Národní koalice"
+      },
+      "bloc": "right",
+      "color": "#004071"
+    },
+    "Czech Pirate Party": {
+      "key": "czech-pirate-party",
+      "wikidata": "Q341085",
+      "name": {
+        "en": "Czech Pirate Party",
+        "cs": "Česká pirátská strana"
+      },
+      "bloc": "centre",
+      "color": "#000000"
+    },
+    "Freedom and Direct Democracy": {
+      "key": "freedom-and-direct-democracy",
+      "wikidata": "Q20058756",
+      "name": {
+        "en": "Freedom and Direct Democracy",
+        "cs": "Svoboda a přímá demokracie"
+      },
+      "bloc": "far-right",
+      "color": "#004C82"
+    },
+    "Mayors and Independents": {
+      "key": "mayors-and-independents",
+      "wikidata": "Q1586610",
+      "name": {
+        "en": "Mayors and Independents",
+        "cs": "Starostové a nezávislí"
+      },
+      "bloc": "centre",
+      "color": "#CD0F69"
+    },
+    "Spolu (Czech Republic)": {
+      "key": "spolu",
+      "wikidata": "Q104527897",
+      "name": {
+        "en": "Spolu",
+        "cs": "SPOLU"
+      },
+      "bloc": "centre-right",
+      "color": "#37349D"
+    },
+    "Pirates and Mayors": {
+      "key": "pirates-and-mayors",
+      "wikidata": "Q104759380",
+      "name": {
+        "en": "Pirates and Mayors",
+        "cs": "Piráti a Starostové"
+      },
+      "bloc": "centre",
+      "color": "#000000"
+    },
+    "ANO 2011": {
+      "key": "ano",
+      "wikidata": "Q10728124",
+      "name": {
+        "en": "ANO 2011",
+        "cs": "ANO 2011"
+      },
+      "bloc": "centre",
+      "color": "#261060"
+    },
+    "Spolu": {
+      "key": "spolu",
+      "wikidata": "Q104527897",
+      "name": {
+        "en": "Spolu",
+        "cs": "SPOLU"
+      },
+      "bloc": "centre-right",
+      "color": "#37349D"
+    },
+    "Motorists for Themselves": {
+      "key": "motorists-for-themselves",
+      "wikidata": "Q29789623",
+      "name": {
+        "en": "Motorists for Themselves",
+        "cs": "Motoristé sobě"
+      },
+      "bloc": "right",
+      "color": "#009ee3"
+    }
+  }
+}

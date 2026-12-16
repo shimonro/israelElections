@@ -1,0 +1,3461 @@
+{
+ "meta": {
+  "code": "dk",
+  "slug": "denmark",
+  "name": {
+   "en": "Denmark",
+   "da": "Danmark"
+  },
+  "languages": [
+   "en",
+   "da"
+  ],
+  "emblem": "/countries/dk/emblem.png"
+ },
+ "chamber": {
+  "en": "Folketing",
+  "da": "Folketinget"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "da": "Danmarks statsminister"
+ },
+ "blocs": [
+  {
+   "key": "far-left",
+   "name": {
+    "en": "Far-left",
+    "da": "venstreekstremisme"
+   },
+   "hue": 340,
+   "color": "#9f1239"
+  },
+  {
+   "key": "left",
+   "name": {
+    "en": "Left"
+   },
+   "hue": 0,
+   "color": "#dc2626"
+  },
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "da": "centrum-venstre"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "da": "centrisme"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right",
+    "da": "centrum-højre"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "da": "højreorienteret"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right",
+    "da": "højreekstremisme"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "hans-hedtoft": {
+   "name": {
+    "en": "Hans Hedtoft",
+    "da": "Hans Hedtoft"
+   },
+   "photo": "/countries/dk/pm/hans-hedtoft.jpg"
+  },
+  "h-c-hansen": {
+   "name": {
+    "en": "H. C. Hansen",
+    "da": "H.C. Hansen"
+   },
+   "photo": "/countries/dk/pm/h-c-hansen.png"
+  },
+  "viggo-kampmann": {
+   "name": {
+    "en": "Viggo Kampmann",
+    "da": "Viggo Kampmann"
+   },
+   "photo": "/countries/dk/pm/viggo-kampmann.jpg"
+  },
+  "jens-otto-krag": {
+   "name": {
+    "en": "Jens Otto Krag",
+    "da": "Jens Otto Krag"
+   },
+   "photo": "/countries/dk/pm/jens-otto-krag.jpg"
+  },
+  "hilmar-baunsgaard": {
+   "name": {
+    "en": "Hilmar Baunsgaard",
+    "da": "Hilmar Baunsgaard"
+   },
+   "photo": "/countries/dk/pm/hilmar-baunsgaard.jpg"
+  },
+  "anker-j-rgensen": {
+   "name": {
+    "en": "Anker Jørgensen",
+    "da": "Anker Jørgensen"
+   },
+   "photo": "/countries/dk/pm/anker-j-rgensen.jpg"
+  },
+  "poul-hartling": {
+   "name": {
+    "en": "Poul Hartling",
+    "da": "Poul Hartling"
+   },
+   "photo": "/countries/dk/pm/poul-hartling.jpg"
+  },
+  "poul-schluter": {
+   "name": {
+    "en": "Poul Schlüter",
+    "da": "Poul Schlüter"
+   },
+   "photo": "/countries/dk/pm/poul-schluter.jpg"
+  },
+  "poul-nyrup-rasmussen": {
+   "name": {
+    "en": "Poul Nyrup Rasmussen",
+    "da": "Poul Nyrup Rasmussen"
+   },
+   "photo": "/countries/dk/pm/poul-nyrup-rasmussen.jpg"
+  },
+  "anders-fogh-rasmussen": {
+   "name": {
+    "en": "Anders Fogh Rasmussen",
+    "da": "Anders Fogh Rasmussen"
+   },
+   "photo": "/countries/dk/pm/anders-fogh-rasmussen.jpg"
+  },
+  "lars-l-kke-rasmussen": {
+   "name": {
+    "en": "Lars Løkke Rasmussen",
+    "da": "Lars Løkke Rasmussen"
+   },
+   "photo": "/countries/dk/pm/lars-l-kke-rasmussen.jpg"
+  },
+  "helle-thorning-schmidt": {
+   "name": {
+    "en": "Helle Thorning-Schmidt",
+    "da": "Helle Thorning-Schmidt"
+   },
+   "photo": "/countries/dk/pm/helle-thorning-schmidt.jpg"
+  },
+  "mette-frederiksen": {
+   "name": {
+    "en": "Mette Frederiksen",
+    "da": "Mette Frederiksen"
+   },
+   "photo": "/countries/dk/pm/mette-frederiksen.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1953–1957",
+   "year": 1953,
+   "pm": "hans-hedtoft",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 8,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "schleswig-party",
+     "name": {
+      "en": "Schleswig Party",
+      "da": "Slesvigsk Parti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F4F410"
+    }
+   ]
+  },
+  {
+   "term": "1953–1957",
+   "year": 1955,
+   "pm": "h-c-hansen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 74,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 8,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "schleswig-party",
+     "name": {
+      "en": "Schleswig Party",
+      "da": "Slesvigsk Parti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F4F410"
+    }
+   ]
+  },
+  {
+   "term": "1957–1960",
+   "year": 1957,
+   "pm": "h-c-hansen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "schleswig-party",
+     "name": {
+      "en": "Schleswig Party",
+      "da": "Slesvigsk Parti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F4F410"
+    }
+   ]
+  },
+  {
+   "term": "1957–1960",
+   "year": 1960,
+   "pm": "viggo-kampmann",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 45,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "schleswig-party",
+     "name": {
+      "en": "Schleswig Party",
+      "da": "Slesvigsk Parti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F4F410"
+    }
+   ]
+  },
+  {
+   "term": "1960–1964",
+   "year": 1960,
+   "pm": "viggo-kampmann",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 76,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 32,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party",
+      "da": "De Uafhængige"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#8091BC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "schleswig-party",
+     "name": {
+      "en": "Schleswig Party",
+      "da": "Slesvigsk Parti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F4F410"
+    }
+   ]
+  },
+  {
+   "term": "1960–1964",
+   "year": 1962,
+   "pm": "jens-otto-krag",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 76,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 32,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party",
+      "da": "De Uafhængige"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#8091BC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "schleswig-party",
+     "name": {
+      "en": "Schleswig Party",
+      "da": "Slesvigsk Parti"
+     },
+     "seats": 1,
+     "bloc": "centre",
+     "color": "#F4F410"
+    }
+   ]
+  },
+  {
+   "term": "1964–1966",
+   "year": 1964,
+   "pm": "jens-otto-krag",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 76,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 36,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 10,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "independent-party",
+     "name": {
+      "en": "Independent Party",
+      "da": "De Uafhængige"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#8091BC"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1966–1968",
+   "year": 1966,
+   "pm": "jens-otto-krag",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 69,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 20,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "liberal-centre",
+     "name": {
+      "en": "Liberal Centre",
+      "da": "Liberalt Centrum"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#00CCA3"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1968–1971",
+   "year": 1968,
+   "pm": "hilmar-baunsgaard",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 62,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 37,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1971–1973",
+   "year": 1971,
+   "pm": "jens-otto-krag",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 17,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1971–1973",
+   "year": 1972,
+   "pm": "anker-j-rgensen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 70,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 17,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1973–1975",
+   "year": 1973,
+   "pm": "poul-hartling",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 46,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 28,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 20,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1975–1977",
+   "year": 1975,
+   "pm": "anker-j-rgensen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 53,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 24,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 9,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 7,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1977–1979",
+   "year": 1977,
+   "pm": "anker-j-rgensen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 65,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 26,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 21,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 15,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "communist-party-of-denmark",
+     "name": {
+      "en": "Communist Party of Denmark",
+      "da": "Danmarks Kommunistiske Parti"
+     },
+     "seats": 7,
+     "bloc": "far-left",
+     "color": "#A52A2A"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1979–1981",
+   "year": 1979,
+   "pm": "anker-j-rgensen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 68,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 20,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "justice-party-of-denmark",
+     "name": {
+      "en": "Justice Party of Denmark",
+      "da": "Retsforbundet"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#7F3F97"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1981–1984",
+   "year": 1981,
+   "pm": "anker-j-rgensen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 59,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1981–1984",
+   "year": 1982,
+   "pm": "poul-schluter",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 59,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 26,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 20,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 15,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1984–1987",
+   "year": 1984,
+   "pm": "poul-schluter",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 56,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 21,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 6,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "left-socialists",
+     "name": {
+      "en": "Left Socialists",
+      "da": "Venstresocialisterne"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#E72240"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1987–1988",
+   "year": 1987,
+   "pm": "poul-schluter",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 54,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 38,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 27,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 11,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 9,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "common-course",
+     "name": {
+      "en": "Common Course",
+      "da": "Fælles Kurs"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#AD3801"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1988–1990",
+   "year": 1988,
+   "pm": "poul-schluter",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 55,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 35,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 24,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 22,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1990–1994",
+   "year": 1990,
+   "pm": "poul-schluter",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 69,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 15,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 12,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1990–1994",
+   "year": 1993,
+   "pm": "poul-nyrup-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 69,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 15,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 12,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "1994–1998",
+   "year": 1994,
+   "pm": "poul-nyrup-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 62,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 27,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 11,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 5,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    },
+    {
+     "id": "independents",
+     "name": {
+      "en": "Independents",
+      "da": "Independent"
+     },
+     "seats": 1,
+     "bloc": "other",
+     "color": "#DCDCDC"
+    }
+   ]
+  },
+  {
+   "term": "1998–2001",
+   "year": 1998,
+   "pm": "poul-nyrup-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 63,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 42,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 13,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 13,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "centre-democrats",
+     "name": {
+      "en": "Centre Democrats",
+      "da": "Centrum-Demokraterne"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#800080"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 5,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "progress-party",
+     "name": {
+      "en": "Progress Party",
+      "da": "Fremskridtspartiet"
+     },
+     "seats": 4,
+     "bloc": "right",
+     "color": "#FFFF00"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2001–2005",
+   "year": 2001,
+   "pm": "anders-fogh-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 56,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 52,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 22,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 12,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "christian-democrats",
+     "name": {
+      "en": "Christian Democrats",
+      "da": "Kristendemokraterne"
+     },
+     "seats": 4,
+     "bloc": "centre",
+     "color": "#53619B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2005–2007",
+   "year": 2005,
+   "pm": "anders-fogh-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 52,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 47,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 24,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 11,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 6,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2007,
+   "pm": "anders-fogh-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 45,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 25,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2009,
+   "pm": "lars-l-kke-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 46,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 45,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 25,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 23,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 9,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 5,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 4,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2011–2015",
+   "year": 2011,
+   "pm": "helle-thorning-schmidt",
+   "seats": 179,
+   "results": [
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 47,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 44,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 22,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 16,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 12,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 9,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2015–2019",
+   "year": 2015,
+   "pm": "lars-l-kke-rasmussen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 47,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 37,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 14,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "the-alternative",
+     "name": {
+      "en": "The Alternative",
+      "da": "Alternativet"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#18942D"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 8,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 7,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 6,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2019–2022",
+   "year": 2019,
+   "pm": "mette-frederiksen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 48,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 43,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Socialist People's Party",
+      "da": "SF"
+     },
+     "seats": 14,
+     "bloc": "left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 13,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "the-alternative",
+     "name": {
+      "en": "The Alternative",
+      "da": "Alternativet"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#18942D"
+    },
+    {
+     "id": "new-right",
+     "name": {
+      "en": "New Right",
+      "da": "Nye Borgerlige"
+     },
+     "seats": 4,
+     "bloc": "far-right",
+     "color": "#00505B"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2022–2026",
+   "year": 2022,
+   "pm": "mette-frederiksen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 50,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "moderates",
+     "name": {
+      "en": "Moderates",
+      "da": "Moderaterne"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#B48CD2"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Green Left",
+      "da": "SF"
+     },
+     "seats": 15,
+     "bloc": "far-left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "denmark-democrats",
+     "name": {
+      "en": "Denmark Democrats",
+      "da": "Danmarksdemokraterne"
+     },
+     "seats": 14,
+     "bloc": "right",
+     "color": "#668DD1"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 10,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 9,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "new-right",
+     "name": {
+      "en": "New Right",
+      "da": "Nye Borgerlige"
+     },
+     "seats": 6,
+     "bloc": "far-right",
+     "color": "#00505B"
+    },
+    {
+     "id": "the-alternative",
+     "name": {
+      "en": "The Alternative",
+      "da": "Alternativet"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#18942D"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 5,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  },
+  {
+   "term": "2026–",
+   "year": 2026,
+   "pm": "mette-frederiksen",
+   "seats": 179,
+   "results": [
+    {
+     "id": "social-democrats",
+     "name": {
+      "en": "Social Democrats",
+      "da": "Socialdemokratiet"
+     },
+     "seats": 38,
+     "bloc": "centre-left",
+     "color": "#C82518"
+    },
+    {
+     "id": "socialist-people-s-party",
+     "name": {
+      "en": "Green Left",
+      "da": "SF"
+     },
+     "seats": 20,
+     "bloc": "far-left",
+     "color": "#eb94d1"
+    },
+    {
+     "id": "venstre",
+     "name": {
+      "en": "Venstre",
+      "da": "Venstre"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#01438E"
+    },
+    {
+     "id": "liberal-alliance",
+     "name": {
+      "en": "Liberal Alliance",
+      "da": "Liberal Alliance"
+     },
+     "seats": 16,
+     "bloc": "centre-right",
+     "color": "#3FB2BE"
+    },
+    {
+     "id": "danish-people-s-party",
+     "name": {
+      "en": "Danish People's Party",
+      "da": "Dansk Folkeparti"
+     },
+     "seats": 16,
+     "bloc": "right",
+     "color": "#FCD03B"
+    },
+    {
+     "id": "moderates",
+     "name": {
+      "en": "Moderates",
+      "da": "Moderaterne"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#B48CD2"
+    },
+    {
+     "id": "conservative-people-s-party",
+     "name": {
+      "en": "Conservative People's Party",
+      "da": "Det Konservative Folkeparti"
+     },
+     "seats": 13,
+     "bloc": "centre-right",
+     "color": "#6B9249"
+    },
+    {
+     "id": "red-green-alliance",
+     "name": {
+      "en": "Red–Green Alliance",
+      "da": "Enhedslisten"
+     },
+     "seats": 11,
+     "bloc": "far-left",
+     "color": "#F7660D"
+    },
+    {
+     "id": "danish-social-liberal-party",
+     "name": {
+      "en": "Danish Social Liberal Party",
+      "da": "Radikale Venstre"
+     },
+     "seats": 10,
+     "bloc": "centre",
+     "color": "#733280"
+    },
+    {
+     "id": "denmark-democrats",
+     "name": {
+      "en": "Denmark Democrats",
+      "da": "Danmarksdemokraterne"
+     },
+     "seats": 10,
+     "bloc": "right",
+     "color": "#668DD1"
+    },
+    {
+     "id": "the-alternative",
+     "name": {
+      "en": "The Alternative",
+      "da": "Alternativet"
+     },
+     "seats": 5,
+     "bloc": "centre-left",
+     "color": "#18942D"
+    },
+    {
+     "id": "citizens-party",
+     "name": {
+      "en": "Citizens' Party",
+      "da": "Borgernes Parti"
+     },
+     "seats": 4,
+     "bloc": "centre-right",
+     "color": "#2B72FD"
+    },
+    {
+     "id": "others",
+     "name": {
+      "en": "Others"
+     },
+     "seats": 4,
+     "bloc": "other"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Danish_general_election"
+  }
+ ],
+ "credits": [
+  "Hans Hedtoft: photograph by Ikke Hansen, Public domain, via Wikimedia Commons",
+  "H. C. Hansen: Peter Elfelt &amp; Co., CC0, via Wikimedia Commons",
+  "Viggo Kampmann: Elfelt &amp; Co., CC BY 4.0, via Wikimedia Commons",
+  "Jens Otto Krag: Elfelt &amp; Co., CC BY 4.0, via Wikimedia Commons",
+  "Hilmar Baunsgaard: Elfelt &amp; Co., CC BY 4.0, via Wikimedia Commons",
+  "Anker Jørgensen: Hans Jørn Storgaard Andersen, CC BY-SA 3.0, via Wikimedia Commons",
+  "Poul Hartling: UNHCR, Public domain, via Wikimedia Commons",
+  "Poul Schlüter: Johannes Jansson/norden.org, Attribution, via Wikimedia Commons",
+  "Poul Nyrup Rasmussen: Magnus Fröderberg, CC BY 2.5 dk, via Wikimedia Commons",
+  "Anders Fogh Rasmussen: Christian Ursilva from København, Danmark, CC BY-SA 4.0, via Wikimedia Commons",
+  "Lars Løkke Rasmussen: Christian Ursilva from København, Danmark, CC BY-SA 4.0, via Wikimedia Commons",
+  "Helle Thorning-Schmidt: REPÚBLICA DE COLOMBIA, Public domain, via Wikimedia Commons",
+  "Mette Frederiksen: Christian Ursilva, CC BY-SA 4.0, via Wikimedia Commons"
+ ]
+}

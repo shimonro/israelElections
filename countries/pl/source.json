@@ -1,0 +1,973 @@
+{
+  "code": "pl",
+  "slug": "poland",
+  "name": {
+    "en": "Poland",
+    "pl": "Polska",
+    "be": "Польшча"
+  },
+  "languages": [
+    "en",
+    "pl"
+  ],
+  "from": 1991,
+  "wikidata": "Q36",
+  "office": "Q3259469",
+  "chamber": {
+    "en": "Sejm",
+    "pl": "Sejm"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "pl": "Prezes Rady Ministrów",
+    "be": "Прэм’ер-міністр Польшчы"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "pl": "lewica",
+        "be": "левыя"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "pl": "centrolewica",
+        "be": "Левацэнтрызм"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "pl": "centrum",
+        "be": "цэнтрызм"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "pl": "centroprawica"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "pl": "prawica",
+        "be": "правыя"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "far-right",
+      "name": {
+        "en": "Far-right",
+        "pl": "skrajna prawica",
+        "be": "ультраправыя"
+      },
+      "hue": 262,
+      "color": "#7c3aed"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1991,
+      "wiki": "1991 Polish parliamentary election",
+      "date": "1991-10-27",
+      "key": "1991"
+    },
+    {
+      "year": 1993,
+      "wiki": "1993 Polish parliamentary election",
+      "date": "1993-09-19",
+      "key": "1993"
+    },
+    {
+      "year": 1997,
+      "wiki": "1997 Polish parliamentary election",
+      "date": "1997-09-21",
+      "key": "1997"
+    },
+    {
+      "year": 2001,
+      "wiki": "2001 Polish parliamentary election",
+      "date": "2001-09-23",
+      "key": "2001"
+    },
+    {
+      "year": 2005,
+      "wiki": "2005 Polish parliamentary election",
+      "date": "2005-09-25",
+      "key": "2005"
+    },
+    {
+      "year": 2007,
+      "wiki": "2007 Polish parliamentary election",
+      "date": "2007-10-21",
+      "key": "2007"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Polish parliamentary election",
+      "date": "2011-10-09",
+      "key": "2011"
+    },
+    {
+      "year": 2015,
+      "wiki": "2015 Polish parliamentary election",
+      "date": "2015-10-25",
+      "key": "2015"
+    },
+    {
+      "year": 2019,
+      "wiki": "2019 Polish parliamentary election",
+      "date": "2019-10-13",
+      "key": "2019"
+    },
+    {
+      "year": 2023,
+      "wiki": "2023 Polish parliamentary election",
+      "date": "2023-10-15",
+      "key": "2023"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1991,
+      "date": "1991-12-06",
+      "election": "1991",
+      "pm": "jan-olszewski"
+    },
+    {
+      "year": 1992,
+      "date": "1992-06-05",
+      "election": "1991",
+      "pm": "waldemar-pawlak"
+    },
+    {
+      "year": 1992,
+      "date": "1992-07-08",
+      "election": "1991",
+      "pm": "hanna-suchocka"
+    },
+    {
+      "year": 1993,
+      "date": "1993-10-26",
+      "election": "1993",
+      "pm": "waldemar-pawlak"
+    },
+    {
+      "year": 1995,
+      "date": "1995-03-07",
+      "election": "1993",
+      "pm": "jozef-oleksy"
+    },
+    {
+      "year": 1996,
+      "date": "1996-02-07",
+      "election": "1993",
+      "pm": "w-odzimierz-cimoszewicz"
+    },
+    {
+      "year": 1997,
+      "date": "1997-10-31",
+      "election": "1997",
+      "pm": "jerzy-buzek"
+    },
+    {
+      "year": 2001,
+      "date": "2001-10-19",
+      "election": "2001",
+      "pm": "leszek-miller"
+    },
+    {
+      "year": 2004,
+      "date": "2004-05-02",
+      "election": "2001",
+      "pm": "marek-belka"
+    },
+    {
+      "year": 2005,
+      "date": "2005-10-31",
+      "election": "2005",
+      "pm": "kazimierz-marcinkiewicz"
+    },
+    {
+      "year": 2006,
+      "date": "2006-07-14",
+      "election": "2005",
+      "pm": "jaros-aw-kaczynski"
+    },
+    {
+      "year": 2007,
+      "date": "2007-11-16",
+      "election": "2007",
+      "pm": "donald-tusk"
+    },
+    {
+      "year": 2011,
+      "date": "2011-10-09",
+      "election": "2011",
+      "pm": "donald-tusk"
+    },
+    {
+      "year": 2014,
+      "date": "2014-09-22",
+      "election": "2011",
+      "pm": "ewa-kopacz"
+    },
+    {
+      "year": 2015,
+      "date": "2015-11-16",
+      "election": "2015",
+      "pm": "beata-szyd-o"
+    },
+    {
+      "year": 2017,
+      "date": "2017-12-11",
+      "election": "2015",
+      "pm": "mateusz-morawiecki"
+    },
+    {
+      "year": 2019,
+      "date": "2019-10-13",
+      "election": "2019",
+      "pm": "mateusz-morawiecki"
+    },
+    {
+      "year": 2023,
+      "date": "2023-12-13",
+      "election": "2023",
+      "pm": "donald-tusk"
+    }
+  ],
+  "pms": {
+    "jan-olszewski": {
+      "wiki": "Jan Olszewski",
+      "wikidata": "Q55927",
+      "image": "Jan Olszewski(3).JPG",
+      "name": {
+        "en": "Jan Olszewski",
+        "pl": "Jan Olszewski",
+        "be": "Ян Альшэўскі"
+      }
+    },
+    "waldemar-pawlak": {
+      "wiki": "Waldemar Pawlak",
+      "wikidata": "Q55928",
+      "image": "Waldemar Pawlak (2015).jpg",
+      "name": {
+        "en": "Waldemar Pawlak",
+        "pl": "Waldemar Pawlak",
+        "be": "Вальдэмар Паўляк"
+      }
+    },
+    "hanna-suchocka": {
+      "wiki": "Hanna Suchocka",
+      "wikidata": "Q55930",
+      "image": "Hanna Suchocka 2024.jpg",
+      "name": {
+        "en": "Hanna Suchocka",
+        "pl": "Hanna Suchocka",
+        "be": "Ганна Сухоцкая"
+      }
+    },
+    "jozef-oleksy": {
+      "wiki": "Józef Oleksy",
+      "wikidata": "Q55924",
+      "image": "Józef Oleksy 2012.jpg",
+      "name": {
+        "en": "Józef Oleksy",
+        "pl": "Józef Oleksy",
+        "be": "Юзаф Алексы"
+      }
+    },
+    "w-odzimierz-cimoszewicz": {
+      "wiki": "Włodzimierz Cimoszewicz",
+      "wikidata": "Q55915",
+      "image": "Włodzimierz Cimoszewicz 2024 (cropped3).jpg",
+      "name": {
+        "en": "Włodzimierz Cimoszewicz",
+        "pl": "Włodzimierz Cimoszewicz",
+        "be": "Уладзімеж Цімашэвіч"
+      }
+    },
+    "jerzy-buzek": {
+      "wiki": "Jerzy Buzek",
+      "wikidata": "Q55910",
+      "image": "Jerzy Buzek, 2010.JPG",
+      "name": {
+        "en": "Jerzy Buzek",
+        "pl": "Jerzy Buzek",
+        "be": "Ежы Бузек"
+      }
+    },
+    "leszek-miller": {
+      "wiki": "Leszek Miller",
+      "wikidata": "Q55782",
+      "image": "Leszek Miller Sejm 2015 02.JPG",
+      "name": {
+        "en": "Leszek Miller",
+        "pl": "Leszek Miller",
+        "be": "Лешак Мілер"
+      }
+    },
+    "marek-belka": {
+      "wiki": "Marek Belka",
+      "wikidata": "Q55900",
+      "image": "Marek Belka NBP.jpg",
+      "name": {
+        "en": "Marek Belka",
+        "pl": "Marek Belka",
+        "be": "Марак Бэлька"
+      }
+    },
+    "kazimierz-marcinkiewicz": {
+      "wiki": "Kazimierz Marcinkiewicz",
+      "wikidata": "Q55920",
+      "image": "Radosław Sikorski i Kazimierz Marcinkiewicz (2011) (cropped).jpg",
+      "name": {
+        "en": "Kazimierz Marcinkiewicz",
+        "pl": "Kazimierz Marcinkiewicz",
+        "be": "Казімеж Марцінкевіч"
+      }
+    },
+    "jaros-aw-kaczynski": {
+      "wiki": "Jarosław Kaczyński",
+      "wikidata": "Q55917",
+      "image": "Jarosław Kaczyński, 15 March 2022 (cropped).jpg",
+      "name": {
+        "en": "Jarosław Kaczyński",
+        "pl": "Jarosław Kaczyński",
+        "be": "Яраслаў Качыньскі"
+      }
+    },
+    "donald-tusk": {
+      "wiki": "Donald Tusk",
+      "wikidata": "Q946",
+      "image": "Premier Donald Tusk KPRM.jpg",
+      "name": {
+        "en": "Donald Tusk",
+        "pl": "Donald Tusk",
+        "be": "Дональд Туск"
+      }
+    },
+    "ewa-kopacz": {
+      "wiki": "Ewa Kopacz",
+      "wikidata": "Q246216",
+      "image": "Ewa Kopacz - Konwencja PO (cropped).jpg",
+      "name": {
+        "en": "Ewa Kopacz",
+        "pl": "Ewa Kopacz",
+        "be": "Эва Копач"
+      }
+    },
+    "beata-szyd-o": {
+      "wiki": "Beata Szydło",
+      "wikidata": "Q4877021",
+      "image": "Beata Szydło MEP (2024).jpg",
+      "name": {
+        "en": "Beata Szydło",
+        "pl": "Beata Szydło",
+        "be": "Беата Шыдла"
+      }
+    },
+    "mateusz-morawiecki": {
+      "wiki": "Mateusz Morawiecki",
+      "wikidata": "Q11771436",
+      "image": "Mateusz Morawiecki 2023.jpg",
+      "name": {
+        "en": "Mateusz Morawiecki",
+        "pl": "Mateusz Morawiecki",
+        "be": "Матэвуш Маравецкі"
+      }
+    }
+  },
+  "parties": {
+    "Democratic Union (Poland)": {
+      "key": "democratic-union",
+      "wikidata": "Q1476149",
+      "name": {
+        "en": "Democratic Union",
+        "pl": "Unia Demokratyczna",
+        "be": "Дэмакратычная унія"
+      },
+      "bloc": "centre",
+      "color": "#DB812E"
+    },
+    "Democratic Left Alliance (Poland)": {
+      "key": "democratic-left-alliance",
+      "wikidata": "Q953174",
+      "name": {
+        "en": "Democratic Left Alliance",
+        "pl": "Sojusz Lewicy Demokratycznej",
+        "be": "Саюз дэмакратычных левых сіл"
+      },
+      "bloc": "centre-left",
+      "color": "#E2001A"
+    },
+    "Catholic Electoral Action": {
+      "key": "catholic-electoral-action",
+      "wikidata": "Q5053159",
+      "name": {
+        "en": "Catholic Electoral Action",
+        "pl": "Wyborcza Akcja Katolicka",
+        "be": "Wyborcza Akcja Katolicka"
+      },
+      "bloc": "right",
+      "color": "#295989"
+    },
+    "Centre Civic Alliance": {
+      "key": "centre-civic-alliance",
+      "wikidata": "Q5059283",
+      "name": {
+        "en": "Centre Civic Alliance",
+        "pl": "Porozumienie Obywatelskie Centrum",
+        "be": "Porozumienie Obywatelskie Centrum"
+      },
+      "bloc": "centre-right",
+      "color": "#FFD054"
+    },
+    "Polish People's Party": {
+      "key": "polish-people-s-party",
+      "wikidata": "Q218477",
+      "name": {
+        "en": "Polish People's Party",
+        "pl": "Polskie Stronnictwo Ludowe",
+        "be": "Польская сялянская партыя"
+      },
+      "bloc": "centre-right",
+      "color": "#1BB100"
+    },
+    "Confederation of Independent Poland": {
+      "key": "confederation-of-independent-poland",
+      "wikidata": "Q1361968",
+      "name": {
+        "en": "Confederation of Independent Poland",
+        "pl": "Konfederacja Polski Niepodległej",
+        "be": "Канфедэрацыя незалежнай Польшчы"
+      },
+      "bloc": "centre-right",
+      "color": "#333300"
+    },
+    "Liberal Democratic Congress": {
+      "key": "liberal-democratic-congress",
+      "wikidata": "Q183351",
+      "name": {
+        "en": "Liberal Democratic Congress",
+        "pl": "Kongres Liberalno-Demokratyczny",
+        "be": "Kongres Liberalno-Demokratyczny"
+      },
+      "bloc": "centre-right",
+      "color": "#007FB2"
+    },
+    "Peasants' Agreement": {
+      "key": "peasants-agreement",
+      "wikidata": "Q11822738",
+      "name": {
+        "en": "Peasants' Agreement",
+        "pl": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe",
+        "be": "Polskie Stronnictwo Ludowe – Porozumienie Ludowe"
+      },
+      "bloc": "centre-right",
+      "color": "#7dad0b"
+    },
+    "Solidarity Citizens' Committee": {
+      "key": "solidarity-citizens-committee",
+      "wikidata": "Q7557985",
+      "name": {
+        "en": "Solidarity Citizens' Committee",
+        "pl": "Komitet Obywatelski \"Solidarność\"",
+        "be": "Грамадзянскі камітэт \"Салідарнасць\""
+      },
+      "bloc": "centre-right",
+      "color": "#F56914"
+    },
+    "Polish Beer-Lovers' Party": {
+      "key": "polish-beer-lovers-party",
+      "wikidata": "Q958236",
+      "name": {
+        "en": "Polish Beer-Lovers' Party",
+        "pl": "Polska Partia Przyjaciół Piwa",
+        "be": "Polska Partia Przyjaciół Piwa"
+      },
+      "bloc": "right",
+      "color": "#FAB43A"
+    },
+    "Christian Democracy (Poland)": {
+      "key": "christian-democracy",
+      "wikidata": "Q9191617",
+      "name": {
+        "en": "Christian Democracy",
+        "pl": "Chrześcijańska Demokracja (koalicja)",
+        "be": "Chrześcijańska Demokracja"
+      },
+      "bloc": "centre-right",
+      "color": "#5C3FB5"
+    },
+    "Real Politics Union": {
+      "key": "real-politics-union",
+      "wikidata": "Q1270771",
+      "name": {
+        "en": "Real Politics Union",
+        "pl": "Unia Polityki Realnej",
+        "be": "Unia Polityki Realnej"
+      },
+      "bloc": "right",
+      "color": "#151a3a"
+    },
+    "Labour Solidarity": {
+      "key": "labour-solidarity",
+      "wikidata": "Q9339354",
+      "name": {
+        "en": "Labour Solidarity",
+        "pl": "Solidarność Pracy",
+        "be": "Solidarność Pracy"
+      },
+      "bloc": "left",
+      "color": "#D33F49"
+    },
+    "Alliance of Democrats (Poland)": {
+      "key": "alliance-of-democrats",
+      "wikidata": "Q2351138",
+      "name": {
+        "en": "Alliance of Democrats",
+        "pl": "Stronnictwo Demokratyczne",
+        "be": "Дэмакратычная партыя"
+      },
+      "bloc": "centre",
+      "color": "#475196"
+    },
+    "German Minority Electoral Committee": {
+      "key": "german-minority-electoral-committee",
+      "wikidata": "Q491791",
+      "name": {
+        "en": "German Minority Electoral Committee",
+        "pl": "KWW Mniejszość Niemiecka",
+        "be": "Нямецкая меншасць"
+      },
+      "bloc": "other",
+      "color": "#237FC2"
+    },
+    "Party of Christian Democrats": {
+      "key": "party-of-christian-democrats",
+      "wikidata": "Q11813050",
+      "name": {
+        "en": "Party of Christian Democrats",
+        "pl": "Partia Chrześcijańskich Demokratów",
+        "be": "Partia Chrześcijańskich Demokratów"
+      },
+      "bloc": "centre-right",
+      "color": "#869EDE"
+    },
+    "Party X": {
+      "key": "party-x",
+      "wikidata": "Q11813084",
+      "name": {
+        "en": "Party X",
+        "pl": "Partia X",
+        "be": "Partia X"
+      },
+      "bloc": "right",
+      "color": "#05435C"
+    },
+    "Democratic-Social Movement (Poland)": {
+      "key": "democratic-social-movement",
+      "wikidata": "Q9323568",
+      "name": {
+        "en": "Democratic-Social Movement",
+        "pl": "Ruch Demokratyczno-Społeczny",
+        "be": "Ruch Demokratyczno-Społeczny"
+      },
+      "bloc": "other",
+      "color": "#FAAA49"
+    },
+    "Ludowe Porozumienie Wyborcze \"Piast\"": {
+      "key": "ludowe-porozumienie-wyborcze-piast",
+      "name": {
+        "en": "Ludowe Porozumienie Wyborcze \"Piast\""
+      },
+      "bloc": "centre-right"
+    },
+    "Silesian Autonomy Movement": {
+      "key": "silesian-autonomy-movement",
+      "wikidata": "Q637464",
+      "name": {
+        "en": "Silesian Autonomy Movement",
+        "pl": "Ruch Autonomii Śląska",
+        "be": "Ruch Autonomii Śląska"
+      },
+      "bloc": "centre",
+      "color": "#144172"
+    },
+    "Związek Podhalan": {
+      "key": "zwiazek-podhalan",
+      "name": {
+        "en": "Związek Podhalan"
+      },
+      "bloc": "other"
+    },
+    "Polish Western Union": {
+      "key": "polish-western-union",
+      "name": {
+        "en": "Polish Western Union"
+      },
+      "bloc": "centre-right"
+    },
+    "Social Democratic Union of Greater Poland": {
+      "key": "social-democratic-union-of-greater-poland",
+      "name": {
+        "en": "Social Democratic Union of Greater Poland"
+      },
+      "bloc": "other"
+    },
+    "Eugeniusz Czykwin": {
+      "key": "eugeniusz-czykwin",
+      "wikidata": "Q941664",
+      "name": {
+        "en": "Eugeniusz Czykwin",
+        "pl": "Eugeniusz Czykwin",
+        "be": "Яўген Чыквін"
+      },
+      "bloc": "other"
+    },
+    "Solidarność 80": {
+      "key": "solidarnosc-80",
+      "name": {
+        "en": "Solidarność 80"
+      },
+      "bloc": "other"
+    },
+    "Unia Wielkopolan": {
+      "key": "unia-wielkopolan",
+      "name": {
+        "en": "Unia Wielkopolan"
+      },
+      "bloc": "other"
+    },
+    "Social Democracy of the Republic of Poland": {
+      "key": "social-democracy-of-the-republic-of-poland",
+      "wikidata": "Q1628291",
+      "name": {
+        "en": "Social Democracy of the Republic of Poland",
+        "pl": "Socjaldemokracja Rzeczypospolitej Polskiej",
+        "be": "Сацыял-дэмакратычная партыя Рэспублікі Польшча"
+      },
+      "bloc": "centre-left",
+      "color": "#cc2229"
+    },
+    "All-Poland Alliance of Trade Unions": {
+      "key": "all-poland-alliance-of-trade-unions",
+      "wikidata": "Q490099",
+      "name": {
+        "en": "All-Poland Alliance of Trade Unions",
+        "pl": "Ogólnopolskie Porozumienie Związków Zawodowych",
+        "be": "Агульнапольскі альянс прафсаюзаў"
+      },
+      "bloc": "centre-left"
+    },
+    "Demokratyczna Unia Kobiet": {
+      "key": "demokratyczna-unia-kobiet",
+      "name": {
+        "en": "Demokratyczna Unia Kobiet"
+      },
+      "bloc": "other"
+    },
+    "Polish Socialist Party": {
+      "key": "polish-socialist-party",
+      "wikidata": "Q210431",
+      "name": {
+        "en": "Polish Socialist Party",
+        "pl": "Polska Partia Socjalistyczna",
+        "be": "Польская сацыялістычная партыя"
+      },
+      "bloc": "left",
+      "color": "#D62D32"
+    },
+    "Polish Socialist Youth Union": {
+      "key": "polish-socialist-youth-union",
+      "wikidata": "Q7209985",
+      "name": {
+        "en": "Polish Socialist Youth Union",
+        "pl": "Związek Socjalistycznej Młodzieży Polskiej",
+        "be": "Związek Socjalistycznej Młodzieży Polskiej"
+      },
+      "bloc": "other"
+    },
+    "Independents and others": {
+      "key": "independents-and-others",
+      "name": {
+        "en": "Independents and others"
+      },
+      "bloc": "other"
+    },
+    "Labour Union (Poland)": {
+      "key": "labour-union",
+      "wikidata": "Q1506868",
+      "name": {
+        "en": "Labour Union",
+        "pl": "Unia Pracy",
+        "be": "Unia Pracy"
+      },
+      "bloc": "centre-left",
+      "color": "#ED1C24"
+    },
+    "Nonpartisan Bloc for Support of Reforms": {
+      "key": "nonpartisan-bloc-for-support-of-reforms",
+      "wikidata": "Q854452",
+      "name": {
+        "en": "Nonpartisan Bloc for Support of Reforms",
+        "pl": "Bezpartyjny Blok Wspierania Reform",
+        "be": "Bezpartyjny Blok Wspierania Reform"
+      },
+      "bloc": "centre-right",
+      "color": "#A9A9A9"
+    },
+    "Towarzystwo Społeczno-Kulturalne Niemców na Śląsku Opolskim": {
+      "key": "towarzystwo-spo-eczno-kulturalne-niemcow-na-slasku-opolskim",
+      "name": {
+        "en": "Towarzystwo Społeczno-Kulturalne Niemców na Śląsku Opolskim"
+      },
+      "bloc": "other"
+    },
+    "Solidarity Electoral Action": {
+      "key": "solidarity-electoral-action",
+      "wikidata": "Q416916",
+      "name": {
+        "en": "Solidarity Electoral Action",
+        "pl": "Akcja Wyborcza Solidarność",
+        "be": "Выбарчая акцыя \"Салідарнасць\""
+      },
+      "bloc": "centre-right",
+      "color": "#C1C1C1"
+    },
+    "Freedom Union (Poland)": {
+      "key": "freedom-union",
+      "wikidata": "Q2307945",
+      "name": {
+        "en": "Freedom Union",
+        "pl": "Unia Wolności",
+        "be": "Унія Свабоды"
+      },
+      "bloc": "centre-right",
+      "color": "#2666AE"
+    },
+    "Movement for Reconstruction of Poland": {
+      "key": "movement-for-reconstruction-of-poland",
+      "wikidata": "Q1271959",
+      "name": {
+        "en": "Movement for Reconstruction of Poland",
+        "pl": "Ruch Odbudowy Polski",
+        "be": "Рух польскай рэканструкцыі"
+      },
+      "bloc": "other",
+      "color": "#db1736"
+    },
+    "Democratic Left Alliance – Labour Union": {
+      "key": "democratic-left-alliance-labour-union",
+      "wikidata": "Q2838061",
+      "name": {
+        "en": "Democratic Left Alliance – Labour Union",
+        "pl": "Sojusz Lewicy Demokratycznej – Unia Pracy",
+        "be": "Sojusz Lewicy Demokratycznej – Unia Pracy"
+      },
+      "bloc": "centre-left",
+      "color": "#CA2021"
+    },
+    "Civic Platform": {
+      "key": "civic-platform",
+      "wikidata": "Q156868",
+      "name": {
+        "en": "Civic Platform",
+        "pl": "Platforma Obywatelska",
+        "be": "Грамадзянская платформа"
+      },
+      "bloc": "centre-right",
+      "color": "#F68F2D"
+    },
+    "Self-Defence of the Republic of Poland": {
+      "key": "self-defence-of-the-republic-of-poland",
+      "wikidata": "Q1128266",
+      "name": {
+        "en": "Self-Defence of the Republic of Poland",
+        "pl": "Samoobrona Rzeczpospolitej Polskiej",
+        "be": "Samoobrona Rzeczpospolitej Polskiej"
+      },
+      "bloc": "other",
+      "color": "#FFCD1A"
+    },
+    "Law and Justice": {
+      "key": "law-and-justice",
+      "wikidata": "Q156874",
+      "name": {
+        "en": "Law and Justice",
+        "pl": "Prawo i Sprawiedliwość",
+        "be": "Права і справядлівасць"
+      },
+      "bloc": "right",
+      "color": "#263778"
+    },
+    "League of Polish Families": {
+      "key": "league-of-polish-families",
+      "wikidata": "Q687574",
+      "name": {
+        "en": "League of Polish Families",
+        "pl": "Liga Polskich Rodzin",
+        "be": "Liga Polskich Rodzin"
+      },
+      "bloc": "far-right",
+      "color": "#2DA0D2"
+    },
+    "Law and Justice (Poland)": {
+      "key": "law-and-justice",
+      "wikidata": "Q156874",
+      "name": {
+        "en": "Law and Justice",
+        "pl": "Prawo i Sprawiedliwość",
+        "be": "Права і справядлівасць"
+      },
+      "bloc": "right",
+      "color": "#263778"
+    },
+    "Left and Democrats": {
+      "key": "left-and-democrats",
+      "wikidata": "Q1632729",
+      "name": {
+        "en": "Left and Democrats",
+        "pl": "Lewica i Demokraci",
+        "be": "Lewica i Demokraci"
+      },
+      "bloc": "centre-left",
+      "color": "#FF4500"
+    },
+    "Your Movement": {
+      "key": "your-movement",
+      "wikidata": "Q15052137",
+      "name": {
+        "en": "Your Movement",
+        "pl": "Twój Ruch",
+        "be": "Twój Ruch"
+      },
+      "bloc": "centre",
+      "color": "#F08705"
+    },
+    "United Right (Poland)": {
+      "key": "united-right",
+      "wikidata": "Q124749032",
+      "name": {
+        "en": "United Right",
+        "pl": "Zjednoczona Prawica",
+        "be": "Zjednoczona Prawica"
+      },
+      "bloc": "right",
+      "color": "#27357e"
+    },
+    "Kukiz'15": {
+      "key": "kukiz-15",
+      "wikidata": "Q20740347",
+      "name": {
+        "en": "Kukiz'15",
+        "pl": "Kukiz’15",
+        "be": "Kukiz’15"
+      },
+      "bloc": "right",
+      "color": "#000000"
+    },
+    "Modern (political party)": {
+      "key": "modern",
+      "wikidata": "Q20738981",
+      "name": {
+        "en": "Modern",
+        "pl": ".Nowoczesna",
+        "be": "Nowoczesna"
+      },
+      "bloc": "centre",
+      "color": "#005CA9"
+    },
+    "Civic Coalition (Poland)": {
+      "key": "civic-coalition",
+      "wikidata": "Q1021144",
+      "name": {
+        "en": "Civic Coalition",
+        "pl": "Koalicja Obywatelska",
+        "be": "Грамадзянская кааліцыя"
+      },
+      "bloc": "centre-right",
+      "color": "#F68F2D"
+    },
+    "The Left (Poland)": {
+      "key": "the-left",
+      "wikidata": "Q66807204",
+      "name": {
+        "en": "The Left",
+        "pl": "Lewica (2019)",
+        "be": "Lewica"
+      },
+      "bloc": "left",
+      "color": "#AC145A"
+    },
+    "Polish Coalition": {
+      "key": "polish-coalition",
+      "wikidata": "Q65062993",
+      "name": {
+        "en": "Polish Coalition",
+        "pl": "Koalicja Polska",
+        "be": "Koalicja Polska"
+      },
+      "bloc": "centre-right",
+      "color": "#1BB100"
+    },
+    "Confederation Liberty and Independence": {
+      "key": "confederation-liberty-and-independence",
+      "wikidata": "Q61568052",
+      "name": {
+        "en": "Confederation Liberty and Independence",
+        "pl": "Konfederacja Wolność i Niepodległość",
+        "be": "Konfederacja Wolność i Niepodległość"
+      },
+      "bloc": "far-right",
+      "color": "#122746"
+    },
+    "Third Way (Poland)": {
+      "key": "third-way",
+      "wikidata": "Q118905408",
+      "name": {
+        "en": "Third Way",
+        "pl": "Trzecia Droga",
+        "be": "Trzecia Droga"
+      },
+      "bloc": "centre",
+      "color": "#3DB53A"
+    }
+  }
+}

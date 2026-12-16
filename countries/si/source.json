@@ -1,0 +1,645 @@
+{
+  "code": "si",
+  "slug": "slovenia",
+  "name": {
+    "en": "Slovenia",
+    "sl": "Slovenija"
+  },
+  "languages": [
+    "en",
+    "sl"
+  ],
+  "from": 1990,
+  "wikidata": "Q215",
+  "office": "Q45758",
+  "chamber": {
+    "en": "National Assembly",
+    "sl": "Državni zbor Republike Slovenije"
+  },
+  "termLabel": {
+    "en": "Term"
+  },
+  "leaderTitle": {
+    "en": "Prime Minister",
+    "sl": "predsednik Vlade Republike Slovenije"
+  },
+  "blocs": [
+    {
+      "key": "left",
+      "name": {
+        "en": "Left",
+        "sl": "politična levica"
+      },
+      "hue": 0,
+      "color": "#dc2626"
+    },
+    {
+      "key": "centre-left",
+      "name": {
+        "en": "Centre-left",
+        "sl": "leva sredina"
+      },
+      "hue": 12,
+      "color": "#f87171"
+    },
+    {
+      "key": "centre",
+      "name": {
+        "en": "Centre",
+        "sl": "centrizem"
+      },
+      "hue": 48,
+      "color": "#eab308"
+    },
+    {
+      "key": "centre-right",
+      "name": {
+        "en": "Centre-right",
+        "sl": "desna sredina"
+      },
+      "hue": 200,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "right",
+      "name": {
+        "en": "Right",
+        "sl": "politična desnica"
+      },
+      "hue": 222,
+      "color": "#2563eb"
+    },
+    {
+      "key": "other",
+      "name": {
+        "en": "Other"
+      },
+      "color": "#94a3b8"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election"
+    }
+  ],
+  "elections": [
+    {
+      "year": 1990,
+      "wiki": "1990 Slovenian parliamentary election",
+      "date": "1990-04-08",
+      "key": "1990"
+    },
+    {
+      "year": 1992,
+      "wiki": "1992 Slovenian parliamentary election",
+      "date": "1992-12-06",
+      "key": "1992"
+    },
+    {
+      "year": 1996,
+      "wiki": "1996 Slovenian parliamentary election",
+      "date": "1996-11-10",
+      "key": "1996"
+    },
+    {
+      "year": 2000,
+      "wiki": "2000 Slovenian parliamentary election",
+      "date": "2000-10-15",
+      "key": "2000"
+    },
+    {
+      "year": 2004,
+      "wiki": "2004 Slovenian parliamentary election",
+      "date": "2004-10-03",
+      "key": "2004"
+    },
+    {
+      "year": 2008,
+      "wiki": "2008 Slovenian parliamentary election",
+      "date": "2008-09-21",
+      "key": "2008"
+    },
+    {
+      "year": 2011,
+      "wiki": "2011 Slovenian parliamentary election",
+      "date": "2011-12-04",
+      "key": "2011"
+    },
+    {
+      "year": 2014,
+      "wiki": "2014 Slovenian parliamentary election",
+      "date": "2014-07-13",
+      "key": "2014"
+    },
+    {
+      "year": 2018,
+      "wiki": "2018 Slovenian parliamentary election",
+      "date": "2018-06-03",
+      "key": "2018"
+    },
+    {
+      "year": 2022,
+      "wiki": "2022 Slovenian parliamentary election",
+      "date": "2022-04-24",
+      "key": "2022"
+    },
+    {
+      "year": 2026,
+      "wiki": "2026 Slovenian parliamentary election",
+      "date": "2026-03-22",
+      "key": "2026"
+    }
+  ],
+  "governments": [
+    {
+      "year": 1990,
+      "date": "1990-05-16",
+      "election": "1990",
+      "pm": "lojze-peterle"
+    },
+    {
+      "year": 1992,
+      "date": "1992-05-14",
+      "election": "1990",
+      "pm": "janez-drnovsek"
+    },
+    {
+      "year": 1992,
+      "date": "1992-12-06",
+      "election": "1992",
+      "pm": "janez-drnovsek"
+    },
+    {
+      "year": 1996,
+      "date": "1996-11-10",
+      "election": "1996",
+      "pm": "janez-drnovsek"
+    },
+    {
+      "year": 2000,
+      "date": "2000-06-07",
+      "election": "1996",
+      "pm": "andrej-bajuk"
+    },
+    {
+      "year": 2000,
+      "date": "2000-11-30",
+      "election": "2000",
+      "pm": "janez-drnovsek"
+    },
+    {
+      "year": 2002,
+      "date": "2002-12-19",
+      "election": "2000",
+      "pm": "anton-rop"
+    },
+    {
+      "year": 2004,
+      "date": "2004-12-03",
+      "election": "2004",
+      "pm": "janez-jansa"
+    },
+    {
+      "year": 2008,
+      "date": "2008-11-21",
+      "election": "2008",
+      "pm": "borut-pahor"
+    },
+    {
+      "year": 2012,
+      "date": "2012-02-10",
+      "election": "2011",
+      "pm": "janez-jansa"
+    },
+    {
+      "year": 2013,
+      "date": "2013-03-20",
+      "election": "2011",
+      "pm": "alenka-bratusek"
+    },
+    {
+      "year": 2014,
+      "date": "2014-09-18",
+      "election": "2014",
+      "pm": "miro-cerar"
+    },
+    {
+      "year": 2018,
+      "date": "2018-08-17",
+      "election": "2018",
+      "pm": "marjan-sarec"
+    },
+    {
+      "year": 2020,
+      "date": "2020-03-13",
+      "election": "2018",
+      "pm": "janez-jansa"
+    },
+    {
+      "year": 2022,
+      "date": "2022-05-25",
+      "election": "2022",
+      "pm": "robert-golob"
+    },
+    {
+      "year": 2026,
+      "date": "2026-05-22",
+      "election": "2026",
+      "pm": "janez-jansa"
+    }
+  ],
+  "pms": {
+    "lojze-peterle": {
+      "wiki": "Lojze Peterle",
+      "wikidata": "Q282653",
+      "image": "Lojze Peterle 2024.jpg",
+      "name": {
+        "en": "Lojze Peterle",
+        "sl": "Lojze Peterle"
+      }
+    },
+    "janez-drnovsek": {
+      "wiki": "Janez Drnovšek",
+      "wikidata": "Q171228",
+      "image": "Janez Drnovsek.jpg",
+      "name": {
+        "en": "Janez Drnovšek",
+        "sl": "Janez Drnovšek"
+      }
+    },
+    "andrej-bajuk": {
+      "wiki": "Andrej Bajuk",
+      "wikidata": "Q434177",
+      "image": "Andrej Bajuk.jpg",
+      "name": {
+        "en": "Andrej Bajuk",
+        "sl": "Andrej Bajuk"
+      }
+    },
+    "anton-rop": {
+      "wiki": "Anton Rop",
+      "wikidata": "Q464922",
+      "image": "Anton Rop (53709940606) (cropped).jpg",
+      "name": {
+        "en": "Anton Rop",
+        "sl": "Anton Rop"
+      }
+    },
+    "janez-jansa": {
+      "wiki": "Janez Janša",
+      "wikidata": "Q57627",
+      "image": "Janez Janša official portrait 2026 (cropped 3).jpg",
+      "name": {
+        "en": "Janez Janša",
+        "sl": "Janez Janša"
+      }
+    },
+    "borut-pahor": {
+      "wiki": "Borut Pahor",
+      "wikidata": "Q206471",
+      "image": "Novinarska konferenca predsednika republike Boruta Pahorja.jpg",
+      "name": {
+        "en": "Borut Pahor",
+        "sl": "Borut Pahor"
+      }
+    },
+    "alenka-bratusek": {
+      "wiki": "Alenka Bratušek",
+      "wikidata": "Q3739767",
+      "image": "Srečanje z županjami in župani na Brdu - 5. 6. 2023 - Alenka Bratušek.jpg",
+      "name": {
+        "en": "Alenka Bratušek",
+        "sl": "Alenka Bratušek"
+      }
+    },
+    "miro-cerar": {
+      "wiki": "Miro Cerar",
+      "wikidata": "Q17117413",
+      "image": "Miro Cerar 2018.jpg",
+      "name": {
+        "en": "Miro Cerar",
+        "sl": "Miro Cerar"
+      }
+    },
+    "marjan-sarec": {
+      "wiki": "Marjan Šarec",
+      "wikidata": "Q12795878",
+      "image": "Marjan Šarec - 52113669487 (cropped).jpg",
+      "name": {
+        "en": "Marjan Šarec",
+        "sl": "Marjan Šarec"
+      }
+    },
+    "robert-golob": {
+      "wiki": "Robert Golob",
+      "wikidata": "Q18645045",
+      "image": "Izjava predsednika vlade o (55052776117) (cropped).jpg",
+      "name": {
+        "en": "Robert Golob",
+        "sl": "Robert Golob"
+      }
+    }
+  },
+  "parties": {
+    "League of Communists of Slovenia – Party of Democratic Renewal": {
+      "key": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+      "wikidata": "Q917211",
+      "name": {
+        "en": "League of Communists of Slovenia – Party of Democratic Renewal",
+        "sl": "Socialni demokrati"
+      },
+      "bloc": "centre-left",
+      "color": "#0060C7"
+    },
+    "Liberal Democratic Party (Slovenia)": {
+      "key": "liberal-democratic-party",
+      "wikidata": "Q1258672",
+      "name": {
+        "en": "Liberal Democratic Party",
+        "sl": "Liberalna demokracija Slovenije"
+      },
+      "bloc": "centre",
+      "color": "#139BEA"
+    },
+    "Slovene Christian Democrats": {
+      "key": "slovene-christian-democrats",
+      "wikidata": "Q2395554",
+      "name": {
+        "en": "Slovene Christian Democrats",
+        "sl": "Slovenski krščanski demokrati"
+      },
+      "bloc": "centre-right",
+      "color": "#008000"
+    },
+    "Slovenian People's Party": {
+      "key": "slovenian-people-s-party",
+      "wikidata": "Q1258654",
+      "name": {
+        "en": "Slovenian People's Party",
+        "sl": "Slovenska ljudska stranka"
+      },
+      "bloc": "centre-right",
+      "color": "#83be60"
+    },
+    "Slovenian Democratic Union": {
+      "key": "slovenian-democratic-union",
+      "wikidata": "Q2396876",
+      "name": {
+        "en": "Slovenian Democratic Union",
+        "sl": "Slovenska demokratična zveza"
+      },
+      "bloc": "centre-right",
+      "color": "#00008B"
+    },
+    "Greens of Slovenia": {
+      "key": "greens-of-slovenia",
+      "wikidata": "Q1275990",
+      "name": {
+        "en": "Greens of Slovenia",
+        "sl": "Zeleni Slovenije"
+      },
+      "bloc": "centre-left",
+      "color": "#179E1E"
+    },
+    "Slovenian Democratic Party": {
+      "key": "slovenian-democratic-party",
+      "wikidata": "Q526294",
+      "name": {
+        "en": "Slovenian Democratic Party",
+        "sl": "Slovenska demokratska stranka"
+      },
+      "bloc": "right",
+      "color": "#FCDC00"
+    },
+    "Socialist Party of Slovenia": {
+      "key": "socialist-party-of-slovenia",
+      "wikidata": "Q957547",
+      "name": {
+        "en": "Socialist Party of Slovenia",
+        "sl": "Socialistična stranka Slovenije"
+      },
+      "bloc": "left",
+      "color": "#CC0000"
+    },
+    "Slovenian Crafts Entrepreneurship Party": {
+      "key": "slovenian-crafts-entrepreneurship-party",
+      "name": {
+        "en": "Slovenian Crafts Entrepreneurship Party"
+      },
+      "bloc": "centre-right"
+    },
+    "Social Democrats (Slovenia)": {
+      "key": "league-of-communists-of-slovenia-party-of-democratic-renewal",
+      "wikidata": "Q917211",
+      "name": {
+        "en": "Social Democrats",
+        "sl": "Socialni demokrati"
+      },
+      "bloc": "centre-left",
+      "color": "#E3000F"
+    },
+    "Slovenian National Party": {
+      "key": "slovenian-national-party",
+      "wikidata": "Q1049922",
+      "name": {
+        "en": "Slovenian National Party",
+        "sl": "Slovenska nacionalna stranka"
+      },
+      "bloc": "right",
+      "color": "#fee520"
+    },
+    "Democratic Party of Slovenia": {
+      "key": "democratic-party-of-slovenia",
+      "wikidata": "Q2408475",
+      "name": {
+        "en": "Democratic Party of Slovenia",
+        "sl": "Demokratska stranka Slovenije"
+      },
+      "bloc": "centre-right",
+      "color": "#3300B2"
+    },
+    "Liberal Democracy of Slovenia": {
+      "key": "liberal-democratic-party",
+      "wikidata": "Q1258672",
+      "name": {
+        "en": "Liberal Democracy of Slovenia",
+        "sl": "Liberalna demokracija Slovenije"
+      },
+      "bloc": "centre",
+      "color": "#00BBF0"
+    },
+    "Democratic Party of Pensioners of Slovenia": {
+      "key": "democratic-party-of-pensioners-of-slovenia",
+      "wikidata": "Q1113577",
+      "name": {
+        "en": "Democratic Party of Pensioners of Slovenia",
+        "sl": "Demokratična stranka upokojencev Slovenije"
+      },
+      "bloc": "centre",
+      "color": "#8DC63F"
+    },
+    "Slovenian People's Party–Slovene Christian Democrats": {
+      "key": "slovenian-people-s-party-slovene-christian-democrats",
+      "name": {
+        "en": "Slovenian People's Party–Slovene Christian Democrats"
+      },
+      "bloc": "centre-right"
+    },
+    "New Slovenia": {
+      "key": "new-slovenia",
+      "wikidata": "Q1258564",
+      "name": {
+        "en": "New Slovenia",
+        "sl": "Nova Slovenija"
+      },
+      "bloc": "centre-right",
+      "color": "#009AC7"
+    },
+    "Youth Party – European Greens": {
+      "key": "youth-party-european-greens",
+      "wikidata": "Q1590807",
+      "name": {
+        "en": "Youth Party – European Greens",
+        "sl": "Stranka mladih - Zeleni Evrope"
+      },
+      "bloc": "centre-left",
+      "color": "#9ACD32"
+    },
+    "Zares": {
+      "key": "zares",
+      "wikidata": "Q147910",
+      "name": {
+        "en": "Zares",
+        "sl": "Zares"
+      },
+      "bloc": "centre-left"
+    },
+    "Slovenian People's Party–Youth Party": {
+      "key": "slovenian-people-s-party-youth-party",
+      "name": {
+        "en": "Slovenian People's Party–Youth Party"
+      },
+      "bloc": "centre"
+    },
+    "Positive Slovenia": {
+      "key": "positive-slovenia",
+      "wikidata": "Q678466",
+      "name": {
+        "en": "Positive Slovenia",
+        "sl": "Pozitivna Slovenija"
+      },
+      "bloc": "centre-left",
+      "color": "#93C572"
+    },
+    "Civic List (Slovenia)": {
+      "key": "civic-list",
+      "wikidata": "Q1261838",
+      "name": {
+        "en": "Civic List",
+        "sl": "Državljanska lista"
+      },
+      "bloc": "centre",
+      "color": "#0067A5"
+    },
+    "Modern Centre Party": {
+      "key": "modern-centre-party",
+      "wikidata": "Q17118212",
+      "name": {
+        "en": "Modern Centre Party",
+        "sl": "Stranka modernega centra"
+      },
+      "bloc": "centre",
+      "color": "#000099"
+    },
+    "United Left (Slovenia)": {
+      "key": "united-left",
+      "wikidata": "Q17100146",
+      "name": {
+        "en": "United Left",
+        "sl": "Združena levica"
+      },
+      "bloc": "left",
+      "color": "#ff3732"
+    },
+    "Party of Alenka Bratušek": {
+      "key": "party-of-alenka-bratusek",
+      "wikidata": "Q17061458",
+      "name": {
+        "en": "Party of Alenka Bratušek",
+        "sl": "Stranka Alenke Bratušek"
+      },
+      "bloc": "centre",
+      "color": "#00a9e1"
+    },
+    "List of Marjan Šarec": {
+      "key": "list-of-marjan-sarec",
+      "wikidata": "Q53678274",
+      "name": {
+        "en": "List of Marjan Šarec",
+        "sl": "Lista Marjana Šarca"
+      },
+      "bloc": "centre",
+      "color": "#005AAB"
+    },
+    "The Left (Slovenia)": {
+      "key": "the-left",
+      "wikidata": "Q30668436",
+      "name": {
+        "en": "The Left",
+        "sl": "Levica"
+      },
+      "bloc": "left",
+      "color": "#e82c25"
+    },
+    "Freedom Movement (Slovenia)": {
+      "key": "freedom-movement",
+      "wikidata": "Q106704283",
+      "name": {
+        "en": "Freedom Movement",
+        "sl": "Gibanje Svoboda"
+      },
+      "bloc": "centre-left",
+      "color": "#00569d"
+    },
+    "Skupaj v Akcijo": {
+      "key": "skupaj-v-akcijo",
+      "wikidata": "Q138685422",
+      "name": {
+        "en": "Skupaj v Akcijo",
+        "sl": "Koalicija NSi, SLS in Fokusa"
+      },
+      "bloc": "centre",
+      "color": "#1DACD6"
+    },
+    "Democrats. of Anže Logar": {
+      "key": "democrats-of-anze-logar",
+      "wikidata": "Q131279103",
+      "name": {
+        "en": "Democrats. of Anže Logar",
+        "sl": "Demokrati"
+      },
+      "bloc": "centre-right",
+      "color": "#09115E"
+    },
+    "Levica and Vesna": {
+      "key": "levica-and-vesna",
+      "wikidata": "Q139505356",
+      "name": {
+        "en": "Levica and Vesna",
+        "sl": "Koalicija Levice in Vesne"
+      },
+      "bloc": "left"
+    },
+    "Resni.ca": {
+      "key": "resni-ca",
+      "wikidata": "Q108870451",
+      "name": {
+        "en": "Resni.ca",
+        "sl": "Resni.ca"
+      },
+      "bloc": "centre",
+      "color": "#7C5199"
+    }
+  }
+}

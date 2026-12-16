@@ -1,0 +1,1342 @@
+{
+ "meta": {
+  "code": "ee",
+  "slug": "estonia",
+  "name": {
+   "en": "Estonia",
+   "et": "Eesti"
+  },
+  "languages": [
+   "en",
+   "et"
+  ],
+  "emblem": "/countries/ee/emblem.png"
+ },
+ "chamber": {
+  "en": "Riigikogu",
+  "et": "Riigikogu"
+ },
+ "termLabel": {
+  "en": "Term"
+ },
+ "leaderTitle": {
+  "en": "Prime Minister",
+  "et": "Eesti peaminister"
+ },
+ "blocs": [
+  {
+   "key": "centre-left",
+   "name": {
+    "en": "Centre-left",
+    "et": "vasaktsenter"
+   },
+   "hue": 12,
+   "color": "#f87171"
+  },
+  {
+   "key": "centre",
+   "name": {
+    "en": "Centre",
+    "et": "tsentrism"
+   },
+   "hue": 48,
+   "color": "#eab308"
+  },
+  {
+   "key": "centre-right",
+   "name": {
+    "en": "Centre-right"
+   },
+   "hue": 200,
+   "color": "#38bdf8"
+  },
+  {
+   "key": "right",
+   "name": {
+    "en": "Right",
+    "et": "Parempoolsus"
+   },
+   "hue": 222,
+   "color": "#2563eb"
+  },
+  {
+   "key": "far-right",
+   "name": {
+    "en": "Far-right"
+   },
+   "hue": 262,
+   "color": "#7c3aed"
+  },
+  {
+   "key": "other",
+   "name": {
+    "en": "Other"
+   },
+   "color": "#94a3b8"
+  }
+ ],
+ "pms": {
+  "mart-laar": {
+   "name": {
+    "en": "Mart Laar",
+    "et": "Mart Laar"
+   },
+   "photo": "/countries/ee/pm/mart-laar.png"
+  },
+  "andres-tarand": {
+   "name": {
+    "en": "Andres Tarand",
+    "et": "Andres Tarand"
+   },
+   "photo": "/countries/ee/pm/andres-tarand.jpg"
+  },
+  "tiit-vahi": {
+   "name": {
+    "en": "Tiit Vähi",
+    "et": "Tiit Vähi"
+   },
+   "photo": "/countries/ee/pm/tiit-vahi.jpg"
+  },
+  "mart-siimann": {
+   "name": {
+    "en": "Mart Siimann",
+    "et": "Mart Siimann"
+   },
+   "photo": "/countries/ee/pm/mart-siimann.jpg"
+  },
+  "siim-kallas": {
+   "name": {
+    "en": "Siim Kallas",
+    "et": "Siim Kallas"
+   },
+   "photo": "/countries/ee/pm/siim-kallas.jpg"
+  },
+  "juhan-parts": {
+   "name": {
+    "en": "Juhan Parts",
+    "et": "Juhan Parts"
+   },
+   "photo": "/countries/ee/pm/juhan-parts.jpg"
+  },
+  "andrus-ansip": {
+   "name": {
+    "en": "Andrus Ansip",
+    "et": "Andrus Ansip"
+   },
+   "photo": "/countries/ee/pm/andrus-ansip.jpg"
+  },
+  "taavi-roivas": {
+   "name": {
+    "en": "Taavi Rõivas",
+    "et": "Taavi Rõivas"
+   },
+   "photo": "/countries/ee/pm/taavi-roivas.jpg"
+  },
+  "juri-ratas": {
+   "name": {
+    "en": "Jüri Ratas",
+    "et": "Jüri Ratas"
+   },
+   "photo": "/countries/ee/pm/juri-ratas.jpg"
+  },
+  "kaja-kallas": {
+   "name": {
+    "en": "Kaja Kallas",
+    "et": "Kaja Kallas"
+   },
+   "photo": "/countries/ee/pm/kaja-kallas.jpg"
+  },
+  "kristen-michal": {
+   "name": {
+    "en": "Kristen Michal",
+    "et": "Kristen Michal"
+   },
+   "photo": "/countries/ee/pm/kristen-michal.jpg"
+  }
+ },
+ "terms": [
+  {
+   "term": "1992–1995",
+   "year": 1992,
+   "pm": "mart-laar",
+   "seats": 101,
+   "results": [
+    {
+     "id": "pro-patria-national-coalition-party",
+     "name": {
+      "en": "Pro Patria National Coalition Party",
+      "et": "Rahvuslik Koonderakond Isamaa"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#014F9A"
+    },
+    {
+     "id": "safe-home",
+     "name": {
+      "en": "Safe Home",
+      "et": "Eesti Koonderakond"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#FFA500"
+    },
+    {
+     "id": "popular-front-of-estonia",
+     "name": {
+      "en": "Popular Front of Estonia",
+      "et": "Eestimaa Rahvarinne"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#0d4abd"
+    },
+    {
+     "id": "moderates",
+     "name": {
+      "en": "Moderates"
+     },
+     "seats": 12,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "estonian-national-independence-party",
+     "name": {
+      "en": "Estonian National Independence Party",
+      "et": "Eesti Rahvusliku Sõltumatuse Partei"
+     },
+     "seats": 10,
+     "bloc": "right"
+    },
+    {
+     "id": "independent-royalist-party-of-estonia",
+     "name": {
+      "en": "Independent Royalist Party of Estonia",
+      "et": "Sõltumatud Kuningriiklased"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#800a80"
+    },
+    {
+     "id": "estonian-citizen",
+     "name": {
+      "en": "Estonian Citizen"
+     },
+     "seats": 8,
+     "bloc": "right"
+    },
+    {
+     "id": "estonian-greens",
+     "name": {
+      "en": "Estonian Greens",
+      "et": "Erakond Eestimaa Rohelised"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#96C93D"
+    },
+    {
+     "id": "estonian-entrepreneurs-party",
+     "name": {
+      "en": "Estonian Entrepreneurs' Party"
+     },
+     "seats": 1,
+     "bloc": "centre-right"
+    }
+   ]
+  },
+  {
+   "term": "1992–1995",
+   "year": 1994,
+   "pm": "andres-tarand",
+   "seats": 101,
+   "results": [
+    {
+     "id": "pro-patria-national-coalition-party",
+     "name": {
+      "en": "Pro Patria National Coalition Party",
+      "et": "Rahvuslik Koonderakond Isamaa"
+     },
+     "seats": 29,
+     "bloc": "centre-right",
+     "color": "#014F9A"
+    },
+    {
+     "id": "safe-home",
+     "name": {
+      "en": "Safe Home",
+      "et": "Eesti Koonderakond"
+     },
+     "seats": 17,
+     "bloc": "centre",
+     "color": "#FFA500"
+    },
+    {
+     "id": "popular-front-of-estonia",
+     "name": {
+      "en": "Popular Front of Estonia",
+      "et": "Eestimaa Rahvarinne"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#0d4abd"
+    },
+    {
+     "id": "moderates",
+     "name": {
+      "en": "Moderates"
+     },
+     "seats": 12,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "estonian-national-independence-party",
+     "name": {
+      "en": "Estonian National Independence Party",
+      "et": "Eesti Rahvusliku Sõltumatuse Partei"
+     },
+     "seats": 10,
+     "bloc": "right"
+    },
+    {
+     "id": "independent-royalist-party-of-estonia",
+     "name": {
+      "en": "Independent Royalist Party of Estonia",
+      "et": "Sõltumatud Kuningriiklased"
+     },
+     "seats": 8,
+     "bloc": "other",
+     "color": "#800a80"
+    },
+    {
+     "id": "estonian-citizen",
+     "name": {
+      "en": "Estonian Citizen"
+     },
+     "seats": 8,
+     "bloc": "right"
+    },
+    {
+     "id": "estonian-greens",
+     "name": {
+      "en": "Estonian Greens",
+      "et": "Erakond Eestimaa Rohelised"
+     },
+     "seats": 1,
+     "bloc": "centre-left",
+     "color": "#96C93D"
+    },
+    {
+     "id": "estonian-entrepreneurs-party",
+     "name": {
+      "en": "Estonian Entrepreneurs' Party"
+     },
+     "seats": 1,
+     "bloc": "centre-right"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1995,
+   "pm": "tiit-vahi",
+   "seats": 101,
+   "results": [
+    {
+     "id": "coalition-party-and-country-union",
+     "name": {
+      "en": "Coalition Party and Country Union"
+     },
+     "seats": 41,
+     "bloc": "centre"
+    },
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "rkei-and-ersp",
+     "name": {
+      "en": "RKEI and ERSP"
+     },
+     "seats": 8,
+     "bloc": "right"
+    },
+    {
+     "id": "moderates",
+     "name": {
+      "en": "Moderates"
+     },
+     "seats": 6,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "our-home-is-estonia",
+     "name": {
+      "en": "Our Home is Estonia"
+     },
+     "seats": 6,
+     "bloc": "other"
+    },
+    {
+     "id": "people-s-party-of-republicans-and-conservatives",
+     "name": {
+      "en": "People's Party of Republicans and Conservatives",
+      "et": "Vabariiklaste ja Konservatiivide Rahvaerakond"
+     },
+     "seats": 5,
+     "bloc": "right"
+    }
+   ]
+  },
+  {
+   "term": "1995–1999",
+   "year": 1997,
+   "pm": "mart-siimann",
+   "seats": 101,
+   "results": [
+    {
+     "id": "coalition-party-and-country-union",
+     "name": {
+      "en": "Coalition Party and Country Union"
+     },
+     "seats": 41,
+     "bloc": "centre"
+    },
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "rkei-and-ersp",
+     "name": {
+      "en": "RKEI and ERSP"
+     },
+     "seats": 8,
+     "bloc": "right"
+    },
+    {
+     "id": "moderates",
+     "name": {
+      "en": "Moderates"
+     },
+     "seats": 6,
+     "bloc": "centre-left"
+    },
+    {
+     "id": "our-home-is-estonia",
+     "name": {
+      "en": "Our Home is Estonia"
+     },
+     "seats": 6,
+     "bloc": "other"
+    },
+    {
+     "id": "people-s-party-of-republicans-and-conservatives",
+     "name": {
+      "en": "People's Party of Republicans and Conservatives",
+      "et": "Vabariiklaste ja Konservatiivide Rahvaerakond"
+     },
+     "seats": 5,
+     "bloc": "right"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 1999,
+   "pm": "mart-laar",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "pro-patria-union",
+     "name": {
+      "en": "Pro Patria Union",
+      "et": "Isamaaliit"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#014F9A"
+    },
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "safe-home",
+     "name": {
+      "en": "Estonian Coalition Party",
+      "et": "Eesti Koonderakond"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#f0953a"
+    },
+    {
+     "id": "people-s-union-of-estonia",
+     "name": {
+      "en": "People's Union of Estonia",
+      "et": "Eestimaa Rahvaliit"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#F5B453"
+    },
+    {
+     "id": "constitution-party",
+     "name": {
+      "en": "Constitution Party",
+      "et": "Konstitutsioonierakond"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#E56509"
+    }
+   ]
+  },
+  {
+   "term": "1999–2003",
+   "year": 2002,
+   "pm": "siim-kallas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "pro-patria-union",
+     "name": {
+      "en": "Pro Patria Union",
+      "et": "Isamaaliit"
+     },
+     "seats": 18,
+     "bloc": "right",
+     "color": "#014F9A"
+    },
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 18,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 17,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "safe-home",
+     "name": {
+      "en": "Estonian Coalition Party",
+      "et": "Eesti Koonderakond"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#f0953a"
+    },
+    {
+     "id": "people-s-union-of-estonia",
+     "name": {
+      "en": "People's Union of Estonia",
+      "et": "Eestimaa Rahvaliit"
+     },
+     "seats": 7,
+     "bloc": "centre",
+     "color": "#F5B453"
+    },
+    {
+     "id": "constitution-party",
+     "name": {
+      "en": "Constitution Party",
+      "et": "Konstitutsioonierakond"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#E56509"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2003,
+   "pm": "juhan-parts",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "res-publica-party",
+     "name": {
+      "en": "Res Publica Party",
+      "et": "Erakond Res Publica"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#04427C"
+    },
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "people-s-union-of-estonia",
+     "name": {
+      "en": "People's Union of Estonia",
+      "et": "Eestimaa Rahvaliit"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#F5B453"
+    },
+    {
+     "id": "pro-patria-union",
+     "name": {
+      "en": "Pro Patria Union",
+      "et": "Isamaaliit"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#014F9A"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    }
+   ]
+  },
+  {
+   "term": "2003–2007",
+   "year": 2005,
+   "pm": "andrus-ansip",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 28,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "res-publica-party",
+     "name": {
+      "en": "Res Publica Party",
+      "et": "Erakond Res Publica"
+     },
+     "seats": 28,
+     "bloc": "centre-right",
+     "color": "#04427C"
+    },
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "people-s-union-of-estonia",
+     "name": {
+      "en": "People's Union of Estonia",
+      "et": "Eestimaa Rahvaliit"
+     },
+     "seats": 13,
+     "bloc": "centre",
+     "color": "#F5B453"
+    },
+    {
+     "id": "pro-patria-union",
+     "name": {
+      "en": "Pro Patria Union",
+      "et": "Isamaaliit"
+     },
+     "seats": 7,
+     "bloc": "right",
+     "color": "#014F9A"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    }
+   ]
+  },
+  {
+   "term": "2007–2011",
+   "year": 2007,
+   "pm": "andrus-ansip",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 31,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 29,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Pro Patria and Res Publica Union",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 19,
+     "bloc": "centre-right",
+     "color": "#003096"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "estonian-greens",
+     "name": {
+      "en": "Estonian Greens",
+      "et": "Erakond Eestimaa Rohelised"
+     },
+     "seats": 6,
+     "bloc": "centre-left",
+     "color": "#96C93D"
+    },
+    {
+     "id": "people-s-union-of-estonia",
+     "name": {
+      "en": "People's Union of Estonia",
+      "et": "Eestimaa Rahvaliit"
+     },
+     "seats": 6,
+     "bloc": "centre",
+     "color": "#F5B453"
+    }
+   ]
+  },
+  {
+   "term": "2011–2015",
+   "year": 2011,
+   "pm": "andrus-ansip",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 26,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Pro Patria and Res Publica Union",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#003096"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    }
+   ]
+  },
+  {
+   "term": "2011–2015",
+   "year": 2014,
+   "pm": "taavi-roivas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 33,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 26,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Pro Patria and Res Publica Union",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 23,
+     "bloc": "centre-right",
+     "color": "#003096"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 19,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    }
+   ]
+  },
+  {
+   "term": "2015–2019",
+   "year": 2015,
+   "pm": "taavi-roivas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Pro Patria and Res Publica Union",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#003096"
+    },
+    {
+     "id": "estonian-free-party",
+     "name": {
+      "en": "Estonian Free Party",
+      "et": "Eesti Vabaerakond"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#0086CF"
+    },
+    {
+     "id": "conservative-people-s-party-of-estonia",
+     "name": {
+      "en": "Conservative People's Party of Estonia",
+      "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+     },
+     "seats": 7,
+     "bloc": "far-right",
+     "color": "#0063AF"
+    }
+   ]
+  },
+  {
+   "term": "2015–2019",
+   "year": 2016,
+   "pm": "juri-ratas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 30,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 27,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 15,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Pro Patria and Res Publica Union",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 14,
+     "bloc": "centre-right",
+     "color": "#003096"
+    },
+    {
+     "id": "estonian-free-party",
+     "name": {
+      "en": "Estonian Free Party",
+      "et": "Eesti Vabaerakond"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#0086CF"
+    },
+    {
+     "id": "conservative-people-s-party-of-estonia",
+     "name": {
+      "en": "Conservative People's Party of Estonia",
+      "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+     },
+     "seats": 7,
+     "bloc": "far-right",
+     "color": "#0063AF"
+    }
+   ]
+  },
+  {
+   "term": "2019–2023",
+   "year": 2019,
+   "pm": "juri-ratas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 26,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "conservative-people-s-party-of-estonia",
+     "name": {
+      "en": "Conservative People's Party of Estonia",
+      "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+     },
+     "seats": 19,
+     "bloc": "far-right",
+     "color": "#0063AF"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Isamaa",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#009CE2"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    }
+   ]
+  },
+  {
+   "term": "2019–2023",
+   "year": 2021,
+   "pm": "kaja-kallas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 34,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 26,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "conservative-people-s-party-of-estonia",
+     "name": {
+      "en": "Conservative People's Party of Estonia",
+      "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+     },
+     "seats": 19,
+     "bloc": "far-right",
+     "color": "#0063AF"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Isamaa",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 12,
+     "bloc": "centre-right",
+     "color": "#009CE2"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 10,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    }
+   ]
+  },
+  {
+   "term": "2023–",
+   "year": 2023,
+   "pm": "kaja-kallas",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 37,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "conservative-people-s-party-of-estonia",
+     "name": {
+      "en": "Conservative People's Party of Estonia",
+      "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+     },
+     "seats": 17,
+     "bloc": "far-right",
+     "color": "#0063AF"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "estonia-200",
+     "name": {
+      "en": "Estonia 200",
+      "et": "Erakond Eesti 200"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#06778D"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Isamaa",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#009CE2"
+    }
+   ]
+  },
+  {
+   "term": "2023–",
+   "year": 2024,
+   "pm": "kristen-michal",
+   "seats": 101,
+   "results": [
+    {
+     "id": "estonian-reform-party",
+     "name": {
+      "en": "Estonian Reform Party",
+      "et": "Eesti Reformierakond"
+     },
+     "seats": 37,
+     "bloc": "centre-right",
+     "color": "#FFE200"
+    },
+    {
+     "id": "conservative-people-s-party-of-estonia",
+     "name": {
+      "en": "Conservative People's Party of Estonia",
+      "et": "EKRE - Eesti Konservatiivne Rahvaerakond"
+     },
+     "seats": 17,
+     "bloc": "far-right",
+     "color": "#0063AF"
+    },
+    {
+     "id": "estonian-centre-party",
+     "name": {
+      "en": "Estonian Centre Party",
+      "et": "Eesti Keskerakond"
+     },
+     "seats": 16,
+     "bloc": "centre",
+     "color": "#007557"
+    },
+    {
+     "id": "estonia-200",
+     "name": {
+      "en": "Estonia 200",
+      "et": "Erakond Eesti 200"
+     },
+     "seats": 14,
+     "bloc": "centre",
+     "color": "#06778D"
+    },
+    {
+     "id": "social-democratic-party",
+     "name": {
+      "en": "Social Democratic Party",
+      "et": "Sotsiaaldemokraatlik Erakond"
+     },
+     "seats": 9,
+     "bloc": "centre-left",
+     "color": "#E10600"
+    },
+    {
+     "id": "pro-patria-and-res-publica-union",
+     "name": {
+      "en": "Isamaa",
+      "et": "Erakond Isamaa"
+     },
+     "seats": 8,
+     "bloc": "centre-right",
+     "color": "#009CE2"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2023_Estonian_parliamentary_election"
+  }
+ ],
+ "credits": [
+  "Mart Laar: Kaupo Kikkas, CC BY 3.0, via Wikimedia Commons",
+  "Andres Tarand: Tiit Made, CC BY-SA 3.0, via Wikimedia Commons",
+  "Mart Siimann: Avjoska, CC BY 3.0, via Wikimedia Commons",
+  "Tiit Vähi: Jaan Künnap, CC BY-SA 4.0, via Wikimedia Commons",
+  "Siim Kallas: Georges Boulougouris, CC BY 4.0, via Wikimedia Commons",
+  "Juhan Parts: Erik Peinar, CC BY-SA 4.0, via Wikimedia Commons",
+  "Andrus Ansip: Sillerkiil, CC BY-SA 4.0, via Wikimedia Commons",
+  "Taavi Rõivas: Albert Truuväärt, CC BY 3.0, via Wikimedia Commons",
+  "Jüri Ratas: 2017 Estonian Presidency of the Council of the European Union, CC BY 2.0, via Wikimedia Commons",
+  "Kristen Michal: FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
+  "Kaja Kallas: Aurore Martignoni / European Union, CC BY 4.0, via Wikimedia Commons"
+ ]
+}

@@ -2,14 +2,15 @@
 // Fetches a country's elections from Wikipedia and its heads of government, party alignments,
 // names and images from Wikidata, into countries/<code>/source.json and raw.json.
 //
-//   node scripts/fetch-country.mjs <code> "<latest election article>" [--from <year>] [--lang <code>]
+//   node scripts/fetch-country.mjs <code> "<any election article>" [--from <year>] [--lang <code>]
+//     (the infobox's "next election" links are followed to the latest election that has results)
 //   node scripts/fetch-country.mjs <code>      (refresh: re-reads the elections listed in source.json)
 //
 // Anything already in source.json is kept, so hand edits survive; fields that are missing are
 // filled in. Delete a field (such as "governments") to have it generated again. Then run
 // build-country.mjs. See docs/adding-a-country.md.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { api, clean, commonsCredit, electionChain, electionResults, langTitles, mapLimit, previousByTitle, wikitext } from './lib/wiki.mjs'
+import { api, clean, commonsCredit, electionChain, electionResults, langTitles, latestElection, mapLimit, previousByTitle, wikitext } from './lib/wiki.mjs'
 import { STANDARD_BLOCS } from './lib/blocs.mjs'
 import { ALIGNMENTS, alignmentBloc, claimIds, ideologyBloc, entities, label, officeHolders, qidsOf } from './lib/wikidata.mjs'
 
@@ -45,7 +46,9 @@ let elections = source.elections
 if (!elections || latest) {
   const found = []
   const seen = new Set()
-  for (let title = latest; title && !seen.has(title); ) {
+  const newest = await latestElection(latest)
+  if (newest !== latest) console.log(`Newer election found: ${newest}`)
+  for (let title = newest; title && !seen.has(title); ) {
     seen.add(title)
     const page = await wikitext(title)
     const year = Number(page.title.match(/\d{4}/)?.[0])
@@ -81,14 +84,24 @@ for (const [i, e] of elections.entries()) {
 const countryTitle = source.countryWiki ?? latestChain.country ?? latest?.replace(/^\d{4}\s+/, '').split(' ')[0]
 const countryQid = source.wikidata ?? (await qidsOf([countryTitle]))[countryTitle]
 if (!countryQid) throw new Error(`No Wikidata item for country "${countryTitle}"; set "countryWiki" in ${sourcePath}`)
-const country = (await entities([countryQid]))[countryQid]
-let languages = source.languages
-if (!languages) {
-  // Official languages of the whole country only: statements limited to a region or part
-  // (qualifiers "applies to part" P518, "applies to jurisdiction" P1001, "valid in place" P3005) are skipped.
-  const national = (country.claims.P37 ?? [])
+let country = (await entities([countryQid]))[countryQid]
+// Official languages of the whole country only: statements limited to a region or part
+// (qualifiers "applies to part" P518, "applies to jurisdiction" P1001, "valid in place" P3005) are skipped.
+const nationalLanguages = (item) =>
+  (item.claims.P37 ?? [])
     .filter((c) => c.rank !== 'deprecated' && !['P518', 'P1001', 'P3005'].some((q) => c.qualifiers?.[q]))
     .map((c) => c.mainsnak.datavalue?.value?.id)
+// A kingdom or union that lists no language of its own ("Kingdom of Denmark") is meant as the country
+// its legislature belongs to (the Folketing is Denmark's).
+if (!source.languages && !nationalLanguages(country).length && latestChain.chamber) {
+  const [legislature] = Object.values(await entities(Object.values(await qidsOf([latestChain.chamber.link])), 'claims'))
+  const core = (await entities(claimIds(legislature, 'P17'), 'claims|labels'))
+  const found = Object.values(core).find((c) => nationalLanguages(c).length)
+  if (found) country = found
+}
+let languages = source.languages
+if (!languages) {
+  const national = nationalLanguages(country)
   const langItems = await entities(national, 'claims')
   const codes = Object.values(langItems).flatMap((l) => claimIds(l, 'P424').slice(0, 1))
   languages = ['en', ...new Set((langArg ? [langArg] : codes).filter((c) => c && c !== 'en'))].slice(0, 3)
@@ -122,31 +135,41 @@ for (const h of relevant) {
   }
 }
 
+// One government per election plus one per change of leader. With governments already in source.json,
+// only those that began after the last one are added, so labels and notes written by hand stay.
 let governments = source.governments
-if (!governments) {
+{
   const events = [
     ...elections.map((e) => ({ date: e.date ?? `${e.year}-01-01`, election: e.key })),
     ...relevant.filter((h) => h.start >= firstDate).map((h) => ({ date: h.start, holder: h })),
   ].sort((a, b) => a.date.localeCompare(b.date))
   const holderAt = (date) => [...relevant].reverse().find((h) => h.start <= date)
-  governments = []
+  const generated = []
   let election = null
   for (const ev of events) {
     if (ev.election) election = ev.election
     if (!election) continue
     const holder = ev.holder ?? holderAt(ev.date)
     if (!holder) continue
-    const prev = governments[governments.length - 1]
+    const prev = generated[generated.length - 1]
     const g = { year: Number(ev.date.slice(0, 4)), date: ev.date, election, pm: keyOfQid[holder.qid] }
     if (prev && prev.pm === g.pm && prev.election === g.election) continue
     // A new leader taking office soon after an election replaces the caretaker shown for it.
     if (ev.holder && prev && prev.election === election && prev.pm !== g.pm && days(prev.date, ev.date) < 150 && prev.fromElection) {
-      governments[governments.length - 1] = g
+      generated[generated.length - 1] = g
       continue
     }
-    governments.push({ ...g, fromElection: !ev.holder })
+    generated.push({ ...g, fromElection: !ev.holder })
   }
-  governments = governments.map(({ fromElection, ...g }) => g)
+  const fresh = generated.map(({ fromElection, ...g }) => g)
+  if (!governments) governments = fresh
+  else {
+    const last = governments[governments.length - 1]
+    const order = elections.map((e) => e.key)
+    // Hand-written governments may carry no date; then only later elections add governments.
+    const later = (g) => (last.date ? g.date > last.date : order.indexOf(g.election) > order.indexOf(String(last.election)))
+    governments = [...governments, ...fresh.filter(later)]
+  }
   if (!holders.length) warn(`No heads of government found for office ${officeQid}; fill "governments" and "pms" by hand`)
 }
 
@@ -313,7 +336,7 @@ function filePath(file, width) {
 /** Saves an image as <base>.jpg, .png or .webp, matching what the server sent. */
 async function download(url, base) {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url, { headers: { 'User-Agent': 'elections-history-bot/1.0 (https://github.com/shimonro/israelelections)' } })
+    const res = await fetch(url, { headers: { 'User-Agent': 'election-lapser-bot/1.0 (https://github.com/shimonro/election-lapser)' } })
     if (res.ok) {
       const ext = { 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' }[res.headers.get('content-type')] ?? 'jpg'
       writeFileSync(`${base}.${ext}`, Buffer.from(await res.arrayBuffer()))

@@ -31,7 +31,7 @@ export async function qidsOf(titles) {
 export async function sparql(query) {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(`${SPARQL}?query=${encodeURIComponent(query)}`, {
-      headers: { Accept: 'application/sparql-results+json', 'User-Agent': 'elections-history-bot/1.0 (https://github.com/shimonro/israelelections)' },
+      headers: { Accept: 'application/sparql-results+json', 'User-Agent': 'election-lapser-bot/1.0 (https://github.com/shimonro/election-lapser)' },
     })
     if (res.ok) return (await res.json()).results.bindings
     if (attempt >= 4) throw new Error(`SPARQL ${res.status}`)
